@@ -1,28 +1,28 @@
 {
-  "morning_settlement": {
-    "last_ok": "2026-11-29T08:31:55-05:00",
-    "date": "2026-11-28",
-    "settled": 8,
-    "flags": 6,
-    "shadow_graded_total": 11468,
-    "nba_logs_through": "2026-11-28",
-    "nba_logs_incomplete": [
-      "MIL 2026-11-06",
-      "CLE 2026-11-07",
-      "MIN 2026-11-12",
-      "CLE 2026-11-16",
-      "NOP 2026-11-16",
-      "DEN 2026-11-24"
-    ],
-    "tracker_settled": 4
-  },
-  "afternoon_card": {
-    "last_ok": "2026-11-28T15:02:00-05:00",
-    "date": "2026-11-28",
-    "slips": 2,
-    "legs": 5,
-    "shadow_rows": 502,
-    "matchup_rows": 211,
-    "note": "NBA only (5 games, no NFL); both slips boost-only; board dispatched (credits 8786); no straight bets; official injury PDF not reachable; ORL/WAS, BKN/CHA, IND/CHI reports not found"
-  }
+ "morning_settlement": {
+  "last_ok": "2026-11-29T08:31:55-05:00",
+  "date": "2026-11-28",
+  "settled": 8,
+  "flags": 6,
+  "shadow_graded_total": 11468,
+  "nba_logs_through": "2026-11-28",
+  "nba_logs_incomplete": [
+   "MIL 2026-11-06",
+   "CLE 2026-11-07",
+   "MIN 2026-11-12",
+   "CLE 2026-11-16",
+   "NOP 2026-11-16",
+   "DEN 2026-11-24"
+  ],
+  "tracker_settled": 4
+ },
+ "afternoon_card": {
+  "last_ok": "2026-11-29T15:10:00-05:00",
+  "date": "2026-11-29",
+  "slips": 2,
+  "legs": 5,
+  "shadow_rows": 1158,
+  "matchup_rows": 489,
+  "note": "NBA only (10 games; NFL Sunday card ran); both slips boost-only, place before 18:10; board dispatched (credits 8490); no straight bets; official injury PDF not reachable; ATL/NYK, DEN/TOR, ORL/DET, MIA/CLE, BOS/SAS, LAL/MEM reports not found"
+ }
 }
