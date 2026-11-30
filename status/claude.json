@@ -17,12 +17,13 @@
   "tracker_settled": 64
  },
  "afternoon_card": {
-  "last_ok": "2026-11-29T15:10:00-05:00",
-  "date": "2026-11-29",
+  "last_ok": "2026-11-30T15:50:00-05:00",
+  "date": "2026-11-30",
   "slips": 2,
   "legs": 5,
-  "shadow_rows": 1158,
-  "matchup_rows": 489,
-  "note": "NBA only (10 games; NFL Sunday card ran); both slips boost-only, place before 18:10; board dispatched (credits 8490); no straight bets; official injury PDF not reachable; ATL/NYK, DEN/TOR, ORL/DET, MIA/CLE, BOS/SAS, LAL/MEM reports not found"
+  "shadow_rows": 698,
+  "matchup_rows": 290,
+  "nfl_shadow_rows": 82,
+  "note": "7 NBA + MNF CAR@TB; both slips boost-only, all legs tip 19:10+ (after late update); board+NFL pregame dispatched (credits 8294); no straight bets; no NFL bet; official NBA PDF 07:15 read (7 teams not submitted); no steam (no morning snapshot)"
  }
 }

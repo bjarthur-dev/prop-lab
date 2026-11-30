@@ -1,0 +1,270 @@
+sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Tez Johnson,player_reception_yds,11.5,LESS,0.559,10.5,0.502,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Walker Kessler,player_points,10.5,MORE,0.559,11.5,0.497,2,fit from 11.5 (sd 6.4),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Chris Godwin,player_reception_yds,24.5,LESS,0.553,22.5,0.504,2,fit from 22.5 (sd 13.9),-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Julian Champagnie,player_points,14.5,MORE,0.551,15.5,0.486,1,fit from 15.5 (sd 6.1),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Emeka Egbuka,player_reception_yds,40.5,LESS,0.551,37.5,0.5,1,fit from 37.5 (sd 23.2),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Baker Mayfield,player_rush_yds,16.5,LESS,0.546,15.5,0.501,2,fit from 15.5 (sd 8.5),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Kenny Gainwell,player_reception_yds,16.5,LESS,0.544,15.5,0.498,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Mitchell Evans,player_reception_yds,9.5,MORE,0.543,10.5,0.482,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,P.J. Washington,player_points,11.5,MORE,0.541,11.5,0.541,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Ajay Mitchell,player_points,19.5,LESS,0.539,18.5,0.526,2,fit from 18.5 (sd 6.2),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Grayson Allen,player_points,12.5,LESS,0.538,12.5,0.462,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Chuba Hubbard,player_reception_yds,18.5,LESS,0.537,17.5,0.5,1,fit from 17.5 (sd 10.8),-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,De'Aaron Fox,player_points,16.5,LESS,0.533,15.5,0.532,2,fit from 15.5 (sd 6.1),-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Egor Demin,player_assists,2.5,MORE,0.532,2.5,0.532,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Luka Doncic,player_points,31.5,LESS,0.532,31.5,0.468,1,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Jamal Murray,player_points,23.5,LESS,0.53,23.5,0.47,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Ted Hurst III,player_reception_yds,22.5,LESS,0.53,21.5,0.5,1,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Cameron Johnson,player_points,11.5,MORE,0.53,11.5,0.53,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Aaron Gordon,player_points,12.5,LESS,0.53,12.5,0.47,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Jalen Coker,player_receptions,3.5,MORE,0.529,3.5,0.529,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,John Collins,player_points,12.5,LESS,0.527,12.5,0.473,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bucky Irving,player_rush_yds,83.5,LESS,0.527,79.5,0.509,2,fit from 79.5 (sd 43.7),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Baker Mayfield,player_pass_yds,206.5,LESS,0.527,203.5,0.498,2,fit from 203.5 (sd 48.8),-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Devin Vassell,player_points,16.5,MORE,0.526,16.5,0.526,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Austin Reaves,player_points,20.5,LESS,0.526,20.5,0.474,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Kenrich Williams,player_assists,1.5,MORE,0.526,1.5,0.526,4,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Mikel Brown Jr.,player_points,13.5,LESS,0.525,13.5,0.475,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Shai Gilgeous-Alexander,player_points,30.5,LESS,0.523,29.5,0.53,1,fit from 29.5 (sd 7.5),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Cade Otton,player_reception_yds,25.5,LESS,0.522,24.5,0.504,1,fit from 24.5 (sd 15.2),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Nikola Jokic,player_points,25.5,MORE,0.518,25.5,0.518,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Day'Ron Sharpe,player_points,9.5,LESS,0.517,9.5,0.483,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Coby White,player_points,18.5,MORE,0.517,18.5,0.517,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Anthony Davis,player_points,22.5,MORE,0.516,22.5,0.516,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Egor Demin,player_points,10.5,LESS,0.516,10.5,0.484,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Kenny Gainwell,player_rush_yds,22.5,LESS,0.515,22.5,0.485,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bryce Young,player_pass_yds,233.5,MORE,0.515,235.5,0.501,2,fit from 235.5 (sd 56.5),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Kevin Huerter,player_points,11.5,LESS,0.514,11.5,0.486,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Alperen Sengun,player_points,19.5,MORE,0.514,19.5,0.514,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Kyrie Irving,player_points,19.5,MORE,0.514,19.5,0.514,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,De'Andre Hunter,player_points,15.5,LESS,0.513,15.5,0.487,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Brandon Miller,player_points,20.5,LESS,0.512,20.5,0.488,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,AJ Dybantsa,player_points,16.5,MORE,0.512,16.5,0.512,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Julius Randle,player_points,20.5,LESS,0.512,19.5,0.54,1,fit from 19.5 (sd 7.6),-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Trey Murphy III,player_assists,2.5,MORE,0.512,2.5,0.512,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Darius Acuff Jr.,player_points,24.5,MORE,0.512,24.5,0.512,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Jabari Smith Jr,player_assists,1.5,MORE,0.511,1.5,0.511,3,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Chuba Hubbard,player_rush_yds,66.5,LESS,0.511,65.5,0.5,1,fit from 65.5 (sd 36.0),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,John Metchie III,player_reception_yds,7.5,MORE,0.511,7.5,0.511,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Cooper Flagg,player_points_rebounds_assists,35.5,MORE,0.51,35.5,0.51,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Domantas Sabonis,player_points,14.5,MORE,0.51,14.5,0.51,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Jayson Tatum,player_assists,6.5,MORE,0.51,6.5,0.51,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Ausar Thompson,player_assists,5.5,MORE,0.51,5.5,0.51,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Trey Murphy III,player_points,16.5,LESS,0.509,16.5,0.491,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Moussa Diabate,player_points,9.5,MORE,0.508,9.5,0.508,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Kevin Durant,player_points,20.5,MORE,0.506,20.5,0.506,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Jayson Tatum,player_points,27.5,MORE,0.506,27.5,0.506,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Emeka Egbuka,player_receptions,3.5,LESS,0.505,3.5,0.495,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Isaiah Hartenstein,player_points_rebounds_assists,25.5,MORE,0.505,25.5,0.505,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Tetairoa McMillan,player_reception_yds,56.5,MORE,0.504,55.5,0.515,1,fit from 55.5 (sd 34.4),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Tommy Tremble,player_reception_yds,21.5,LESS,0.504,21.5,0.496,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Kenny Gainwell,player_rush_attempts,5.5,LESS,0.504,5.5,0.496,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Amen Thompson,player_points,15.5,MORE,0.503,15.5,0.503,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Matisse Thybulle,player_points,5.5,MORE,0.503,5.5,0.503,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Darius Acuff Jr.,player_assists,7.5,MORE,0.502,7.5,0.502,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Michael Porter Jr,player_points,18.5,LESS,0.502,18.5,0.498,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Darren Waller,player_reception_yds,28.5,LESS,0.501,28.5,0.499,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Paul Reed Jr,player_points_rebounds_assists,20.5,MORE,0.501,20.5,0.501,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Austin Reaves,player_rebounds,3.5,MORE,0.501,3.5,0.501,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Cooper Flagg,player_points,22.5,LESS,0.501,22.5,0.499,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Danny Wolf,player_points_rebounds_assists,14.5,MORE,0.5,14.5,0.5,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Austin Reaves,player_points_rebounds_assists,28.5,MORE,0.5,28.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Jalen Coker,player_reception_yds,44.5,LESS,0.5,44.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bucky Irving,player_reception_yds,16.5,MORE,0.5,16.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bryce Young,player_rush_yds,5.5,LESS,0.5,5.5,0.5,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Jeremiah Fears,player_points,18.5,LESS,0.5,18.5,0.5,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Stephon Castle,player_points,22.5,MORE,0.5,22.5,0.5,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Stephon Castle,player_assists,7.5,MORE,0.5,7.5,0.5,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Jeremiah Fears,player_points,18.5,MORE,0.5,18.5,0.5,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bryce Young,player_rush_yds,5.5,MORE,0.5,5.5,0.5,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bucky Irving,player_reception_yds,16.5,LESS,0.5,16.5,0.5,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Stephon Castle,player_points,22.5,LESS,0.5,22.5,0.5,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Mikel Brown Jr.,player_points_rebounds_assists,19.5,MORE,0.5,19.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Jalen Coker,player_reception_yds,44.5,MORE,0.5,44.5,0.5,1,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Daniss Jenkins,player_points,16.5,MORE,0.499,16.5,0.499,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Darren Waller,player_reception_yds,28.5,MORE,0.499,28.5,0.499,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Cooper Flagg,player_points,22.5,MORE,0.499,22.5,0.499,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Darius Acuff Jr.,player_assists,7.5,LESS,0.498,7.5,0.502,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Michael Porter Jr,player_points,18.5,MORE,0.498,18.5,0.498,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Amen Thompson,player_points,15.5,LESS,0.497,15.5,0.503,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Jayson Tatum,player_points_rebounds_assists,42.5,MORE,0.497,42.5,0.497,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Sion James,player_points,5.5,MORE,0.497,5.5,0.497,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Tetairoa McMillan,player_reception_yds,56.5,LESS,0.496,55.5,0.515,1,fit from 55.5 (sd 34.4),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Kenny Gainwell,player_rush_attempts,5.5,MORE,0.496,5.5,0.496,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Tommy Tremble,player_reception_yds,21.5,MORE,0.496,21.5,0.496,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Jeremiah Fears,player_assists,5.5,LESS,0.495,5.5,0.505,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Quentin Grimes,player_points,9.5,MORE,0.495,9.5,0.495,4,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Emeka Egbuka,player_receptions,3.5,MORE,0.495,3.5,0.495,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Kevin Durant,player_points,20.5,LESS,0.494,20.5,0.506,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Jayson Tatum,player_points,27.5,LESS,0.494,27.5,0.506,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Alex Caruso,player_points,7.5,LESS,0.492,7.5,0.508,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Moussa Diabate,player_points,9.5,LESS,0.492,9.5,0.508,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Trey Murphy III,player_points,16.5,MORE,0.491,16.5,0.491,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Alperen Sengun,player_points_rebounds_assists,35.5,MORE,0.49,35.5,0.49,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Bennett Stirtz,player_threes,1.5,LESS,0.49,1.5,0.51,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Anthony Davis,player_threes,0.5,LESS,0.49,0.5,0.51,3,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Domantas Sabonis,player_points,14.5,LESS,0.49,14.5,0.51,1,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Ausar Thompson,player_assists,5.5,LESS,0.49,5.5,0.51,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,John Metchie III,player_reception_yds,7.5,LESS,0.489,7.5,0.511,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Marcus Smart,player_points_rebounds_assists,10.5,MORE,0.489,10.5,0.489,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bucky Irving,player_rush_attempts,18.5,MORE,0.489,18.5,0.489,1,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Anthony Davis,player_points_rebounds_assists,34.5,MORE,0.489,34.5,0.489,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Chuba Hubbard,player_rush_yds,66.5,MORE,0.489,65.5,0.5,1,fit from 65.5 (sd 36.0),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,AJ Dybantsa,player_points,16.5,LESS,0.488,16.5,0.512,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Julius Randle,player_points,20.5,MORE,0.488,19.5,0.54,1,fit from 19.5 (sd 7.6),-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Darius Acuff Jr.,player_points,24.5,LESS,0.488,24.5,0.512,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Brandon Miller,player_points,20.5,MORE,0.488,20.5,0.488,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,De'Andre Hunter,player_points,15.5,MORE,0.487,15.5,0.487,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Kevin Durant,player_points_rebounds_assists,29.5,MORE,0.487,29.5,0.487,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Quentin Grimes,player_rebounds,2.5,MORE,0.486,2.5,0.486,3,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Kevin Huerter,player_assists,3.5,MORE,0.486,3.5,0.486,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Kyrie Irving,player_points,19.5,LESS,0.486,19.5,0.514,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Alperen Sengun,player_points,19.5,LESS,0.486,19.5,0.514,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Baker Mayfield,player_rush_attempts,3.5,MORE,0.486,3.5,0.486,1,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Kevin Huerter,player_points,11.5,MORE,0.486,11.5,0.486,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Trey Murphy III,player_threes,2.5,MORE,0.486,2.5,0.486,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Kenny Gainwell,player_rush_yds,22.5,MORE,0.485,22.5,0.485,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Herb Jones,player_points_rebounds_assists,14.5,MORE,0.485,14.5,0.485,3,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Quentin Grimes,player_assists,2.5,MORE,0.485,2.5,0.485,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bryce Young,player_pass_yds,233.5,LESS,0.485,235.5,0.501,2,fit from 235.5 (sd 56.5),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Anthony Davis,player_points,22.5,LESS,0.484,22.5,0.516,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Egor Demin,player_points,10.5,MORE,0.484,10.5,0.484,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Julius Randle,player_assists,4.5,MORE,0.483,4.5,0.483,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Shai Gilgeous-Alexander,player_assists,5.5,LESS,0.483,5.5,0.517,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Day'Ron Sharpe,player_points,9.5,MORE,0.483,9.5,0.483,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Coby White,player_points,18.5,LESS,0.483,18.5,0.517,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Kyrie Irving,player_points_rebounds_assists,28.5,MORE,0.483,28.5,0.483,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Noah Clowney,player_points_rebounds_assists,14.5,MORE,0.482,14.5,0.482,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Nikola Jokic,player_points,25.5,LESS,0.482,25.5,0.518,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Zaccharie Risacher,player_points_rebounds_assists,15.5,MORE,0.482,15.5,0.482,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Cameron Johnson,player_points_rebounds_assists,18.5,MORE,0.481,18.5,0.481,1,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Christian Anderson,player_points,6.5,MORE,0.481,6.5,0.481,1,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Kevin Huerter,player_points_rebounds_assists,18.5,MORE,0.481,18.5,0.481,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Quentin Grimes,player_points_rebounds_assists,14.5,MORE,0.48,14.5,0.48,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Hugo Gonzalez,player_points,5.5,MORE,0.48,5.5,0.48,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Cade Otton,player_reception_yds,25.5,MORE,0.478,24.5,0.504,1,fit from 24.5 (sd 15.2),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Kyshawn George,player_points_rebounds_assists,24.5,MORE,0.478,24.5,0.478,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Shai Gilgeous-Alexander,player_points,30.5,MORE,0.477,29.5,0.53,1,fit from 29.5 (sd 7.5),-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Bennett Stirtz,player_points_rebounds_assists,11.5,MORE,0.477,11.5,0.477,1,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Bilal Coulibaly,player_threes,0.5,LESS,0.477,0.5,0.523,3,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Tari Eason,player_points_rebounds_assists,16.5,MORE,0.477,16.5,0.477,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Day'Ron Sharpe,player_points_rebounds_assists,22.5,MORE,0.476,22.5,0.476,1,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Naz Reid,player_assists,2.5,MORE,0.476,2.5,0.476,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Payton Pritchard,player_threes,2.5,MORE,0.475,2.5,0.475,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Mikel Brown Jr.,player_points,13.5,MORE,0.475,13.5,0.475,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Walker Kessler,player_assists,1.5,MORE,0.474,1.5,0.474,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Austin Reaves,player_points,20.5,MORE,0.474,20.5,0.474,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Kenrich Williams,player_assists,1.5,LESS,0.474,1.5,0.526,4,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Devin Vassell,player_points,16.5,LESS,0.474,16.5,0.526,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Danny Wolf,player_threes,1.5,MORE,0.474,1.5,0.474,4,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Chris Godwin,player_receptions,2.5,LESS,0.474,2.5,0.526,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,John Collins,player_points,12.5,MORE,0.473,12.5,0.473,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bucky Irving,player_rush_yds,83.5,MORE,0.473,79.5,0.509,2,fit from 79.5 (sd 43.7),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Trae Young,player_assists,8.5,MORE,0.473,8.5,0.473,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Baker Mayfield,player_pass_yds,206.5,MORE,0.473,203.5,0.498,2,fit from 203.5 (sd 48.8),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Javonte Green,player_threes,1.5,MORE,0.472,1.5,0.472,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Devin Vassell,player_threes,2.5,MORE,0.472,2.5,0.472,1,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Isaiah Joe,player_points_rebounds_assists,21.5,MORE,0.472,21.5,0.472,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Sam Hauser,player_threes,2.5,MORE,0.472,2.5,0.472,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Jalen Coker,player_receptions,3.5,LESS,0.471,3.5,0.529,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Aaron Gordon,player_points,12.5,MORE,0.47,12.5,0.47,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Cameron Johnson,player_points,11.5,LESS,0.47,11.5,0.53,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Ted Hurst III,player_reception_yds,22.5,MORE,0.47,21.5,0.5,1,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Jamal Murray,player_points,23.5,MORE,0.47,23.5,0.47,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Yves Missi,player_points_rebounds_assists,15.5,MORE,0.469,15.5,0.469,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Noah Clowney,player_points,8.5,MORE,0.468,8.5,0.468,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Payton Pritchard,player_assists,4.5,MORE,0.468,4.5,0.468,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Mikel Brown Jr.,player_assists,3.5,LESS,0.468,3.5,0.532,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Luka Doncic,player_points,31.5,MORE,0.468,31.5,0.468,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,De'Aaron Fox,player_points,16.5,MORE,0.467,15.5,0.532,2,fit from 15.5 (sd 6.1),-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Keegan Murray,player_points,12.5,MORE,0.464,11.5,0.528,1,fit from 11.5 (sd 6.2),-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Zaccharie Risacher,player_points,9.5,MORE,0.463,9.5,0.463,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Jabari Smith Jr,player_points,14.5,MORE,0.463,13.5,0.529,2,fit from 13.5 (sd 6.1),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Chuba Hubbard,player_reception_yds,18.5,MORE,0.463,17.5,0.5,1,fit from 17.5 (sd 10.8),-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Isaiah Hartenstein,player_rebounds,11.5,MORE,0.462,11.5,0.462,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Julius Randle,player_threes,1.5,MORE,0.462,1.5,0.462,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Julian Champagnie,player_rebounds,6.5,MORE,0.462,6.5,0.462,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Keegan Murray,player_threes,1.5,MORE,0.462,1.5,0.462,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Grayson Allen,player_points,12.5,MORE,0.462,12.5,0.462,1,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Kevin Durant,player_assists,3.5,MORE,0.462,3.5,0.462,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Egor Demin,player_rebounds,2.5,MORE,0.462,2.5,0.462,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Ajay Mitchell,player_points,19.5,MORE,0.461,18.5,0.526,2,fit from 18.5 (sd 6.2),-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Kevin Durant,player_threes,1.5,LESS,0.461,1.5,0.539,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Sam Hauser,player_rebounds,3.5,MORE,0.46,3.5,0.46,4,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Tari Eason,player_points,9.5,MORE,0.46,9.5,0.46,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,P.J. Washington,player_points,11.5,LESS,0.459,11.5,0.541,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Naji Marshall,player_points,11.5,MORE,0.458,10.5,0.511,2,fit from 10.5 (sd 7.6),-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Herb Jones,player_rebounds,3.5,MORE,0.458,3.5,0.458,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Cade Otton,player_receptions,2.5,LESS,0.458,2.5,0.542,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Sion James,player_assists,2.5,MORE,0.458,2.5,0.458,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Mitchell Evans,player_reception_yds,9.5,LESS,0.457,10.5,0.482,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Javonte Green,player_points,9.5,MORE,0.457,9.5,0.457,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Luka Doncic,player_assists,6.5,LESS,0.457,6.5,0.543,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Kenny Gainwell,player_reception_yds,16.5,MORE,0.456,15.5,0.498,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Bennett Stirtz,player_points,7.5,MORE,0.456,6.5,0.532,2,fit from 6.5 (sd 5.2),-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Fred VanVleet,player_assists,4.5,LESS,0.456,4.5,0.544,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Fred VanVleet,player_points,13.5,MORE,0.454,12.5,0.522,2,fit from 12.5 (sd 5.9),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Baker Mayfield,player_rush_yds,16.5,MORE,0.454,15.5,0.501,2,fit from 15.5 (sd 8.5),-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Kyrie Irving,player_assists,4.5,MORE,0.454,4.5,0.454,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Isaiah Hartenstein,player_points,9.5,LESS,0.453,9.5,0.547,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Tetairoa McMillan,player_receptions,4.5,LESS,0.451,4.5,0.549,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Kyshawn George,player_assists,3.5,LESS,0.45,3.5,0.55,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Christian Braun,player_assists,2.5,MORE,0.449,2.5,0.449,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Emeka Egbuka,player_reception_yds,40.5,MORE,0.449,37.5,0.5,1,fit from 37.5 (sd 23.2),-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Julian Champagnie,player_points,14.5,LESS,0.449,15.5,0.486,1,fit from 15.5 (sd 6.1),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Jamal Murray,player_rebounds,4.5,MORE,0.448,4.5,0.448,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Jamal Murray,player_assists,4.5,LESS,0.448,4.5,0.552,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Kyshawn George,player_rebounds,4.5,MORE,0.448,4.5,0.448,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Jared McCain,player_points,14.5,MORE,0.448,13.5,0.524,2,fit from 13.5 (sd 5.3),-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Michael Porter Jr,player_rebounds,6.5,MORE,0.447,6.5,0.447,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Domantas Sabonis,player_assists,4.5,LESS,0.447,4.5,0.553,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Chris Godwin,player_reception_yds,24.5,MORE,0.447,22.5,0.504,2,fit from 22.5 (sd 13.9),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Grayson Allen,player_threes,2.5,MORE,0.446,2.5,0.446,4,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Bennett Stirtz,player_assists,1.5,LESS,0.446,1.5,0.554,3,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Jeremiah Fears,player_threes,1.5,MORE,0.446,1.5,0.446,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Jared McCain,player_rebounds,3.5,MORE,0.445,3.5,0.445,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Michael Porter Jr,player_threes,2.5,LESS,0.443,2.5,0.557,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Morez Johnson Jr.,player_rebounds,5.5,MORE,0.443,5.5,0.443,3,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Kenny Gainwell,player_receptions,2.5,MORE,0.442,2.5,0.442,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Christian Braun,player_points,12.5,MORE,0.442,11.5,0.506,1,fit from 11.5 (sd 6.2),-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Walker Kessler,player_points,10.5,LESS,0.441,11.5,0.497,2,fit from 11.5 (sd 6.4),-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Tez Johnson,player_reception_yds,11.5,MORE,0.441,10.5,0.502,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Domantas Sabonis,player_rebounds,13.5,MORE,0.439,12.5,0.534,2,fit from 12.5 (sd 4.2),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Nikola Jokic,player_rebounds,12.5,MORE,0.439,12.5,0.439,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,P.J. Washington,player_threes,1.5,LESS,0.438,1.5,0.562,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Coby White,player_rebounds,3.5,MORE,0.438,3.5,0.438,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Alex Caruso,player_threes,1.5,MORE,0.437,1.5,0.437,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Derrick White,player_points,15.5,MORE,0.436,14.5,0.498,2,fit from 14.5 (sd 6.4),-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Derrick White,player_assists,4.5,LESS,0.435,4.5,0.565,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Anthony Davis,player_assists,1.5,LESS,0.435,1.5,0.565,4,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Neemias Queta,player_rebounds,9.5,MORE,0.434,8.5,0.528,2,fit from 8.5 (sd 4.2),-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Noah Clowney,player_threes,1.5,MORE,0.434,1.5,0.434,4,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Isaiah Joe,player_threes,3.5,MORE,0.433,3.5,0.433,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Alex Sarr,player_points,9.5,MORE,0.433,8.5,0.485,2,fit from 8.5 (sd 7.6),-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Herb Jones,player_threes,1.5,MORE,0.433,1.5,0.433,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Julian Champagnie,player_threes,3.5,MORE,0.433,3.5,0.433,1,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Naji Marshall,player_assists,2.5,LESS,0.431,2.5,0.569,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Christian Braun,player_threes,1.5,MORE,0.431,1.5,0.431,2,same line,-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Cooper Flagg,player_rebounds,6.5,MORE,0.431,6.5,0.431,2,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Ausar Thompson,player_rebounds,8.5,MORE,0.43,8.5,0.43,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Shai Gilgeous-Alexander,player_threes,2.5,MORE,0.429,2.5,0.429,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Luke Kornet,player_points,10.5,MORE,0.427,9.5,0.51,1,fit from 9.5 (sd 4.8),-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Daniss Jenkins,player_assists,6.5,MORE,0.424,6.5,0.424,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Austin Reaves,player_threes,1.5,LESS,0.422,1.5,0.578,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Austin Reaves,player_assists,3.5,LESS,0.421,3.5,0.579,1,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Trae Young,player_rebounds,2.5,MORE,0.419,2.5,0.419,2,same line,-137.0,1.0
+nba,Los Angeles Lakers@Houston Rockets,2026-11-30T19:40-05:00,Amen Thompson,player_assists,3.5,MORE,0.417,3.5,0.417,2,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Moussa Diabate,player_rebounds,11.5,MORE,0.414,10.5,0.521,2,fit from 10.5 (sd 3.7),-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,De'Aaron Fox,player_threes,1.5,MORE,0.414,1.5,0.414,1,same line,-137.0,1.0
+nba,Denver Nuggets@Detroit Pistons,2026-11-30T19:10-05:00,Aaron Gordon,player_rebounds,5.5,MORE,0.413,5.5,0.413,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Sacramento Kings,2026-11-30T22:10-05:00,Yves Missi,player_points,6.5,MORE,0.411,5.5,0.523,2,fit from 5.5 (sd 3.6),-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,Luke Kornet,player_rebounds,8.5,MORE,0.41,7.5,0.553,2,fit from 7.5 (sd 2.8),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Naz Reid,player_points,19.5,MORE,0.407,17.5,0.524,1,fit from 17.5 (sd 6.8),-137.0,1.0
+nba,Boston Celtics@Dallas Mavericks,2026-11-30T20:10-05:00,Jayson Tatum,player_threes,3.5,MORE,0.406,3.5,0.406,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Kenrich Williams,player_threes,1.5,MORE,0.402,1.5,0.402,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Brooklyn Nets,2026-11-30T19:40-05:00,Day'Ron Sharpe,player_assists,4.5,MORE,0.399,4.5,0.399,1,same line,-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Brandon Miller,player_threes,2.5,LESS,0.396,2.5,0.604,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Milwaukee Bucks,2026-11-30T20:10-05:00,De'Aaron Fox,player_assists,5.5,LESS,0.372,6.5,0.462,1,fit from 6.5 (sd 2.4),-137.0,1.0
+nba,Washington Wizards@Charlotte Hornets,2026-11-30T19:10-05:00,Kyshawn George,player_threes,2.5,MORE,0.368,2.5,0.368,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Tampa Bay Buccaneers,2026-11-30T20:15-05:00,Bucky Irving,player_receptions,2.5,LESS,0.355,3.5,0.379,2,fit from 3.5 (sd 1.5),-137.0,1.0
