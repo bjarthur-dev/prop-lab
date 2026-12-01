@@ -2,30 +2,30 @@
 
 Opening = first saved snapshot, closing = last saved snapshot before start (no-vig consensus, Pinnacle 2x, FanDuel 1.5x).
 
-## Game moneylines (ncaab 878, ncaaf 155, nfl 17)
-804 games with 2+ snapshots. Brier (lower = more accurate): open 0.1589, close 0.1560 -> close more accurate.
+## Game moneylines (ncaab 912, ncaaf 155, nfl 22)
+837 games with 2+ snapshots. Brier (lower = more accurate): open 0.1590, close 0.1564 -> close more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
-| 1-2 pts | 152 | 47.2% | 48.7% | 50.7% | +3.5 | 3.3 |
-| 2-4 pts | 144 | 52.8% | 55.6% | 59.7% | +7.0 | 3.7 |
-| 4-8 pts | 100 | 48.1% | 53.5% | 57.0% | +8.9 | 4.7 |
-| 8-100 pts | 36 | 50.4% | 62.3% | 63.9% | +13.5 | 7.9 |
+| 1-2 pts | 153 | 47.2% | 48.7% | 51.0% | +3.8 | 3.3 |
+| 2-4 pts | 151 | 52.9% | 55.7% | 58.3% | +5.4 | 3.6 |
+| 4-8 pts | 103 | 48.2% | 53.6% | 55.3% | +7.2 | 4.6 |
+| 8-100 pts | 38 | 49.7% | 62.0% | 63.2% | +13.4 | 7.7 |
 
 ## NBA player props (over side, same line at open and close)
-215 props with 2+ snapshots. Brier (lower = more accurate): open 0.2435, close 0.2464 -> open more accurate.
+217 props with 2+ snapshots. Brier (lower = more accurate): open 0.2436, close 0.2462 -> open more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
-| 1-2 pts | 52 | 50.7% | 52.2% | 53.8% | +3.1 | 6.9 |
-| 2-4 pts | 51 | 50.5% | 53.3% | 49.0% | -1.5 | 7.0 |
+| 1-2 pts | 53 | 50.8% | 52.2% | 54.7% | +4.0 | 6.8 |
+| 2-4 pts | 52 | 50.5% | 53.3% | 50.0% | -0.5 | 6.9 |
 | 4-8 pts | 25 | 47.4% | 52.5% | 44.0% | -3.4 | 9.9 |
 | 8-100 pts | 6 | 46.3% | 56.2% | 16.7% | -29.7 | 20.3 |
 
 Read: if 'that side won' beats 'open said' by more than ~2x noise, line moves carry information -> bet early with the move / avoid betting against it. If close is more accurate than open, our prices should always come from the latest snapshot.
 ## NBA props by implied mean (line changes included)
-12076 player-stat-days with an open and a close snapshot (median gap 5.2 h).
-Average miss: open mean 3.06, close mean 3.05 (close more accurate).
+12308 player-stat-days with an open and a close snapshot (median gap 5.2 h).
+Average miss: open mean 3.05, close mean 3.04 (close more accurate).
 
 ### Found on (Oct 24 - Nov 14)
 | stat | mean moved by | n | avg move | result vs open, in move direction | share of move realised |
@@ -44,20 +44,20 @@ Average miss: open mean 3.06, close mean 3.05 (close more accurate).
 | ALL | 0.75-1.5 | 251 | 1.02 | +1.36 ± 0.44 | 133% |
 | ALL | 1.5-99 | 111 | 2.32 | +1.47 ± 0.73 | 63% |
 
-### Forward test (from Nov 15, 5603 so far)
+### Forward test (from Nov 15, 5835 so far)
 | stat | mean moved by | n | avg move | result vs open, in move direction | share of move realised |
 |---|---|---|---|---|---|
-| 3pm | 0.25-0.75 | 19 | 0.31 | +0.32 ± 0.30 | 101% |
-| ast | 0.25-0.75 | 108 | 0.38 | +0.68 ± 0.23 | 179% |
+| 3pm | 0.25-0.75 | 20 | 0.31 | +0.12 ± 0.34 | 38% |
+| ast | 0.25-0.75 | 113 | 0.38 | +0.62 ± 0.22 | 162% |
 | pra | 0.25-0.75 | 219 | 0.45 | -0.13 ± 0.54 | -30% |
 | pra | 0.75-1.5 | 70 | 0.98 | +0.05 ± 0.94 | 5% |
 | pra | 1.5-99 | 25 | 2.33 | +1.43 ± 1.49 | 61% |
-| pts | 0.25-0.75 | 287 | 0.46 | +0.05 ± 0.40 | 11% |
-| pts | 0.75-1.5 | 142 | 0.97 | +0.06 ± 0.55 | 6% |
+| pts | 0.25-0.75 | 303 | 0.46 | +0.08 ± 0.38 | 18% |
+| pts | 0.75-1.5 | 148 | 0.98 | +0.05 ± 0.54 | 5% |
 | pts | 1.5-99 | 35 | 2.10 | +2.10 ± 0.92 | 100% |
-| reb | 0.25-0.75 | 143 | 0.39 | +0.23 ± 0.23 | 59% |
-| ALL | 0.25-0.75 | 776 | 0.43 | +0.13 ± 0.22 | 29% |
-| ALL | 0.75-1.5 | 235 | 0.97 | +0.11 ± 0.43 | 12% |
+| reb | 0.25-0.75 | 148 | 0.39 | +0.30 ± 0.23 | 78% |
+| ALL | 0.25-0.75 | 803 | 0.43 | +0.14 ± 0.21 | 33% |
+| ALL | 0.75-1.5 | 241 | 0.98 | +0.11 ± 0.43 | 11% |
 | ALL | 1.5-99 | 62 | 2.19 | +1.82 ± 0.79 | 83% |
 
 Share realised ~100% = the move was right and the close is fair; >100% = moves under-react (bet with moves early); <0% = moves are noise/overreaction.
