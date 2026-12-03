@@ -1,0 +1,213 @@
+sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Max Klare,player_reception_yds,7.5,LESS,0.598,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Tutu Atwell,player_reception_yds,8.5,LESS,0.585,7.5,0.5,2,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Patrick Mahomes,player_rush_yds,10.5,LESS,0.569,9.5,0.507,2,fit from 9.5 (sd 5.2),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Emmett Johnson,player_rush_yds,23.5,LESS,0.567,21.5,0.5,2,fit from 21.5 (sd 11.8),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kyren Williams,player_reception_yds,22.5,LESS,0.563,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,CJ Daniels,player_reception_yds,11.5,LESS,0.559,10.5,0.502,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Xavier Smith,player_reception_yds,10.5,LESS,0.555,9.5,0.512,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Cyrus Allen,player_reception_yds,13.5,LESS,0.551,12.5,0.5,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jarrett Allen,player_rebounds,9.5,MORE,0.547,9.5,0.547,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_rebounds,4.5,MORE,0.545,4.5,0.545,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Kyshawn George,player_points,16.5,LESS,0.543,15.5,0.517,2,fit from 15.5 (sd 6.6),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Blake Corum,player_reception_yds,17.5,LESS,0.539,16.5,0.5,2,fit from 16.5 (sd 10.2),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Emmett Johnson,player_reception_yds,16.5,LESS,0.538,15.5,0.503,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ace Bailey,player_points,13.5,MORE,0.538,14.5,0.481,2,fit from 14.5 (sd 7.0),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Deni Avdija,player_assists,5.5,LESS,0.537,5.5,0.463,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Deni Avdija,player_points,23.5,MORE,0.537,24.5,0.474,2,fit from 24.5 (sd 6.4),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Peyton Watson,player_points,11.5,MORE,0.535,11.5,0.535,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Pelle Larsson,player_points,10.5,MORE,0.535,10.5,0.535,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Bam Adebayo,player_points,18.5,MORE,0.532,18.5,0.532,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Sam Merrill,player_points,9.5,LESS,0.532,9.5,0.468,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_rebounds,4.5,MORE,0.532,4.5,0.532,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_threes,2.5,MORE,0.531,2.5,0.531,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Colby Parkinson,player_reception_yds,22.5,LESS,0.53,21.5,0.5,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jaxson Hayes,player_points,8.5,LESS,0.528,8.5,0.472,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Peyton Watson,player_points_rebounds_assists,19.5,LESS,0.528,19.5,0.472,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Buddy Hield,player_assists,2.5,MORE,0.528,2.5,0.528,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_points,28.5,LESS,0.528,27.5,0.521,2,fit from 27.5 (sd 8.2),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jrue Holiday,player_points,13.5,MORE,0.528,13.5,0.528,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Sidy Cissoko,player_rebounds,3.5,MORE,0.528,3.5,0.528,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Keyonte George,player_points,20.5,MORE,0.527,21.5,0.481,2,fit from 21.5 (sd 8.7),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_rebounds,4.5,LESS,0.527,4.5,0.473,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Scoot Henderson,player_points,13.5,LESS,0.524,13.5,0.476,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_points,17.5,MORE,0.523,17.5,0.523,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Peyton Watson,player_rebounds,4.5,MORE,0.522,4.5,0.522,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Tyler Higbee,player_reception_yds,30.5,LESS,0.522,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Scoot Henderson,player_threes,1.5,MORE,0.521,1.5,0.521,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_assists,3.5,MORE,0.521,3.5,0.521,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_points,29.5,LESS,0.519,29.5,0.481,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Tre Jones,player_points,12.5,MORE,0.519,12.5,0.519,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Bilal Coulibaly,player_points,6.5,MORE,0.519,6.5,0.519,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Meleek Thomas,player_threes,1.5,MORE,0.519,1.5,0.519,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jarrett Allen,player_points_rebounds_assists,27.5,MORE,0.519,27.5,0.519,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Brice Sensabaugh,player_points_rebounds_assists,22.5,MORE,0.519,22.5,0.519,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Brice Sensabaugh,player_points,15.5,MORE,0.519,15.5,0.519,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Trae Young,player_points_rebounds_assists,26.5,LESS,0.519,26.5,0.481,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Matas Buzelis,player_points,19.5,LESS,0.517,19.5,0.483,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,James Harden,player_points,20.5,LESS,0.517,20.5,0.483,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_points_rebounds_assists,38.5,LESS,0.517,38.5,0.483,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Alex Sarr,player_rebounds,5.5,MORE,0.517,5.5,0.517,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Meleek Thomas,player_points,10.5,LESS,0.516,10.5,0.484,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_rebounds,12.5,MORE,0.516,12.5,0.516,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Noah Gray,player_receptions,1.5,MORE,0.515,1.5,0.515,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Travis Kelce,player_reception_yds,47.5,MORE,0.515,48.5,0.502,2,fit from 48.5 (sd 30.1),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Donovan Clingan,player_rebounds,11.5,MORE,0.515,11.5,0.515,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Rashee Rice,player_reception_yds,44.5,LESS,0.515,43.5,0.5,1,fit from 43.5 (sd 27.0),-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Klay Thompson,player_points_rebounds_assists,18.5,LESS,0.514,18.5,0.486,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Trae Young,player_points,15.5,MORE,0.514,15.5,0.514,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ja Morant,player_points_rebounds_assists,27.5,LESS,0.514,27.5,0.486,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_points,9.5,MORE,0.514,9.5,0.514,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jusuf Nurkic,player_assists,6.5,MORE,0.514,6.5,0.514,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_assists,2.5,LESS,0.514,2.5,0.486,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,James Harden,player_points_rebounds_assists,32.5,LESS,0.514,32.5,0.486,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Matas Buzelis,player_rebounds,5.5,LESS,0.514,5.5,0.486,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Tre Jones,player_points_rebounds_assists,20.5,MORE,0.514,20.5,0.514,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Keyonte George,player_rebounds,3.5,LESS,0.512,3.5,0.488,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ace Bailey,player_points_rebounds_assists,21.5,MORE,0.51,21.5,0.51,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jusuf Nurkic,player_points_rebounds_assists,23.5,MORE,0.51,23.5,0.51,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_points_rebounds_assists,26.5,MORE,0.51,26.5,0.51,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Meleek Thomas,player_rebounds,2.5,LESS,0.51,2.5,0.49,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kenneth Walker III,player_rush_yds,62.5,LESS,0.51,61.5,0.502,2,fit from 61.5 (sd 33.8),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Blake Corum,player_rush_yds,70.5,LESS,0.51,69.5,0.5,2,fit from 69.5 (sd 38.2),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_threes,2.5,LESS,0.51,2.5,0.49,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Anthony Davis,player_points,22.5,MORE,0.509,22.5,0.509,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,AJ Dybantsa,player_points,16.5,LESS,0.509,16.5,0.491,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ja Morant,player_points,17.5,MORE,0.509,17.5,0.509,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_points_rebounds_assists,18.5,LESS,0.508,18.5,0.492,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,AJ Dybantsa,player_points_rebounds_assists,26.5,MORE,0.508,26.5,0.508,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_points_rebounds_assists,47.5,MORE,0.508,47.5,0.508,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Klay Thompson,player_points,13.5,MORE,0.507,13.5,0.507,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_rebounds,4.5,LESS,0.506,4.5,0.494,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Bam Adebayo,player_assists,3.5,LESS,0.506,3.5,0.494,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Ryan Conwell,player_points,7.5,LESS,0.506,7.5,0.494,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Patrick Williams,player_points,6.5,LESS,0.506,6.5,0.494,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_points,11.5,MORE,0.506,11.5,0.506,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Sidy Cissoko,player_points,7.5,MORE,0.506,7.5,0.506,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Buddy Hield,player_points_rebounds_assists,19.5,LESS,0.506,19.5,0.494,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jusuf Nurkic,player_points,8.5,MORE,0.506,8.5,0.506,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Alex Sarr,player_points,8.5,MORE,0.505,8.5,0.505,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Scoot Henderson,player_points_rebounds_assists,18.5,MORE,0.504,18.5,0.504,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,AJ Dybantsa,player_rebounds,6.5,LESS,0.504,6.5,0.496,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Donovan Clingan,player_points,11.5,LESS,0.503,11.5,0.497,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Davion Mitchell,player_assists,8.5,LESS,0.503,8.5,0.497,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_assists,5.5,LESS,0.503,5.5,0.497,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Nic Claxton,player_points,7.5,MORE,0.502,7.5,0.502,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jalen Smith,player_points,15.5,MORE,0.502,15.5,0.502,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Konata Mumpfield,player_reception_yds,44.5,LESS,0.501,44.5,0.499,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jarrett Allen,player_points,15.5,LESS,0.501,15.5,0.499,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_points_rebounds_assists,17.5,MORE,0.5,17.5,0.5,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Xavier Worthy,player_reception_yds,18.5,LESS,0.5,18.5,0.5,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Josh Downs,player_reception_yds,36.5,LESS,0.5,36.5,0.5,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kyren Williams,player_rush_yds,38.5,LESS,0.5,38.5,0.5,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kyren Williams,player_rush_yds,38.5,MORE,0.5,38.5,0.5,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kenneth Walker III,player_reception_yds,16.5,MORE,0.5,16.5,0.5,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Noah Gray,player_reception_yds,12.5,MORE,0.5,12.5,0.5,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Noah Gray,player_reception_yds,12.5,LESS,0.5,12.5,0.5,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Xavier Worthy,player_reception_yds,18.5,MORE,0.5,18.5,0.5,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Josh Downs,player_reception_yds,36.5,MORE,0.5,36.5,0.5,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kenneth Walker III,player_reception_yds,16.5,LESS,0.5,16.5,0.5,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jrue Holiday,player_points_rebounds_assists,22.5,LESS,0.5,22.5,0.5,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_points_rebounds_assists,17.5,LESS,0.5,17.5,0.5,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jalen Smith,player_points_rebounds_assists,26.5,MORE,0.5,26.5,0.5,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jrue Holiday,player_points_rebounds_assists,22.5,MORE,0.5,22.5,0.5,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jalen Smith,player_points_rebounds_assists,26.5,LESS,0.5,26.5,0.5,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Josh Giddey,player_points,13.5,LESS,0.5,13.5,0.5,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Josh Giddey,player_points,13.5,MORE,0.5,13.5,0.5,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Konata Mumpfield,player_reception_yds,44.5,MORE,0.499,44.5,0.499,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jarrett Allen,player_points,15.5,MORE,0.499,15.5,0.499,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Nic Claxton,player_points,7.5,LESS,0.498,7.5,0.502,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jalen Smith,player_points,15.5,LESS,0.498,15.5,0.502,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Donovan Clingan,player_points,11.5,MORE,0.497,11.5,0.497,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_assists,5.5,MORE,0.497,5.5,0.497,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Davion Mitchell,player_assists,8.5,MORE,0.497,8.5,0.497,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Scoot Henderson,player_points_rebounds_assists,18.5,LESS,0.496,18.5,0.504,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,AJ Dybantsa,player_rebounds,6.5,MORE,0.496,6.5,0.496,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Alex Sarr,player_points,8.5,LESS,0.495,8.5,0.505,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Patrick Williams,player_points,6.5,MORE,0.494,6.5,0.494,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Bam Adebayo,player_assists,3.5,MORE,0.494,3.5,0.494,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Ryan Conwell,player_points,7.5,MORE,0.494,7.5,0.494,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Sidy Cissoko,player_points,7.5,LESS,0.494,7.5,0.506,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jusuf Nurkic,player_points,8.5,LESS,0.494,8.5,0.506,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_rebounds,4.5,MORE,0.494,4.5,0.494,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_points,11.5,LESS,0.494,11.5,0.506,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Buddy Hield,player_points_rebounds_assists,19.5,MORE,0.494,19.5,0.494,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Klay Thompson,player_points,13.5,LESS,0.493,13.5,0.507,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,AJ Dybantsa,player_points_rebounds_assists,26.5,LESS,0.492,26.5,0.508,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_points_rebounds_assists,18.5,MORE,0.492,18.5,0.492,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_points_rebounds_assists,47.5,LESS,0.492,47.5,0.508,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,AJ Dybantsa,player_points,16.5,MORE,0.491,16.5,0.491,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ja Morant,player_points,17.5,LESS,0.491,17.5,0.509,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Anthony Davis,player_points,22.5,LESS,0.491,22.5,0.509,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_threes,2.5,MORE,0.49,2.5,0.49,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ace Bailey,player_points_rebounds_assists,21.5,LESS,0.49,21.5,0.51,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jusuf Nurkic,player_points_rebounds_assists,23.5,LESS,0.49,23.5,0.51,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Blake Corum,player_rush_yds,70.5,MORE,0.49,69.5,0.5,2,fit from 69.5 (sd 38.2),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_points_rebounds_assists,26.5,LESS,0.49,26.5,0.51,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kenneth Walker III,player_rush_yds,62.5,MORE,0.49,61.5,0.502,2,fit from 61.5 (sd 33.8),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Meleek Thomas,player_rebounds,2.5,MORE,0.49,2.5,0.49,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Keyonte George,player_rebounds,3.5,MORE,0.488,3.5,0.488,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_points,9.5,LESS,0.486,9.5,0.514,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Matas Buzelis,player_rebounds,5.5,MORE,0.486,5.5,0.486,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,James Harden,player_points_rebounds_assists,32.5,MORE,0.486,32.5,0.486,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Klay Thompson,player_points_rebounds_assists,18.5,MORE,0.486,18.5,0.486,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_assists,2.5,MORE,0.486,2.5,0.486,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Trae Young,player_points,15.5,LESS,0.486,15.5,0.514,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ja Morant,player_points_rebounds_assists,27.5,MORE,0.486,27.5,0.486,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jusuf Nurkic,player_assists,6.5,LESS,0.486,6.5,0.514,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Tre Jones,player_points_rebounds_assists,20.5,LESS,0.486,20.5,0.514,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Donovan Clingan,player_rebounds,11.5,LESS,0.485,11.5,0.515,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Noah Gray,player_receptions,1.5,LESS,0.485,1.5,0.515,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Travis Kelce,player_reception_yds,47.5,LESS,0.485,48.5,0.502,2,fit from 48.5 (sd 30.1),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Rashee Rice,player_reception_yds,44.5,MORE,0.485,43.5,0.5,1,fit from 43.5 (sd 27.0),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Meleek Thomas,player_points,10.5,MORE,0.484,10.5,0.484,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_rebounds,12.5,LESS,0.484,12.5,0.516,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,James Harden,player_points,20.5,MORE,0.483,20.5,0.483,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Matas Buzelis,player_points,19.5,MORE,0.483,19.5,0.483,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Alex Sarr,player_rebounds,5.5,LESS,0.483,5.5,0.517,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_points_rebounds_assists,38.5,MORE,0.483,38.5,0.483,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Brice Sensabaugh,player_points_rebounds_assists,22.5,LESS,0.481,22.5,0.519,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jarrett Allen,player_points_rebounds_assists,27.5,LESS,0.481,27.5,0.519,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Brice Sensabaugh,player_points,15.5,LESS,0.481,15.5,0.519,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Meleek Thomas,player_threes,1.5,LESS,0.481,1.5,0.519,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Trae Young,player_points_rebounds_assists,26.5,MORE,0.481,26.5,0.481,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Giannis Antetokounmpo,player_points,29.5,MORE,0.481,29.5,0.481,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Tre Jones,player_points,12.5,LESS,0.481,12.5,0.519,1,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Bilal Coulibaly,player_points,6.5,LESS,0.481,6.5,0.519,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Scoot Henderson,player_threes,1.5,LESS,0.479,1.5,0.521,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_assists,3.5,LESS,0.479,3.5,0.521,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Peyton Watson,player_rebounds,4.5,LESS,0.478,4.5,0.522,2,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Tyler Higbee,player_reception_yds,30.5,MORE,0.478,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Darryn Peterson,player_points,17.5,LESS,0.477,17.5,0.523,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Scoot Henderson,player_points,13.5,MORE,0.476,13.5,0.476,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Keyonte George,player_points,20.5,LESS,0.473,21.5,0.481,2,fit from 21.5 (sd 8.7),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_rebounds,4.5,MORE,0.473,4.5,0.473,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Peyton Watson,player_points_rebounds_assists,19.5,MORE,0.472,19.5,0.472,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Sidy Cissoko,player_rebounds,3.5,LESS,0.472,3.5,0.528,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Donovan Mitchell,player_points,28.5,MORE,0.472,27.5,0.521,2,fit from 27.5 (sd 8.2),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jaxson Hayes,player_points,8.5,MORE,0.472,8.5,0.472,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Jrue Holiday,player_points,13.5,LESS,0.472,13.5,0.528,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Buddy Hield,player_assists,2.5,LESS,0.472,2.5,0.528,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Colby Parkinson,player_reception_yds,22.5,MORE,0.47,21.5,0.5,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_threes,2.5,LESS,0.469,2.5,0.531,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Sam Merrill,player_points,9.5,MORE,0.468,9.5,0.468,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Bam Adebayo,player_points,18.5,LESS,0.468,18.5,0.532,1,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Toumani Camara,player_rebounds,4.5,LESS,0.468,4.5,0.532,2,same line,-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Pelle Larsson,player_points,10.5,LESS,0.465,10.5,0.535,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Peyton Watson,player_points,11.5,LESS,0.465,11.5,0.535,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Deni Avdija,player_assists,5.5,MORE,0.463,5.5,0.463,2,same line,-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Deni Avdija,player_points,23.5,LESS,0.463,24.5,0.474,2,fit from 24.5 (sd 6.4),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Emmett Johnson,player_reception_yds,16.5,MORE,0.462,15.5,0.503,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nba,Utah Jazz@Portland Trail Blazers,2026-12-03T22:10-05:00,Ace Bailey,player_points,13.5,LESS,0.462,14.5,0.481,2,fit from 14.5 (sd 7.0),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Blake Corum,player_reception_yds,17.5,MORE,0.461,16.5,0.5,2,fit from 16.5 (sd 10.2),-137.0,1.0
+nba,Washington Wizards@Miami Heat,2026-12-03T19:40-05:00,Kyshawn George,player_points,16.5,MORE,0.457,15.5,0.517,2,fit from 15.5 (sd 6.6),-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jaylon Tyson,player_rebounds,4.5,LESS,0.455,4.5,0.545,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Chicago Bulls,2026-12-03T20:10-05:00,Jarrett Allen,player_rebounds,9.5,LESS,0.453,9.5,0.547,1,same line,-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Cyrus Allen,player_reception_yds,13.5,MORE,0.449,12.5,0.5,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Xavier Smith,player_reception_yds,10.5,MORE,0.445,9.5,0.512,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,CJ Daniels,player_reception_yds,11.5,MORE,0.441,10.5,0.502,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Kyren Williams,player_reception_yds,22.5,MORE,0.437,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Emmett Johnson,player_rush_yds,23.5,MORE,0.433,21.5,0.5,2,fit from 21.5 (sd 11.8),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Patrick Mahomes,player_rush_yds,10.5,MORE,0.431,9.5,0.507,2,fit from 9.5 (sd 5.2),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Tutu Atwell,player_reception_yds,8.5,MORE,0.415,7.5,0.5,2,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,Kansas City Chiefs@Los Angeles Rams,2026-12-03T20:15-05:00,Max Klare,player_reception_yds,7.5,MORE,0.402,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0

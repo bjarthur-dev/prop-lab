@@ -1,0 +1,434 @@
+player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,decision,why,p_blend,blend_edge_pts,path,stake_pct
+Ace Bailey,UTA,POR,ast,1.5,over,draftkings,-154.0,2026-12-03T14:02:30-05:00,28.4,1.9,0.55,0.522,0.028,0.56,4.0,0.606,-9.4,-2.27,-1.1,-4.6,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,ast,1.5,under,draftkings,117.0,2026-12-03T14:02:30-05:00,28.4,1.9,0.45,0.478,0.028,0.44,4.0,0.461,-2.2,-0.41,1.1,-2.1,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,fg3m,1.5,over,draftkings,-138.0,2026-12-03T14:02:30-05:00,28.4,1.77,0.538,0.51,0.028,0.566,7.0,0.58,-7.2,-1.68,-2.8,-1.4,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,fg3m,1.5,under,fanduel,116.0,2026-12-03T14:02:30-05:00,28.4,1.77,0.462,0.49,0.028,0.437,7.0,0.463,-0.2,-0.03,2.5,-2.6,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,pra,21.5,over,fanduel,-114.0,2026-12-03T14:02:30-05:00,28.4,20.26,0.429,0.401,0.028,0.497,6.0,0.533,-19.5,-4.15,-6.9,-3.5,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,pra,21.5,under,fanduel,-114.0,2026-12-03T14:02:30-05:00,28.4,20.26,0.571,0.599,0.028,0.503,6.0,0.533,7.2,1.54,6.9,-3.0,WATCH,edge below the Rules §3 bar,0.516,-1.68,,0.0
+Ace Bailey,UTA,POR,pts,13.5,over,draftkings,-125.0,2026-12-03T14:02:30-05:00,28.4,13.45,0.479,0.452,0.028,0.512,4.0,0.556,-13.7,-3.05,-3.3,-4.3,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,pts,13.5,under,draftkings,-102.0,2026-12-03T14:02:30-05:00,28.4,13.45,0.521,0.548,0.028,0.488,4.0,0.505,3.1,0.63,3.3,-1.7,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,pts,14.5,over,fanduel,-104.0,2026-12-03T14:02:30-05:00,28.4,13.45,0.415,0.387,0.028,0.48,3.0,0.51,-18.7,-3.8,-6.5,-3.0,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,pts,14.5,under,fanduel,-128.0,2026-12-03T14:02:30-05:00,28.4,13.45,0.585,0.613,0.028,0.52,3.0,0.561,4.3,0.96,6.5,-4.1,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,reb,5.5,over,fanduel,104.0,2026-12-03T14:02:30-05:00,28.4,4.91,0.399,0.371,0.028,0.47,7.0,0.49,-18.6,-3.65,-7.1,-2.0,PASS,no edge,,,,0.0
+Ace Bailey,UTA,POR,reb,5.5,under,draftkings,-130.0,2026-12-03T14:02:30-05:00,28.4,4.91,0.601,0.629,0.028,0.537,7.0,0.565,6.3,1.43,6.4,-2.8,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,ast,3.5,over,fanduel,132.0,2026-12-03T14:02:30-05:00,33.2,3.1,0.397,0.369,0.028,0.428,7.0,0.431,-8.0,-1.38,-3.1,-0.3,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,ast,3.5,under,draftkings,-141.0,2026-12-03T14:02:30-05:00,33.2,3.1,0.603,0.631,0.028,0.575,7.0,0.585,3.1,0.74,2.8,-1.0,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,fg3m,1.5,over,fanduel,126.0,2026-12-03T14:02:30-05:00,33.2,1.23,0.371,0.343,0.028,0.409,7.0,0.442,-16.3,-2.88,-3.9,-3.3,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,fg3m,1.5,under,draftkings,-166.0,2026-12-03T14:02:30-05:00,33.2,1.23,0.629,0.657,0.028,0.591,7.0,0.624,0.9,0.22,3.9,-3.3,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,pra,26.5,over,fanduel,-120.0,2026-12-03T14:02:30-05:00,33.2,25.29,0.441,0.413,0.028,0.51,6.0,0.545,-19.1,-4.18,-6.9,-3.6,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,pra,26.5,under,draftkings,-107.0,2026-12-03T14:02:30-05:00,33.2,25.29,0.559,0.587,0.028,0.49,6.0,0.517,8.1,1.68,6.9,-2.6,WATCH,edge below the Rules §3 bar,0.516,-0.05,,0.0
+AJ Dybantsa,WAS,MIA,pts,16.5,over,fanduel,-118.0,2026-12-03T14:02:30-05:00,33.2,15.45,0.425,0.397,0.028,0.511,8.0,0.541,-21.5,-4.65,-8.6,-3.0,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,pts,16.5,under,draftkings,-105.0,2026-12-03T14:02:30-05:00,33.2,15.45,0.575,0.603,0.028,0.49,8.0,0.512,12.3,2.52,8.5,-2.2,WATCH,edge below the Rules §3 bar,0.529,1.68,,0.0
+AJ Dybantsa,WAS,MIA,reb,6.5,over,draftkings,-108.0,2026-12-03T14:02:30-05:00,33.2,6.75,0.51,0.482,0.028,0.5,8.0,0.519,-1.8,-0.36,1.0,-1.9,PASS,no edge,,,,0.0
+AJ Dybantsa,WAS,MIA,reb,6.5,under,fanduel,-118.0,2026-12-03T14:02:30-05:00,33.2,6.75,0.49,0.518,0.028,0.5,8.0,0.541,-9.5,-2.06,-1.0,-4.1,PASS,no edge,,,,0.0
+Alex Sarr,WAS,MIA,pts,8.5,over,draftkings,-117.0,2026-12-03T14:02:30-05:00,24.9,11.2,0.661,0.633,0.028,0.504,7.0,0.539,22.6,4.87,15.7,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.542,0.31,,0.0
+Alex Sarr,WAS,MIA,pts,8.5,under,draftkings,-109.0,2026-12-03T14:02:30-05:00,24.9,11.2,0.339,0.367,0.028,0.496,7.0,0.522,-35.0,-7.3,-15.7,-2.6,PASS,no edge,,,,0.0
+Alex Sarr,WAS,MIA,reb,5.5,over,draftkings,-107.0,2026-12-03T14:02:30-05:00,24.9,6.15,0.551,0.524,0.028,0.506,8.0,0.517,6.7,1.38,4.6,-1.1,PASS,no edge,,,,0.0
+Alex Sarr,WAS,MIA,reb,5.5,under,fanduel,-106.0,2026-12-03T14:02:30-05:00,24.9,6.15,0.449,0.476,0.028,0.5,8.0,0.515,-12.8,-2.64,-5.1,-1.5,PASS,no edge,,,,0.0
+Andrew Wiggins,MIA,WAS,fg3m,1.5,over,draftkings,169.0,2026-12-03T14:02:30-05:00,25.9,1.44,0.44,0.413,0.028,0.353,7.0,0.372,18.5,2.75,8.8,-1.9,WATCH,edge below the Rules §3 bar,0.37,-0.12,,0.0
+Andrew Wiggins,MIA,WAS,fg3m,1.5,under,draftkings,-225.0,2026-12-03T14:02:30-05:00,25.9,1.44,0.56,0.587,0.028,0.647,7.0,0.692,-19.2,-5.31,-8.8,-4.5,PASS,no edge,,,,0.0
+Andrew Wiggins,MIA,WAS,pts,7.5,over,fanduel,-128.0,2026-12-03T14:02:30-05:00,25.9,10.91,0.738,0.71,0.028,0.531,6.0,0.561,31.4,7.05,20.7,-3.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.575,1.36,,0.0
+Andrew Wiggins,MIA,WAS,pts,7.5,under,fanduel,-104.0,2026-12-03T14:02:30-05:00,25.9,10.91,0.262,0.29,0.028,0.469,6.0,0.51,-48.5,-9.9,-20.7,-4.1,PASS,no edge,,,,0.0
+Andrew Wiggins,MIA,WAS,pts,8.5,over,draftkings,102.0,2026-12-03T14:02:30-05:00,25.9,10.91,0.659,0.631,0.028,0.468,1.0,0.495,33.1,6.56,19.1,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.501,0.65,,0.0
+Andrew Wiggins,MIA,WAS,pts,8.5,under,draftkings,-129.0,2026-12-03T14:02:30-05:00,25.9,10.91,0.341,0.369,0.028,0.532,1.0,0.563,-39.5,-8.9,-19.1,-3.1,PASS,no edge,,,,0.0
+Andrew Wiggins,MIA,WAS,reb,2.5,over,draftkings,-144.0,2026-12-03T14:02:30-05:00,25.9,3.69,0.662,0.635,0.028,0.559,4.0,0.59,12.2,2.89,10.4,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.582,-0.83,,0.0
+Andrew Wiggins,MIA,WAS,reb,2.5,under,fanduel,124.0,2026-12-03T14:02:30-05:00,25.9,3.69,0.338,0.365,0.028,0.444,4.0,0.446,-24.4,-4.35,-10.7,-0.2,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,ast,2.5,over,fanduel,140.0,2026-12-03T14:02:30-05:00,31.8,2.42,0.441,0.414,0.028,0.396,4.0,0.417,5.9,0.99,4.5,-2.1,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,ast,2.5,under,draftkings,-183.0,2026-12-03T14:02:30-05:00,31.8,2.42,0.559,0.586,0.028,0.604,4.0,0.647,-13.6,-3.52,-4.6,-4.2,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,pra,35.5,over,fanduel,-108.0,2026-12-03T14:02:30-05:00,31.8,32.17,0.37,0.343,0.028,0.495,5.0,0.519,-28.7,-5.95,-12.4,-2.4,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,pra,35.5,under,draftkings,-114.0,2026-12-03T14:02:30-05:00,31.8,32.17,0.63,0.657,0.028,0.51,5.0,0.533,18.2,3.88,11.9,-2.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.546,1.34,,0.0
+Anthony Davis,WAS,MIA,pts,22.5,over,fanduel,-120.0,2026-12-03T14:02:30-05:00,31.8,20.26,0.379,0.351,0.028,0.51,9.0,0.545,-30.5,-6.66,-13.1,-3.5,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,pts,22.5,under,draftkings,-103.0,2026-12-03T14:02:30-05:00,31.8,20.26,0.621,0.649,0.028,0.49,9.0,0.507,22.4,4.55,13.1,-1.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.53,2.27,,0.0
+Anthony Davis,WAS,MIA,reb,9.5,over,draftkings,-139.0,2026-12-03T14:02:30-05:00,31.8,9.49,0.487,0.459,0.028,0.521,6.0,0.582,-16.3,-3.79,-3.4,-6.0,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,reb,9.5,under,draftkings,106.0,2026-12-03T14:02:30-05:00,31.8,9.49,0.513,0.541,0.028,0.479,6.0,0.485,5.7,1.11,3.4,-0.7,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,reb,10.5,over,fanduel,114.0,2026-12-03T14:02:30-05:00,31.8,9.49,0.397,0.369,0.028,0.437,1.0,0.467,-15.1,-2.82,-4.0,-3.1,PASS,no edge,,,,0.0
+Anthony Davis,WAS,MIA,reb,10.5,under,fanduel,-152.0,2026-12-03T14:02:30-05:00,31.8,9.49,0.603,0.631,0.028,0.563,1.0,0.603,-0.0,-0.0,4.0,-4.0,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,ast,3.5,over,draftkings,-107.0,2026-12-03T14:02:30-05:00,32.0,3.31,0.436,0.408,0.028,0.498,8.0,0.517,-15.7,-3.25,-6.3,-1.8,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,ast,3.5,under,fanduel,-118.0,2026-12-03T14:02:30-05:00,32.0,3.31,0.564,0.592,0.028,0.502,8.0,0.541,4.2,0.92,6.3,-4.0,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,fg3m,0.5,over,draftkings,-242.0,2026-12-03T14:02:30-05:00,32.0,1.43,0.764,0.736,0.028,0.661,1.0,0.708,8.0,2.25,10.3,-4.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.676,-3.17,,0.0
+Bam Adebayo,MIA,WAS,fg3m,0.5,under,draftkings,180.0,2026-12-03T14:02:30-05:00,32.0,1.43,0.236,0.264,0.028,0.339,1.0,0.357,-33.9,-4.84,-10.3,-1.8,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,fg3m,1.5,over,fanduel,182.0,2026-12-03T14:02:30-05:00,32.0,1.43,0.434,0.407,0.028,0.338,4.0,0.355,22.5,3.19,9.6,-1.7,WATCH,edge below the Rules §3 bar,0.357,0.26,,0.0
+Bam Adebayo,MIA,WAS,fg3m,1.5,under,fanduel,-250.0,2026-12-03T14:02:30-05:00,32.0,1.43,0.566,0.593,0.028,0.662,4.0,0.714,-20.8,-5.95,-9.6,-5.2,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,pra,31.5,over,draftkings,-123.0,2026-12-03T14:02:30-05:00,32.0,30.68,0.464,0.436,0.028,0.524,1.0,0.552,-15.9,-3.51,-6.0,-2.7,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,pra,31.5,under,fanduel,-104.0,2026-12-03T14:02:30-05:00,32.0,30.68,0.536,0.564,0.028,0.484,1.0,0.51,5.2,1.05,5.2,-2.6,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,pts,18.5,over,draftkings,-116.0,2026-12-03T14:02:30-05:00,32.0,18.55,0.492,0.464,0.028,0.506,5.0,0.537,-8.4,-1.81,-1.4,-3.1,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,pts,18.5,under,draftkings,-110.0,2026-12-03T14:02:30-05:00,32.0,18.55,0.508,0.536,0.028,0.494,5.0,0.524,-3.0,-0.62,1.4,-3.0,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,reb,9.5,over,draftkings,105.0,2026-12-03T14:02:30-05:00,32.0,8.82,0.42,0.392,0.028,0.491,8.0,0.488,-14.0,-2.73,-7.2,0.4,PASS,no edge,,,,0.0
+Bam Adebayo,MIA,WAS,reb,9.5,under,fanduel,-118.0,2026-12-03T14:02:30-05:00,32.0,8.82,0.58,0.608,0.028,0.511,8.0,0.541,7.2,1.56,6.9,-3.0,WATCH,edge below the Rules §3 bar,0.538,-0.3,,0.0
+Bilal Coulibaly,WAS,MIA,pts,6.5,over,draftkings,-121.0,2026-12-03T14:02:30-05:00,23.6,8.51,0.642,0.614,0.028,0.518,8.0,0.548,17.2,3.77,12.4,-3.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.538,-0.94,,0.0
+Bilal Coulibaly,WAS,MIA,pts,6.5,under,fanduel,-104.0,2026-12-03T14:02:30-05:00,23.6,8.51,0.358,0.386,0.028,0.484,8.0,0.51,-29.7,-6.06,-12.5,-2.6,PASS,no edge,,,,0.0
+Bilal Coulibaly,WAS,MIA,reb,3.5,over,draftkings,113.0,2026-12-03T14:02:30-05:00,23.6,3.93,0.533,0.505,0.028,0.449,5.0,0.469,13.4,2.53,8.4,-2.1,WATCH,edge below the Rules §3 bar,0.469,0.0,,0.0
+Bilal Coulibaly,WAS,MIA,reb,3.5,under,fanduel,-144.0,2026-12-03T14:02:30-05:00,23.6,3.93,0.467,0.495,0.028,0.554,5.0,0.59,-20.8,-4.91,-8.7,-3.6,PASS,no edge,,,,0.0
+Brice Sensabaugh,UTA,POR,ast,2.5,over,draftkings,115.0,2026-12-03T14:02:30-05:00,23.1,2.03,0.359,0.331,0.028,0.437,5.0,0.465,-22.9,-4.26,-7.9,-2.8,PASS,no edge,,,,0.0
+Brice Sensabaugh,UTA,POR,ast,2.5,under,fanduel,-152.0,2026-12-03T14:02:30-05:00,23.1,2.03,0.641,0.669,0.028,0.563,5.0,0.603,6.3,1.53,7.9,-4.1,WATCH,edge below the Rules §3 bar,0.585,-1.82,,0.0
+Brice Sensabaugh,UTA,POR,fg3m,2.5,over,draftkings,124.0,2026-12-03T14:02:30-05:00,23.1,1.96,0.342,0.315,0.028,0.441,7.0,0.446,-23.3,-4.16,-9.9,-0.5,PASS,no edge,,,,0.0
+Brice Sensabaugh,UTA,POR,fg3m,2.5,under,fanduel,-148.0,2026-12-03T14:02:30-05:00,23.1,1.96,0.658,0.685,0.028,0.569,7.0,0.597,10.2,2.44,8.8,-2.7,WATCH,edge below the Rules §3 bar,0.598,0.15,,0.0
+Brice Sensabaugh,UTA,POR,pra,22.5,over,fanduel,-118.0,2026-12-03T14:02:30-05:00,23.1,18.5,0.319,0.291,0.028,0.5,5.0,0.541,-41.1,-8.91,-18.1,-4.1,PASS,no edge,,,,0.0
+Brice Sensabaugh,UTA,POR,pra,22.5,under,draftkings,-109.0,2026-12-03T14:02:30-05:00,23.1,18.5,0.681,0.709,0.028,0.5,5.0,0.522,30.7,6.4,18.1,-2.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.534,1.22,,0.0
+Brice Sensabaugh,UTA,POR,pts,15.5,over,draftkings,-124.0,2026-12-03T14:02:30-05:00,23.1,13.0,0.348,0.32,0.028,0.509,6.0,0.554,-37.2,-8.23,-16.1,-4.4,PASS,no edge,,,,0.0
+Brice Sensabaugh,UTA,POR,pts,15.5,under,fanduel,-102.0,2026-12-03T14:02:30-05:00,23.1,13.0,0.652,0.68,0.028,0.491,6.0,0.505,29.1,5.89,16.1,-1.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.526,2.15,,0.0
+Brice Sensabaugh,UTA,POR,reb,4.5,over,fanduel,124.0,2026-12-03T14:02:30-05:00,23.1,3.47,0.321,0.293,0.028,0.425,7.0,0.446,-28.1,-5.01,-10.4,-2.2,PASS,no edge,,,,0.0
+Brice Sensabaugh,UTA,POR,reb,4.5,under,draftkings,-153.0,2026-12-03T14:02:30-05:00,23.1,3.47,0.679,0.707,0.028,0.577,7.0,0.605,12.3,2.97,10.2,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.597,-0.74,,0.0
+Buddy Hield,CHI,CLE,ast,2.5,over,draftkings,-113.0,2026-12-03T14:02:30-05:00,21.9,2.3,0.414,0.386,0.028,0.503,6.0,0.531,-22.0,-4.66,-8.9,-2.7,PASS,no edge,,,,0.0
+Buddy Hield,CHI,CLE,ast,2.5,under,fanduel,-112.0,2026-12-03T14:02:30-05:00,21.9,2.3,0.586,0.614,0.028,0.5,6.0,0.528,10.9,2.31,8.6,-2.8,WATCH,edge below the Rules §3 bar,0.527,-0.11,,0.0
+Buddy Hield,CHI,CLE,fg3m,2.5,over,draftkings,-131.0,2026-12-03T14:02:30-05:00,21.9,2.29,0.42,0.392,0.028,0.541,7.0,0.567,-26.0,-5.89,-12.1,-2.6,PASS,no edge,,,,0.0
+Buddy Hield,CHI,CLE,fg3m,2.5,under,fanduel,102.0,2026-12-03T14:02:30-05:00,21.9,2.29,0.58,0.608,0.028,0.459,7.0,0.495,17.2,3.41,12.1,-3.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.494,-0.1,,0.0
+Buddy Hield,CHI,CLE,pra,19.5,over,draftkings,-111.0,2026-12-03T14:02:30-05:00,21.9,17.21,0.377,0.349,0.028,0.505,6.0,0.526,-28.3,-5.96,-12.8,-2.1,PASS,no edge,,,,0.0
+Buddy Hield,CHI,CLE,pra,19.5,under,fanduel,-108.0,2026-12-03T14:02:30-05:00,21.9,17.21,0.623,0.651,0.028,0.5,6.0,0.519,20.0,4.15,12.3,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.532,1.29,,0.0
+Buddy Hield,CHI,CLE,pts,12.5,over,draftkings,-126.0,2026-12-03T14:02:30-05:00,21.9,11.5,0.416,0.389,0.028,0.526,1.0,0.558,-25.3,-5.64,-11.0,-3.2,PASS,no edge,,,,0.0
+Buddy Hield,CHI,CLE,pts,12.5,under,draftkings,-101.0,2026-12-03T14:02:30-05:00,21.9,11.5,0.584,0.611,0.028,0.474,1.0,0.502,16.1,3.24,11.0,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.513,1.05,,0.0
+Buddy Hield,CHI,CLE,pts,13.5,over,fanduel,-106.0,2026-12-03T14:02:30-05:00,21.9,11.5,0.361,0.334,0.028,0.471,6.0,0.515,-29.8,-6.13,-10.9,-4.4,PASS,no edge,,,,0.0
+Buddy Hield,CHI,CLE,pts,13.5,under,fanduel,-125.0,2026-12-03T14:02:30-05:00,21.9,11.5,0.639,0.666,0.028,0.529,6.0,0.556,14.9,3.32,10.9,-2.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.574,1.83,,0.0
+Buddy Hield,CHI,CLE,reb,3.5,over,draftkings,101.0,2026-12-03T14:02:30-05:00,21.9,3.41,0.446,0.418,0.028,0.471,6.0,0.498,-10.4,-2.08,-2.6,-2.6,PASS,no edge,,,,0.0
+Buddy Hield,CHI,CLE,reb,3.5,under,fanduel,-125.0,2026-12-03T14:02:30-05:00,21.9,3.41,0.554,0.582,0.028,0.531,6.0,0.556,-0.2,-0.04,2.4,-2.5,PASS,no edge,,,,0.0
+Darryn Peterson,UTA,POR,ast,3.5,over,draftkings,-122.0,2026-12-03T14:02:30-05:00,30.5,3.7,0.504,0.477,0.028,0.52,8.0,0.55,-8.2,-1.81,-1.6,-2.9,PASS,no edge,,,,0.0
+Darryn Peterson,UTA,POR,ast,3.5,under,fanduel,-104.0,2026-12-03T14:02:30-05:00,30.5,3.7,0.496,0.523,0.028,0.481,8.0,0.51,-2.8,-0.57,1.5,-2.9,PASS,no edge,,,,0.0
+Darryn Peterson,UTA,POR,fg3m,2.5,over,fanduel,158.0,2026-12-03T14:02:30-05:00,30.5,1.81,0.301,0.274,0.028,0.382,6.0,0.388,-22.3,-3.46,-8.1,-0.5,PASS,no edge,,,,0.0
+Darryn Peterson,UTA,POR,fg3m,2.5,under,draftkings,-193.0,2026-12-03T14:02:30-05:00,30.5,1.81,0.699,0.726,0.028,0.62,6.0,0.659,6.1,1.6,7.9,-3.8,WATCH,edge below the Rules §3 bar,0.647,-1.12,,0.0
+Darryn Peterson,UTA,POR,pra,26.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,30.5,23.84,0.372,0.345,0.028,0.51,5.0,0.528,-29.5,-6.24,-13.8,-1.8,PASS,no edge,,,,0.0
+Darryn Peterson,UTA,POR,pra,26.5,under,draftkings,-106.0,2026-12-03T14:02:30-05:00,30.5,23.84,0.628,0.655,0.028,0.491,5.0,0.515,22.0,4.52,13.7,-2.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.529,1.43,,0.0
+Darryn Peterson,UTA,POR,pts,18.5,over,fanduel,102.0,2026-12-03T14:02:30-05:00,30.5,15.61,0.328,0.301,0.028,0.479,4.0,0.495,-33.7,-6.66,-15.0,-1.6,PASS,no edge,,,,0.0
+Darryn Peterson,UTA,POR,pts,18.5,under,draftkings,-121.0,2026-12-03T14:02:30-05:00,30.5,15.61,0.672,0.699,0.028,0.527,4.0,0.548,22.7,4.96,14.5,-2.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.567,1.92,,0.0
+Darryn Peterson,UTA,POR,reb,4.5,over,fanduel,-102.0,2026-12-03T14:02:30-05:00,30.5,4.52,0.476,0.449,0.028,0.494,8.0,0.505,-5.7,-1.14,-1.8,-1.1,PASS,no edge,,,,0.0
+Darryn Peterson,UTA,POR,reb,4.5,under,draftkings,-106.0,2026-12-03T14:02:30-05:00,30.5,4.52,0.524,0.551,0.028,0.509,8.0,0.515,1.8,0.36,1.5,-0.6,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,ast,8.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,32.2,6.98,0.323,0.295,0.028,0.5,8.0,0.528,-38.9,-8.22,-17.7,-2.8,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,ast,8.5,under,draftkings,-115.0,2026-12-03T14:02:30-05:00,32.2,6.98,0.677,0.705,0.028,0.5,8.0,0.535,26.6,5.69,17.7,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.548,1.34,,0.0
+Davion Mitchell,MIA,WAS,fg3m,1.5,over,fanduel,-152.0,2026-12-03T14:02:30-05:00,32.2,1.65,0.504,0.477,0.028,0.57,7.0,0.603,-16.4,-3.96,-6.6,-3.3,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,fg3m,1.5,under,draftkings,125.0,2026-12-03T14:02:30-05:00,32.2,1.65,0.496,0.523,0.028,0.434,7.0,0.444,11.5,2.05,6.1,-1.0,WATCH,edge below the Rules §3 bar,0.456,1.17,,0.0
+Davion Mitchell,MIA,WAS,pra,25.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,32.2,22.88,0.37,0.343,0.028,0.49,6.0,0.528,-29.9,-6.32,-12.0,-3.8,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,pra,25.5,under,draftkings,-115.0,2026-12-03T14:02:30-05:00,32.2,22.88,0.63,0.657,0.028,0.51,6.0,0.535,17.7,3.79,12.0,-2.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.552,1.7,,0.0
+Davion Mitchell,MIA,WAS,pts,13.5,over,draftkings,-127.0,2026-12-03T14:02:30-05:00,32.2,13.04,0.454,0.427,0.028,0.52,6.0,0.559,-18.8,-4.21,-6.5,-4.0,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,pts,13.5,under,draftkings,100.0,2026-12-03T14:02:30-05:00,32.2,13.04,0.546,0.573,0.028,0.48,6.0,0.5,9.1,1.83,6.5,-2.0,WATCH,edge below the Rules §3 bar,0.506,0.57,,0.0
+Davion Mitchell,MIA,WAS,pts,14.5,over,fanduel,104.0,2026-12-03T14:02:30-05:00,32.2,13.04,0.39,0.363,0.028,0.458,1.0,0.49,-20.4,-3.99,-6.8,-3.2,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,pts,14.5,under,fanduel,-138.0,2026-12-03T14:02:30-05:00,32.2,13.04,0.61,0.637,0.028,0.542,1.0,0.58,5.1,1.19,6.8,-3.8,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,reb,2.5,over,fanduel,100.0,2026-12-03T14:02:30-05:00,32.2,2.86,0.522,0.495,0.028,0.48,5.0,0.5,4.5,0.9,4.3,-2.0,PASS,no edge,,,,0.0
+Davion Mitchell,MIA,WAS,reb,2.5,under,draftkings,-128.0,2026-12-03T14:02:30-05:00,32.2,2.86,0.478,0.505,0.028,0.52,5.0,0.561,-14.9,-3.35,-4.3,-4.1,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,ast,5.5,over,fanduel,102.0,2026-12-03T14:02:30-05:00,31.2,5.89,0.528,0.5,0.028,0.472,7.0,0.495,6.6,1.31,5.5,-2.3,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,ast,5.5,under,draftkings,-120.0,2026-12-03T14:02:30-05:00,31.2,5.89,0.472,0.5,0.028,0.535,7.0,0.545,-13.4,-2.93,-6.2,-1.1,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,fg3m,1.5,over,draftkings,-160.0,2026-12-03T14:02:30-05:00,31.2,1.89,0.569,0.541,0.028,0.583,7.0,0.615,-7.5,-1.86,-1.4,-3.2,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,fg3m,1.5,under,fanduel,130.0,2026-12-03T14:02:30-05:00,31.2,1.89,0.431,0.459,0.028,0.42,7.0,0.435,-0.9,-0.15,1.1,-1.5,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,pra,36.5,over,draftkings,-120.0,2026-12-03T14:02:30-05:00,31.2,34.52,0.429,0.401,0.028,0.503,6.0,0.545,-21.4,-4.67,-7.4,-4.3,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,pra,36.5,under,fanduel,-104.0,2026-12-03T14:02:30-05:00,31.2,34.52,0.571,0.599,0.028,0.497,6.0,0.51,12.1,2.46,7.4,-1.2,WATCH,edge below the Rules §3 bar,0.524,1.41,,0.0
+Deni Avdija,POR,UTA,pts,23.5,over,draftkings,-117.0,2026-12-03T14:02:30-05:00,31.2,22.16,0.429,0.401,0.028,0.5,5.0,0.539,-20.5,-4.42,-7.1,-3.9,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,pts,23.5,under,draftkings,-109.0,2026-12-03T14:02:30-05:00,31.2,22.16,0.571,0.599,0.028,0.5,5.0,0.522,9.6,1.99,7.1,-2.2,WATCH,edge below the Rules §3 bar,0.523,0.16,,0.0
+Deni Avdija,POR,UTA,pts,24.5,over,fanduel,100.0,2026-12-03T14:02:30-05:00,31.2,22.16,0.385,0.357,0.028,0.478,2.0,0.5,-23.0,-4.6,-9.3,-2.2,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,pts,24.5,under,fanduel,-132.0,2026-12-03T14:02:30-05:00,31.2,22.16,0.615,0.643,0.028,0.522,2.0,0.569,8.1,1.84,9.3,-4.7,WATCH,edge below the Rules §3 bar,0.55,-1.85,,0.0
+Deni Avdija,POR,UTA,reb,7.5,over,fanduel,104.0,2026-12-03T14:02:30-05:00,31.2,6.47,0.369,0.341,0.028,0.458,7.0,0.49,-24.8,-4.85,-8.9,-3.2,PASS,no edge,,,,0.0
+Deni Avdija,POR,UTA,reb,7.5,under,draftkings,-129.0,2026-12-03T14:02:30-05:00,31.2,6.47,0.631,0.659,0.028,0.542,7.0,0.563,12.0,2.71,8.9,-2.1,WATCH,edge below the Rules §3 bar,0.564,0.06,,0.0
+Donovan Clingan,POR,UTA,ast,2.5,over,fanduel,142.0,2026-12-03T14:02:30-05:00,27.2,2.19,0.393,0.365,0.028,0.398,5.0,0.413,-4.9,-0.81,-0.5,-1.5,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,ast,2.5,under,draftkings,-159.0,2026-12-03T14:02:30-05:00,27.2,2.19,0.607,0.635,0.028,0.604,5.0,0.614,-1.1,-0.27,0.3,-1.0,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,pra,25.5,over,fanduel,-122.0,2026-12-03T14:02:30-05:00,27.2,25.01,0.476,0.448,0.028,0.504,1.0,0.55,-13.4,-2.95,-2.8,-4.6,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,pra,25.5,under,fanduel,-108.0,2026-12-03T14:02:30-05:00,27.2,25.01,0.524,0.552,0.028,0.496,1.0,0.519,1.0,0.2,2.8,-2.3,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,pra,26.5,over,draftkings,-110.0,2026-12-03T14:02:30-05:00,27.2,25.01,0.432,0.404,0.028,0.48,3.0,0.524,-17.6,-3.69,-4.8,-4.4,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,pra,26.5,under,draftkings,-120.0,2026-12-03T14:02:30-05:00,27.2,25.01,0.568,0.596,0.028,0.52,3.0,0.545,4.2,0.92,4.8,-2.5,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,pts,11.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,27.2,11.95,0.511,0.484,0.028,0.5,9.0,0.528,-3.2,-0.68,1.1,-2.8,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,pts,11.5,under,draftkings,-105.0,2026-12-03T14:02:30-05:00,27.2,11.95,0.489,0.516,0.028,0.5,9.0,0.512,-4.6,-0.94,-1.1,-1.2,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,reb,11.5,over,draftkings,-123.0,2026-12-03T14:02:30-05:00,27.2,10.88,0.434,0.406,0.028,0.52,9.0,0.552,-21.3,-4.7,-8.6,-3.1,PASS,no edge,,,,0.0
+Donovan Clingan,POR,UTA,reb,11.5,under,fanduel,100.0,2026-12-03T14:02:30-05:00,27.2,10.88,0.566,0.594,0.028,0.48,9.0,0.5,13.2,2.64,8.6,-2.0,WATCH,edge below the Rules §3 bar,0.51,0.96,,0.0
+Donovan Mitchell,CLE,CHI,ast,5.5,over,fanduel,116.0,2026-12-03T14:02:30-05:00,33.0,5.19,0.437,0.409,0.028,0.442,7.0,0.463,-5.7,-1.06,-0.6,-2.0,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,ast,5.5,under,draftkings,-128.0,2026-12-03T14:02:30-05:00,33.0,5.19,0.563,0.591,0.028,0.558,7.0,0.561,0.4,0.08,0.6,-0.4,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,fg3m,2.5,over,draftkings,-107.0,2026-12-03T14:02:30-05:00,33.0,2.49,0.473,0.446,0.028,0.492,8.0,0.517,-8.4,-1.74,-1.8,-2.5,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,fg3m,2.5,under,fanduel,-118.0,2026-12-03T14:02:30-05:00,33.0,2.49,0.527,0.554,0.028,0.509,8.0,0.541,-2.7,-0.59,1.8,-3.2,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,pra,36.5,over,draftkings,-122.0,2026-12-03T14:02:30-05:00,33.0,33.43,0.386,0.358,0.028,0.5,1.0,0.55,-29.8,-6.56,-11.4,-5.0,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,pra,36.5,under,draftkings,-108.0,2026-12-03T14:02:30-05:00,33.0,33.43,0.614,0.642,0.028,0.5,1.0,0.519,18.3,3.81,11.4,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.536,1.66,,0.0
+Donovan Mitchell,CLE,CHI,pra,37.5,over,fanduel,-106.0,2026-12-03T14:02:30-05:00,33.0,33.43,0.351,0.323,0.028,0.481,3.0,0.515,-31.8,-6.54,-13.0,-3.3,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,pra,37.5,under,fanduel,-125.0,2026-12-03T14:02:30-05:00,33.0,33.43,0.649,0.677,0.028,0.519,3.0,0.556,16.8,3.74,13.0,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.552,-0.36,,0.0
+Donovan Mitchell,CLE,CHI,pts,26.5,over,draftkings,-116.0,2026-12-03T14:02:30-05:00,33.0,23.7,0.369,0.342,0.028,0.51,2.0,0.537,-31.2,-6.7,-14.1,-2.7,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,pts,26.5,under,draftkings,-110.0,2026-12-03T14:02:30-05:00,33.0,23.7,0.631,0.658,0.028,0.49,2.0,0.524,20.4,4.27,14.1,-3.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.532,0.87,,0.0
+Donovan Mitchell,CLE,CHI,pts,27.5,over,fanduel,-102.0,2026-12-03T14:02:30-05:00,33.0,23.7,0.329,0.301,0.028,0.486,4.0,0.505,-34.9,-7.05,-15.7,-1.9,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,pts,27.5,under,fanduel,-130.0,2026-12-03T14:02:30-05:00,33.0,23.7,0.671,0.699,0.028,0.514,4.0,0.565,18.8,4.24,15.7,-5.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.561,-0.46,,0.0
+Donovan Mitchell,CLE,CHI,reb,4.5,over,fanduel,-106.0,2026-12-03T14:02:30-05:00,33.0,4.54,0.475,0.447,0.028,0.48,8.0,0.515,-7.7,-1.58,-0.5,-3.5,PASS,no edge,,,,0.0
+Donovan Mitchell,CLE,CHI,reb,4.5,under,draftkings,-124.0,2026-12-03T14:02:30-05:00,33.0,4.54,0.525,0.553,0.028,0.52,8.0,0.554,-5.2,-1.14,0.5,-3.3,PASS,no edge,,,,0.0
+Giannis Antetokounmpo,MIA,WAS,ast,5.5,over,fanduel,-114.0,2026-12-03T14:02:30-05:00,29.7,4.86,0.395,0.367,0.028,0.498,9.0,0.533,-25.8,-5.51,-10.3,-3.5,PASS,no edge,,,,0.0
+Giannis Antetokounmpo,MIA,WAS,ast,5.5,under,draftkings,-116.0,2026-12-03T14:02:30-05:00,29.7,4.86,0.605,0.633,0.028,0.502,9.0,0.537,12.6,2.72,10.3,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.537,-0.0,,0.0
+Giannis Antetokounmpo,MIA,WAS,pra,47.5,over,draftkings,-111.0,2026-12-03T14:02:30-05:00,29.7,40.41,0.291,0.263,0.028,0.5,5.0,0.526,-44.8,-9.42,-20.9,-2.6,PASS,no edge,,,,0.0
+Giannis Antetokounmpo,MIA,WAS,pra,47.5,under,fanduel,-112.0,2026-12-03T14:02:30-05:00,29.7,40.41,0.709,0.737,0.028,0.5,5.0,0.528,34.3,7.25,20.9,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.558,3.02,,0.0
+Giannis Antetokounmpo,MIA,WAS,pts,28.5,over,draftkings,-123.0,2026-12-03T14:02:30-05:00,29.7,25.01,0.35,0.322,0.028,0.5,1.0,0.552,-36.6,-8.08,-15.0,-5.2,PASS,no edge,,,,0.0
+Giannis Antetokounmpo,MIA,WAS,pts,28.5,under,draftkings,-104.0,2026-12-03T14:02:30-05:00,29.7,25.01,0.65,0.678,0.028,0.5,1.0,0.51,27.6,5.63,15.0,-1.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.543,3.29,,0.0
+Giannis Antetokounmpo,MIA,WAS,pts,29.5,over,fanduel,-108.0,2026-12-03T14:02:30-05:00,29.7,25.01,0.316,0.288,0.028,0.495,6.0,0.519,-39.2,-8.14,-17.9,-2.4,PASS,no edge,,,,0.0
+Giannis Antetokounmpo,MIA,WAS,pts,29.5,under,fanduel,-122.0,2026-12-03T14:02:30-05:00,29.7,25.01,0.684,0.712,0.028,0.505,6.0,0.55,24.5,5.39,17.9,-4.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.564,1.47,,0.0
+Giannis Antetokounmpo,MIA,WAS,reb,12.5,over,draftkings,-107.0,2026-12-03T14:02:30-05:00,29.7,10.54,0.33,0.302,0.028,0.5,7.0,0.517,-36.1,-7.47,-17.0,-1.7,PASS,no edge,,,,0.0
+Giannis Antetokounmpo,MIA,WAS,reb,12.5,under,fanduel,-118.0,2026-12-03T14:02:30-05:00,29.7,10.54,0.67,0.698,0.028,0.5,7.0,0.541,23.7,5.14,17.0,-4.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.54,-0.13,,0.0
+Isaac Okoro,CHI,CLE,ast,1.5,over,fanduel,-146.0,2026-12-03T14:02:30-05:00,29.3,2.07,0.589,0.561,0.028,0.541,5.0,0.593,-0.8,-0.2,4.8,-5.3,PASS,no edge,,,,0.0
+Isaac Okoro,CHI,CLE,ast,1.5,under,draftkings,115.0,2026-12-03T14:02:30-05:00,29.3,2.07,0.411,0.439,0.028,0.459,5.0,0.465,-11.5,-2.15,-4.8,-0.6,PASS,no edge,,,,0.0
+Isaac Okoro,CHI,CLE,fg3m,1.5,over,draftkings,155.0,2026-12-03T14:02:30-05:00,29.3,1.42,0.434,0.406,0.028,0.389,6.0,0.392,10.5,1.65,4.5,-0.3,WATCH,edge below the Rules §3 bar,0.393,0.05,,0.0
+Isaac Okoro,CHI,CLE,fg3m,1.5,under,fanduel,-188.0,2026-12-03T14:02:30-05:00,29.3,1.42,0.566,0.594,0.028,0.615,6.0,0.653,-13.2,-3.45,-4.8,-3.8,PASS,no edge,,,,0.0
+Isaac Okoro,CHI,CLE,pra,14.5,over,draftkings,-104.0,2026-12-03T14:02:30-05:00,29.3,15.83,0.573,0.545,0.028,0.486,4.0,0.51,12.3,2.51,8.6,-2.3,WATCH,edge below the Rules §3 bar,0.505,-0.46,,0.0
+Isaac Okoro,CHI,CLE,pra,14.5,under,fanduel,-120.0,2026-12-03T14:02:30-05:00,29.3,15.83,0.427,0.455,0.028,0.52,4.0,0.545,-21.6,-4.72,-9.2,-2.6,PASS,no edge,,,,0.0
+Isaac Okoro,CHI,CLE,pts,9.5,over,draftkings,102.0,2026-12-03T14:02:30-05:00,29.3,10.41,0.547,0.519,0.028,0.488,6.0,0.495,10.4,2.06,5.8,-0.7,WATCH,edge below the Rules §3 bar,0.497,0.21,,0.0
+Isaac Okoro,CHI,CLE,pts,9.5,under,fanduel,-120.0,2026-12-03T14:02:30-05:00,29.3,10.41,0.453,0.481,0.028,0.52,6.0,0.545,-16.9,-3.68,-6.6,-2.6,PASS,no edge,,,,0.0
+Isaac Okoro,CHI,CLE,reb,2.5,over,draftkings,-149.0,2026-12-03T14:02:30-05:00,29.3,3.35,0.612,0.584,0.028,0.555,5.0,0.598,2.2,0.53,5.6,-4.3,PASS,no edge,,,,0.0
+Isaac Okoro,CHI,CLE,reb,2.5,under,fanduel,124.0,2026-12-03T14:02:30-05:00,29.3,3.35,0.388,0.416,0.028,0.445,5.0,0.446,-13.0,-2.32,-5.6,-0.2,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,ast,5.5,over,fanduel,-158.0,2026-12-03T14:02:30-05:00,28.7,6.63,0.624,0.596,0.028,0.572,1.0,0.612,1.9,0.46,5.2,-4.1,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,ast,5.5,under,fanduel,118.0,2026-12-03T14:02:30-05:00,28.7,6.63,0.376,0.404,0.028,0.428,1.0,0.459,-18.0,-3.31,-5.2,-3.0,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,ast,6.5,over,draftkings,100.0,2026-12-03T14:02:30-05:00,28.7,6.63,0.498,0.47,0.028,0.441,6.0,0.5,-0.4,-0.08,5.8,-5.9,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,ast,6.5,under,draftkings,-132.0,2026-12-03T14:02:30-05:00,28.7,6.63,0.502,0.53,0.028,0.559,6.0,0.569,-11.8,-2.68,-5.8,-1.0,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,fg3m,1.5,over,fanduel,114.0,2026-12-03T14:02:30-05:00,28.7,1.51,0.466,0.439,0.028,0.439,7.0,0.467,-0.2,-0.04,2.7,-2.8,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,fg3m,1.5,under,draftkings,-141.0,2026-12-03T14:02:30-05:00,28.7,1.51,0.534,0.561,0.028,0.563,7.0,0.585,-8.8,-2.05,-3.0,-2.2,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,pra,27.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,28.7,27.63,0.502,0.475,0.028,0.5,6.0,0.528,-4.9,-1.04,0.2,-2.8,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,pra,27.5,under,draftkings,-109.0,2026-12-03T14:02:30-05:00,28.7,27.63,0.498,0.525,0.028,0.5,6.0,0.522,-4.6,-0.95,-0.2,-2.2,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,pts,17.5,over,draftkings,-123.0,2026-12-03T14:02:30-05:00,28.7,17.48,0.489,0.461,0.028,0.517,8.0,0.552,-11.4,-2.51,-2.8,-3.5,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,pts,17.5,under,draftkings,-103.0,2026-12-03T14:02:30-05:00,28.7,17.48,0.511,0.539,0.028,0.483,8.0,0.507,0.7,0.15,2.8,-2.4,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,reb,3.5,over,fanduel,130.0,2026-12-03T14:02:30-05:00,28.7,3.52,0.467,0.439,0.028,0.42,5.0,0.435,7.3,1.27,4.7,-1.5,PASS,no edge,,,,0.0
+Ja Morant,POR,UTA,reb,3.5,under,draftkings,-151.0,2026-12-03T14:02:30-05:00,28.7,3.52,0.533,0.561,0.028,0.583,5.0,0.602,-11.3,-2.73,-5.0,-1.8,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,ast,1.5,over,fanduel,-205.0,2026-12-03T14:02:30-05:00,26.8,2.15,0.599,0.571,0.028,0.606,3.0,0.672,-10.9,-2.92,-0.7,-6.6,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,ast,1.5,under,fanduel,152.0,2026-12-03T14:02:30-05:00,26.8,2.15,0.401,0.429,0.028,0.394,3.0,0.397,1.0,0.17,0.7,-0.3,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,ast,2.5,over,draftkings,132.0,2026-12-03T14:02:30-05:00,26.8,2.15,0.383,0.355,0.028,0.389,1.0,0.431,-11.1,-1.92,-0.6,-4.2,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,ast,2.5,under,draftkings,-175.0,2026-12-03T14:02:30-05:00,26.8,2.15,0.617,0.645,0.028,0.611,1.0,0.636,-3.1,-0.78,0.6,-2.5,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,fg3m,2.5,over,fanduel,142.0,2026-12-03T14:02:30-05:00,26.8,2.15,0.39,0.363,0.028,0.4,6.0,0.413,-5.5,-0.91,-0.9,-1.3,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,fg3m,2.5,under,draftkings,-167.0,2026-12-03T14:02:30-05:00,26.8,2.15,0.61,0.637,0.028,0.603,6.0,0.625,-2.5,-0.64,0.6,-2.2,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,pra,26.5,over,draftkings,-116.0,2026-12-03T14:02:30-05:00,26.8,24.35,0.414,0.386,0.028,0.5,4.0,0.537,-22.9,-4.92,-8.6,-3.7,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,pra,26.5,under,fanduel,-112.0,2026-12-03T14:02:30-05:00,26.8,24.35,0.586,0.614,0.028,0.5,4.0,0.528,10.9,2.31,8.6,-2.8,WATCH,edge below the Rules §3 bar,0.51,-1.78,,0.0
+Jalen Smith,CHI,CLE,pts,15.5,over,draftkings,-122.0,2026-12-03T14:02:30-05:00,26.8,14.49,0.428,0.401,0.028,0.507,7.0,0.55,-22.0,-4.85,-7.9,-4.3,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,pts,15.5,under,draftkings,-105.0,2026-12-03T14:02:30-05:00,26.8,14.49,0.572,0.599,0.028,0.493,7.0,0.512,11.6,2.38,7.9,-1.9,WATCH,edge below the Rules §3 bar,0.527,1.47,,0.0
+Jalen Smith,CHI,CLE,reb,8.5,over,draftkings,107.0,2026-12-03T14:02:30-05:00,26.8,7.71,0.407,0.379,0.028,0.469,7.0,0.483,-15.8,-3.05,-6.3,-1.4,PASS,no edge,,,,0.0
+Jalen Smith,CHI,CLE,reb,8.5,under,fanduel,-128.0,2026-12-03T14:02:30-05:00,26.8,7.71,0.593,0.621,0.028,0.531,7.0,0.561,5.7,1.27,6.2,-3.0,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,ast,6.5,over,draftkings,-143.0,2026-12-03T14:02:30-05:00,34.1,6.59,0.496,0.469,0.028,0.554,4.0,0.588,-15.6,-3.68,-5.8,-3.4,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,ast,6.5,under,fanduel,110.0,2026-12-03T14:02:30-05:00,34.1,6.59,0.504,0.531,0.028,0.447,4.0,0.476,5.8,1.1,5.6,-2.9,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,fg3m,2.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,34.1,2.62,0.503,0.476,0.028,0.51,7.0,0.528,-4.7,-1.0,-0.7,-1.8,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,fg3m,2.5,under,draftkings,100.0,2026-12-03T14:02:30-05:00,34.1,2.62,0.497,0.524,0.028,0.492,7.0,0.5,-0.7,-0.13,0.5,-0.8,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pra,31.5,over,draftkings,-117.0,2026-12-03T14:02:30-05:00,34.1,32.02,0.519,0.492,0.028,0.504,1.0,0.539,-3.7,-0.8,1.5,-3.5,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pra,31.5,under,draftkings,-113.0,2026-12-03T14:02:30-05:00,34.1,32.02,0.481,0.508,0.028,0.496,1.0,0.531,-9.4,-1.99,-1.5,-3.5,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pra,32.5,over,fanduel,-110.0,2026-12-03T14:02:30-05:00,34.1,32.02,0.478,0.451,0.028,0.491,4.0,0.524,-8.7,-1.82,-1.3,-3.2,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pra,32.5,under,fanduel,-120.0,2026-12-03T14:02:30-05:00,34.1,32.02,0.522,0.549,0.028,0.509,4.0,0.545,-4.4,-0.95,1.3,-3.7,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pts,19.5,over,draftkings,-111.0,2026-12-03T14:02:30-05:00,34.1,20.54,0.543,0.515,0.028,0.513,2.0,0.526,3.2,0.67,3.0,-1.3,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pts,19.5,under,draftkings,-115.0,2026-12-03T14:02:30-05:00,34.1,20.54,0.457,0.485,0.028,0.487,2.0,0.535,-14.5,-3.11,-3.0,-4.8,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pts,20.5,over,fanduel,-106.0,2026-12-03T14:02:30-05:00,34.1,20.54,0.492,0.464,0.028,0.486,5.0,0.515,-4.4,-0.9,0.6,-2.9,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,pts,20.5,under,fanduel,-125.0,2026-12-03T14:02:30-05:00,34.1,20.54,0.508,0.536,0.028,0.514,5.0,0.556,-8.6,-1.9,-0.6,-4.1,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,reb,4.5,over,fanduel,-136.0,2026-12-03T14:02:30-05:00,34.1,4.89,0.527,0.499,0.028,0.545,7.0,0.576,-8.6,-1.98,-1.8,-3.2,PASS,no edge,,,,0.0
+James Harden,CLE,CHI,reb,4.5,under,draftkings,108.0,2026-12-03T14:02:30-05:00,34.1,4.89,0.473,0.501,0.028,0.46,7.0,0.481,-1.6,-0.3,1.3,-2.0,PASS,no edge,,,,0.0
+Jarrett Allen,CLE,CHI,ast,1.5,over,draftkings,-184.0,2026-12-03T14:02:30-05:00,28.0,1.76,0.508,0.481,0.028,0.602,3.0,0.648,-21.5,-5.58,-9.4,-4.6,PASS,no edge,,,,0.0
+Jarrett Allen,CLE,CHI,ast,1.5,under,draftkings,139.0,2026-12-03T14:02:30-05:00,28.0,1.76,0.492,0.519,0.028,0.398,3.0,0.418,17.5,2.93,9.4,-2.1,WATCH,edge below the Rules §3 bar,0.429,1.06,,0.0
+Jarrett Allen,CLE,CHI,ast,2.5,over,fanduel,154.0,2026-12-03T14:02:30-05:00,28.0,1.76,0.295,0.267,0.028,0.367,1.0,0.394,-25.1,-3.96,-7.2,-2.7,PASS,no edge,,,,0.0
+Jarrett Allen,CLE,CHI,ast,2.5,under,fanduel,-210.0,2026-12-03T14:02:30-05:00,28.0,1.76,0.705,0.733,0.028,0.633,1.0,0.677,4.1,1.11,7.2,-4.4,PASS,no edge,,,,0.0
+Jarrett Allen,CLE,CHI,pra,27.5,over,fanduel,-108.0,2026-12-03T14:02:30-05:00,28.0,23.79,0.353,0.325,0.028,0.495,6.0,0.519,-32.1,-6.67,-14.3,-2.4,PASS,no edge,,,,0.0
+Jarrett Allen,CLE,CHI,pra,27.5,under,draftkings,-115.0,2026-12-03T14:02:30-05:00,28.0,23.79,0.647,0.675,0.028,0.509,6.0,0.535,21.0,4.5,13.8,-2.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.559,2.42,,0.0
+Jarrett Allen,CLE,CHI,pts,15.5,over,fanduel,-106.0,2026-12-03T14:02:30-05:00,28.0,13.61,0.378,0.35,0.028,0.491,8.0,0.515,-26.6,-5.48,-11.4,-2.3,PASS,no edge,,,,0.0
+Jarrett Allen,CLE,CHI,pts,15.5,under,draftkings,-111.0,2026-12-03T14:02:30-05:00,28.0,13.61,0.622,0.65,0.028,0.51,8.0,0.526,18.3,3.85,11.3,-1.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.547,2.12,,0.0
+Jarrett Allen,CLE,CHI,reb,9.5,over,draftkings,-115.0,2026-12-03T14:02:30-05:00,28.0,8.42,0.389,0.361,0.028,0.51,7.0,0.535,-27.2,-5.83,-12.1,-2.5,PASS,no edge,,,,0.0
+Jarrett Allen,CLE,CHI,reb,9.5,under,draftkings,-114.0,2026-12-03T14:02:30-05:00,28.0,8.42,0.611,0.639,0.028,0.49,7.0,0.533,14.7,3.12,12.1,-4.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.527,-0.61,,0.0
+Jaxson Hayes,UTA,POR,pts,8.5,over,fanduel,100.0,2026-12-03T14:02:30-05:00,21.7,8.37,0.46,0.432,0.028,0.469,5.0,0.5,-8.0,-1.6,-0.9,-3.1,PASS,no edge,,,,0.0
+Jaxson Hayes,UTA,POR,pts,8.5,under,draftkings,-128.0,2026-12-03T14:02:30-05:00,21.7,8.37,0.54,0.568,0.028,0.531,5.0,0.561,-3.8,-0.86,0.9,-3.1,PASS,no edge,,,,0.0
+Jaxson Hayes,UTA,POR,reb,5.5,over,draftkings,-132.0,2026-12-03T14:02:30-05:00,21.7,5.22,0.438,0.411,0.028,0.523,5.0,0.569,-22.9,-5.22,-8.4,-4.6,PASS,no edge,,,,0.0
+Jaxson Hayes,UTA,POR,reb,5.5,under,draftkings,100.0,2026-12-03T14:02:30-05:00,21.7,5.22,0.562,0.589,0.028,0.477,5.0,0.5,12.3,2.46,8.4,-2.3,WATCH,edge below the Rules §3 bar,0.507,0.72,,0.0
+Jaylon Tyson,CLE,CHI,ast,2.5,over,fanduel,116.0,2026-12-03T14:02:30-05:00,24.2,2.1,0.367,0.339,0.028,0.455,5.0,0.463,-20.7,-3.84,-8.8,-0.8,PASS,no edge,,,,0.0
+Jaylon Tyson,CLE,CHI,ast,2.5,under,draftkings,-134.0,2026-12-03T14:02:30-05:00,24.2,2.1,0.633,0.661,0.028,0.548,5.0,0.573,10.5,2.42,8.5,-2.4,WATCH,edge below the Rules §3 bar,0.566,-0.66,,0.0
+Jaylon Tyson,CLE,CHI,fg3m,1.5,over,draftkings,-116.0,2026-12-03T14:02:30-05:00,24.2,1.49,0.455,0.427,0.028,0.555,7.0,0.537,-15.3,-3.3,-10.0,1.8,PASS,no edge,,,,0.0
+Jaylon Tyson,CLE,CHI,fg3m,1.5,under,fanduel,114.0,2026-12-03T14:02:30-05:00,24.2,1.49,0.545,0.573,0.028,0.455,7.0,0.467,16.7,3.12,9.1,-1.3,WATCH,edge below the Rules §3 bar,0.481,1.32,,0.0
+Jaylon Tyson,CLE,CHI,pra,16.5,over,fanduel,-110.0,2026-12-03T14:02:30-05:00,24.2,16.48,0.489,0.461,0.028,0.5,3.0,0.524,-6.7,-1.41,-1.1,-2.4,PASS,no edge,,,,0.0
+Jaylon Tyson,CLE,CHI,pra,16.5,under,draftkings,-113.0,2026-12-03T14:02:30-05:00,24.2,16.48,0.511,0.539,0.028,0.5,3.0,0.531,-3.6,-0.76,1.1,-3.1,PASS,no edge,,,,0.0
+Jaylon Tyson,CLE,CHI,pts,9.5,over,fanduel,-102.0,2026-12-03T14:02:30-05:00,24.2,10.07,0.52,0.492,0.028,0.495,8.0,0.505,3.0,0.61,2.5,-1.0,PASS,no edge,,,,0.0
+Jaylon Tyson,CLE,CHI,pts,9.5,under,draftkings,-122.0,2026-12-03T14:02:30-05:00,24.2,10.07,0.48,0.508,0.028,0.505,8.0,0.55,-12.7,-2.79,-2.5,-4.4,PASS,no edge,,,,0.0
+Jaylon Tyson,CLE,CHI,reb,4.5,over,draftkings,-114.0,2026-12-03T14:02:30-05:00,24.2,4.31,0.44,0.412,0.028,0.506,8.0,0.533,-17.4,-3.7,-6.5,-2.7,PASS,no edge,,,,0.0
+Jaylon Tyson,CLE,CHI,reb,4.5,under,fanduel,-110.0,2026-12-03T14:02:30-05:00,24.2,4.31,0.56,0.588,0.028,0.498,8.0,0.524,6.9,1.44,6.1,-2.5,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,ast,9.5,over,draftkings,-134.0,2026-12-03T14:02:30-05:00,30.7,9.47,0.489,0.461,0.028,0.538,7.0,0.573,-14.7,-3.36,-4.9,-3.5,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,ast,9.5,under,fanduel,102.0,2026-12-03T14:02:30-05:00,30.7,9.47,0.511,0.539,0.028,0.464,7.0,0.495,3.3,0.65,4.8,-3.1,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,fg3m,1.5,over,fanduel,118.0,2026-12-03T14:02:30-05:00,30.7,1.69,0.518,0.49,0.028,0.43,7.0,0.459,12.8,2.36,8.8,-2.9,WATCH,edge below the Rules §3 bar,0.448,-1.07,,0.0
+Josh Giddey,CHI,CLE,fg3m,1.5,under,draftkings,-155.0,2026-12-03T14:02:30-05:00,30.7,1.69,0.482,0.51,0.028,0.572,7.0,0.608,-20.6,-5.02,-8.9,-3.6,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,pra,30.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,30.7,31.56,0.54,0.512,0.028,0.506,3.0,0.528,2.1,0.45,3.3,-2.2,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,pra,30.5,under,fanduel,-118.0,2026-12-03T14:02:30-05:00,30.7,31.56,0.46,0.488,0.028,0.494,3.0,0.541,-14.9,-3.23,-3.3,-4.7,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,pra,31.5,over,draftkings,-106.0,2026-12-03T14:02:30-05:00,30.7,31.56,0.501,0.473,0.028,0.492,2.0,0.515,-2.6,-0.54,0.9,-2.3,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,pra,31.5,under,draftkings,-125.0,2026-12-03T14:02:30-05:00,30.7,31.56,0.499,0.527,0.028,0.508,2.0,0.556,-10.2,-2.26,-0.9,-4.7,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,pts,13.5,over,fanduel,-112.0,2026-12-03T14:02:30-05:00,30.7,14.8,0.563,0.535,0.028,0.498,8.0,0.528,6.5,1.38,6.5,-3.0,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,pts,13.5,under,draftkings,-113.0,2026-12-03T14:02:30-05:00,30.7,14.8,0.437,0.465,0.028,0.505,8.0,0.531,-17.6,-3.74,-6.7,-2.6,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,reb,6.5,over,fanduel,-138.0,2026-12-03T14:02:30-05:00,30.7,7.29,0.567,0.539,0.028,0.547,2.0,0.58,-2.2,-0.51,2.0,-3.3,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,reb,6.5,under,fanduel,104.0,2026-12-03T14:02:30-05:00,30.7,7.29,0.433,0.461,0.028,0.453,2.0,0.49,-11.7,-2.29,-2.0,-3.7,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,reb,7.5,over,draftkings,108.0,2026-12-03T14:02:30-05:00,30.7,7.29,0.458,0.43,0.028,0.442,4.0,0.481,-4.8,-0.92,1.6,-3.9,PASS,no edge,,,,0.0
+Josh Giddey,CHI,CLE,reb,7.5,under,draftkings,-143.0,2026-12-03T14:02:30-05:00,30.7,7.29,0.542,0.57,0.028,0.558,4.0,0.588,-7.9,-1.85,-1.6,-3.0,PASS,no edge,,,,0.0
+Josh Okogie,UTA,POR,reb,2.5,over,draftkings,-157.0,2026-12-03T14:02:30-05:00,23.9,3.64,0.651,0.623,0.028,0.575,1.0,0.611,6.5,1.6,7.6,-3.6,WATCH,edge below the Rules §3 bar,0.589,-2.21,,0.0
+Josh Okogie,UTA,POR,reb,2.5,under,draftkings,119.0,2026-12-03T14:02:30-05:00,23.9,3.64,0.349,0.377,0.028,0.425,1.0,0.457,-23.5,-4.3,-7.6,-3.2,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,ast,4.5,over,fanduel,118.0,2026-12-03T14:02:30-05:00,28.5,5.05,0.555,0.527,0.028,0.43,7.0,0.459,21.0,3.85,12.5,-2.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.46,0.17,,0.0
+Jrue Holiday,POR,UTA,ast,4.5,under,draftkings,-153.0,2026-12-03T14:02:30-05:00,28.5,5.05,0.445,0.473,0.028,0.571,7.0,0.605,-26.4,-6.39,-12.6,-3.4,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,fg3m,2.5,over,draftkings,119.0,2026-12-03T14:02:30-05:00,28.5,2.34,0.429,0.401,0.028,0.425,7.0,0.457,-6.0,-1.1,0.4,-3.2,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,fg3m,2.5,under,draftkings,-157.0,2026-12-03T14:02:30-05:00,28.5,2.34,0.571,0.599,0.028,0.575,7.0,0.611,-6.5,-1.6,-0.4,-3.6,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,pra,22.5,over,draftkings,-117.0,2026-12-03T14:02:30-05:00,28.5,24.28,0.577,0.549,0.028,0.5,7.0,0.539,7.0,1.51,7.7,-3.9,WATCH,edge below the Rules §3 bar,0.514,-2.55,,0.0
+Jrue Holiday,POR,UTA,pra,22.5,under,fanduel,-112.0,2026-12-03T14:02:30-05:00,28.5,24.28,0.423,0.451,0.028,0.5,7.0,0.528,-19.9,-4.21,-7.7,-2.8,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,pts,13.5,over,fanduel,-132.0,2026-12-03T14:02:30-05:00,28.5,15.05,0.579,0.552,0.028,0.52,4.0,0.569,1.8,0.42,5.9,-4.9,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,pts,13.5,under,fanduel,100.0,2026-12-03T14:02:30-05:00,28.5,15.05,0.421,0.448,0.028,0.48,4.0,0.5,-15.9,-3.17,-5.9,-2.0,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,pts,14.5,over,draftkings,100.0,2026-12-03T14:02:30-05:00,28.5,15.05,0.515,0.487,0.028,0.476,2.0,0.5,3.0,0.6,3.9,-2.4,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,pts,14.5,under,draftkings,-127.0,2026-12-03T14:02:30-05:00,28.5,15.05,0.485,0.513,0.028,0.524,2.0,0.559,-13.3,-2.98,-3.9,-3.6,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,reb,3.5,over,fanduel,-154.0,2026-12-03T14:02:30-05:00,28.5,4.18,0.573,0.546,0.028,0.566,6.0,0.606,-5.4,-1.31,0.7,-4.0,PASS,no edge,,,,0.0
+Jrue Holiday,POR,UTA,reb,3.5,under,draftkings,122.0,2026-12-03T14:02:30-05:00,28.5,4.18,0.427,0.454,0.028,0.434,6.0,0.45,-5.3,-0.96,-0.7,-1.7,PASS,no edge,,,,0.0
+Jusuf Nurkic,UTA,POR,ast,6.5,over,fanduel,-114.0,2026-12-03T14:02:30-05:00,20.1,5.02,0.303,0.276,0.028,0.5,7.0,0.533,-43.1,-9.18,-19.7,-3.3,PASS,no edge,,,,0.0
+Jusuf Nurkic,UTA,POR,ast,6.5,under,draftkings,-112.0,2026-12-03T14:02:30-05:00,20.1,5.02,0.697,0.724,0.028,0.5,7.0,0.528,31.9,6.74,19.7,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.549,2.08,,0.0
+Jusuf Nurkic,UTA,POR,pra,23.5,over,draftkings,-118.0,2026-12-03T14:02:30-05:00,20.1,17.96,0.248,0.221,0.028,0.5,5.0,0.541,-54.1,-11.72,-25.2,-4.1,PASS,no edge,,,,0.0
+Jusuf Nurkic,UTA,POR,pra,23.5,under,fanduel,-108.0,2026-12-03T14:02:30-05:00,20.1,17.96,0.752,0.779,0.028,0.5,5.0,0.519,44.8,9.3,25.2,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.566,4.7,,0.0
+Jusuf Nurkic,UTA,POR,pts,8.5,over,fanduel,-118.0,2026-12-03T14:02:30-05:00,20.1,7.35,0.374,0.346,0.028,0.503,8.0,0.541,-30.9,-6.69,-12.9,-3.8,PASS,no edge,,,,0.0
+Jusuf Nurkic,UTA,POR,pts,8.5,under,draftkings,-108.0,2026-12-03T14:02:30-05:00,20.1,7.35,0.626,0.654,0.028,0.497,8.0,0.519,20.6,4.27,12.9,-2.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.527,0.79,,0.0
+Jusuf Nurkic,UTA,POR,reb,7.5,over,draftkings,-135.0,2026-12-03T14:02:30-05:00,20.1,5.59,0.276,0.249,0.028,0.545,5.0,0.574,-51.9,-11.93,-26.8,-3.0,PASS,no edge,,,,0.0
+Jusuf Nurkic,UTA,POR,reb,7.5,under,fanduel,110.0,2026-12-03T14:02:30-05:00,20.1,5.59,0.724,0.751,0.028,0.462,5.0,0.476,52.0,9.9,26.2,-1.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.529,5.24,,0.0
+Keyonte George,UTA,POR,ast,5.5,over,fanduel,120.0,2026-12-03T14:02:30-05:00,33.3,5.73,0.51,0.482,0.028,0.437,8.0,0.455,12.2,2.21,7.2,-1.7,WATCH,edge below the Rules §3 bar,0.448,-0.64,,0.0
+Keyonte George,UTA,POR,ast,5.5,under,draftkings,-148.0,2026-12-03T14:02:30-05:00,33.3,5.73,0.49,0.518,0.028,0.567,8.0,0.597,-17.9,-4.27,-7.6,-3.0,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,fg3m,2.5,over,draftkings,106.0,2026-12-03T14:02:30-05:00,33.3,2.27,0.417,0.389,0.028,0.481,7.0,0.485,-14.1,-2.74,-6.4,-0.5,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,fg3m,2.5,under,fanduel,-125.0,2026-12-03T14:02:30-05:00,33.3,2.27,0.583,0.611,0.028,0.52,7.0,0.556,4.9,1.1,6.3,-3.5,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,pra,29.5,over,fanduel,-122.0,2026-12-03T14:02:30-05:00,33.3,30.28,0.53,0.502,0.028,0.505,4.0,0.55,-3.6,-0.8,2.5,-4.4,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,pra,29.5,under,fanduel,-110.0,2026-12-03T14:02:30-05:00,33.3,30.28,0.47,0.498,0.028,0.495,4.0,0.524,-10.2,-2.14,-2.5,-2.9,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,pra,30.5,over,draftkings,-107.0,2026-12-03T14:02:30-05:00,33.3,30.28,0.487,0.459,0.028,0.452,1.0,0.517,-5.9,-1.21,3.5,-6.5,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,pra,30.5,under,draftkings,-122.0,2026-12-03T14:02:30-05:00,33.3,30.28,0.513,0.541,0.028,0.548,1.0,0.55,-6.6,-1.45,-3.5,-0.1,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,pts,20.5,over,draftkings,-120.0,2026-12-03T14:02:30-05:00,33.3,20.65,0.497,0.47,0.028,0.51,7.0,0.545,-8.8,-1.93,-1.3,-3.5,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,pts,20.5,under,draftkings,-106.0,2026-12-03T14:02:30-05:00,33.3,20.65,0.503,0.53,0.028,0.49,7.0,0.515,-2.3,-0.47,1.3,-2.5,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,reb,3.5,over,fanduel,100.0,2026-12-03T14:02:30-05:00,33.3,3.9,0.528,0.5,0.028,0.491,8.0,0.5,5.5,1.11,3.6,-0.9,PASS,no edge,,,,0.0
+Keyonte George,UTA,POR,reb,3.5,under,draftkings,-120.0,2026-12-03T14:02:30-05:00,33.3,3.9,0.472,0.5,0.028,0.509,8.0,0.545,-13.4,-2.92,-3.6,-3.7,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,ast,2.5,over,fanduel,134.0,2026-12-03T14:02:30-05:00,23.6,1.82,0.309,0.282,0.028,0.409,5.0,0.427,-27.6,-4.72,-10.0,-1.8,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,ast,2.5,under,draftkings,-161.0,2026-12-03T14:02:30-05:00,23.6,1.82,0.691,0.718,0.028,0.594,5.0,0.617,11.9,2.95,9.6,-2.3,WATCH,edge below the Rules §3 bar,0.623,0.56,,0.0
+Klay Thompson,MIA,WAS,fg3m,3.5,over,fanduel,118.0,2026-12-03T14:02:30-05:00,23.6,3.04,0.386,0.359,0.028,0.434,8.0,0.459,-15.8,-2.89,-4.8,-2.5,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,fg3m,3.5,under,draftkings,-145.0,2026-12-03T14:02:30-05:00,23.6,3.04,0.614,0.641,0.028,0.567,8.0,0.592,3.7,0.87,4.7,-2.5,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,pra,18.5,over,fanduel,-110.0,2026-12-03T14:02:30-05:00,23.6,16.63,0.384,0.357,0.028,0.5,5.0,0.524,-26.6,-5.57,-11.6,-2.4,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,pra,18.5,under,draftkings,-113.0,2026-12-03T14:02:30-05:00,23.6,16.63,0.616,0.643,0.028,0.503,5.0,0.531,16.0,3.4,11.2,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.537,0.62,,0.0
+Klay Thompson,MIA,WAS,pts,13.5,over,fanduel,-128.0,2026-12-03T14:02:30-05:00,23.6,12.72,0.43,0.402,0.028,0.512,5.0,0.561,-23.5,-5.27,-8.2,-4.9,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,pts,13.5,under,fanduel,-104.0,2026-12-03T14:02:30-05:00,23.6,12.72,0.57,0.598,0.028,0.488,5.0,0.51,11.9,2.42,8.2,-2.2,WATCH,edge below the Rules §3 bar,0.515,0.53,,0.0
+Klay Thompson,MIA,WAS,pts,14.5,over,draftkings,101.0,2026-12-03T14:02:30-05:00,23.6,12.72,0.371,0.344,0.028,0.47,1.0,0.498,-25.3,-5.04,-9.8,-2.8,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,pts,14.5,under,draftkings,-128.0,2026-12-03T14:02:30-05:00,23.6,12.72,0.629,0.656,0.028,0.53,1.0,0.561,12.0,2.69,9.8,-3.1,WATCH,edge below the Rules §3 bar,0.557,-0.44,,0.0
+Klay Thompson,MIA,WAS,reb,2.5,over,fanduel,146.0,2026-12-03T14:02:30-05:00,23.6,2.1,0.37,0.342,0.028,0.389,4.0,0.407,-9.0,-1.46,-1.9,-1.7,PASS,no edge,,,,0.0
+Klay Thompson,MIA,WAS,reb,2.5,under,draftkings,-180.0,2026-12-03T14:02:30-05:00,23.6,2.1,0.63,0.658,0.028,0.616,4.0,0.643,-2.0,-0.52,1.4,-2.7,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,ast,3.5,over,fanduel,-160.0,2026-12-03T14:02:30-05:00,30.7,3.98,0.548,0.521,0.028,0.585,1.0,0.615,-10.9,-2.68,-3.6,-3.1,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,ast,3.5,under,fanduel,120.0,2026-12-03T14:02:30-05:00,30.7,3.98,0.452,0.479,0.028,0.415,1.0,0.455,-0.6,-0.12,3.6,-3.9,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,ast,4.5,over,draftkings,119.0,2026-12-03T14:02:30-05:00,30.7,3.98,0.395,0.367,0.028,0.423,5.0,0.457,-13.6,-2.48,-2.9,-3.3,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,ast,4.5,under,draftkings,-157.0,2026-12-03T14:02:30-05:00,30.7,3.98,0.605,0.633,0.028,0.577,5.0,0.611,-0.9,-0.22,2.9,-3.4,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,fg3m,2.5,over,fanduel,134.0,2026-12-03T14:02:30-05:00,30.7,1.97,0.343,0.315,0.028,0.417,7.0,0.427,-19.9,-3.39,-7.4,-1.1,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,fg3m,2.5,under,draftkings,-163.0,2026-12-03T14:02:30-05:00,30.7,1.97,0.657,0.685,0.028,0.588,7.0,0.62,6.1,1.51,6.9,-3.1,WATCH,edge below the Rules §3 bar,0.61,-0.99,,0.0
+Kyshawn George,WAS,MIA,pra,24.5,over,fanduel,-125.0,2026-12-03T14:02:30-05:00,30.7,23.57,0.447,0.419,0.028,0.512,3.0,0.556,-19.6,-4.35,-6.6,-4.3,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,pra,24.5,under,fanduel,-106.0,2026-12-03T14:02:30-05:00,30.7,23.57,0.553,0.581,0.028,0.488,3.0,0.515,7.5,1.55,6.6,-2.7,WATCH,edge below the Rules §3 bar,0.5,-1.41,,0.0
+Kyshawn George,WAS,MIA,pra,25.5,over,draftkings,-106.0,2026-12-03T14:02:30-05:00,30.7,23.57,0.403,0.375,0.028,0.485,1.0,0.515,-21.7,-4.47,-8.2,-2.9,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,pra,25.5,under,draftkings,-125.0,2026-12-03T14:02:30-05:00,30.7,23.57,0.597,0.625,0.028,0.515,1.0,0.556,7.5,1.67,8.2,-4.1,WATCH,edge below the Rules §3 bar,0.541,-1.49,,0.0
+Kyshawn George,WAS,MIA,pts,15.5,over,fanduel,-128.0,2026-12-03T14:02:30-05:00,30.7,14.86,0.442,0.414,0.028,0.516,4.0,0.561,-21.3,-4.78,-7.4,-4.5,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,pts,15.5,under,fanduel,-102.0,2026-12-03T14:02:30-05:00,30.7,14.86,0.558,0.586,0.028,0.484,4.0,0.505,10.5,2.12,7.4,-2.1,WATCH,edge below the Rules §3 bar,0.511,0.58,,0.0
+Kyshawn George,WAS,MIA,pts,16.5,over,draftkings,-108.0,2026-12-03T14:02:30-05:00,30.7,14.86,0.385,0.357,0.028,0.481,3.0,0.519,-25.9,-5.37,-9.6,-3.8,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,pts,16.5,under,draftkings,-118.0,2026-12-03T14:02:30-05:00,30.7,14.86,0.615,0.643,0.028,0.519,3.0,0.541,13.6,2.95,9.6,-2.3,WATCH,edge below the Rules §3 bar,0.547,0.58,,0.0
+Kyshawn George,WAS,MIA,reb,4.5,over,draftkings,106.0,2026-12-03T14:02:30-05:00,30.7,4.74,0.502,0.474,0.028,0.487,7.0,0.485,3.4,0.67,1.5,0.1,PASS,no edge,,,,0.0
+Kyshawn George,WAS,MIA,reb,4.5,under,fanduel,-118.0,2026-12-03T14:02:30-05:00,30.7,4.74,0.498,0.526,0.028,0.52,7.0,0.541,-8.0,-1.74,-2.2,-2.1,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,ast,1.5,over,draftkings,-152.0,2026-12-03T14:02:30-05:00,30.5,2.28,0.637,0.609,0.028,0.577,5.0,0.603,5.5,1.34,6.0,-2.6,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,ast,1.5,under,fanduel,124.0,2026-12-03T14:02:30-05:00,30.5,2.28,0.363,0.391,0.028,0.425,5.0,0.446,-18.6,-3.32,-6.1,-2.2,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,fg3m,2.5,over,fanduel,114.0,2026-12-03T14:02:30-05:00,30.5,2.53,0.481,0.454,0.028,0.444,7.0,0.467,3.0,0.57,3.8,-2.4,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,fg3m,2.5,under,draftkings,-147.0,2026-12-03T14:02:30-05:00,30.5,2.53,0.519,0.546,0.028,0.556,7.0,0.595,-12.9,-3.06,-3.8,-3.9,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,pra,26.5,over,draftkings,-124.0,2026-12-03T14:02:30-05:00,30.5,26.68,0.502,0.474,0.028,0.51,5.0,0.554,-9.4,-2.08,-0.9,-4.3,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,pra,26.5,under,fanduel,-106.0,2026-12-03T14:02:30-05:00,30.5,26.68,0.498,0.526,0.028,0.49,5.0,0.515,-3.1,-0.65,0.9,-2.5,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,pts,19.5,over,fanduel,-108.0,2026-12-03T14:02:30-05:00,30.5,18.57,0.438,0.411,0.028,0.492,7.0,0.519,-15.6,-3.24,-5.4,-2.7,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,pts,19.5,under,draftkings,-115.0,2026-12-03T14:02:30-05:00,30.5,18.57,0.562,0.589,0.028,0.51,7.0,0.535,5.0,1.07,5.2,-2.5,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,reb,5.5,over,draftkings,102.0,2026-12-03T14:02:30-05:00,30.5,5.82,0.517,0.489,0.028,0.472,7.0,0.495,4.4,0.88,4.5,-2.3,PASS,no edge,,,,0.0
+Matas Buzelis,CHI,CLE,reb,5.5,under,fanduel,-130.0,2026-12-03T14:02:30-05:00,30.5,5.82,0.483,0.511,0.028,0.532,7.0,0.565,-14.5,-3.29,-4.9,-3.3,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,ast,1.5,over,draftkings,-173.0,2026-12-03T14:02:30-05:00,21.4,1.83,0.528,0.5,0.028,0.565,4.0,0.634,-16.7,-4.24,-3.7,-6.9,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,ast,1.5,under,draftkings,131.0,2026-12-03T14:02:30-05:00,21.4,1.83,0.472,0.5,0.028,0.435,4.0,0.433,9.1,1.58,3.7,0.2,WATCH,edge below the Rules §3 bar,0.449,1.62,,0.0
+Meleek Thomas,CLE,CHI,fg3m,1.5,over,fanduel,-125.0,2026-12-03T14:02:30-05:00,21.4,1.67,0.505,0.477,0.028,0.525,8.0,0.556,-9.1,-2.02,-2.0,-3.0,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,fg3m,1.5,under,draftkings,105.0,2026-12-03T14:02:30-05:00,21.4,1.67,0.495,0.523,0.028,0.48,8.0,0.488,1.5,0.29,1.5,-0.8,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,pra,15.5,over,draftkings,-104.0,2026-12-03T14:02:30-05:00,21.4,15.18,0.467,0.439,0.028,0.484,5.0,0.51,-8.4,-1.72,-1.7,-2.6,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,pra,15.5,under,draftkings,-126.0,2026-12-03T14:02:30-05:00,21.4,15.18,0.533,0.561,0.028,0.516,5.0,0.558,-4.4,-0.98,1.7,-4.1,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,pts,10.5,over,fanduel,-102.0,2026-12-03T14:02:30-05:00,21.4,10.75,0.494,0.466,0.028,0.492,7.0,0.505,-2.3,-0.46,0.2,-1.3,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,pts,10.5,under,draftkings,-112.0,2026-12-03T14:02:30-05:00,21.4,10.75,0.506,0.534,0.028,0.51,7.0,0.528,-4.1,-0.87,-0.4,-1.8,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,reb,2.5,over,draftkings,-101.0,2026-12-03T14:02:30-05:00,21.4,2.6,0.471,0.443,0.028,0.49,5.0,0.502,-6.4,-1.28,-1.9,-1.3,PASS,no edge,,,,0.0
+Meleek Thomas,CLE,CHI,reb,2.5,under,fanduel,-120.0,2026-12-03T14:02:30-05:00,21.4,2.6,0.529,0.557,0.028,0.51,5.0,0.545,-2.9,-0.64,1.9,-3.5,PASS,no edge,,,,0.0
+Nic Claxton,CHI,CLE,ast,1.5,over,draftkings,110.0,2026-12-03T14:02:30-05:00,22.9,1.81,0.523,0.495,0.028,0.465,5.0,0.476,9.8,1.87,5.8,-1.2,WATCH,edge below the Rules §3 bar,0.469,-0.73,,0.0
+Nic Claxton,CHI,CLE,ast,1.5,under,fanduel,-130.0,2026-12-03T14:02:30-05:00,22.9,1.81,0.477,0.505,0.028,0.545,5.0,0.565,-15.6,-3.53,-6.8,-2.1,PASS,no edge,,,,0.0
+Nic Claxton,CHI,CLE,pra,14.5,over,fanduel,-108.0,2026-12-03T14:02:30-05:00,22.9,16.04,0.576,0.548,0.028,0.484,4.0,0.519,10.9,2.26,9.2,-3.6,WATCH,edge below the Rules §3 bar,0.5,-1.92,,0.0
+Nic Claxton,CHI,CLE,pra,14.5,under,draftkings,-118.0,2026-12-03T14:02:30-05:00,22.9,16.04,0.424,0.452,0.028,0.518,4.0,0.541,-21.6,-4.68,-9.4,-2.3,PASS,no edge,,,,0.0
+Nic Claxton,CHI,CLE,pts,7.5,over,fanduel,-122.0,2026-12-03T14:02:30-05:00,22.9,9.82,0.653,0.625,0.028,0.512,7.0,0.55,18.8,4.13,14.0,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.55,0.02,,0.0
+Nic Claxton,CHI,CLE,pts,7.5,under,draftkings,101.0,2026-12-03T14:02:30-05:00,22.9,9.82,0.347,0.375,0.028,0.488,7.0,0.498,-30.2,-6.01,-14.0,-1.0,PASS,no edge,,,,0.0
+Nic Claxton,CHI,CLE,reb,4.5,over,draftkings,-132.0,2026-12-03T14:02:30-05:00,22.9,4.41,0.457,0.429,0.028,0.53,7.0,0.569,-19.7,-4.48,-7.3,-3.9,PASS,no edge,,,,0.0
+Nic Claxton,CHI,CLE,reb,4.5,under,fanduel,102.0,2026-12-03T14:02:30-05:00,22.9,4.41,0.543,0.571,0.028,0.47,7.0,0.495,9.7,1.92,7.3,-2.5,WATCH,edge below the Rules §3 bar,0.492,-0.28,,0.0
+Patrick Williams,CHI,CLE,fg3m,1.5,over,fanduel,198.0,2026-12-03T14:02:30-05:00,20.9,1.23,0.367,0.34,0.028,0.341,2.0,0.336,9.5,1.27,2.6,0.5,PASS,no edge,,,,0.0
+Patrick Williams,CHI,CLE,fg3m,1.5,under,draftkings,-227.0,2026-12-03T14:02:30-05:00,20.9,1.23,0.633,0.66,0.028,0.676,2.0,0.694,-8.9,-2.46,-4.4,-1.8,PASS,no edge,,,,0.0
+Patrick Williams,CHI,CLE,pts,6.5,over,draftkings,-109.0,2026-12-03T14:02:30-05:00,20.9,8.14,0.609,0.582,0.028,0.494,8.0,0.522,16.9,3.52,11.5,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.516,-0.58,,0.0
+Patrick Williams,CHI,CLE,pts,6.5,under,draftkings,-117.0,2026-12-03T14:02:30-05:00,20.9,8.14,0.391,0.418,0.028,0.506,8.0,0.539,-27.6,-5.94,-11.5,-3.4,PASS,no edge,,,,0.0
+Patrick Williams,CHI,CLE,reb,2.5,over,draftkings,-133.0,2026-12-03T14:02:30-05:00,20.9,3.44,0.621,0.593,0.028,0.54,5.0,0.571,8.8,2.0,8.1,-3.1,WATCH,edge below the Rules §3 bar,0.56,-1.12,,0.0
+Patrick Williams,CHI,CLE,reb,2.5,under,fanduel,104.0,2026-12-03T14:02:30-05:00,20.9,3.44,0.379,0.407,0.028,0.465,5.0,0.49,-22.7,-4.44,-8.5,-2.6,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,ast,3.5,over,fanduel,116.0,2026-12-03T14:02:30-05:00,26.8,3.22,0.417,0.389,0.028,0.441,6.0,0.463,-10.0,-1.85,-2.4,-2.2,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,ast,3.5,under,draftkings,-150.0,2026-12-03T14:02:30-05:00,26.8,3.22,0.583,0.611,0.028,0.56,6.0,0.6,-2.8,-0.67,2.3,-4.0,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,fg3m,1.5,over,draftkings,157.0,2026-12-03T14:02:30-05:00,26.8,1.07,0.313,0.285,0.028,0.371,7.0,0.389,-19.6,-3.05,-5.8,-1.8,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,fg3m,1.5,under,fanduel,-210.0,2026-12-03T14:02:30-05:00,26.8,1.07,0.687,0.715,0.028,0.629,7.0,0.677,1.4,0.39,5.8,-4.9,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,pra,17.5,over,draftkings,-119.0,2026-12-03T14:02:30-05:00,26.8,18.2,0.527,0.499,0.028,0.52,4.0,0.543,-3.1,-0.67,0.7,-2.4,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,pra,17.5,under,fanduel,-106.0,2026-12-03T14:02:30-05:00,26.8,18.2,0.473,0.501,0.028,0.482,4.0,0.515,-8.0,-1.65,-0.8,-3.3,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,pts,10.5,over,draftkings,-122.0,2026-12-03T14:02:30-05:00,26.8,11.52,0.551,0.523,0.028,0.535,4.0,0.55,0.2,0.04,1.6,-1.5,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,pts,10.5,under,fanduel,102.0,2026-12-03T14:02:30-05:00,26.8,11.52,0.449,0.477,0.028,0.475,4.0,0.495,-9.2,-1.82,-2.5,-2.0,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,reb,3.5,over,draftkings,121.0,2026-12-03T14:02:30-05:00,26.8,3.46,0.455,0.427,0.028,0.433,6.0,0.452,0.6,0.1,2.2,-2.0,PASS,no edge,,,,0.0
+Pelle Larsson,MIA,WAS,reb,3.5,under,fanduel,-154.0,2026-12-03T14:02:30-05:00,26.8,3.46,0.545,0.573,0.028,0.569,6.0,0.606,-10.1,-2.45,-2.4,-3.8,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,ast,2.5,over,draftkings,-106.0,2026-12-03T14:02:30-05:00,27.9,2.29,0.411,0.383,0.028,0.45,3.0,0.515,-20.1,-4.14,-3.9,-6.5,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,ast,2.5,under,draftkings,-124.0,2026-12-03T14:02:30-05:00,27.9,2.29,0.589,0.617,0.028,0.55,3.0,0.554,6.4,1.42,3.9,-0.3,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,fg3m,1.5,over,draftkings,125.0,2026-12-03T14:02:30-05:00,27.9,1.3,0.396,0.368,0.028,0.416,7.0,0.444,-10.9,-1.94,-2.0,-2.8,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,fg3m,1.5,under,fanduel,-152.0,2026-12-03T14:02:30-05:00,27.9,1.3,0.604,0.632,0.028,0.584,7.0,0.603,0.1,0.03,2.0,-1.9,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,pra,18.5,over,fanduel,-122.0,2026-12-03T14:02:30-05:00,27.9,19.67,0.554,0.526,0.028,0.496,1.0,0.55,0.8,0.18,5.8,-5.4,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,pra,18.5,under,fanduel,-108.0,2026-12-03T14:02:30-05:00,27.9,19.67,0.446,0.474,0.028,0.504,1.0,0.519,-14.1,-2.93,-5.8,-1.5,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,pra,19.5,over,draftkings,-112.0,2026-12-03T14:02:30-05:00,27.9,19.67,0.499,0.471,0.028,0.497,4.0,0.528,-5.6,-1.18,0.1,-3.1,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,pra,19.5,under,draftkings,-117.0,2026-12-03T14:02:30-05:00,27.9,19.67,0.501,0.529,0.028,0.503,4.0,0.539,-7.1,-1.52,-0.1,-3.7,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,pts,11.5,over,fanduel,-125.0,2026-12-03T14:02:30-05:00,27.9,12.71,0.565,0.537,0.028,0.52,7.0,0.556,1.6,0.37,4.4,-3.5,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,pts,11.5,under,draftkings,-102.0,2026-12-03T14:02:30-05:00,27.9,12.71,0.435,0.463,0.028,0.48,7.0,0.505,-13.8,-2.79,-4.5,-2.5,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,reb,4.5,over,fanduel,-118.0,2026-12-03T14:02:30-05:00,27.9,4.67,0.492,0.465,0.028,0.518,8.0,0.541,-9.0,-1.96,-2.5,-2.3,PASS,no edge,,,,0.0
+Peyton Watson,CLE,CHI,reb,4.5,under,draftkings,-104.0,2026-12-03T14:02:30-05:00,27.9,4.67,0.508,0.535,0.028,0.487,8.0,0.51,-0.4,-0.09,2.1,-2.3,PASS,no edge,,,,0.0
+Ryan Conwell,MIA,WAS,fg3m,1.5,over,draftkings,110.0,2026-12-03T14:02:30-05:00,21.1,1.57,0.477,0.449,0.028,0.466,5.0,0.476,0.1,0.03,1.1,-1.0,PASS,no edge,,,,0.0
+Ryan Conwell,MIA,WAS,fg3m,1.5,under,draftkings,-145.0,2026-12-03T14:02:30-05:00,21.1,1.57,0.523,0.551,0.028,0.534,5.0,0.592,-11.6,-2.75,-1.1,-5.8,PASS,no edge,,,,0.0
+Ryan Conwell,MIA,WAS,pts,7.5,over,fanduel,-110.0,2026-12-03T14:02:30-05:00,21.1,7.68,0.481,0.454,0.028,0.504,6.0,0.524,-8.1,-1.69,-2.3,-2.0,PASS,no edge,,,,0.0
+Ryan Conwell,MIA,WAS,pts,7.5,under,draftkings,-105.0,2026-12-03T14:02:30-05:00,21.1,7.68,0.519,0.546,0.028,0.502,6.0,0.512,1.2,0.25,1.7,-1.0,PASS,no edge,,,,0.0
+Ryan Conwell,MIA,WAS,reb,2.5,over,draftkings,103.0,2026-12-03T14:02:30-05:00,21.1,2.67,0.486,0.458,0.028,0.463,4.0,0.493,-1.4,-0.27,2.3,-2.9,PASS,no edge,,,,0.0
+Ryan Conwell,MIA,WAS,reb,2.5,under,draftkings,-136.0,2026-12-03T14:02:30-05:00,21.1,2.67,0.514,0.542,0.028,0.537,4.0,0.576,-10.8,-2.48,-2.3,-3.9,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,ast,1.5,over,draftkings,-180.0,2026-12-03T14:02:30-05:00,23.2,1.93,0.553,0.526,0.028,0.595,4.0,0.643,-13.9,-3.58,-4.1,-4.8,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,ast,1.5,under,draftkings,136.0,2026-12-03T14:02:30-05:00,23.2,1.93,0.447,0.474,0.028,0.405,4.0,0.424,5.4,0.91,4.1,-1.9,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,fg3m,1.5,over,draftkings,-156.0,2026-12-03T14:02:30-05:00,23.2,1.95,0.581,0.553,0.028,0.577,7.0,0.609,-4.6,-1.13,0.4,-3.2,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,fg3m,1.5,under,fanduel,128.0,2026-12-03T14:02:30-05:00,23.2,1.95,0.419,0.447,0.028,0.425,7.0,0.439,-4.5,-0.79,-0.6,-1.4,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,pra,13.5,over,draftkings,-124.0,2026-12-03T14:02:30-05:00,23.2,13.93,0.511,0.483,0.028,0.508,2.0,0.554,-7.7,-1.7,0.3,-4.6,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,pra,13.5,under,draftkings,-106.0,2026-12-03T14:02:30-05:00,23.2,13.93,0.489,0.517,0.028,0.492,2.0,0.515,-5.0,-1.02,-0.3,-2.2,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,pts,8.5,over,fanduel,-122.0,2026-12-03T14:02:30-05:00,23.2,9.27,0.535,0.507,0.028,0.522,5.0,0.55,-2.6,-0.58,1.3,-2.7,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,pts,8.5,under,draftkings,-101.0,2026-12-03T14:02:30-05:00,23.2,9.27,0.465,0.493,0.028,0.481,5.0,0.502,-7.5,-1.5,-1.7,-2.1,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,reb,2.5,over,draftkings,-109.0,2026-12-03T14:02:30-05:00,23.2,2.74,0.5,0.472,0.028,0.466,4.0,0.522,-4.1,-0.86,3.4,-5.5,PASS,no edge,,,,0.0
+Sam Merrill,CLE,CHI,reb,2.5,under,draftkings,-121.0,2026-12-03T14:02:30-05:00,23.2,2.74,0.5,0.528,0.028,0.534,4.0,0.548,-8.7,-1.9,-3.4,-1.4,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,ast,2.5,over,fanduel,124.0,2026-12-03T14:02:30-05:00,26.8,2.8,0.523,0.496,0.028,0.446,5.0,0.446,17.2,3.08,7.8,-0.1,WATCH,edge below the Rules §3 bar,0.456,0.99,,0.0
+Scoot Henderson,POR,UTA,ast,2.5,under,draftkings,-143.0,2026-12-03T14:02:30-05:00,26.8,2.8,0.477,0.504,0.028,0.556,5.0,0.588,-19.0,-4.47,-8.0,-3.2,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,fg3m,1.5,over,draftkings,-120.0,2026-12-03T14:02:30-05:00,26.8,1.72,0.527,0.499,0.028,0.513,7.0,0.545,-3.4,-0.74,1.4,-3.2,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,fg3m,1.5,under,fanduel,-106.0,2026-12-03T14:02:30-05:00,26.8,1.72,0.473,0.501,0.028,0.49,7.0,0.515,-8.1,-1.66,-1.7,-2.5,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,pra,18.5,over,fanduel,-114.0,2026-12-03T14:02:30-05:00,26.8,18.87,0.509,0.481,0.028,0.505,6.0,0.533,-4.4,-0.95,0.4,-2.8,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,pra,18.5,under,draftkings,-111.0,2026-12-03T14:02:30-05:00,26.8,18.87,0.491,0.519,0.028,0.499,6.0,0.526,-6.7,-1.41,-0.8,-2.7,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,pts,13.5,over,draftkings,-102.0,2026-12-03T14:02:30-05:00,26.8,12.99,0.453,0.425,0.028,0.48,7.0,0.505,-10.3,-2.09,-2.7,-2.5,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,pts,13.5,under,draftkings,-125.0,2026-12-03T14:02:30-05:00,26.8,12.99,0.547,0.575,0.028,0.52,7.0,0.556,-1.5,-0.33,2.7,-3.5,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,reb,2.5,over,fanduel,-132.0,2026-12-03T14:02:30-05:00,26.8,3.08,0.566,0.538,0.028,0.535,5.0,0.569,-0.5,-0.12,3.1,-3.4,PASS,no edge,,,,0.0
+Scoot Henderson,POR,UTA,reb,2.5,under,draftkings,109.0,2026-12-03T14:02:30-05:00,26.8,3.08,0.434,0.462,0.028,0.468,5.0,0.478,-9.3,-1.78,-3.4,-1.1,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,fg3m,1.5,over,fanduel,136.0,2026-12-03T14:02:30-05:00,25.7,1.34,0.408,0.381,0.028,0.401,6.0,0.424,-3.6,-0.61,0.8,-2.3,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,fg3m,1.5,under,draftkings,-175.0,2026-12-03T14:02:30-05:00,25.7,1.34,0.592,0.619,0.028,0.602,6.0,0.636,-7.0,-1.79,-1.0,-3.4,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,pra,13.5,over,draftkings,-111.0,2026-12-03T14:02:30-05:00,25.7,13.42,0.481,0.454,0.028,0.49,3.0,0.526,-8.5,-1.78,-0.8,-3.6,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,pra,13.5,under,fanduel,-114.0,2026-12-03T14:02:30-05:00,25.7,13.42,0.519,0.546,0.028,0.51,3.0,0.533,-2.7,-0.57,0.8,-2.3,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,pts,7.5,over,draftkings,-125.0,2026-12-03T14:02:30-05:00,25.7,7.99,0.51,0.482,0.028,0.512,7.0,0.556,-8.2,-1.81,-0.2,-4.3,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,pts,7.5,under,draftkings,-102.0,2026-12-03T14:02:30-05:00,25.7,7.99,0.49,0.518,0.028,0.488,7.0,0.505,-3.0,-0.61,0.2,-1.7,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,reb,3.5,over,draftkings,-112.0,2026-12-03T14:02:30-05:00,25.7,3.53,0.468,0.44,0.028,0.51,7.0,0.528,-11.5,-2.43,-4.3,-1.8,PASS,no edge,,,,0.0
+Sidy Cissoko,POR,UTA,reb,3.5,under,fanduel,-102.0,2026-12-03T14:02:30-05:00,25.7,3.53,0.532,0.56,0.028,0.492,7.0,0.505,5.5,1.1,4.1,-1.3,PASS,no edge,,,,0.0
+Toumani Camara,POR,UTA,fg3m,2.5,over,draftkings,-115.0,2026-12-03T14:02:30-05:00,31.4,2.51,0.472,0.444,0.028,0.521,8.0,0.535,-11.8,-2.53,-4.9,-1.4,PASS,no edge,,,,0.0
+Toumani Camara,POR,UTA,fg3m,2.5,under,fanduel,104.0,2026-12-03T14:02:30-05:00,31.4,2.51,0.528,0.556,0.028,0.489,8.0,0.49,7.8,1.52,3.9,-0.1,WATCH,edge below the Rules §3 bar,0.506,1.62,,0.0
+Toumani Camara,POR,UTA,pra,18.5,over,draftkings,-102.0,2026-12-03T14:02:30-05:00,31.4,19.9,0.565,0.537,0.028,0.486,3.0,0.505,11.9,2.41,7.9,-1.9,WATCH,edge below the Rules §3 bar,0.494,-1.1,,0.0
+Toumani Camara,POR,UTA,pra,18.5,under,fanduel,-122.0,2026-12-03T14:02:30-05:00,31.4,19.9,0.435,0.463,0.028,0.523,3.0,0.55,-20.9,-4.59,-8.8,-2.7,PASS,no edge,,,,0.0
+Toumani Camara,POR,UTA,pts,11.5,over,draftkings,-105.0,2026-12-03T14:02:30-05:00,31.4,13.28,0.6,0.572,0.028,0.506,7.0,0.512,17.1,3.5,9.4,-0.6,WATCH,edge below the Rules §3 bar,0.524,1.22,,0.0
+Toumani Camara,POR,UTA,pts,11.5,under,fanduel,-112.0,2026-12-03T14:02:30-05:00,31.4,13.28,0.4,0.428,0.028,0.494,7.0,0.528,-24.2,-5.12,-9.4,-3.4,PASS,no edge,,,,0.0
+Toumani Camara,POR,UTA,reb,4.5,over,draftkings,-124.0,2026-12-03T14:02:30-05:00,31.4,4.56,0.477,0.449,0.028,0.523,8.0,0.554,-13.8,-3.06,-4.6,-3.0,PASS,no edge,,,,0.0
+Toumani Camara,POR,UTA,reb,4.5,under,fanduel,-102.0,2026-12-03T14:02:30-05:00,31.4,4.56,0.523,0.551,0.028,0.48,8.0,0.505,3.5,0.72,4.3,-2.5,PASS,no edge,,,,0.0
+Trae Young,WAS,MIA,ast,8.5,over,fanduel,120.0,2026-12-03T14:02:30-05:00,28.8,6.83,0.307,0.279,0.028,0.447,6.0,0.455,-32.4,-5.9,-14.0,-0.7,PASS,no edge,,,,0.0
+Trae Young,WAS,MIA,ast,8.5,under,draftkings,-138.0,2026-12-03T14:02:30-05:00,28.8,6.83,0.693,0.721,0.028,0.563,6.0,0.58,19.5,4.52,12.9,-1.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.601,2.09,,0.0
+Trae Young,WAS,MIA,fg3m,2.5,over,fanduel,148.0,2026-12-03T14:02:30-05:00,28.8,1.78,0.296,0.268,0.028,0.388,5.0,0.403,-26.6,-4.29,-9.2,-1.5,PASS,no edge,,,,0.0
+Trae Young,WAS,MIA,fg3m,2.5,under,draftkings,-178.0,2026-12-03T14:02:30-05:00,28.8,1.78,0.704,0.732,0.028,0.618,5.0,0.64,10.0,2.55,8.6,-2.2,WATCH,edge below the Rules §3 bar,0.652,1.16,,0.0
+Trae Young,WAS,MIA,pra,26.5,over,fanduel,-108.0,2026-12-03T14:02:30-05:00,28.8,24.16,0.392,0.364,0.028,0.507,6.0,0.519,-24.6,-5.1,-11.6,-1.2,PASS,no edge,,,,0.0
+Trae Young,WAS,MIA,pra,26.5,under,draftkings,-110.0,2026-12-03T14:02:30-05:00,28.8,24.16,0.608,0.636,0.028,0.497,6.0,0.524,16.1,3.38,11.1,-2.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.53,0.57,,0.0
+Trae Young,WAS,MIA,pts,15.5,over,draftkings,-124.0,2026-12-03T14:02:30-05:00,28.8,14.78,0.442,0.414,0.028,0.521,6.0,0.554,-20.2,-4.46,-8.0,-3.2,PASS,no edge,,,,0.0
+Trae Young,WAS,MIA,pts,15.5,under,draftkings,-103.0,2026-12-03T14:02:30-05:00,28.8,14.78,0.558,0.586,0.028,0.479,6.0,0.507,10.0,2.03,8.0,-2.9,WATCH,edge below the Rules §3 bar,0.514,0.67,,0.0
+Trae Young,WAS,MIA,reb,2.5,over,fanduel,148.0,2026-12-03T14:02:30-05:00,28.8,2.55,0.46,0.432,0.028,0.39,5.0,0.403,14.1,2.27,7.0,-1.3,WATCH,edge below the Rules §3 bar,0.393,-1.0,,0.0
+Trae Young,WAS,MIA,reb,2.5,under,draftkings,-178.0,2026-12-03T14:02:30-05:00,28.8,2.55,0.54,0.568,0.028,0.614,5.0,0.64,-15.6,-4.01,-7.4,-2.7,PASS,no edge,,,,0.0
+Tre Johnson,WAS,MIA,fg3m,1.5,over,draftkings,165.0,2026-12-03T14:02:30-05:00,18.2,1.25,0.371,0.343,0.028,0.35,2.0,0.377,-1.7,-0.25,2.1,-2.7,PASS,no edge,,,,0.0
+Tre Johnson,WAS,MIA,fg3m,1.5,under,draftkings,-221.0,2026-12-03T14:02:30-05:00,18.2,1.25,0.629,0.657,0.028,0.65,2.0,0.688,-8.6,-2.38,-2.1,-3.8,PASS,no edge,,,,0.0
+Tre Johnson,WAS,MIA,pts,6.5,over,fanduel,102.0,2026-12-03T14:02:30-05:00,18.2,7.82,0.56,0.533,0.028,0.484,5.0,0.495,13.2,2.61,7.7,-1.1,WATCH,edge below the Rules §3 bar,0.501,0.65,,0.0
+Tre Johnson,WAS,MIA,pts,6.5,under,draftkings,-126.0,2026-12-03T14:02:30-05:00,18.2,7.82,0.44,0.467,0.028,0.516,5.0,0.558,-21.1,-4.71,-7.7,-4.1,PASS,no edge,,,,0.0
+Tre Jones,CHI,CLE,ast,5.5,over,fanduel,112.0,2026-12-03T14:02:30-05:00,25.2,5.26,0.444,0.417,0.028,0.455,7.0,0.472,-5.8,-1.1,-1.0,-1.7,PASS,no edge,,,,0.0
+Tre Jones,CHI,CLE,ast,5.5,under,draftkings,-136.0,2026-12-03T14:02:30-05:00,25.2,5.26,0.556,0.583,0.028,0.546,7.0,0.576,-3.6,-0.82,1.0,-3.0,PASS,no edge,,,,0.0
+Tre Jones,CHI,CLE,pra,20.5,over,draftkings,-119.0,2026-12-03T14:02:30-05:00,25.2,22.89,0.598,0.57,0.028,0.51,5.0,0.543,10.1,2.19,8.8,-3.3,WATCH,edge below the Rules §3 bar,0.527,-1.63,,0.0
+Tre Jones,CHI,CLE,pra,20.5,under,fanduel,-110.0,2026-12-03T14:02:30-05:00,25.2,22.89,0.402,0.43,0.028,0.49,5.0,0.524,-23.3,-4.87,-8.8,-3.4,PASS,no edge,,,,0.0
+Tre Jones,CHI,CLE,pts,12.5,over,draftkings,-121.0,2026-12-03T14:02:30-05:00,25.2,14.49,0.601,0.573,0.028,0.518,7.0,0.548,9.8,2.15,8.3,-2.9,WATCH,edge below the Rules §3 bar,0.535,-1.28,,0.0
+Tre Jones,CHI,CLE,pts,12.5,under,fanduel,-102.0,2026-12-03T14:02:30-05:00,25.2,14.49,0.399,0.427,0.028,0.483,7.0,0.505,-21.0,-4.24,-8.4,-2.2,PASS,no edge,,,,0.0
+Tre Jones,CHI,CLE,reb,2.5,over,draftkings,126.0,2026-12-03T14:02:30-05:00,25.2,3.14,0.568,0.54,0.028,0.422,5.0,0.442,28.3,5.01,14.6,-2.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.457,1.44,,0.0
+Tre Jones,CHI,CLE,reb,2.5,under,fanduel,-162.0,2026-12-03T14:02:30-05:00,25.2,3.14,0.432,0.46,0.028,0.578,5.0,0.618,-30.1,-7.44,-14.6,-4.0,PASS,no edge,,,,0.0
+Alex Sarr,,,ast,1.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Alex Sarr,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Alex Sarr,,,pra,15.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Andrew Wiggins,,,pra,13.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Anthony Davis,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Bilal Coulibaly,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Bilal Coulibaly,,,pra,11.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Bobby Portis Jr.,,,fg3m,1.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Bobby Portis Jr.,,,pts,7.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Giannis Antetokounmpo,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Josh Okogie,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Josh Okogie,,,pts,4.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Sidy Cissoko,,,ast,1.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Toumani Camara,,,ast,1.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+Tre Jones,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0

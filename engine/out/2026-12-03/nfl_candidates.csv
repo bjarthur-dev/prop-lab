@@ -1,0 +1,113 @@
+player,market,line,decision,why,key,side,book,price,mean,median,p_model,p_market,p_blend,break_even,shrunk_edge_pts,model_vs_market_pts
+B.Corum|LA,carries,15.5,PASS,no projection,,,,,,,,,,,,
+B.Corum|LA,rec_yds,14.5,PASS,no projection,,,,,,,,,,,,
+B.Corum|LA,rec_yds,15.5,PASS,no projection,,,,,,,,,,,,
+B.Corum|LA,rec_yds,16.5,PASS,no projection,,,,,,,,,,,,
+B.Corum|LA,receptions,2.5,PASS,no projection,,,,,,,,,,,,
+B.Corum|LA,rush_yds,67.5,PASS,no projection,,,,,,,,,,,,
+B.Corum|LA,rush_yds,69.5,PASS,no projection,,,,,,,,,,,,
+B.Corum|LA,rush_yds,70.5,PASS,no projection,,,,,,,,,,,,
+Cyrus Allen,rec_yds,12.5,PASS,,C.Allen|KC,over,fanduel,-113.0,17.5,10.8,0.469,0.499,0.491,0.531,-2.5,-3.0
+Cyrus Allen,rec_yds,12.5,PASS,,C.Allen|KC,under,fanduel,-113.0,17.5,10.8,0.531,0.501,0.509,0.531,0.0,3.0
+Cyrus Allen,rec_yds,13.5,PASS,,C.Allen|KC,over,draftkings,-108.0,17.5,10.8,0.45,0.5,0.488,0.519,-2.8,-5.0
+Cyrus Allen,rec_yds,13.5,PASS,,C.Allen|KC,under,draftkings,-116.0,17.5,10.8,0.55,0.5,0.512,0.537,0.5,5.0
+Cyrus Allen,receptions,1.5,PASS,,C.Allen|KC,over,draftkings,144.0,1.4,1.0,0.394,0.382,0.385,0.41,-0.6,1.2
+Cyrus Allen,receptions,1.5,PASS,,C.Allen|KC,under,draftkings,-185.0,1.4,1.0,0.606,0.618,0.615,0.649,-1.7,-1.2
+C.Daniels|LA,rec_yds,9.5,PASS,no projection,,,,,,,,,,,,
+C.Daniels|LA,rec_yds,10.5,PASS,no projection,,,,,,,,,,,,
+C.Daniels|LA,rec_yds,11.5,PASS,no projection,,,,,,,,,,,,
+C.Daniels|LA,receptions,1.5,PASS,no projection,,,,,,,,,,,,
+C.Parkinson|LA,rec_yds,21.5,PASS,no projection,,,,,,,,,,,,
+C.Parkinson|LA,rec_yds,22.5,PASS,no projection,,,,,,,,,,,,
+C.Parkinson|LA,rec_yds,23.5,PASS,no projection,,,,,,,,,,,,
+C.Parkinson|LA,receptions,2.5,PASS,no projection,,,,,,,,,,,,
+Emmett Johnson,carries,5.5,WATCH,,E.Johnson|KC,over,draftkings,-131.0,12.8,12.0,0.916,0.528,0.625,0.567,13.9,38.7
+Emmett Johnson,carries,5.5,PASS,,E.Johnson|KC,under,draftkings,103.0,12.8,12.0,0.084,0.472,0.375,0.493,-16.3,-38.7
+Emmett Johnson,rec_yds,15.5,WATCH,,E.Johnson|KC,over,draftkings,-110.0,32.3,24.9,0.643,0.5,0.536,0.524,4.8,14.3
+Emmett Johnson,rec_yds,15.5,PASS,,E.Johnson|KC,under,fanduel,-113.0,32.3,24.9,0.357,0.5,0.464,0.531,-7.0,-14.3
+Emmett Johnson,receptions,1.5,PASS,,E.Johnson|KC,over,fanduel,-225.0,2.7,2.0,0.706,0.646,0.661,0.692,0.5,5.9
+Emmett Johnson,receptions,1.5,PASS,,E.Johnson|KC,under,fanduel,164.0,2.7,2.0,0.294,0.354,0.339,0.379,-3.4,-5.9
+Emmett Johnson,receptions,2.5,PASS,,E.Johnson|KC,over,draftkings,120.0,2.7,2.0,0.486,0.417,0.434,0.455,1.3,6.9
+Emmett Johnson,receptions,2.5,PASS,,E.Johnson|KC,under,draftkings,-153.0,2.7,2.0,0.514,0.583,0.566,0.605,-3.6,-6.9
+Emmett Johnson,rush_yds,21.5,WATCH,,E.Johnson|KC,over,fanduel,-113.0,55.4,50.9,0.868,0.5,0.592,0.531,13.5,36.8
+Emmett Johnson,rush_yds,21.5,PASS,,E.Johnson|KC,under,fanduel,-113.0,55.4,50.9,0.132,0.5,0.408,0.531,-15.9,-36.8
+Emmett Johnson,rush_yds,22.5,WATCH,,E.Johnson|KC,over,draftkings,-113.0,55.4,50.9,0.858,0.496,0.586,0.531,13.1,36.2
+Emmett Johnson,rush_yds,22.5,PASS,,E.Johnson|KC,under,draftkings,-111.0,55.4,50.9,0.142,0.504,0.414,0.526,-15.4,-36.2
+Josh Downs,rec_yds,36.5,PASS,,J.Downs|KC,over,draftkings,-111.0,34.7,29.9,0.4,0.5,0.475,0.526,-5.0,-10.0
+Josh Downs,rec_yds,36.5,WATCH,,J.Downs|KC,under,draftkings,-113.0,34.7,29.9,0.6,0.5,0.525,0.531,2.8,10.0
+Josh Downs,receptions,3.5,PASS,,J.Downs|KC,over,draftkings,102.0,3.3,3.0,0.414,0.469,0.455,0.495,-3.2,-5.5
+Josh Downs,receptions,3.5,PASS,,J.Downs|KC,under,draftkings,-130.0,3.3,3.0,0.586,0.531,0.545,0.565,0.8,5.5
+K.Mumpfield|LA,rec_yds,42.5,PASS,no projection,,,,,,,,,,,,
+K.Mumpfield|LA,rec_yds,44.5,PASS,no projection,,,,,,,,,,,,
+K.Mumpfield|LA,rec_yds,46.5,PASS,no projection,,,,,,,,,,,,
+K.Mumpfield|LA,receptions,3.5,PASS,no projection,,,,,,,,,,,,
+Kenneth Walker III,carries,15.5,PASS,,K.Walker|KC,over,draftkings,-102.0,14.7,14.0,0.422,0.467,0.456,0.505,-3.3,-4.5
+Kenneth Walker III,carries,15.5,PASS,,K.Walker|KC,under,draftkings,-125.0,14.7,14.0,0.578,0.533,0.544,0.556,0.9,4.5
+Kenneth Walker III,rec_yds,15.5,PASS,,K.Walker|KC,over,fanduel,-113.0,22.4,17.1,0.533,0.506,0.512,0.531,0.1,2.7
+Kenneth Walker III,rec_yds,15.5,PASS,,K.Walker|KC,under,fanduel,-113.0,22.4,17.1,0.467,0.494,0.488,0.531,-2.5,-2.7
+Kenneth Walker III,rec_yds,16.5,PASS,,K.Walker|KC,over,draftkings,-111.0,22.4,17.1,0.512,0.502,0.504,0.526,-0.6,1.1
+Kenneth Walker III,rec_yds,16.5,PASS,,K.Walker|KC,under,draftkings,-113.0,22.4,17.1,0.488,0.498,0.496,0.531,-1.7,-1.1
+Kenneth Walker III,receptions,2.5,PASS,,K.Walker|KC,over,fanduel,-114.0,2.5,2.0,0.438,0.534,0.51,0.533,-3.8,-9.7
+Kenneth Walker III,receptions,2.5,WATCH,,K.Walker|KC,under,draftkings,109.0,2.5,2.0,0.562,0.471,0.494,0.478,3.3,9.1
+Kenneth Walker III,rush_yds,60.5,WATCH,,K.Walker|KC,over,fanduel,-113.0,71.6,67.1,0.577,0.5,0.519,0.531,1.9,7.7
+Kenneth Walker III,rush_yds,60.5,PASS,,K.Walker|KC,under,fanduel,-113.0,71.6,67.1,0.423,0.5,0.481,0.531,-4.3,-7.7
+Kenneth Walker III,rush_yds,62.5,PASS,,K.Walker|KC,over,draftkings,-114.0,71.6,67.1,0.553,0.5,0.513,0.533,0.8,5.3
+Kenneth Walker III,rush_yds,62.5,PASS,,K.Walker|KC,under,draftkings,-111.0,71.6,67.1,0.447,0.5,0.487,0.526,-3.2,-5.3
+K.Williams|LA,carries,9.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,carries,10.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,rec_yds,19.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,rec_yds,20.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,rec_yds,21.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,receptions,2.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,receptions,3.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,rush_yds,37.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,rush_yds,38.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,rush_yds,39.5,PASS,no projection,,,,,,,,,,,,
+K.Williams|LA,rush_yds,40.5,PASS,no projection,,,,,,,,,,,,
+Noah Gray,rec_yds,12.5,PASS,,N.Gray|KC,over,draftkings,-110.0,18.9,13.8,0.528,0.5,0.507,0.524,0.2,2.8
+Noah Gray,rec_yds,12.5,PASS,,N.Gray|KC,under,fanduel,-113.0,18.9,13.8,0.472,0.5,0.493,0.531,-2.3,-2.8
+Noah Gray,receptions,1.5,PASS,,N.Gray|KC,over,draftkings,-118.0,1.9,2.0,0.528,0.51,0.515,0.541,-0.5,1.8
+Noah Gray,receptions,1.5,PASS,,N.Gray|KC,under,draftkings,-108.0,1.9,2.0,0.472,0.49,0.485,0.519,-1.9,-1.8
+Rashee Rice,rec_yds,43.5,PASS,,R.Rice|KC,over,fanduel,-113.0,50.9,45.6,0.525,0.5,0.506,0.531,-0.2,2.5
+Rashee Rice,rec_yds,43.5,PASS,,R.Rice|KC,under,fanduel,-113.0,50.9,45.6,0.475,0.5,0.494,0.531,-2.2,-2.5
+Rashee Rice,rec_yds,44.5,PASS,,R.Rice|KC,over,draftkings,-109.0,50.9,45.6,0.513,0.497,0.501,0.522,-0.4,1.5
+Rashee Rice,rec_yds,44.5,PASS,,R.Rice|KC,under,draftkings,-115.0,50.9,45.6,0.487,0.503,0.499,0.535,-1.9,-1.5
+Rashee Rice,receptions,3.5,PASS,,R.Rice|KC,over,fanduel,-180.0,4.6,4.0,0.642,0.601,0.611,0.643,-0.0,4.2
+Rashee Rice,receptions,3.5,PASS,,R.Rice|KC,under,fanduel,134.0,4.6,4.0,0.358,0.399,0.389,0.427,-2.8,-4.2
+Rashee Rice,receptions,4.5,PASS,,R.Rice|KC,over,draftkings,128.0,4.6,4.0,0.471,0.416,0.43,0.439,1.3,5.5
+Rashee Rice,receptions,4.5,PASS,,R.Rice|KC,under,draftkings,-164.0,4.6,4.0,0.529,0.584,0.57,0.621,-3.7,-5.5
+T.Atwell|LA,rec_yds,7.5,PASS,no projection,,,,,,,,,,,,
+T.Atwell|LA,rec_yds,9.5,PASS,no projection,,,,,,,,,,,,
+T.Atwell|LA,receptions,0.5,PASS,no projection,,,,,,,,,,,,
+T.Higbee|LA,rec_yds,29.5,PASS,no projection,,,,,,,,,,,,
+T.Higbee|LA,rec_yds,31.5,PASS,no projection,,,,,,,,,,,,
+T.Higbee|LA,receptions,3.5,PASS,no projection,,,,,,,,,,,,
+Travis Kelce,rec_yds,47.5,PASS,,T.Kelce|KC,over,fanduel,-113.0,49.5,43.8,0.456,0.5,0.489,0.531,-3.0,-4.4
+Travis Kelce,rec_yds,47.5,PASS,,T.Kelce|KC,under,fanduel,-113.0,49.5,43.8,0.544,0.5,0.511,0.531,0.5,4.4
+Travis Kelce,rec_yds,48.5,PASS,,T.Kelce|KC,over,draftkings,-110.0,49.5,43.8,0.445,0.5,0.486,0.524,-3.2,-5.5
+Travis Kelce,rec_yds,48.5,PASS,,T.Kelce|KC,under,draftkings,-114.0,49.5,43.8,0.555,0.5,0.514,0.533,0.9,5.5
+Travis Kelce,receptions,4.5,PASS,,T.Kelce|KC,over,fanduel,140.0,4.1,4.0,0.381,0.412,0.405,0.417,-1.4,-3.2
+Travis Kelce,receptions,4.5,PASS,,T.Kelce|KC,under,draftkings,-153.0,4.1,4.0,0.619,0.596,0.602,0.605,0.6,2.3
+X.Smith|LA,rec_yds,9.5,PASS,no projection,,,,,,,,,,,,
+X.Smith|LA,rec_yds,10.5,PASS,no projection,,,,,,,,,,,,
+X.Smith|LA,receptions,0.5,PASS,no projection,,,,,,,,,,,,
+X.Smith|LA,receptions,1.5,PASS,no projection,,,,,,,,,,,,
+Xavier Worthy,rec_yds,17.5,WATCH,,X.Worthy|KC,over,fanduel,-113.0,30.2,25.0,0.628,0.508,0.538,0.531,3.9,12.0
+Xavier Worthy,rec_yds,17.5,PASS,,X.Worthy|KC,under,fanduel,-113.0,30.2,25.0,0.372,0.492,0.462,0.531,-6.3,-12.0
+Xavier Worthy,rec_yds,18.5,WATCH,,X.Worthy|KC,over,draftkings,-115.0,30.2,25.0,0.61,0.5,0.527,0.535,3.0,11.0
+Xavier Worthy,rec_yds,18.5,PASS,,X.Worthy|KC,under,draftkings,-110.0,30.2,25.0,0.39,0.5,0.473,0.524,-5.3,-11.0
+Xavier Worthy,receptions,2.5,WATCH,,X.Worthy|KC,over,fanduel,148.0,2.8,2.0,0.5,0.387,0.415,0.403,3.9,11.3
+Xavier Worthy,receptions,2.5,PASS,,X.Worthy|KC,under,draftkings,-183.0,2.8,2.0,0.5,0.623,0.592,0.647,-5.9,-12.3
+Kansas City Chiefs D/ST,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Los Angeles Rams D/ST,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Patrick Mahomes,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Max Klare,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Matthew Stafford,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Andrew Armstrong,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Jake Briningstool,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Jack Stoll,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Brennan Presley,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+John FitzPatrick,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Jaydn Ott,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Los Angeles Rams Defense,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
+Kansas City Chiefs Defense,,,PASS,no projection / ambiguous name,,,,,,,,,,,,
