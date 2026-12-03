@@ -2,7 +2,7 @@
 tags: [system, health]
 ---
 
-# System health (2026-12-03 08:18 ET)
+# System health (2026-12-03 08:22 ET)
 
 Written by `engine/health.py` each morning. Fix STALE rows before trusting a card.
 
