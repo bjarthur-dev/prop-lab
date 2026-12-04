@@ -1,11 +1,11 @@
 {
  "morning_settlement": {
-  "last_ok": "2026-12-03T08:41:30-05:00",
-  "date": "2026-12-02",
-  "settled": 17,
-  "flags": 5,
-  "shadow_graded_total": 13444,
-  "nba_logs_through": "2026-12-02",
+  "last_ok": "2026-12-04T08:34:33-05:00",
+  "date": "2026-12-03",
+  "settled": 13,
+  "flags": 6,
+  "shadow_graded_total": 13611,
+  "nba_logs_through": "2026-12-03",
   "nba_logs_incomplete": [
    "MIL 2026-11-06",
    "CLE 2026-11-07",
@@ -14,7 +14,7 @@
    "NOP 2026-11-16",
    "DEN 2026-11-24"
   ],
-  "tracker_settled": 10
+  "tracker_settled": 7
  },
  "afternoon_card": {
   "last_ok": "2026-12-03T15:15:00-05:00",
