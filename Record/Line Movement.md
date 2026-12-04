@@ -2,18 +2,18 @@
 
 Opening = first saved snapshot, closing = last saved snapshot before start (no-vig consensus, Pinnacle 2x, FanDuel 1.5x).
 
-## Game moneylines (ncaab 964, ncaaf 155, nfl 22)
-881 games with 2+ snapshots. Brier (lower = more accurate): open 0.1592, close 0.1571 -> close more accurate.
+## Game moneylines (ncaab 1026, ncaaf 155, nfl 22)
+939 games with 2+ snapshots. Brier (lower = more accurate): open 0.1605, close 0.1584 -> close more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
-| 1-2 pts | 159 | 46.9% | 48.3% | 51.6% | +4.7 | 3.3 |
-| 2-4 pts | 160 | 52.2% | 55.1% | 56.2% | +4.0 | 3.5 |
-| 4-8 pts | 111 | 47.6% | 53.0% | 52.3% | +4.7 | 4.4 |
+| 1-2 pts | 175 | 47.0% | 48.5% | 52.0% | +5.0 | 3.1 |
+| 2-4 pts | 167 | 52.1% | 55.0% | 56.3% | +4.2 | 3.5 |
+| 4-8 pts | 117 | 46.9% | 52.3% | 51.3% | +4.4 | 4.3 |
 | 8-100 pts | 38 | 49.7% | 62.0% | 63.2% | +13.4 | 7.7 |
 
 ## NBA player props (over side, same line at open and close)
-221 props with 2+ snapshots. Brier (lower = more accurate): open 0.2434, close 0.2463 -> open more accurate.
+222 props with 2+ snapshots. Brier (lower = more accurate): open 0.2434, close 0.2462 -> open more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Opening = first saved snapshot, closing = last saved snapshot before start (no-v
 
 Read: if 'that side won' beats 'open said' by more than ~2x noise, line moves carry information -> bet early with the move / avoid betting against it. If close is more accurate than open, our prices should always come from the latest snapshot.
 ## NBA props by implied mean (line changes included)
-13227 player-stat-days with an open and a close snapshot (median gap 5.2 h).
+13451 player-stat-days with an open and a close snapshot (median gap 5.2 h).
 Average miss: open mean 3.06, close mean 3.05 (close more accurate).
 
 ### Found on (Oct 24 - Nov 14)
@@ -44,21 +44,21 @@ Average miss: open mean 3.06, close mean 3.05 (close more accurate).
 | ALL | 0.75-1.5 | 251 | 1.02 | +1.36 ± 0.44 | 133% |
 | ALL | 1.5-99 | 111 | 2.32 | +1.47 ± 0.73 | 63% |
 
-### Forward test (from Nov 15, 6754 so far)
+### Forward test (from Nov 15, 6978 so far)
 | stat | mean moved by | n | avg move | result vs open, in move direction | share of move realised |
 |---|---|---|---|---|---|
-| 3pm | 0.25-0.75 | 23 | 0.31 | +0.31 ± 0.36 | 101% |
-| ast | 0.25-0.75 | 136 | 0.38 | +0.53 ± 0.20 | 141% |
-| pra | 0.25-0.75 | 259 | 0.46 | -0.03 ± 0.49 | -6% |
-| pra | 0.75-1.5 | 83 | 0.98 | +0.32 ± 0.85 | 33% |
+| 3pm | 0.25-0.75 | 24 | 0.31 | +0.30 ± 0.35 | 95% |
+| ast | 0.25-0.75 | 137 | 0.38 | +0.52 ± 0.20 | 139% |
+| pra | 0.25-0.75 | 267 | 0.46 | +0.08 ± 0.48 | 18% |
+| pra | 0.75-1.5 | 85 | 0.98 | +0.44 ± 0.83 | 45% |
 | pra | 1.5-99 | 29 | 2.29 | +2.05 ± 1.51 | 90% |
-| pts | 0.25-0.75 | 371 | 0.46 | +0.14 ± 0.34 | 31% |
-| pts | 0.75-1.5 | 177 | 0.99 | +0.61 ± 0.50 | 61% |
+| pts | 0.25-0.75 | 384 | 0.46 | +0.16 ± 0.33 | 35% |
+| pts | 0.75-1.5 | 179 | 0.99 | +0.66 ± 0.49 | 67% |
 | pts | 1.5-99 | 42 | 2.11 | +2.75 ± 0.91 | 130% |
-| reb | 0.25-0.75 | 182 | 0.38 | +0.44 ± 0.21 | 115% |
+| reb | 0.25-0.75 | 190 | 0.38 | +0.44 ± 0.21 | 116% |
 | reb | 0.75-1.5 | 16 | 0.96 | +0.32 ± 0.65 | 34% |
-| ALL | 0.25-0.75 | 971 | 0.43 | +0.21 ± 0.19 | 49% |
-| ALL | 0.75-1.5 | 289 | 0.98 | +0.52 ± 0.39 | 54% |
+| ALL | 0.25-0.75 | 1002 | 0.43 | +0.24 ± 0.19 | 57% |
+| ALL | 0.75-1.5 | 293 | 0.98 | +0.59 ± 0.39 | 61% |
 | ALL | 1.5-99 | 73 | 2.18 | +2.45 ± 0.79 | 112% |
 
 Share realised ~100% = the move was right and the close is fair; >100% = moves under-react (bet with moves early); <0% = moves are noise/overreaction.
