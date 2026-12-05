@@ -1,143 +1,143 @@
-player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,decision,why,p_blend,blend_edge_pts,path,stake_pct
-Aaron Wiggins,ATL,PHI,ast,1.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,21.7,1.84,0.524,0.496,0.028,0.528,1,0.565,-7.3,-1.64,-0.4,-3.7,PASS,no edge,,,,0.0
-Aaron Wiggins,ATL,PHI,ast,1.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,21.7,1.84,0.476,0.504,0.028,0.472,1,0.505,-5.8,-1.16,0.4,-3.3,PASS,no edge,,,,0.0
-Aaron Wiggins,ATL,PHI,pts,10.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,21.7,10.38,0.468,0.44,0.028,0.514,1,0.55,-14.9,-3.28,-4.7,-3.5,PASS,no edge,,,,0.0
-Aaron Wiggins,ATL,PHI,pts,10.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,21.7,10.38,0.532,0.56,0.028,0.486,1,0.519,2.5,0.52,4.7,-3.3,PASS,no edge,,,,0.0
-Aaron Wiggins,ATL,PHI,reb,2.5,over,fanduel,-136.0,2026-12-04T14:53:23-05:00,21.7,3.01,0.549,0.521,0.028,0.538,1,0.576,-4.7,-1.08,1.1,-3.8,PASS,no edge,,,,0.0
-Aaron Wiggins,ATL,PHI,reb,2.5,under,fanduel,102.0,2026-12-04T14:53:23-05:00,21.7,3.01,0.451,0.479,0.028,0.462,1,0.495,-9.0,-1.77,-1.1,-3.3,PASS,no edge,,,,0.0
-Anfernee Simons,PHI,ATL,pts,8.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,21.8,10.03,0.585,0.557,0.028,0.468,1,0.5,16.9,3.39,11.7,-3.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.493,-0.69,,0.0
-Anfernee Simons,PHI,ATL,pts,8.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,21.8,10.03,0.415,0.443,0.028,0.532,1,0.569,-27.0,-6.15,-11.7,-3.7,PASS,no edge,,,,0.0
-Cooper Flagg,DAL,SAS,ast,6.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,33.7,5.3,0.333,0.305,0.028,0.458,1,0.49,-32.0,-6.28,-12.5,-3.2,PASS,no edge,,,,0.0
-Cooper Flagg,DAL,SAS,ast,6.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,33.7,5.3,0.667,0.695,0.028,0.542,1,0.58,15.0,3.47,12.5,-3.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.582,0.22,,0.0
-Cooper Flagg,DAL,SAS,pts,23.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,33.7,21.09,0.374,0.346,0.028,0.528,1,0.565,-33.8,-7.65,-15.4,-3.7,PASS,no edge,,,,0.0
-Cooper Flagg,DAL,SAS,pts,23.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,33.7,21.09,0.626,0.654,0.028,0.472,1,0.505,24.0,4.85,15.4,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.512,0.73,,0.0
-Cooper Flagg,DAL,SAS,reb,6.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,33.7,6.48,0.477,0.449,0.028,0.514,1,0.55,-13.2,-2.91,-3.7,-3.5,PASS,no edge,,,,0.0
-Cooper Flagg,DAL,SAS,reb,6.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,33.7,6.48,0.523,0.551,0.028,0.486,1,0.519,0.8,0.16,3.7,-3.3,PASS,no edge,,,,0.0
-Daniel Gafford,DAL,SAS,pts,7.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,23.7,9.03,0.597,0.57,0.028,0.472,1,0.505,18.3,3.7,12.6,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.496,-0.86,,0.0
-Daniel Gafford,DAL,SAS,pts,7.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,23.7,9.03,0.403,0.43,0.028,0.528,1,0.565,-28.8,-6.51,-12.6,-3.7,PASS,no edge,,,,0.0
-Daniel Gafford,DAL,SAS,reb,6.5,over,fanduel,112.0,2026-12-04T14:53:23-05:00,23.7,6.25,0.45,0.422,0.028,0.441,1,0.472,-4.6,-0.88,0.8,-3.0,PASS,no edge,,,,0.0
-Daniel Gafford,DAL,SAS,reb,6.5,under,fanduel,-148.0,2026-12-04T14:53:23-05:00,23.7,6.25,0.55,0.578,0.028,0.559,1,0.597,-7.8,-1.86,-0.8,-3.8,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,DAL,ast,5.5,over,fanduel,108.0,2026-12-04T14:53:23-05:00,28.7,5.12,0.429,0.401,0.028,0.449,1,0.481,-10.8,-2.08,-2.0,-3.2,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,DAL,ast,5.5,under,fanduel,-144.0,2026-12-04T14:53:23-05:00,28.7,5.12,0.571,0.599,0.028,0.551,1,0.59,-3.2,-0.75,2.0,-3.9,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,DAL,pts,12.5,over,fanduel,-112.0,2026-12-04T14:53:23-05:00,28.7,14.0,0.578,0.55,0.028,0.494,1,0.528,9.4,1.98,8.4,-3.4,WATCH,edge below the Rules §3 bar,0.514,-1.38,,0.0
-De'Aaron Fox,SAS,DAL,pts,12.5,under,fanduel,-118.0,2026-12-04T14:53:23-05:00,28.7,14.0,0.422,0.45,0.028,0.506,1,0.541,-22.0,-4.77,-8.4,-3.5,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,DAL,reb,3.5,over,fanduel,-114.0,2026-12-04T14:53:23-05:00,28.7,3.62,0.487,0.459,0.028,0.5,1,0.533,-8.5,-1.82,-1.3,-3.3,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,DAL,reb,3.5,under,fanduel,-114.0,2026-12-04T14:53:23-05:00,28.7,3.62,0.513,0.541,0.028,0.5,1,0.533,-3.8,-0.8,1.3,-3.3,PASS,no edge,,,,0.0
-Devin Vassell,SAS,DAL,ast,2.5,over,fanduel,-125.0,2026-12-04T14:53:23-05:00,29.8,2.7,0.505,0.477,0.028,0.519,1,0.556,-9.2,-2.04,-1.5,-3.6,PASS,no edge,,,,0.0
-Devin Vassell,SAS,DAL,ast,2.5,under,fanduel,-106.0,2026-12-04T14:53:23-05:00,29.8,2.7,0.495,0.523,0.028,0.481,1,0.515,-3.7,-0.76,1.5,-3.4,PASS,no edge,,,,0.0
-Devin Vassell,SAS,DAL,pts,11.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,29.8,12.2,0.529,0.501,0.028,0.476,1,0.51,3.8,0.78,5.3,-3.4,PASS,no edge,,,,0.0
-Devin Vassell,SAS,DAL,pts,11.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,29.8,12.2,0.471,0.499,0.028,0.524,1,0.561,-16.2,-3.63,-5.3,-3.7,PASS,no edge,,,,0.0
-Devin Vassell,SAS,DAL,reb,3.5,over,fanduel,-146.0,2026-12-04T14:53:23-05:00,29.8,3.95,0.535,0.507,0.028,0.555,1,0.593,-9.9,-2.35,-2.0,-3.9,PASS,no edge,,,,0.0
-Devin Vassell,SAS,DAL,reb,3.5,under,fanduel,110.0,2026-12-04T14:53:23-05:00,29.8,3.95,0.465,0.493,0.028,0.445,1,0.476,-2.3,-0.44,2.0,-3.1,PASS,no edge,,,,0.0
-Dominick Barlow,PHI,ATL,pts,8.5,over,fanduel,-118.0,2026-12-04T14:53:23-05:00,18.4,7.8,0.413,0.385,0.028,0.506,1,0.541,-23.7,-5.13,-9.3,-3.5,PASS,no edge,,,,0.0
-Dominick Barlow,PHI,ATL,pts,8.5,under,fanduel,-112.0,2026-12-04T14:53:23-05:00,18.4,7.8,0.587,0.615,0.028,0.494,1,0.528,11.1,2.35,9.3,-3.4,WATCH,edge below the Rules §3 bar,0.516,-1.26,,0.0
-Dylan Harper,SAS,DAL,ast,4.5,over,fanduel,-108.0,2026-12-04T14:53:23-05:00,26.2,3.79,0.365,0.338,0.028,0.486,1,0.519,-29.6,-6.15,-12.0,-3.3,PASS,no edge,,,,0.0
-Dylan Harper,SAS,DAL,ast,4.5,under,fanduel,-122.0,2026-12-04T14:53:23-05:00,26.2,3.79,0.635,0.662,0.028,0.514,1,0.55,15.5,3.4,12.0,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.554,0.5,,0.0
-Dylan Harper,SAS,DAL,pts,17.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,26.2,13.77,0.279,0.251,0.028,0.514,1,0.55,-49.3,-10.83,-23.5,-3.5,PASS,no edge,,,,0.0
-Dylan Harper,SAS,DAL,pts,17.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,26.2,13.77,0.721,0.749,0.028,0.486,1,0.519,38.9,8.08,23.5,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.557,3.8,,0.0
-Dylan Harper,SAS,DAL,reb,4.5,over,fanduel,-148.0,2026-12-04T14:53:23-05:00,26.2,4.12,0.418,0.39,0.028,0.559,1,0.597,-30.0,-7.16,-14.1,-3.8,PASS,no edge,,,,0.0
-Dylan Harper,SAS,DAL,reb,4.5,under,fanduel,112.0,2026-12-04T14:53:23-05:00,26.2,4.12,0.582,0.61,0.028,0.441,1,0.472,23.4,4.42,14.1,-3.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.473,0.12,,0.0
-Dyson Daniels,ATL,PHI,ast,5.5,over,fanduel,-152.0,2026-12-04T14:53:23-05:00,32.7,5.73,0.513,0.485,0.028,0.563,1,0.603,-15.0,-3.62,-5.1,-4.0,PASS,no edge,,,,0.0
-Dyson Daniels,ATL,PHI,ast,5.5,under,fanduel,114.0,2026-12-04T14:53:23-05:00,32.7,5.73,0.487,0.515,0.028,0.437,1,0.467,4.3,0.8,5.1,-3.1,PASS,no edge,,,,0.0
-Dyson Daniels,ATL,PHI,pts,10.5,over,fanduel,-112.0,2026-12-04T14:53:23-05:00,32.7,11.6,0.562,0.534,0.028,0.494,1,0.528,6.4,1.36,6.8,-3.4,PASS,no edge,,,,0.0
-Dyson Daniels,ATL,PHI,pts,10.5,under,fanduel,-118.0,2026-12-04T14:53:23-05:00,32.7,11.6,0.438,0.466,0.028,0.506,1,0.541,-19.1,-4.14,-6.8,-3.5,PASS,no edge,,,,0.0
-Dyson Daniels,ATL,PHI,reb,8.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,32.7,7.35,0.363,0.335,0.028,0.458,1,0.49,-26.0,-5.1,-9.5,-3.2,PASS,no edge,,,,0.0
-Dyson Daniels,ATL,PHI,reb,8.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,32.7,7.35,0.637,0.665,0.028,0.542,1,0.58,9.9,2.3,9.5,-3.8,WATCH,edge below the Rules §3 bar,0.566,-1.38,,0.0
-Jalen Johnson,ATL,PHI,ast,6.5,over,fanduel,-138.0,2026-12-04T14:53:23-05:00,33.8,6.78,0.516,0.488,0.028,0.542,1,0.58,-11.0,-2.55,-2.6,-3.8,PASS,no edge,,,,0.0
-Jalen Johnson,ATL,PHI,ast,6.5,under,fanduel,104.0,2026-12-04T14:53:23-05:00,33.8,6.78,0.484,0.512,0.028,0.458,1,0.49,-1.3,-0.25,2.6,-3.2,PASS,no edge,,,,0.0
-Jalen Johnson,ATL,PHI,pts,22.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,33.8,20.74,0.405,0.377,0.028,0.532,1,0.569,-28.8,-6.56,-12.7,-3.7,PASS,no edge,,,,0.0
-Jalen Johnson,ATL,PHI,pts,22.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,33.8,20.74,0.595,0.623,0.028,0.468,1,0.5,19.0,3.8,12.7,-3.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.505,0.49,,0.0
-Jalen Johnson,ATL,PHI,reb,9.5,over,fanduel,-146.0,2026-12-04T14:53:23-05:00,33.8,9.32,0.47,0.443,0.028,0.555,1,0.593,-20.7,-4.93,-8.4,-3.9,PASS,no edge,,,,0.0
-Jalen Johnson,ATL,PHI,reb,9.5,under,fanduel,110.0,2026-12-04T14:53:23-05:00,33.8,9.32,0.53,0.557,0.028,0.445,1,0.476,11.2,2.14,8.4,-3.1,WATCH,edge below the Rules §3 bar,0.484,0.78,,0.0
-Joel Embiid,PHI,ATL,ast,4.5,over,fanduel,-114.0,2026-12-04T14:53:23-05:00,31.4,3.85,0.373,0.345,0.028,0.5,1,0.533,-29.9,-6.38,-12.7,-3.3,PASS,no edge,,,,0.0
-Joel Embiid,PHI,ATL,ast,4.5,under,fanduel,-114.0,2026-12-04T14:53:23-05:00,31.4,3.85,0.627,0.655,0.028,0.5,1,0.533,17.6,3.76,12.7,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.532,-0.05,,0.0
-Joel Embiid,PHI,ATL,pts,23.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,31.4,20.43,0.347,0.32,0.028,0.514,1,0.55,-36.8,-8.09,-16.7,-3.5,PASS,no edge,,,,0.0
-Joel Embiid,PHI,ATL,pts,23.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,31.4,20.43,0.653,0.68,0.028,0.486,1,0.519,25.7,5.34,16.7,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.533,1.34,,0.0
-Joel Embiid,PHI,ATL,reb,9.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,31.4,8.01,0.343,0.316,0.028,0.528,1,0.565,-39.3,-8.88,-18.5,-3.7,PASS,no edge,,,,0.0
-Joel Embiid,PHI,ATL,reb,9.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,31.4,8.01,0.657,0.684,0.028,0.472,1,0.505,30.0,6.07,18.5,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.529,2.4,,0.0
-Julian Champagnie,SAS,DAL,ast,1.5,over,fanduel,102.0,2026-12-04T14:53:23-05:00,27.5,1.63,0.479,0.451,0.028,0.462,1,0.495,-3.2,-0.63,1.7,-3.3,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,DAL,ast,1.5,under,fanduel,-136.0,2026-12-04T14:53:23-05:00,27.5,1.63,0.521,0.549,0.028,0.538,1,0.576,-9.6,-2.22,-1.7,-3.8,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,DAL,pts,9.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,27.5,10.53,0.555,0.527,0.028,0.476,1,0.51,8.9,1.82,7.9,-3.4,WATCH,edge below the Rules §3 bar,0.498,-1.17,,0.0
-Julian Champagnie,SAS,DAL,pts,9.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,27.5,10.53,0.445,0.473,0.028,0.524,1,0.561,-20.8,-4.67,-7.9,-3.7,PASS,no edge,,,,0.0
-Keldon Johnson,SAS,DAL,pts,7.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,22.0,9.56,0.644,0.616,0.028,0.476,1,0.51,26.3,5.37,16.8,-3.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.516,0.63,,0.0
-Keldon Johnson,SAS,DAL,pts,7.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,22.0,9.56,0.356,0.384,0.028,0.524,1,0.561,-36.6,-8.22,-16.8,-3.7,PASS,no edge,,,,0.0
-Kentavious Caldwell-Pope,PHI,ATL,pts,4.5,over,fanduel,-128.0,2026-12-04T14:53:23-05:00,22.9,6.93,0.703,0.675,0.028,0.524,1,0.561,25.1,5.64,17.8,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.563,0.13,,0.0
-Kentavious Caldwell-Pope,PHI,ATL,pts,4.5,under,fanduel,-104.0,2026-12-04T14:53:23-05:00,22.9,6.93,0.297,0.325,0.028,0.476,1,0.51,-41.6,-8.49,-17.8,-3.4,PASS,no edge,,,,0.0
-Kentavious Caldwell-Pope,PHI,ATL,reb,2.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,22.9,2.76,0.498,0.47,0.028,0.472,1,0.505,-1.3,-0.27,2.6,-3.3,PASS,no edge,,,,0.0
-Kentavious Caldwell-Pope,PHI,ATL,reb,2.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,22.9,2.76,0.502,0.53,0.028,0.528,1,0.565,-11.2,-2.54,-2.6,-3.7,PASS,no edge,,,,0.0
-Kingston Flemings,ATL,PHI,ast,3.5,over,fanduel,-146.0,2026-12-04T14:53:23-05:00,21.8,3.52,0.47,0.442,0.028,0.555,1,0.593,-20.9,-4.95,-8.5,-3.9,PASS,no edge,,,,0.0
-Kingston Flemings,ATL,PHI,ast,3.5,under,fanduel,110.0,2026-12-04T14:53:23-05:00,21.8,3.52,0.53,0.558,0.028,0.445,1,0.476,11.4,2.17,8.5,-3.1,WATCH,edge below the Rules §3 bar,0.471,-0.54,,0.0
-Kingston Flemings,ATL,PHI,pts,6.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,21.8,7.44,0.552,0.525,0.028,0.532,1,0.569,-2.9,-0.66,2.0,-3.7,PASS,no edge,,,,0.0
-Kingston Flemings,ATL,PHI,pts,6.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,21.8,7.44,0.448,0.475,0.028,0.468,1,0.5,-10.5,-2.1,-2.0,-3.2,PASS,no edge,,,,0.0
-Kingston Flemings,ATL,PHI,reb,2.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,21.8,3.0,0.548,0.52,0.028,0.532,1,0.569,-3.7,-0.85,1.6,-3.7,PASS,no edge,,,,0.0
-Kingston Flemings,ATL,PHI,reb,2.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,21.8,3.0,0.452,0.48,0.028,0.468,1,0.5,-9.6,-1.91,-1.6,-3.2,PASS,no edge,,,,0.0
-Kyrie Irving,DAL,SAS,ast,4.5,over,fanduel,-138.0,2026-12-04T14:53:23-05:00,31.4,4.44,0.463,0.435,0.028,0.542,1,0.58,-20.2,-4.69,-7.9,-3.8,PASS,no edge,,,,0.0
-Kyrie Irving,DAL,SAS,ast,4.5,under,fanduel,104.0,2026-12-04T14:53:23-05:00,31.4,4.44,0.537,0.565,0.028,0.458,1,0.49,9.6,1.89,7.9,-3.2,WATCH,edge below the Rules §3 bar,0.484,-0.58,,0.0
-Kyrie Irving,DAL,SAS,pts,22.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,31.4,18.54,0.299,0.271,0.028,0.468,1,0.5,-40.2,-8.04,-16.9,-3.2,PASS,no edge,,,,0.0
-Kyrie Irving,DAL,SAS,pts,22.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,31.4,18.54,0.701,0.729,0.028,0.532,1,0.569,23.2,5.28,16.9,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.587,1.77,,0.0
-Kyrie Irving,DAL,SAS,reb,3.5,over,fanduel,-152.0,2026-12-04T14:53:23-05:00,31.4,3.99,0.548,0.52,0.028,0.563,1,0.603,-9.2,-2.22,-1.6,-4.0,PASS,no edge,,,,0.0
-Kyrie Irving,DAL,SAS,reb,3.5,under,fanduel,114.0,2026-12-04T14:53:23-05:00,31.4,3.99,0.452,0.48,0.028,0.437,1,0.467,-3.2,-0.59,1.6,-3.1,PASS,no edge,,,,0.0
-LeBron James,PHI,ATL,ast,7.5,over,fanduel,106.0,2026-12-04T14:53:23-05:00,32.5,6.27,0.342,0.314,0.028,0.454,1,0.485,-29.6,-5.75,-11.3,-3.1,PASS,no edge,,,,0.0
-LeBron James,PHI,ATL,ast,7.5,under,fanduel,-140.0,2026-12-04T14:53:23-05:00,32.5,6.27,0.658,0.686,0.028,0.546,1,0.583,12.9,3.0,11.3,-3.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.574,-0.96,,0.0
-LeBron James,PHI,ATL,pts,18.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,32.5,17.19,0.413,0.385,0.028,0.472,1,0.505,-18.3,-3.7,-5.9,-3.3,PASS,no edge,,,,0.0
-LeBron James,PHI,ATL,pts,18.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,32.5,17.19,0.587,0.615,0.028,0.528,1,0.565,3.9,0.89,5.9,-3.7,PASS,no edge,,,,0.0
-LeBron James,PHI,ATL,reb,7.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,32.5,6.34,0.354,0.326,0.028,0.468,1,0.5,-29.2,-5.84,-11.4,-3.2,PASS,no edge,,,,0.0
-LeBron James,PHI,ATL,reb,7.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,32.5,6.34,0.646,0.674,0.028,0.532,1,0.569,13.5,3.08,11.4,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.559,-0.98,,0.0
-Luguentz Dort,ATL,PHI,pts,9.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,24.3,8.81,0.421,0.393,0.028,0.512,1,0.55,-23.4,-5.13,-9.1,-3.8,PASS,no edge,,,,0.0
-Luguentz Dort,ATL,PHI,pts,9.5,under,fanduel,-110.0,2026-12-04T14:53:23-05:00,24.3,8.81,0.579,0.607,0.028,0.488,1,0.524,10.5,2.2,9.1,-3.6,WATCH,edge below the Rules §3 bar,0.513,-1.06,,0.0
-Luguentz Dort,ATL,PHI,reb,3.5,over,fanduel,124.0,2026-12-04T14:53:23-05:00,24.3,3.17,0.404,0.377,0.028,0.417,1,0.446,-9.4,-1.68,-1.3,-2.9,PASS,no edge,,,,0.0
-Luguentz Dort,ATL,PHI,reb,3.5,under,fanduel,-166.0,2026-12-04T14:53:23-05:00,24.3,3.17,0.596,0.623,0.028,0.583,1,0.624,-4.6,-1.14,1.3,-4.1,PASS,no edge,,,,0.0
-Morez Johnson Jr.,DAL,SAS,pts,5.5,over,fanduel,106.0,2026-12-04T14:53:23-05:00,19.6,6.63,0.574,0.546,0.028,0.454,1,0.485,18.2,3.54,12.0,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.478,-0.78,,0.0
-Morez Johnson Jr.,DAL,SAS,pts,5.5,under,fanduel,-140.0,2026-12-04T14:53:23-05:00,19.6,6.63,0.426,0.454,0.028,0.546,1,0.583,-27.0,-6.29,-12.0,-3.8,PASS,no edge,,,,0.0
-Morez Johnson Jr.,DAL,SAS,reb,3.5,over,fanduel,-138.0,2026-12-04T14:53:23-05:00,19.6,4.76,0.643,0.616,0.028,0.542,1,0.58,10.9,2.54,10.1,-3.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.568,-1.23,,0.0
-Morez Johnson Jr.,DAL,SAS,reb,3.5,under,fanduel,104.0,2026-12-04T14:53:23-05:00,19.6,4.76,0.357,0.384,0.028,0.458,1,0.49,-27.2,-5.34,-10.1,-3.2,PASS,no edge,,,,0.0
-Naji Marshall,DAL,SAS,ast,2.5,over,fanduel,-148.0,2026-12-04T14:53:23-05:00,26.1,3.0,0.562,0.534,0.028,0.559,1,0.597,-5.9,-1.4,0.3,-3.8,PASS,no edge,,,,0.0
-Naji Marshall,DAL,SAS,ast,2.5,under,fanduel,112.0,2026-12-04T14:53:23-05:00,26.1,3.0,0.438,0.466,0.028,0.441,1,0.472,-7.1,-1.34,-0.3,-3.0,PASS,no edge,,,,0.0
-Naji Marshall,DAL,SAS,pts,10.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,26.1,11.76,0.568,0.54,0.028,0.472,1,0.505,12.5,2.53,9.6,-3.3,WATCH,edge below the Rules §3 bar,0.482,-2.3,,0.0
-Naji Marshall,DAL,SAS,pts,10.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,26.1,11.76,0.432,0.46,0.028,0.528,1,0.565,-23.6,-5.34,-9.6,-3.7,PASS,no edge,,,,0.0
-Naji Marshall,DAL,SAS,reb,2.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,26.1,3.62,0.651,0.623,0.028,0.528,1,0.565,15.2,3.43,12.3,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.559,-0.6,,0.0
-Naji Marshall,DAL,SAS,reb,2.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,26.1,3.62,0.349,0.377,0.028,0.472,1,0.505,-30.9,-6.24,-12.3,-3.3,PASS,no edge,,,,0.0
-Nickeil Alexander-Walker,ATL,PHI,ast,2.5,over,fanduel,-144.0,2026-12-04T14:53:23-05:00,31.4,3.25,0.607,0.579,0.028,0.551,1,0.59,2.8,0.66,5.5,-3.9,PASS,no edge,,,,0.0
-Nickeil Alexander-Walker,ATL,PHI,ast,2.5,under,fanduel,108.0,2026-12-04T14:53:23-05:00,31.4,3.25,0.393,0.421,0.028,0.449,1,0.481,-18.2,-3.49,-5.5,-3.2,PASS,no edge,,,,0.0
-Nickeil Alexander-Walker,ATL,PHI,pts,21.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,31.4,19.64,0.393,0.366,0.028,0.468,1,0.5,-21.3,-4.27,-7.4,-3.2,PASS,no edge,,,,0.0
-Nickeil Alexander-Walker,ATL,PHI,pts,21.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,31.4,19.64,0.607,0.634,0.028,0.532,1,0.569,6.6,1.51,7.4,-3.7,WATCH,edge below the Rules §3 bar,0.545,-2.35,,0.0
-Nickeil Alexander-Walker,ATL,PHI,reb,3.5,over,fanduel,112.0,2026-12-04T14:53:23-05:00,31.4,3.37,0.445,0.417,0.028,0.441,1,0.472,-5.7,-1.08,0.3,-3.0,PASS,no edge,,,,0.0
-Nickeil Alexander-Walker,ATL,PHI,reb,3.5,under,fanduel,-148.0,2026-12-04T14:53:23-05:00,31.4,3.37,0.555,0.583,0.028,0.559,1,0.597,-6.9,-1.66,-0.3,-3.8,PASS,no edge,,,,0.0
-Onyeka Okongwu,ATL,PHI,ast,2.5,over,fanduel,-114.0,2026-12-04T14:53:23-05:00,30.8,2.82,0.521,0.493,0.028,0.5,1,0.533,-2.1,-0.46,2.1,-3.3,PASS,no edge,,,,0.0
-Onyeka Okongwu,ATL,PHI,ast,2.5,under,fanduel,-114.0,2026-12-04T14:53:23-05:00,30.8,2.82,0.479,0.506,0.028,0.5,1,0.533,-10.1,-2.16,-2.1,-3.3,PASS,no edge,,,,0.0
-Onyeka Okongwu,ATL,PHI,pts,14.5,over,fanduel,-106.0,2026-12-04T14:53:23-05:00,30.8,14.48,0.486,0.458,0.028,0.481,1,0.515,-5.6,-1.15,0.5,-3.4,PASS,no edge,,,,0.0
-Onyeka Okongwu,ATL,PHI,pts,14.5,under,fanduel,-125.0,2026-12-04T14:53:23-05:00,30.8,14.48,0.514,0.542,0.028,0.519,1,0.556,-7.5,-1.66,-0.5,-3.6,PASS,no edge,,,,0.0
-Onyeka Okongwu,ATL,PHI,reb,8.5,over,fanduel,108.0,2026-12-04T14:53:23-05:00,30.8,7.54,0.384,0.356,0.028,0.449,1,0.481,-20.2,-3.88,-6.5,-3.2,PASS,no edge,,,,0.0
-Onyeka Okongwu,ATL,PHI,reb,8.5,under,fanduel,-144.0,2026-12-04T14:53:23-05:00,30.8,7.54,0.616,0.644,0.028,0.551,1,0.59,4.4,1.04,6.5,-3.9,PASS,no edge,,,,0.0
-P.J. Washington,DAL,SAS,pts,12.5,over,fanduel,-136.0,2026-12-04T14:53:23-05:00,29.2,12.57,0.479,0.451,0.028,0.538,1,0.576,-16.8,-3.88,-5.9,-3.8,PASS,no edge,,,,0.0
-P.J. Washington,DAL,SAS,pts,12.5,under,fanduel,102.0,2026-12-04T14:53:23-05:00,29.2,12.57,0.521,0.549,0.028,0.462,1,0.495,5.2,1.03,5.9,-3.3,PASS,no edge,,,,0.0
-P.J. Washington,DAL,SAS,reb,6.5,over,fanduel,108.0,2026-12-04T14:53:23-05:00,29.2,6.3,0.455,0.427,0.028,0.449,1,0.481,-5.4,-1.03,0.6,-3.2,PASS,no edge,,,,0.0
-P.J. Washington,DAL,SAS,reb,6.5,under,fanduel,-144.0,2026-12-04T14:53:23-05:00,29.2,6.3,0.545,0.573,0.028,0.551,1,0.59,-7.6,-1.8,-0.6,-3.9,PASS,no edge,,,,0.0
-Stephon Castle,SAS,DAL,ast,6.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,30.1,6.55,0.493,0.466,0.028,0.458,1,0.49,0.7,0.13,3.5,-3.2,PASS,no edge,,,,0.0
-Stephon Castle,SAS,DAL,ast,6.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,30.1,6.55,0.507,0.534,0.028,0.542,1,0.58,-12.6,-2.93,-3.5,-3.8,PASS,no edge,,,,0.0
-Stephon Castle,SAS,DAL,pts,17.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,30.1,16.06,0.405,0.377,0.028,0.468,1,0.5,-19.1,-3.81,-6.3,-3.2,PASS,no edge,,,,0.0
-Stephon Castle,SAS,DAL,pts,17.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,30.1,16.06,0.595,0.623,0.028,0.532,1,0.569,4.6,1.05,6.3,-3.7,PASS,no edge,,,,0.0
-Stephon Castle,SAS,DAL,reb,5.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,30.1,5.39,0.463,0.435,0.028,0.458,1,0.49,-5.6,-1.09,0.5,-3.2,PASS,no edge,,,,0.0
-Stephon Castle,SAS,DAL,reb,5.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,30.1,5.39,0.537,0.565,0.028,0.542,1,0.58,-7.4,-1.71,-0.5,-3.8,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,ATL,ast,5.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,35.1,5.34,0.458,0.43,0.028,0.532,1,0.569,-19.5,-4.45,-7.4,-3.7,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,ATL,ast,5.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,35.1,5.34,0.542,0.57,0.028,0.468,1,0.5,8.4,1.69,7.4,-3.2,WATCH,edge below the Rules §3 bar,0.5,-0.01,,0.0
-Tyrese Maxey,PHI,ATL,pts,24.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,35.1,22.41,0.394,0.366,0.028,0.532,1,0.569,-30.7,-7.0,-13.8,-3.7,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,ATL,pts,24.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,35.1,22.41,0.606,0.634,0.028,0.468,1,0.5,21.2,4.24,13.8,-3.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.51,0.96,,0.0
-Tyrese Maxey,PHI,ATL,reb,3.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,35.1,3.8,0.52,0.492,0.028,0.514,1,0.55,-5.3,-1.17,0.6,-3.5,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,ATL,reb,3.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,35.1,3.8,0.48,0.508,0.028,0.486,1,0.519,-7.6,-1.58,-0.6,-3.3,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,DAL,ast,2.5,over,fanduel,-154.0,2026-12-04T14:53:23-05:00,29.7,3.09,0.58,0.553,0.028,0.567,1,0.606,-4.3,-1.04,1.3,-3.9,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,DAL,ast,2.5,under,fanduel,116.0,2026-12-04T14:53:23-05:00,29.7,3.09,0.42,0.447,0.028,0.433,1,0.463,-9.4,-1.74,-1.3,-3.0,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,DAL,pts,30.5,over,fanduel,-106.0,2026-12-04T14:53:23-05:00,29.7,25.29,0.295,0.268,0.028,0.481,1,0.515,-42.6,-8.77,-18.5,-3.4,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,DAL,pts,30.5,under,fanduel,-125.0,2026-12-04T14:53:23-05:00,29.7,25.29,0.705,0.732,0.028,0.519,1,0.556,26.8,5.96,18.5,-3.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.576,1.99,,0.0
-Victor Wembanyama,SAS,DAL,reb,12.5,over,fanduel,-108.0,2026-12-04T14:53:23-05:00,29.7,11.3,0.393,0.365,0.028,0.486,1,0.519,-24.4,-5.07,-9.3,-3.3,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,DAL,reb,12.5,under,fanduel,-122.0,2026-12-04T14:53:23-05:00,29.7,11.3,0.607,0.635,0.028,0.514,1,0.55,10.5,2.32,9.3,-3.5,WATCH,edge below the Rules §3 bar,0.541,-0.88,,0.0
-VJ Edgecombe,PHI,ATL,ast,4.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,34.0,4.07,0.406,0.378,0.028,0.476,1,0.51,-20.3,-4.15,-7.0,-3.4,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,ATL,ast,4.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,34.0,4.07,0.594,0.622,0.028,0.524,1,0.561,5.8,1.3,7.0,-3.7,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,ATL,pts,13.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,34.0,13.86,0.507,0.479,0.028,0.532,1,0.569,-11.0,-2.5,-2.6,-3.7,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,ATL,pts,13.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,34.0,13.86,0.493,0.521,0.028,0.468,1,0.5,-1.3,-0.26,2.6,-3.2,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,ATL,reb,6.5,over,fanduel,114.0,2026-12-04T14:53:23-05:00,34.0,5.71,0.382,0.355,0.028,0.437,1,0.467,-18.2,-3.4,-5.4,-3.1,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,ATL,reb,6.5,under,fanduel,-152.0,2026-12-04T14:53:23-05:00,34.0,5.71,0.618,0.645,0.028,0.563,1,0.603,2.4,0.58,5.4,-4.0,PASS,no edge,,,,0.0
-Zaccharie Risacher,DAL,SAS,pts,7.5,over,fanduel,-128.0,2026-12-04T14:53:23-05:00,24.1,8.91,0.588,0.56,0.028,0.524,1,0.561,4.8,1.07,6.4,-3.7,PASS,no edge,,,,0.0
-Zaccharie Risacher,DAL,SAS,pts,7.5,under,fanduel,-104.0,2026-12-04T14:53:23-05:00,24.1,8.91,0.412,0.44,0.028,0.476,1,0.51,-19.2,-3.92,-6.4,-3.4,PASS,no edge,,,,0.0
-Zaccharie Risacher,DAL,SAS,reb,4.5,over,fanduel,-112.0,2026-12-04T14:53:23-05:00,24.1,4.57,0.48,0.452,0.028,0.494,1,0.528,-9.2,-1.94,-1.4,-3.4,PASS,no edge,,,,0.0
-Zaccharie Risacher,DAL,SAS,reb,4.5,under,fanduel,-118.0,2026-12-04T14:53:23-05:00,24.1,4.57,0.52,0.548,0.028,0.506,1,0.541,-3.9,-0.84,1.4,-3.5,PASS,no edge,,,,0.0
+date,player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,decision,why,p_blend,blend_edge_pts,path,stake_pct
+2026-12-04,Aaron Wiggins,ATL,PHI,ast,1.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,21.7,1.84,0.524,0.496,0.028,0.528,1,0.565,-7.3,-1.64,-0.4,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Aaron Wiggins,ATL,PHI,ast,1.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,21.7,1.84,0.476,0.504,0.028,0.472,1,0.505,-5.8,-1.16,0.4,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Aaron Wiggins,ATL,PHI,pts,10.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,21.7,10.38,0.468,0.44,0.028,0.514,1,0.55,-14.9,-3.28,-4.7,-3.5,PASS,no edge,,,,0.0
+2026-12-04,Aaron Wiggins,ATL,PHI,pts,10.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,21.7,10.38,0.532,0.56,0.028,0.486,1,0.519,2.5,0.52,4.7,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Aaron Wiggins,ATL,PHI,reb,2.5,over,fanduel,-136.0,2026-12-04T14:53:23-05:00,21.7,3.01,0.549,0.521,0.028,0.538,1,0.576,-4.7,-1.08,1.1,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Aaron Wiggins,ATL,PHI,reb,2.5,under,fanduel,102.0,2026-12-04T14:53:23-05:00,21.7,3.01,0.451,0.479,0.028,0.462,1,0.495,-9.0,-1.77,-1.1,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Anfernee Simons,PHI,ATL,pts,8.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,21.8,10.03,0.585,0.557,0.028,0.468,1,0.5,16.9,3.39,11.7,-3.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.493,-0.69,,0.0
+2026-12-04,Anfernee Simons,PHI,ATL,pts,8.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,21.8,10.03,0.415,0.443,0.028,0.532,1,0.569,-27.0,-6.15,-11.7,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Cooper Flagg,DAL,SAS,ast,6.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,33.7,5.3,0.333,0.305,0.028,0.458,1,0.49,-32.0,-6.28,-12.5,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Cooper Flagg,DAL,SAS,ast,6.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,33.7,5.3,0.667,0.695,0.028,0.542,1,0.58,15.0,3.47,12.5,-3.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.582,0.22,,0.0
+2026-12-04,Cooper Flagg,DAL,SAS,pts,23.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,33.7,21.09,0.374,0.346,0.028,0.528,1,0.565,-33.8,-7.65,-15.4,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Cooper Flagg,DAL,SAS,pts,23.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,33.7,21.09,0.626,0.654,0.028,0.472,1,0.505,24.0,4.85,15.4,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.512,0.73,,0.0
+2026-12-04,Cooper Flagg,DAL,SAS,reb,6.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,33.7,6.48,0.477,0.449,0.028,0.514,1,0.55,-13.2,-2.91,-3.7,-3.5,PASS,no edge,,,,0.0
+2026-12-04,Cooper Flagg,DAL,SAS,reb,6.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,33.7,6.48,0.523,0.551,0.028,0.486,1,0.519,0.8,0.16,3.7,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Daniel Gafford,DAL,SAS,pts,7.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,23.7,9.03,0.597,0.57,0.028,0.472,1,0.505,18.3,3.7,12.6,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.496,-0.86,,0.0
+2026-12-04,Daniel Gafford,DAL,SAS,pts,7.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,23.7,9.03,0.403,0.43,0.028,0.528,1,0.565,-28.8,-6.51,-12.6,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Daniel Gafford,DAL,SAS,reb,6.5,over,fanduel,112.0,2026-12-04T14:53:23-05:00,23.7,6.25,0.45,0.422,0.028,0.441,1,0.472,-4.6,-0.88,0.8,-3.0,PASS,no edge,,,,0.0
+2026-12-04,Daniel Gafford,DAL,SAS,reb,6.5,under,fanduel,-148.0,2026-12-04T14:53:23-05:00,23.7,6.25,0.55,0.578,0.028,0.559,1,0.597,-7.8,-1.86,-0.8,-3.8,PASS,no edge,,,,0.0
+2026-12-04,De'Aaron Fox,SAS,DAL,ast,5.5,over,fanduel,108.0,2026-12-04T14:53:23-05:00,28.7,5.12,0.429,0.401,0.028,0.449,1,0.481,-10.8,-2.08,-2.0,-3.2,PASS,no edge,,,,0.0
+2026-12-04,De'Aaron Fox,SAS,DAL,ast,5.5,under,fanduel,-144.0,2026-12-04T14:53:23-05:00,28.7,5.12,0.571,0.599,0.028,0.551,1,0.59,-3.2,-0.75,2.0,-3.9,PASS,no edge,,,,0.0
+2026-12-04,De'Aaron Fox,SAS,DAL,pts,12.5,over,fanduel,-112.0,2026-12-04T14:53:23-05:00,28.7,14.0,0.578,0.55,0.028,0.494,1,0.528,9.4,1.98,8.4,-3.4,WATCH,edge below the Rules §3 bar,0.514,-1.38,,0.0
+2026-12-04,De'Aaron Fox,SAS,DAL,pts,12.5,under,fanduel,-118.0,2026-12-04T14:53:23-05:00,28.7,14.0,0.422,0.45,0.028,0.506,1,0.541,-22.0,-4.77,-8.4,-3.5,PASS,no edge,,,,0.0
+2026-12-04,De'Aaron Fox,SAS,DAL,reb,3.5,over,fanduel,-114.0,2026-12-04T14:53:23-05:00,28.7,3.62,0.487,0.459,0.028,0.5,1,0.533,-8.5,-1.82,-1.3,-3.3,PASS,no edge,,,,0.0
+2026-12-04,De'Aaron Fox,SAS,DAL,reb,3.5,under,fanduel,-114.0,2026-12-04T14:53:23-05:00,28.7,3.62,0.513,0.541,0.028,0.5,1,0.533,-3.8,-0.8,1.3,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Devin Vassell,SAS,DAL,ast,2.5,over,fanduel,-125.0,2026-12-04T14:53:23-05:00,29.8,2.7,0.505,0.477,0.028,0.519,1,0.556,-9.2,-2.04,-1.5,-3.6,PASS,no edge,,,,0.0
+2026-12-04,Devin Vassell,SAS,DAL,ast,2.5,under,fanduel,-106.0,2026-12-04T14:53:23-05:00,29.8,2.7,0.495,0.523,0.028,0.481,1,0.515,-3.7,-0.76,1.5,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Devin Vassell,SAS,DAL,pts,11.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,29.8,12.2,0.529,0.501,0.028,0.476,1,0.51,3.8,0.78,5.3,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Devin Vassell,SAS,DAL,pts,11.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,29.8,12.2,0.471,0.499,0.028,0.524,1,0.561,-16.2,-3.63,-5.3,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Devin Vassell,SAS,DAL,reb,3.5,over,fanduel,-146.0,2026-12-04T14:53:23-05:00,29.8,3.95,0.535,0.507,0.028,0.555,1,0.593,-9.9,-2.35,-2.0,-3.9,PASS,no edge,,,,0.0
+2026-12-04,Devin Vassell,SAS,DAL,reb,3.5,under,fanduel,110.0,2026-12-04T14:53:23-05:00,29.8,3.95,0.465,0.493,0.028,0.445,1,0.476,-2.3,-0.44,2.0,-3.1,PASS,no edge,,,,0.0
+2026-12-04,Dominick Barlow,PHI,ATL,pts,8.5,over,fanduel,-118.0,2026-12-04T14:53:23-05:00,18.4,7.8,0.413,0.385,0.028,0.506,1,0.541,-23.7,-5.13,-9.3,-3.5,PASS,no edge,,,,0.0
+2026-12-04,Dominick Barlow,PHI,ATL,pts,8.5,under,fanduel,-112.0,2026-12-04T14:53:23-05:00,18.4,7.8,0.587,0.615,0.028,0.494,1,0.528,11.1,2.35,9.3,-3.4,WATCH,edge below the Rules §3 bar,0.516,-1.26,,0.0
+2026-12-04,Dylan Harper,SAS,DAL,ast,4.5,over,fanduel,-108.0,2026-12-04T14:53:23-05:00,26.2,3.79,0.365,0.338,0.028,0.486,1,0.519,-29.6,-6.15,-12.0,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Dylan Harper,SAS,DAL,ast,4.5,under,fanduel,-122.0,2026-12-04T14:53:23-05:00,26.2,3.79,0.635,0.662,0.028,0.514,1,0.55,15.5,3.4,12.0,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.554,0.5,,0.0
+2026-12-04,Dylan Harper,SAS,DAL,pts,17.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,26.2,13.77,0.279,0.251,0.028,0.514,1,0.55,-49.3,-10.83,-23.5,-3.5,PASS,no edge,,,,0.0
+2026-12-04,Dylan Harper,SAS,DAL,pts,17.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,26.2,13.77,0.721,0.749,0.028,0.486,1,0.519,38.9,8.08,23.5,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.557,3.8,,0.0
+2026-12-04,Dylan Harper,SAS,DAL,reb,4.5,over,fanduel,-148.0,2026-12-04T14:53:23-05:00,26.2,4.12,0.418,0.39,0.028,0.559,1,0.597,-30.0,-7.16,-14.1,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Dylan Harper,SAS,DAL,reb,4.5,under,fanduel,112.0,2026-12-04T14:53:23-05:00,26.2,4.12,0.582,0.61,0.028,0.441,1,0.472,23.4,4.42,14.1,-3.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.473,0.12,,0.0
+2026-12-04,Dyson Daniels,ATL,PHI,ast,5.5,over,fanduel,-152.0,2026-12-04T14:53:23-05:00,32.7,5.73,0.513,0.485,0.028,0.563,1,0.603,-15.0,-3.62,-5.1,-4.0,PASS,no edge,,,,0.0
+2026-12-04,Dyson Daniels,ATL,PHI,ast,5.5,under,fanduel,114.0,2026-12-04T14:53:23-05:00,32.7,5.73,0.487,0.515,0.028,0.437,1,0.467,4.3,0.8,5.1,-3.1,PASS,no edge,,,,0.0
+2026-12-04,Dyson Daniels,ATL,PHI,pts,10.5,over,fanduel,-112.0,2026-12-04T14:53:23-05:00,32.7,11.6,0.562,0.534,0.028,0.494,1,0.528,6.4,1.36,6.8,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Dyson Daniels,ATL,PHI,pts,10.5,under,fanduel,-118.0,2026-12-04T14:53:23-05:00,32.7,11.6,0.438,0.466,0.028,0.506,1,0.541,-19.1,-4.14,-6.8,-3.5,PASS,no edge,,,,0.0
+2026-12-04,Dyson Daniels,ATL,PHI,reb,8.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,32.7,7.35,0.363,0.335,0.028,0.458,1,0.49,-26.0,-5.1,-9.5,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Dyson Daniels,ATL,PHI,reb,8.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,32.7,7.35,0.637,0.665,0.028,0.542,1,0.58,9.9,2.3,9.5,-3.8,WATCH,edge below the Rules §3 bar,0.566,-1.38,,0.0
+2026-12-04,Jalen Johnson,ATL,PHI,ast,6.5,over,fanduel,-138.0,2026-12-04T14:53:23-05:00,33.8,6.78,0.516,0.488,0.028,0.542,1,0.58,-11.0,-2.55,-2.6,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Jalen Johnson,ATL,PHI,ast,6.5,under,fanduel,104.0,2026-12-04T14:53:23-05:00,33.8,6.78,0.484,0.512,0.028,0.458,1,0.49,-1.3,-0.25,2.6,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Jalen Johnson,ATL,PHI,pts,22.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,33.8,20.74,0.405,0.377,0.028,0.532,1,0.569,-28.8,-6.56,-12.7,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Jalen Johnson,ATL,PHI,pts,22.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,33.8,20.74,0.595,0.623,0.028,0.468,1,0.5,19.0,3.8,12.7,-3.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.505,0.49,,0.0
+2026-12-04,Jalen Johnson,ATL,PHI,reb,9.5,over,fanduel,-146.0,2026-12-04T14:53:23-05:00,33.8,9.32,0.47,0.443,0.028,0.555,1,0.593,-20.7,-4.93,-8.4,-3.9,PASS,no edge,,,,0.0
+2026-12-04,Jalen Johnson,ATL,PHI,reb,9.5,under,fanduel,110.0,2026-12-04T14:53:23-05:00,33.8,9.32,0.53,0.557,0.028,0.445,1,0.476,11.2,2.14,8.4,-3.1,WATCH,edge below the Rules §3 bar,0.484,0.78,,0.0
+2026-12-04,Joel Embiid,PHI,ATL,ast,4.5,over,fanduel,-114.0,2026-12-04T14:53:23-05:00,31.4,3.85,0.373,0.345,0.028,0.5,1,0.533,-29.9,-6.38,-12.7,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Joel Embiid,PHI,ATL,ast,4.5,under,fanduel,-114.0,2026-12-04T14:53:23-05:00,31.4,3.85,0.627,0.655,0.028,0.5,1,0.533,17.6,3.76,12.7,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.532,-0.05,,0.0
+2026-12-04,Joel Embiid,PHI,ATL,pts,23.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,31.4,20.43,0.347,0.32,0.028,0.514,1,0.55,-36.8,-8.09,-16.7,-3.5,PASS,no edge,,,,0.0
+2026-12-04,Joel Embiid,PHI,ATL,pts,23.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,31.4,20.43,0.653,0.68,0.028,0.486,1,0.519,25.7,5.34,16.7,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.533,1.34,,0.0
+2026-12-04,Joel Embiid,PHI,ATL,reb,9.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,31.4,8.01,0.343,0.316,0.028,0.528,1,0.565,-39.3,-8.88,-18.5,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Joel Embiid,PHI,ATL,reb,9.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,31.4,8.01,0.657,0.684,0.028,0.472,1,0.505,30.0,6.07,18.5,-3.3,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.529,2.4,,0.0
+2026-12-04,Julian Champagnie,SAS,DAL,ast,1.5,over,fanduel,102.0,2026-12-04T14:53:23-05:00,27.5,1.63,0.479,0.451,0.028,0.462,1,0.495,-3.2,-0.63,1.7,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Julian Champagnie,SAS,DAL,ast,1.5,under,fanduel,-136.0,2026-12-04T14:53:23-05:00,27.5,1.63,0.521,0.549,0.028,0.538,1,0.576,-9.6,-2.22,-1.7,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Julian Champagnie,SAS,DAL,pts,9.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,27.5,10.53,0.555,0.527,0.028,0.476,1,0.51,8.9,1.82,7.9,-3.4,WATCH,edge below the Rules §3 bar,0.498,-1.17,,0.0
+2026-12-04,Julian Champagnie,SAS,DAL,pts,9.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,27.5,10.53,0.445,0.473,0.028,0.524,1,0.561,-20.8,-4.67,-7.9,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Keldon Johnson,SAS,DAL,pts,7.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,22.0,9.56,0.644,0.616,0.028,0.476,1,0.51,26.3,5.37,16.8,-3.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.516,0.63,,0.0
+2026-12-04,Keldon Johnson,SAS,DAL,pts,7.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,22.0,9.56,0.356,0.384,0.028,0.524,1,0.561,-36.6,-8.22,-16.8,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Kentavious Caldwell-Pope,PHI,ATL,pts,4.5,over,fanduel,-128.0,2026-12-04T14:53:23-05:00,22.9,6.93,0.703,0.675,0.028,0.524,1,0.561,25.1,5.64,17.8,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.563,0.13,,0.0
+2026-12-04,Kentavious Caldwell-Pope,PHI,ATL,pts,4.5,under,fanduel,-104.0,2026-12-04T14:53:23-05:00,22.9,6.93,0.297,0.325,0.028,0.476,1,0.51,-41.6,-8.49,-17.8,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Kentavious Caldwell-Pope,PHI,ATL,reb,2.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,22.9,2.76,0.498,0.47,0.028,0.472,1,0.505,-1.3,-0.27,2.6,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Kentavious Caldwell-Pope,PHI,ATL,reb,2.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,22.9,2.76,0.502,0.53,0.028,0.528,1,0.565,-11.2,-2.54,-2.6,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Kingston Flemings,ATL,PHI,ast,3.5,over,fanduel,-146.0,2026-12-04T14:53:23-05:00,21.8,3.52,0.47,0.442,0.028,0.555,1,0.593,-20.9,-4.95,-8.5,-3.9,PASS,no edge,,,,0.0
+2026-12-04,Kingston Flemings,ATL,PHI,ast,3.5,under,fanduel,110.0,2026-12-04T14:53:23-05:00,21.8,3.52,0.53,0.558,0.028,0.445,1,0.476,11.4,2.17,8.5,-3.1,WATCH,edge below the Rules §3 bar,0.471,-0.54,,0.0
+2026-12-04,Kingston Flemings,ATL,PHI,pts,6.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,21.8,7.44,0.552,0.525,0.028,0.532,1,0.569,-2.9,-0.66,2.0,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Kingston Flemings,ATL,PHI,pts,6.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,21.8,7.44,0.448,0.475,0.028,0.468,1,0.5,-10.5,-2.1,-2.0,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Kingston Flemings,ATL,PHI,reb,2.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,21.8,3.0,0.548,0.52,0.028,0.532,1,0.569,-3.7,-0.85,1.6,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Kingston Flemings,ATL,PHI,reb,2.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,21.8,3.0,0.452,0.48,0.028,0.468,1,0.5,-9.6,-1.91,-1.6,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Kyrie Irving,DAL,SAS,ast,4.5,over,fanduel,-138.0,2026-12-04T14:53:23-05:00,31.4,4.44,0.463,0.435,0.028,0.542,1,0.58,-20.2,-4.69,-7.9,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Kyrie Irving,DAL,SAS,ast,4.5,under,fanduel,104.0,2026-12-04T14:53:23-05:00,31.4,4.44,0.537,0.565,0.028,0.458,1,0.49,9.6,1.89,7.9,-3.2,WATCH,edge below the Rules §3 bar,0.484,-0.58,,0.0
+2026-12-04,Kyrie Irving,DAL,SAS,pts,22.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,31.4,18.54,0.299,0.271,0.028,0.468,1,0.5,-40.2,-8.04,-16.9,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Kyrie Irving,DAL,SAS,pts,22.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,31.4,18.54,0.701,0.729,0.028,0.532,1,0.569,23.2,5.28,16.9,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.587,1.77,,0.0
+2026-12-04,Kyrie Irving,DAL,SAS,reb,3.5,over,fanduel,-152.0,2026-12-04T14:53:23-05:00,31.4,3.99,0.548,0.52,0.028,0.563,1,0.603,-9.2,-2.22,-1.6,-4.0,PASS,no edge,,,,0.0
+2026-12-04,Kyrie Irving,DAL,SAS,reb,3.5,under,fanduel,114.0,2026-12-04T14:53:23-05:00,31.4,3.99,0.452,0.48,0.028,0.437,1,0.467,-3.2,-0.59,1.6,-3.1,PASS,no edge,,,,0.0
+2026-12-04,LeBron James,PHI,ATL,ast,7.5,over,fanduel,106.0,2026-12-04T14:53:23-05:00,32.5,6.27,0.342,0.314,0.028,0.454,1,0.485,-29.6,-5.75,-11.3,-3.1,PASS,no edge,,,,0.0
+2026-12-04,LeBron James,PHI,ATL,ast,7.5,under,fanduel,-140.0,2026-12-04T14:53:23-05:00,32.5,6.27,0.658,0.686,0.028,0.546,1,0.583,12.9,3.0,11.3,-3.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.574,-0.96,,0.0
+2026-12-04,LeBron James,PHI,ATL,pts,18.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,32.5,17.19,0.413,0.385,0.028,0.472,1,0.505,-18.3,-3.7,-5.9,-3.3,PASS,no edge,,,,0.0
+2026-12-04,LeBron James,PHI,ATL,pts,18.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,32.5,17.19,0.587,0.615,0.028,0.528,1,0.565,3.9,0.89,5.9,-3.7,PASS,no edge,,,,0.0
+2026-12-04,LeBron James,PHI,ATL,reb,7.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,32.5,6.34,0.354,0.326,0.028,0.468,1,0.5,-29.2,-5.84,-11.4,-3.2,PASS,no edge,,,,0.0
+2026-12-04,LeBron James,PHI,ATL,reb,7.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,32.5,6.34,0.646,0.674,0.028,0.532,1,0.569,13.5,3.08,11.4,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.559,-0.98,,0.0
+2026-12-04,Luguentz Dort,ATL,PHI,pts,9.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,24.3,8.81,0.421,0.393,0.028,0.512,1,0.55,-23.4,-5.13,-9.1,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Luguentz Dort,ATL,PHI,pts,9.5,under,fanduel,-110.0,2026-12-04T14:53:23-05:00,24.3,8.81,0.579,0.607,0.028,0.488,1,0.524,10.5,2.2,9.1,-3.6,WATCH,edge below the Rules §3 bar,0.513,-1.06,,0.0
+2026-12-04,Luguentz Dort,ATL,PHI,reb,3.5,over,fanduel,124.0,2026-12-04T14:53:23-05:00,24.3,3.17,0.404,0.377,0.028,0.417,1,0.446,-9.4,-1.68,-1.3,-2.9,PASS,no edge,,,,0.0
+2026-12-04,Luguentz Dort,ATL,PHI,reb,3.5,under,fanduel,-166.0,2026-12-04T14:53:23-05:00,24.3,3.17,0.596,0.623,0.028,0.583,1,0.624,-4.6,-1.14,1.3,-4.1,PASS,no edge,,,,0.0
+2026-12-04,Morez Johnson Jr.,DAL,SAS,pts,5.5,over,fanduel,106.0,2026-12-04T14:53:23-05:00,19.6,6.63,0.574,0.546,0.028,0.454,1,0.485,18.2,3.54,12.0,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.478,-0.78,,0.0
+2026-12-04,Morez Johnson Jr.,DAL,SAS,pts,5.5,under,fanduel,-140.0,2026-12-04T14:53:23-05:00,19.6,6.63,0.426,0.454,0.028,0.546,1,0.583,-27.0,-6.29,-12.0,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Morez Johnson Jr.,DAL,SAS,reb,3.5,over,fanduel,-138.0,2026-12-04T14:53:23-05:00,19.6,4.76,0.643,0.616,0.028,0.542,1,0.58,10.9,2.54,10.1,-3.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.568,-1.23,,0.0
+2026-12-04,Morez Johnson Jr.,DAL,SAS,reb,3.5,under,fanduel,104.0,2026-12-04T14:53:23-05:00,19.6,4.76,0.357,0.384,0.028,0.458,1,0.49,-27.2,-5.34,-10.1,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Naji Marshall,DAL,SAS,ast,2.5,over,fanduel,-148.0,2026-12-04T14:53:23-05:00,26.1,3.0,0.562,0.534,0.028,0.559,1,0.597,-5.9,-1.4,0.3,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Naji Marshall,DAL,SAS,ast,2.5,under,fanduel,112.0,2026-12-04T14:53:23-05:00,26.1,3.0,0.438,0.466,0.028,0.441,1,0.472,-7.1,-1.34,-0.3,-3.0,PASS,no edge,,,,0.0
+2026-12-04,Naji Marshall,DAL,SAS,pts,10.5,over,fanduel,-102.0,2026-12-04T14:53:23-05:00,26.1,11.76,0.568,0.54,0.028,0.472,1,0.505,12.5,2.53,9.6,-3.3,WATCH,edge below the Rules §3 bar,0.482,-2.3,,0.0
+2026-12-04,Naji Marshall,DAL,SAS,pts,10.5,under,fanduel,-130.0,2026-12-04T14:53:23-05:00,26.1,11.76,0.432,0.46,0.028,0.528,1,0.565,-23.6,-5.34,-9.6,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Naji Marshall,DAL,SAS,reb,2.5,over,fanduel,-130.0,2026-12-04T14:53:23-05:00,26.1,3.62,0.651,0.623,0.028,0.528,1,0.565,15.2,3.43,12.3,-3.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.559,-0.6,,0.0
+2026-12-04,Naji Marshall,DAL,SAS,reb,2.5,under,fanduel,-102.0,2026-12-04T14:53:23-05:00,26.1,3.62,0.349,0.377,0.028,0.472,1,0.505,-30.9,-6.24,-12.3,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Nickeil Alexander-Walker,ATL,PHI,ast,2.5,over,fanduel,-144.0,2026-12-04T14:53:23-05:00,31.4,3.25,0.607,0.579,0.028,0.551,1,0.59,2.8,0.66,5.5,-3.9,PASS,no edge,,,,0.0
+2026-12-04,Nickeil Alexander-Walker,ATL,PHI,ast,2.5,under,fanduel,108.0,2026-12-04T14:53:23-05:00,31.4,3.25,0.393,0.421,0.028,0.449,1,0.481,-18.2,-3.49,-5.5,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Nickeil Alexander-Walker,ATL,PHI,pts,21.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,31.4,19.64,0.393,0.366,0.028,0.468,1,0.5,-21.3,-4.27,-7.4,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Nickeil Alexander-Walker,ATL,PHI,pts,21.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,31.4,19.64,0.607,0.634,0.028,0.532,1,0.569,6.6,1.51,7.4,-3.7,WATCH,edge below the Rules §3 bar,0.545,-2.35,,0.0
+2026-12-04,Nickeil Alexander-Walker,ATL,PHI,reb,3.5,over,fanduel,112.0,2026-12-04T14:53:23-05:00,31.4,3.37,0.445,0.417,0.028,0.441,1,0.472,-5.7,-1.08,0.3,-3.0,PASS,no edge,,,,0.0
+2026-12-04,Nickeil Alexander-Walker,ATL,PHI,reb,3.5,under,fanduel,-148.0,2026-12-04T14:53:23-05:00,31.4,3.37,0.555,0.583,0.028,0.559,1,0.597,-6.9,-1.66,-0.3,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Onyeka Okongwu,ATL,PHI,ast,2.5,over,fanduel,-114.0,2026-12-04T14:53:23-05:00,30.8,2.82,0.521,0.493,0.028,0.5,1,0.533,-2.1,-0.46,2.1,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Onyeka Okongwu,ATL,PHI,ast,2.5,under,fanduel,-114.0,2026-12-04T14:53:23-05:00,30.8,2.82,0.479,0.506,0.028,0.5,1,0.533,-10.1,-2.16,-2.1,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Onyeka Okongwu,ATL,PHI,pts,14.5,over,fanduel,-106.0,2026-12-04T14:53:23-05:00,30.8,14.48,0.486,0.458,0.028,0.481,1,0.515,-5.6,-1.15,0.5,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Onyeka Okongwu,ATL,PHI,pts,14.5,under,fanduel,-125.0,2026-12-04T14:53:23-05:00,30.8,14.48,0.514,0.542,0.028,0.519,1,0.556,-7.5,-1.66,-0.5,-3.6,PASS,no edge,,,,0.0
+2026-12-04,Onyeka Okongwu,ATL,PHI,reb,8.5,over,fanduel,108.0,2026-12-04T14:53:23-05:00,30.8,7.54,0.384,0.356,0.028,0.449,1,0.481,-20.2,-3.88,-6.5,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Onyeka Okongwu,ATL,PHI,reb,8.5,under,fanduel,-144.0,2026-12-04T14:53:23-05:00,30.8,7.54,0.616,0.644,0.028,0.551,1,0.59,4.4,1.04,6.5,-3.9,PASS,no edge,,,,0.0
+2026-12-04,P.J. Washington,DAL,SAS,pts,12.5,over,fanduel,-136.0,2026-12-04T14:53:23-05:00,29.2,12.57,0.479,0.451,0.028,0.538,1,0.576,-16.8,-3.88,-5.9,-3.8,PASS,no edge,,,,0.0
+2026-12-04,P.J. Washington,DAL,SAS,pts,12.5,under,fanduel,102.0,2026-12-04T14:53:23-05:00,29.2,12.57,0.521,0.549,0.028,0.462,1,0.495,5.2,1.03,5.9,-3.3,PASS,no edge,,,,0.0
+2026-12-04,P.J. Washington,DAL,SAS,reb,6.5,over,fanduel,108.0,2026-12-04T14:53:23-05:00,29.2,6.3,0.455,0.427,0.028,0.449,1,0.481,-5.4,-1.03,0.6,-3.2,PASS,no edge,,,,0.0
+2026-12-04,P.J. Washington,DAL,SAS,reb,6.5,under,fanduel,-144.0,2026-12-04T14:53:23-05:00,29.2,6.3,0.545,0.573,0.028,0.551,1,0.59,-7.6,-1.8,-0.6,-3.9,PASS,no edge,,,,0.0
+2026-12-04,Stephon Castle,SAS,DAL,ast,6.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,30.1,6.55,0.493,0.466,0.028,0.458,1,0.49,0.7,0.13,3.5,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Stephon Castle,SAS,DAL,ast,6.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,30.1,6.55,0.507,0.534,0.028,0.542,1,0.58,-12.6,-2.93,-3.5,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Stephon Castle,SAS,DAL,pts,17.5,over,fanduel,100.0,2026-12-04T14:53:23-05:00,30.1,16.06,0.405,0.377,0.028,0.468,1,0.5,-19.1,-3.81,-6.3,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Stephon Castle,SAS,DAL,pts,17.5,under,fanduel,-132.0,2026-12-04T14:53:23-05:00,30.1,16.06,0.595,0.623,0.028,0.532,1,0.569,4.6,1.05,6.3,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Stephon Castle,SAS,DAL,reb,5.5,over,fanduel,104.0,2026-12-04T14:53:23-05:00,30.1,5.39,0.463,0.435,0.028,0.458,1,0.49,-5.6,-1.09,0.5,-3.2,PASS,no edge,,,,0.0
+2026-12-04,Stephon Castle,SAS,DAL,reb,5.5,under,fanduel,-138.0,2026-12-04T14:53:23-05:00,30.1,5.39,0.537,0.565,0.028,0.542,1,0.58,-7.4,-1.71,-0.5,-3.8,PASS,no edge,,,,0.0
+2026-12-04,Tyrese Maxey,PHI,ATL,ast,5.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,35.1,5.34,0.458,0.43,0.028,0.532,1,0.569,-19.5,-4.45,-7.4,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Tyrese Maxey,PHI,ATL,ast,5.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,35.1,5.34,0.542,0.57,0.028,0.468,1,0.5,8.4,1.69,7.4,-3.2,WATCH,edge below the Rules §3 bar,0.5,-0.01,,0.0
+2026-12-04,Tyrese Maxey,PHI,ATL,pts,24.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,35.1,22.41,0.394,0.366,0.028,0.532,1,0.569,-30.7,-7.0,-13.8,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Tyrese Maxey,PHI,ATL,pts,24.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,35.1,22.41,0.606,0.634,0.028,0.468,1,0.5,21.2,4.24,13.8,-3.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.51,0.96,,0.0
+2026-12-04,Tyrese Maxey,PHI,ATL,reb,3.5,over,fanduel,-122.0,2026-12-04T14:53:23-05:00,35.1,3.8,0.52,0.492,0.028,0.514,1,0.55,-5.3,-1.17,0.6,-3.5,PASS,no edge,,,,0.0
+2026-12-04,Tyrese Maxey,PHI,ATL,reb,3.5,under,fanduel,-108.0,2026-12-04T14:53:23-05:00,35.1,3.8,0.48,0.508,0.028,0.486,1,0.519,-7.6,-1.58,-0.6,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Victor Wembanyama,SAS,DAL,ast,2.5,over,fanduel,-154.0,2026-12-04T14:53:23-05:00,29.7,3.09,0.58,0.553,0.028,0.567,1,0.606,-4.3,-1.04,1.3,-3.9,PASS,no edge,,,,0.0
+2026-12-04,Victor Wembanyama,SAS,DAL,ast,2.5,under,fanduel,116.0,2026-12-04T14:53:23-05:00,29.7,3.09,0.42,0.447,0.028,0.433,1,0.463,-9.4,-1.74,-1.3,-3.0,PASS,no edge,,,,0.0
+2026-12-04,Victor Wembanyama,SAS,DAL,pts,30.5,over,fanduel,-106.0,2026-12-04T14:53:23-05:00,29.7,25.29,0.295,0.268,0.028,0.481,1,0.515,-42.6,-8.77,-18.5,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Victor Wembanyama,SAS,DAL,pts,30.5,under,fanduel,-125.0,2026-12-04T14:53:23-05:00,29.7,25.29,0.705,0.732,0.028,0.519,1,0.556,26.8,5.96,18.5,-3.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.576,1.99,,0.0
+2026-12-04,Victor Wembanyama,SAS,DAL,reb,12.5,over,fanduel,-108.0,2026-12-04T14:53:23-05:00,29.7,11.3,0.393,0.365,0.028,0.486,1,0.519,-24.4,-5.07,-9.3,-3.3,PASS,no edge,,,,0.0
+2026-12-04,Victor Wembanyama,SAS,DAL,reb,12.5,under,fanduel,-122.0,2026-12-04T14:53:23-05:00,29.7,11.3,0.607,0.635,0.028,0.514,1,0.55,10.5,2.32,9.3,-3.5,WATCH,edge below the Rules §3 bar,0.541,-0.88,,0.0
+2026-12-04,VJ Edgecombe,PHI,ATL,ast,4.5,over,fanduel,-104.0,2026-12-04T14:53:23-05:00,34.0,4.07,0.406,0.378,0.028,0.476,1,0.51,-20.3,-4.15,-7.0,-3.4,PASS,no edge,,,,0.0
+2026-12-04,VJ Edgecombe,PHI,ATL,ast,4.5,under,fanduel,-128.0,2026-12-04T14:53:23-05:00,34.0,4.07,0.594,0.622,0.028,0.524,1,0.561,5.8,1.3,7.0,-3.7,PASS,no edge,,,,0.0
+2026-12-04,VJ Edgecombe,PHI,ATL,pts,13.5,over,fanduel,-132.0,2026-12-04T14:53:23-05:00,34.0,13.86,0.507,0.479,0.028,0.532,1,0.569,-11.0,-2.5,-2.6,-3.7,PASS,no edge,,,,0.0
+2026-12-04,VJ Edgecombe,PHI,ATL,pts,13.5,under,fanduel,100.0,2026-12-04T14:53:23-05:00,34.0,13.86,0.493,0.521,0.028,0.468,1,0.5,-1.3,-0.26,2.6,-3.2,PASS,no edge,,,,0.0
+2026-12-04,VJ Edgecombe,PHI,ATL,reb,6.5,over,fanduel,114.0,2026-12-04T14:53:23-05:00,34.0,5.71,0.382,0.355,0.028,0.437,1,0.467,-18.2,-3.4,-5.4,-3.1,PASS,no edge,,,,0.0
+2026-12-04,VJ Edgecombe,PHI,ATL,reb,6.5,under,fanduel,-152.0,2026-12-04T14:53:23-05:00,34.0,5.71,0.618,0.645,0.028,0.563,1,0.603,2.4,0.58,5.4,-4.0,PASS,no edge,,,,0.0
+2026-12-04,Zaccharie Risacher,DAL,SAS,pts,7.5,over,fanduel,-128.0,2026-12-04T14:53:23-05:00,24.1,8.91,0.588,0.56,0.028,0.524,1,0.561,4.8,1.07,6.4,-3.7,PASS,no edge,,,,0.0
+2026-12-04,Zaccharie Risacher,DAL,SAS,pts,7.5,under,fanduel,-104.0,2026-12-04T14:53:23-05:00,24.1,8.91,0.412,0.44,0.028,0.476,1,0.51,-19.2,-3.92,-6.4,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Zaccharie Risacher,DAL,SAS,reb,4.5,over,fanduel,-112.0,2026-12-04T14:53:23-05:00,24.1,4.57,0.48,0.452,0.028,0.494,1,0.528,-9.2,-1.94,-1.4,-3.4,PASS,no edge,,,,0.0
+2026-12-04,Zaccharie Risacher,DAL,SAS,reb,4.5,under,fanduel,-118.0,2026-12-04T14:53:23-05:00,24.1,4.57,0.52,0.548,0.028,0.506,1,0.541,-3.9,-0.84,1.4,-3.5,PASS,no edge,,,,0.0
