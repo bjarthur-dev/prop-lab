@@ -1,45 +1,53 @@
 sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_points,25.5,LESS,0.558,24.5,0.506,1,fit from 24.5 (sd 6.2),-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Cedric Coward,player_points,17.5,LESS,0.552,16.5,0.521,2,fit from 16.5 (sd 5.5),-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Neemias Queta,player_points,9.5,LESS,0.535,9.5,0.465,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,John Collins,player_points,10.5,LESS,0.532,10.5,0.468,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Sidy Cissoko,player_rebounds,3.5,MORE,0.615,4.5,0.4,1,fit from 4.5 (sd 1.8),-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Cedric Coward,player_points,17.5,LESS,0.55,16.5,0.523,1,fit from 16.5 (sd 5.5),-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_points,13.5,LESS,0.549,12.5,0.51,1,fit from 12.5 (sd 6.8),-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul George,player_points,17.5,MORE,0.548,17.5,0.548,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_threes,2.5,LESS,0.547,2.5,0.453,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ja Morant,player_assists,6.5,MORE,0.543,6.5,0.543,1,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Neemias Queta,player_points,9.5,LESS,0.536,9.5,0.464,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ty Jerome,player_points,20.5,LESS,0.534,19.5,0.519,1,fit from 19.5 (sd 7.6),-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,John Collins,player_points,10.5,LESS,0.533,10.5,0.467,2,same line,-137.0,1.0
 nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Cedric Coward,player_assists,3.5,LESS,0.532,3.5,0.468,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Scoot Henderson,player_points,14.5,LESS,0.53,14.5,0.47,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ja Morant,player_points,18.5,LESS,0.527,18.5,0.473,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Daniss Jenkins,player_points,14.5,LESS,0.527,14.5,0.473,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_assists,6.5,MORE,0.528,6.5,0.528,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Daniss Jenkins,player_points,14.5,LESS,0.523,14.5,0.477,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_rebounds,7.5,LESS,0.523,7.5,0.477,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_assists,1.5,MORE,0.523,1.5,0.523,4,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Payton Pritchard,player_points,12.5,LESS,0.522,12.5,0.478,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Jaylen Wells,player_points,9.5,LESS,0.522,9.5,0.478,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_points,26.5,LESS,0.521,26.5,0.479,2,same line,-137.0,1.0
 nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Derrick White,player_points_rebounds_assists,19.5,LESS,0.519,19.5,0.481,1,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_points,12.5,LESS,0.517,12.5,0.483,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Isaiah Stewart,player_points,8.5,MORE,0.51,8.5,0.51,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_threes,2.5,LESS,0.508,1.5,0.689,1,fit from 1.5 (sd 2.0),-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Sidy Cissoko,player_rebounds,3.5,LESS,0.508,3.5,0.492,5,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ty Jerome,player_points,20.5,LESS,0.507,20.5,0.493,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul George,player_points,17.5,MORE,0.507,17.5,0.507,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_points_rebounds_assists,17.5,LESS,0.506,17.5,0.494,1,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_assists,6.5,MORE,0.505,6.5,0.505,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points,25.5,MORE,0.504,25.5,0.504,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points_rebounds_assists,40.5,LESS,0.502,40.5,0.498,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_points,9.5,LESS,0.501,9.5,0.499,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Jaylen Wells,player_points,9.5,LESS,0.501,9.5,0.499,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_assists,1.5,MORE,0.5,1.5,0.5,1,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_assists,1.5,LESS,0.5,1.5,0.5,1,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Jaylen Wells,player_points,9.5,MORE,0.499,9.5,0.499,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_points,9.5,MORE,0.499,9.5,0.499,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points_rebounds_assists,40.5,MORE,0.498,40.5,0.498,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points,25.5,LESS,0.496,25.5,0.504,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_assists,6.5,LESS,0.495,6.5,0.505,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_points_rebounds_assists,17.5,MORE,0.494,17.5,0.494,1,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul George,player_points,17.5,LESS,0.493,17.5,0.507,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ty Jerome,player_points,20.5,MORE,0.493,20.5,0.493,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_threes,2.5,MORE,0.492,1.5,0.689,1,fit from 1.5 (sd 2.0),-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Sidy Cissoko,player_rebounds,3.5,MORE,0.492,3.5,0.492,5,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Isaiah Stewart,player_points,8.5,LESS,0.49,8.5,0.51,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_points,12.5,MORE,0.483,12.5,0.483,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Isaiah Stewart,player_points,8.5,MORE,0.512,8.5,0.512,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_assists,1.5,LESS,0.504,1.5,0.496,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ja Morant,player_points,19.5,LESS,0.503,19.5,0.497,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Scoot Henderson,player_points,15.5,MORE,0.503,15.5,0.503,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points,25.5,MORE,0.502,25.5,0.502,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_points,9.5,MORE,0.502,9.5,0.502,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points_rebounds_assists,40.5,MORE,0.5,40.5,0.5,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points_rebounds_assists,40.5,LESS,0.5,40.5,0.5,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_points_rebounds_assists,40.5,MORE,0.5,40.5,0.5,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_points_rebounds_assists,40.5,LESS,0.5,40.5,0.5,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_points,9.5,LESS,0.498,9.5,0.502,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_points,25.5,LESS,0.498,25.5,0.502,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ja Morant,player_points,19.5,MORE,0.497,19.5,0.497,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Scoot Henderson,player_points,15.5,LESS,0.497,15.5,0.503,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul Reed Jr,player_assists,1.5,MORE,0.496,1.5,0.496,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Isaiah Stewart,player_points,8.5,LESS,0.488,8.5,0.512,2,same line,-137.0,1.0
 nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Derrick White,player_points_rebounds_assists,19.5,MORE,0.481,19.5,0.481,1,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Daniss Jenkins,player_points,14.5,MORE,0.473,14.5,0.473,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ja Morant,player_points,18.5,MORE,0.473,18.5,0.473,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Scoot Henderson,player_points,14.5,MORE,0.47,14.5,0.47,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,John Collins,player_points,10.5,MORE,0.468,10.5,0.468,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_points,26.5,MORE,0.479,26.5,0.479,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Payton Pritchard,player_points,12.5,MORE,0.478,12.5,0.478,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Jaylen Wells,player_points,9.5,MORE,0.478,9.5,0.478,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Daniss Jenkins,player_points,14.5,MORE,0.477,14.5,0.477,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_assists,1.5,LESS,0.477,1.5,0.523,4,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_rebounds,7.5,MORE,0.477,7.5,0.477,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Jayson Tatum,player_assists,6.5,LESS,0.472,6.5,0.528,2,same line,-137.0,1.0
 nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Cedric Coward,player_assists,3.5,MORE,0.468,3.5,0.468,2,same line,-137.0,1.0
-nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Neemias Queta,player_points,9.5,MORE,0.465,9.5,0.465,2,same line,-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Cedric Coward,player_points,17.5,MORE,0.448,16.5,0.521,2,fit from 16.5 (sd 5.5),-137.0,1.0
-nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Deni Avdija,player_points,25.5,MORE,0.442,24.5,0.506,1,fit from 24.5 (sd 6.2),-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,John Collins,player_points,10.5,MORE,0.467,10.5,0.467,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ty Jerome,player_points,20.5,MORE,0.466,19.5,0.519,1,fit from 19.5 (sd 7.6),-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Neemias Queta,player_points,9.5,MORE,0.464,9.5,0.464,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Ja Morant,player_assists,6.5,LESS,0.457,6.5,0.543,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_threes,2.5,MORE,0.453,2.5,0.453,2,same line,-137.0,1.0
+nba,Boston Celtics@Detroit Pistons,2026-12-05T19:40-05:00,Paul George,player_points,17.5,LESS,0.452,17.5,0.548,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Toumani Camara,player_points,13.5,MORE,0.451,12.5,0.51,1,fit from 12.5 (sd 6.8),-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Cedric Coward,player_points,17.5,MORE,0.45,16.5,0.523,1,fit from 16.5 (sd 5.5),-137.0,1.0
+nba,Memphis Grizzlies@Portland Trail Blazers,2026-12-05T22:10-05:00,Sidy Cissoko,player_rebounds,3.5,LESS,0.385,4.5,0.4,1,fit from 4.5 (sd 1.8),-137.0,1.0
