@@ -3,24 +3,11 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,AJ Dybantsa,player_rebounds,7.06,2.71,7.5,34.5,0.411,0.426,matchup v1
 2026-12-06,AJ Dybantsa,player_assists,2.97,1.61,3.5,34.5,0.345,0.437,matchup v1
 2026-12-06,AJ Dybantsa,player_threes,1.03,0.9,1.5,34.5,0.274,0.391,matchup v1
-2026-12-06,Aaron Gordon,player_points,12.63,6.89,11.5,28.7,0.503,0.557,matchup v1
-2026-12-06,Aaron Gordon,player_rebounds,4.8,2.44,4.5,28.7,0.509,0.526,matchup v1
-2026-12-06,Aaron Gordon,player_assists,2.55,1.92,2.5,28.7,0.443,0.377,matchup v1
-2026-12-06,Aaron Gordon,player_threes,1.16,1.34,1.5,28.7,0.306,0.34,matchup v1
 2026-12-06,Ace Bailey,player_points,15.47,6.83,15.5,32.9,0.449,0.464,matchup v1
 2026-12-06,Ace Bailey,player_rebounds,6.2,2.99,5.5,32.9,0.552,0.481,matchup v1
 2026-12-06,Ace Bailey,player_assists,2.25,1.47,1.5,32.9,0.649,0.56,matchup v1
 2026-12-06,Ace Bailey,player_threes,1.92,1.68,2.5,32.9,0.301,0.403,matchup v1
-2026-12-06,Aday Mara,player_points,11.82,4.15,8.5,25.7,0.781,0.519,matchup v1
-2026-12-06,Aday Mara,player_rebounds,7.59,3.65,6.5,25.7,0.576,0.5,matchup v1
-2026-12-06,Ajay Mitchell,player_points,17.47,6.89,17.5,30.8,0.455,0.48,matchup v1
-2026-12-06,Ajay Mitchell,player_rebounds,3.68,2.36,3.5,30.8,0.473,0.523,matchup v1
-2026-12-06,Ajay Mitchell,player_assists,4.17,1.98,3.5,30.8,0.593,0.563,matchup v1
-2026-12-06,Ajay Mitchell,player_threes,1.15,1.04,1.5,30.8,0.317,0.372,matchup v1
 2026-12-06,Alex Caruso,player_points,9.32,4.8,7.5,22.9,0.602,0.462,matchup v1
-2026-12-06,Alex Caruso,player_rebounds,3.5,2.7,3.5,22.9,0.421,0.428,matchup v1
-2026-12-06,Alex Caruso,player_assists,2.85,1.72,2.5,22.9,0.537,0.449,matchup v1
-2026-12-06,Alex Caruso,player_threes,1.66,1.02,1.5,22.9,0.489,0.461,matchup v1
 2026-12-06,Alex Sarr,player_points,11.46,6.99,8.5,26.5,0.609,0.474,matchup v1
 2026-12-06,Alex Sarr,player_rebounds,6.2,3.35,5.5,26.5,0.533,0.512,matchup v1
 2026-12-06,Alex Sarr,player_assists,1.7,1.82,1.5,26.5,0.434,0.443,matchup v1
@@ -39,29 +26,13 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Anthony Davis,player_rebounds,10.61,3.71,9.5,35.7,0.591,0.504,matchup v1
 2026-12-06,Anthony Davis,player_assists,2.55,2.07,2.5,35.7,0.431,0.428,matchup v1
 2026-12-06,Anthony Davis,player_threes,0.69,0.96,0.5,35.7,0.447,0.5,matchup v1
-2026-12-06,Austin Reaves,player_points,23.73,8.12,20.5,37.0,0.625,0.524,matchup v1
-2026-12-06,Austin Reaves,player_rebounds,4.02,2.37,3.5,37.0,0.538,0.58,matchup v1
-2026-12-06,Austin Reaves,player_assists,4.61,2.76,4.5,37.0,0.459,0.516,matchup v1
-2026-12-06,Austin Reaves,player_threes,2.51,1.52,2.5,37.0,0.456,0.417,matchup v1
 2026-12-06,Ayo Dosunmu,player_points,18.12,6.59,19.5,33.4,0.382,0.512,matchup v1
-2026-12-06,Ayo Dosunmu,player_rebounds,4.18,2.92,4.5,33.4,0.387,0.467,matchup v1
 2026-12-06,Ayo Dosunmu,player_assists,3.93,2.89,3.5,33.4,0.484,0.599,matchup v1
-2026-12-06,Ayo Dosunmu,player_threes,2.19,1.59,2.5,33.4,0.371,0.383,matchup v1
 2026-12-06,Bennett Stirtz,player_points,8.26,4.09,8.5,20.5,0.428,0.482,matchup v1
-2026-12-06,Bennett Stirtz,player_rebounds,1.61,1.2,2.5,20.5,0.221,0.39,matchup v1
-2026-12-06,Bennett Stirtz,player_assists,1.66,1.2,1.5,20.5,0.49,0.542,matchup v1
-2026-12-06,Bennett Stirtz,player_threes,1.82,1.21,1.5,20.5,0.538,0.536,matchup v1
 2026-12-06,Bilal Coulibaly,player_points,7.61,5.87,6.5,24.4,0.486,0.476,matchup v1
 2026-12-06,Bilal Coulibaly,player_rebounds,3.76,1.96,3.5,24.4,0.515,0.446,matchup v1
 2026-12-06,Bilal Coulibaly,player_threes,0.82,1.12,0.5,24.4,0.481,0.549,matchup v1
 2026-12-06,Bones Hyland,player_points,12.36,5.59,15.5,19.8,0.259,0.477,matchup v1
-2026-12-06,Bones Hyland,player_rebounds,2.0,1.61,2.5,19.8,0.322,0.441,matchup v1
-2026-12-06,Bones Hyland,player_assists,3.57,2.21,4.5,19.8,0.298,0.454,matchup v1
-2026-12-06,Bones Hyland,player_threes,2.42,1.35,2.5,19.8,0.432,0.496,matchup v1
-2026-12-06,Brandon Ingram,player_points,17.77,6.6,18.5,31.6,0.418,0.53,matchup v1
-2026-12-06,Brandon Ingram,player_rebounds,5.12,2.23,5.5,31.6,0.404,0.48,matchup v1
-2026-12-06,Brandon Ingram,player_assists,3.88,1.89,3.5,31.6,0.539,0.541,matchup v1
-2026-12-06,Brandon Ingram,player_threes,1.46,1.4,1.5,31.6,0.407,0.461,matchup v1
 2026-12-06,Brayden Burries,player_points,11.92,6.15,11.5,23.2,0.469,0.468,matchup v1
 2026-12-06,Brayden Burries,player_rebounds,5.64,2.12,4.5,23.2,0.658,0.514,matchup v1
 2026-12-06,Brayden Burries,player_assists,2.53,1.2,2.5,23.2,0.459,0.393,matchup v1
@@ -70,45 +41,18 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Brice Sensabaugh,player_rebounds,4.06,1.7,4.5,24.8,0.382,0.4,matchup v1
 2026-12-06,Brice Sensabaugh,player_assists,2.38,1.44,2.5,24.8,0.423,0.446,matchup v1
 2026-12-06,Brice Sensabaugh,player_threes,2.41,1.47,2.5,24.8,0.43,0.492,matchup v1
-2026-12-06,Brook Lopez,player_points,12.71,6.56,11.5,23.9,0.516,0.498,matchup v1
-2026-12-06,Brook Lopez,player_rebounds,4.48,2.31,4.5,23.9,0.456,0.537,matchup v1
-2026-12-06,Brook Lopez,player_assists,1.61,1.28,1.5,23.9,0.472,0.487,matchup v1
-2026-12-06,Brook Lopez,player_threes,1.71,1.46,1.5,23.9,0.487,0.425,matchup v1
 2026-12-06,Cam Thomas,player_points,12.27,6.93,13.5,18.3,0.368,0.471,matchup v1
 2026-12-06,Cam Thomas,player_rebounds,1.32,1.2,1.5,18.3,0.376,0.529,matchup v1
 2026-12-06,Cam Thomas,player_assists,2.3,1.77,1.5,18.3,0.622,0.602,matchup v1
 2026-12-06,Cam Thomas,player_threes,1.19,0.92,1.5,18.3,0.333,0.387,matchup v1
-2026-12-06,Cameron Johnson,player_points,12.83,5.54,13.5,30.0,0.407,0.472,matchup v1
-2026-12-06,Cameron Johnson,player_rebounds,3.5,1.76,3.5,30.0,0.461,0.506,matchup v1
-2026-12-06,Cameron Johnson,player_assists,2.6,1.59,2.5,30.0,0.477,0.421,matchup v1
-2026-12-06,Cameron Johnson,player_threes,1.93,1.51,2.5,30.0,0.306,0.365,matchup v1
-2026-12-06,Christian Braun,player_points,13.88,6.27,11.5,33.8,0.607,0.518,matchup v1
-2026-12-06,Christian Braun,player_rebounds,4.44,2.13,4.5,33.8,0.455,0.488,matchup v1
-2026-12-06,Christian Braun,player_assists,2.74,1.67,2.5,33.8,0.513,0.445,matchup v1
-2026-12-06,Christian Braun,player_threes,1.48,1.29,1.5,33.8,0.426,0.404,matchup v1
 2026-12-06,Collin Gillespie,player_points,10.03,5.58,13.5,25.2,0.235,0.483,matchup v1
 2026-12-06,Collin Gillespie,player_rebounds,3.46,1.64,3.5,25.2,0.452,0.529,matchup v1
 2026-12-06,Collin Gillespie,player_assists,3.56,2.16,4.5,25.2,0.294,0.448,matchup v1
 2026-12-06,Collin Gillespie,player_threes,2.2,1.47,2.5,25.2,0.376,0.486,matchup v1
-2026-12-06,Darius Acuff Jr.,player_points,25.34,7.59,23.5,37.0,0.567,0.528,matchup v1
-2026-12-06,Darius Acuff Jr.,player_rebounds,3.39,1.64,3.5,37.0,0.437,0.461,matchup v1
-2026-12-06,Darius Acuff Jr.,player_assists,7.1,2.75,7.5,37.0,0.416,0.474,matchup v1
-2026-12-06,Darius Acuff Jr.,player_threes,2.95,1.97,2.5,37.0,0.535,0.567,matchup v1
-2026-12-06,Darius Garland,player_points,18.2,6.22,18.5,30.5,0.446,0.488,matchup v1
-2026-12-06,Darius Garland,player_rebounds,1.93,1.65,2.5,30.5,0.304,0.458,matchup v1
-2026-12-06,Darius Garland,player_assists,6.15,2.45,6.5,30.5,0.417,0.49,matchup v1
-2026-12-06,Darius Garland,player_threes,2.43,1.61,2.5,30.5,0.434,0.453,matchup v1
 2026-12-06,Darryn Peterson,player_points,18.52,6.32,18.5,34.0,0.466,0.502,matchup v1
 2026-12-06,Darryn Peterson,player_rebounds,4.79,2.24,4.5,34.0,0.518,0.443,matchup v1
 2026-12-06,Darryn Peterson,player_assists,4.34,2.04,3.5,34.0,0.624,0.559,matchup v1
 2026-12-06,Darryn Peterson,player_threes,1.96,1.58,1.5,34.0,0.553,0.614,matchup v1
-2026-12-06,De'Andre Hunter,player_points,14.7,7.53,15.5,33.3,0.4,0.468,matchup v1
-2026-12-06,De'Andre Hunter,player_rebounds,4.41,2.67,4.5,33.3,0.43,0.482,matchup v1
-2026-12-06,De'Andre Hunter,player_threes,1.94,1.6,1.5,33.3,0.542,0.592,matchup v1
-2026-12-06,DeMar DeRozan,player_points,10.7,4.78,8.5,21.3,0.644,0.5,matchup v1
-2026-12-06,Derrick Jones,player_points,10.62,5.04,8.5,28.5,0.624,0.521,matchup v1
-2026-12-06,Derrick Jones,player_rebounds,3.85,2.26,3.5,28.5,0.513,0.569,matchup v1
-2026-12-06,Derrick Jones,player_threes,1.45,1.19,0.5,28.5,0.758,0.619,matchup v1
 2026-12-06,Desmond Bane,player_points,18.42,6.7,18.5,33.7,0.457,0.481,matchup v1
 2026-12-06,Desmond Bane,player_rebounds,3.71,1.97,3.5,33.7,0.505,0.55,matchup v1
 2026-12-06,Desmond Bane,player_assists,3.19,1.94,3.5,33.7,0.392,0.425,matchup v1
@@ -121,9 +65,6 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Dillon Brooks,player_rebounds,3.64,1.78,3.5,29.0,0.491,0.438,matchup v1
 2026-12-06,Dillon Brooks,player_assists,2.14,1.52,2.5,29.0,0.359,0.393,matchup v1
 2026-12-06,Dillon Brooks,player_threes,1.93,1.53,1.5,29.0,0.552,0.562,matchup v1
-2026-12-06,Domantas Sabonis,player_points,14.15,6.07,13.5,29.4,0.497,0.548,matchup v1
-2026-12-06,Domantas Sabonis,player_rebounds,11.33,3.74,11.5,29.4,0.455,0.49,matchup v1
-2026-12-06,Domantas Sabonis,player_assists,4.58,2.3,4.5,29.4,0.476,0.574,matchup v1
 2026-12-06,Donovan Mitchell,player_points,25.49,8.3,25.5,34.5,0.464,0.493,matchup v1
 2026-12-06,Donovan Mitchell,player_rebounds,4.68,2.26,4.5,34.5,0.495,0.459,matchup v1
 2026-12-06,Donovan Mitchell,player_assists,5.57,2.52,4.5,34.5,0.638,0.56,matchup v1
@@ -138,9 +79,6 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Fred VanVleet,player_threes,2.67,1.09,2.5,29.9,0.495,0.479,matchup v1
 2026-12-06,Goga Bitadze,player_points,6.38,3.64,6.5,20.2,0.429,0.466,matchup v1
 2026-12-06,Goga Bitadze,player_rebounds,6.13,2.87,6.5,20.2,0.411,0.437,matchup v1
-2026-12-06,Isaiah Hartenstein,player_points,8.87,5.78,7.5,28.2,0.523,0.506,matchup v1
-2026-12-06,Isaiah Hartenstein,player_rebounds,10.9,4.0,10.5,28.2,0.507,0.479,matchup v1
-2026-12-06,Isaiah Hartenstein,player_assists,4.07,2.88,3.5,28.2,0.509,0.512,matchup v1
 2026-12-06,Jabari Smith Jr,player_points,14.18,5.55,13.5,30.8,0.509,0.474,matchup v1
 2026-12-06,Jabari Smith Jr,player_rebounds,6.63,2.55,6.5,30.8,0.491,0.435,matchup v1
 2026-12-06,Jabari Smith Jr,player_assists,1.74,1.31,1.5,30.8,0.514,0.499,matchup v1
@@ -153,10 +91,6 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Jaime Jaquez Jr,player_rebounds,5.27,2.58,4.5,28.9,0.582,0.419,matchup v1
 2026-12-06,Jaime Jaquez Jr,player_assists,3.71,2.24,2.5,28.9,0.673,0.594,matchup v1
 2026-12-06,Jaime Jaquez Jr,player_threes,1.45,1.15,1.5,28.9,0.422,0.37,matchup v1
-2026-12-06,Jake LaRavia,player_points,6.27,4.5,6.5,24.6,0.399,0.469,matchup v1
-2026-12-06,Jake LaRavia,player_rebounds,3.95,2.29,4.5,24.6,0.362,0.445,matchup v1
-2026-12-06,Jake LaRavia,player_assists,1.64,1.34,1.5,24.6,0.479,0.471,matchup v1
-2026-12-06,Jake LaRavia,player_threes,0.9,0.96,0.5,24.6,0.584,0.628,matchup v1
 2026-12-06,Jalen Brunson,player_points,24.49,7.47,26.5,34.7,0.366,0.491,matchup v1
 2026-12-06,Jalen Brunson,player_rebounds,3.17,1.89,3.5,34.7,0.389,0.425,matchup v1
 2026-12-06,Jalen Brunson,player_assists,5.95,2.81,6.5,34.7,0.386,0.529,matchup v1
@@ -165,18 +99,10 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Jalen Suggs,player_rebounds,4.58,2.1,3.5,28.3,0.665,0.583,matchup v1
 2026-12-06,Jalen Suggs,player_assists,4.95,2.48,4.5,28.3,0.533,0.536,matchup v1
 2026-12-06,Jalen Suggs,player_threes,1.69,1.49,1.5,28.3,0.475,0.553,matchup v1
-2026-12-06,Jamal Murray,player_points,27.36,9.21,24.5,36.4,0.589,0.49,matchup v1
-2026-12-06,Jamal Murray,player_rebounds,4.66,2.33,4.5,36.4,0.488,0.457,matchup v1
-2026-12-06,Jamal Murray,player_assists,6.14,3.19,5.5,36.4,0.532,0.491,matchup v1
-2026-12-06,Jamal Murray,player_threes,3.61,2.33,2.5,36.4,0.641,0.528,matchup v1
 2026-12-06,James Harden,player_points,20.79,6.41,17.5,33.9,0.676,0.505,matchup v1
 2026-12-06,James Harden,player_rebounds,4.84,2.14,4.5,33.9,0.527,0.469,matchup v1
 2026-12-06,James Harden,player_assists,6.75,2.55,6.5,33.9,0.51,0.449,matchup v1
 2026-12-06,James Harden,player_threes,2.94,1.36,2.5,33.9,0.557,0.41,matchup v1
-2026-12-06,Jared McCain,player_points,13.3,5.74,13.5,27.1,0.44,0.492,matchup v1
-2026-12-06,Jared McCain,player_rebounds,2.93,1.89,2.5,27.1,0.541,0.562,matchup v1
-2026-12-06,Jared McCain,player_assists,1.66,1.36,1.5,27.1,0.481,0.447,matchup v1
-2026-12-06,Jared McCain,player_threes,2.14,1.7,2.5,27.1,0.353,0.414,matchup v1
 2026-12-06,Jarrett Allen,player_points,15.13,7.3,12.5,30.1,0.594,0.534,matchup v1
 2026-12-06,Jarrett Allen,player_rebounds,9.25,3.26,9.5,30.1,0.444,0.466,matchup v1
 2026-12-06,Jarrett Allen,player_assists,1.85,1.47,1.5,30.1,0.532,0.58,matchup v1
@@ -187,12 +113,8 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Jaylon Tyson,player_rebounds,4.43,2.76,4.5,26.4,0.43,0.481,matchup v1
 2026-12-06,Jaylon Tyson,player_assists,2.48,1.39,2.5,26.4,0.449,0.437,matchup v1
 2026-12-06,Jaylon Tyson,player_threes,1.61,1.32,1.5,26.4,0.471,0.567,matchup v1
-2026-12-06,Joan Beringer,player_points,7.28,4.24,5.5,21.7,0.614,0.462,matchup v1
 2026-12-06,Joan Beringer,player_rebounds,6.73,3.07,4.5,21.7,0.753,0.583,matchup v1
 2026-12-06,Jonathan Kuminga,player_points,14.32,7.17,16.5,32.3,0.332,0.483,matchup v1
-2026-12-06,Jonathan Kuminga,player_rebounds,5.88,2.93,6.5,32.3,0.376,0.431,matchup v1
-2026-12-06,Jonathan Kuminga,player_assists,2.8,1.55,2.5,32.3,0.526,0.532,matchup v1
-2026-12-06,Jonathan Kuminga,player_threes,1.49,1.46,1.5,32.3,0.408,0.472,matchup v1
 2026-12-06,Josh Hart,player_points,9.23,7.22,9.5,32.8,0.391,0.479,matchup v1
 2026-12-06,Josh Hart,player_rebounds,7.41,2.85,7.5,32.8,0.46,0.511,matchup v1
 2026-12-06,Josh Hart,player_assists,4.73,2.37,5.5,32.8,0.34,0.435,matchup v1
@@ -200,7 +122,6 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Josh Okogie,player_points,4.4,3.15,4.5,17.8,0.413,0.525,matchup v1
 2026-12-06,Josh Okogie,player_rebounds,2.71,1.84,2.5,17.8,0.491,0.58,matchup v1
 2026-12-06,Josh Okogie,player_threes,0.71,0.9,0.5,17.8,0.482,0.569,matchup v1
-2026-12-06,Julian Strawther,player_points,10.9,3.22,7.5,20.7,0.844,0.506,matchup v1
 2026-12-06,Jusuf Nurkic,player_points,8.89,4.1,8.5,22.0,0.492,0.503,matchup v1
 2026-12-06,Jusuf Nurkic,player_rebounds,8.56,2.94,8.5,22.0,0.483,0.458,matchup v1
 2026-12-06,Jusuf Nurkic,player_assists,5.99,2.96,5.5,22.0,0.523,0.533,matchup v1
@@ -209,19 +130,10 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Karl-Anthony Towns,player_rebounds,13.2,4.28,13.5,32.7,0.445,0.436,matchup v1
 2026-12-06,Karl-Anthony Towns,player_assists,3.83,2.29,4.5,32.7,0.341,0.436,matchup v1
 2026-12-06,Karl-Anthony Towns,player_threes,1.83,1.22,1.5,32.7,0.54,0.537,matchup v1
-2026-12-06,Keaton Wagler,player_points,10.87,4.78,8.5,21.2,0.659,0.516,matchup v1
-2026-12-06,Keaton Wagler,player_rebounds,2.95,1.48,2.5,21.2,0.559,0.527,matchup v1
-2026-12-06,Keaton Wagler,player_assists,2.51,1.28,2.5,21.2,0.457,0.402,matchup v1
-2026-12-06,Keegan Murray,player_points,10.86,4.57,12.5,29.5,0.326,0.489,matchup v1
-2026-12-06,Keegan Murray,player_rebounds,4.36,2.56,4.5,29.5,0.425,0.5,matchup v1
 2026-12-06,Kel'el Ware,player_points,13.7,5.78,13.5,25.6,0.469,0.496,matchup v1
 2026-12-06,Kel'el Ware,player_rebounds,9.57,3.3,10.5,25.6,0.367,0.462,matchup v1
 2026-12-06,Kel'el Ware,player_assists,1.42,1.2,1.5,25.6,0.411,0.5,matchup v1
 2026-12-06,Kel'el Ware,player_threes,1.16,1.21,1.5,25.6,0.314,0.348,matchup v1
-2026-12-06,Kenrich Williams,player_points,8.64,3.7,8.5,21.5,0.476,0.482,matchup v1
-2026-12-06,Kenrich Williams,player_rebounds,3.88,2.1,4.5,21.5,0.349,0.412,matchup v1
-2026-12-06,Kenrich Williams,player_assists,1.6,1.44,1.5,21.5,0.448,0.506,matchup v1
-2026-12-06,Kenrich Williams,player_threes,1.46,0.99,1.5,21.5,0.425,0.462,matchup v1
 2026-12-06,Kevin Durant,player_points,20.82,6.04,20.5,32.8,0.493,0.522,matchup v1
 2026-12-06,Kevin Durant,player_rebounds,5.81,2.14,5.5,32.8,0.52,0.416,matchup v1
 2026-12-06,Kevin Durant,player_assists,3.81,2.35,3.5,32.8,0.498,0.471,matchup v1
@@ -232,10 +144,6 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Keyonte George,player_threes,2.68,1.9,2.5,36.9,0.477,0.517,matchup v1
 2026-12-06,Khaman Maluach,player_points,7.17,3.24,8.5,18.8,0.311,0.469,matchup v1
 2026-12-06,Khaman Maluach,player_rebounds,6.28,2.54,6.5,18.8,0.437,0.5,matchup v1
-2026-12-06,Kris Dunn,player_points,6.48,3.8,4.5,24.9,0.66,0.524,matchup v1
-2026-12-06,Kris Dunn,player_rebounds,3.4,1.93,3.5,24.9,0.437,0.431,matchup v1
-2026-12-06,Kris Dunn,player_assists,3.51,1.8,3.5,24.9,0.463,0.388,matchup v1
-2026-12-06,Kris Dunn,player_threes,0.67,0.9,0.5,24.9,0.457,0.468,matchup v1
 2026-12-06,Kyle Kuzma,player_points,14.07,6.57,13.5,28.2,0.482,0.497,matchup v1
 2026-12-06,Kyle Kuzma,player_rebounds,5.26,2.41,4.5,28.2,0.594,0.553,matchup v1
 2026-12-06,Kyle Kuzma,player_assists,2.66,1.96,2.5,28.2,0.467,0.457,matchup v1
@@ -244,17 +152,8 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Kyshawn George,player_rebounds,4.48,2.49,4.5,32.1,0.449,0.473,matchup v1
 2026-12-06,Kyshawn George,player_assists,4.2,1.99,3.5,32.1,0.6,0.547,matchup v1
 2026-12-06,Kyshawn George,player_threes,2.31,1.52,2.5,32.1,0.406,0.4,matchup v1
-2026-12-06,Luka Doncic,player_points,34.66,9.13,31.5,36.7,0.612,0.514,matchup v1
-2026-12-06,Luka Doncic,player_rebounds,6.59,3.04,6.5,36.7,0.472,0.5,matchup v1
-2026-12-06,Luka Doncic,player_assists,7.42,2.92,7.5,36.7,0.459,0.458,matchup v1
-2026-12-06,Luka Doncic,player_threes,4.44,2.12,4.5,36.7,0.455,0.454,matchup v1
 2026-12-06,Marcus Smart,player_points,7.42,4.83,5.5,23.8,0.595,0.467,matchup v1
 2026-12-06,Marcus Smart,player_threes,1.3,1.39,1.5,23.8,0.35,0.347,matchup v1
-2026-12-06,Matisse Thybulle,player_points,6.49,4.2,5.5,20.8,0.527,0.533,matchup v1
-2026-12-06,Matisse Thybulle,player_rebounds,2.11,1.85,2.5,20.8,0.343,0.445,matchup v1
-2026-12-06,Matisse Thybulle,player_threes,1.42,1.01,1.5,20.8,0.411,0.425,matchup v1
-2026-12-06,Max Strus,player_points,9.19,8.32,7.5,26.1,0.471,0.532,matchup v1
-2026-12-06,Max Strus,player_threes,2.36,2.3,1.5,26.1,0.557,0.537,matchup v1
 2026-12-06,Mikal Bridges,player_points,11.08,5.94,12.5,31.2,0.352,0.462,matchup v1
 2026-12-06,Mikal Bridges,player_rebounds,3.98,2.02,3.5,31.2,0.558,0.572,matchup v1
 2026-12-06,Mikal Bridges,player_assists,2.85,1.98,2.5,31.2,0.511,0.572,matchup v1
@@ -263,10 +162,6 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Miles Bridges,player_rebounds,6.84,2.75,6.5,29.9,0.519,0.423,matchup v1
 2026-12-06,Miles Bridges,player_assists,3.02,1.79,2.5,29.9,0.574,0.537,matchup v1
 2026-12-06,Miles Bridges,player_threes,1.62,1.4,1.5,29.9,0.461,0.485,matchup v1
-2026-12-06,Nikola Jokic,player_points,26.46,8.58,23.5,37.4,0.605,0.527,matchup v1
-2026-12-06,Nikola Jokic,player_rebounds,11.59,4.13,11.5,37.4,0.477,0.514,matchup v1
-2026-12-06,Nikola Jokic,player_assists,10.55,3.87,8.5,37.4,0.682,0.56,matchup v1
-2026-12-06,Nikola Jokic,player_threes,1.37,1.38,1.5,37.4,0.374,0.393,matchup v1
 2026-12-06,OG Anunoby,player_points,16.03,7.26,16.5,34.3,0.424,0.514,matchup v1
 2026-12-06,OG Anunoby,player_rebounds,5.53,2.64,5.5,34.3,0.465,0.494,matchup v1
 2026-12-06,OG Anunoby,player_assists,2.11,1.81,1.5,34.3,0.561,0.585,matchup v1
@@ -282,17 +177,7 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Peyton Watson,player_rebounds,4.53,2.23,4.5,27.9,0.468,0.483,matchup v1
 2026-12-06,Peyton Watson,player_assists,2.36,1.51,2.5,27.9,0.417,0.395,matchup v1
 2026-12-06,Peyton Watson,player_threes,1.25,1.2,1.5,27.9,0.348,0.395,matchup v1
-2026-12-06,Quentin Grimes,player_points,11.23,5.82,9.5,27.3,0.566,0.492,matchup v1
-2026-12-06,Quentin Grimes,player_rebounds,2.82,1.83,2.5,27.3,0.518,0.524,matchup v1
-2026-12-06,Quentin Grimes,player_assists,2.68,1.81,2.5,27.3,0.485,0.417,matchup v1
-2026-12-06,Quentin Grimes,player_threes,1.62,1.34,1.5,27.3,0.473,0.474,matchup v1
 2026-12-06,Rudy Gobert,player_points,8.8,4.95,9.5,30.0,0.385,0.524,matchup v1
-2026-12-06,Rudy Gobert,player_rebounds,10.14,3.57,10.5,30.0,0.432,0.466,matchup v1
-2026-12-06,Rudy Gobert,player_assists,1.85,1.31,1.5,30.0,0.545,0.585,matchup v1
-2026-12-06,Rui Hachimura,player_points,14.28,6.09,13.5,32.2,0.506,0.515,matchup v1
-2026-12-06,Rui Hachimura,player_rebounds,5.14,2.79,5.5,32.2,0.401,0.466,matchup v1
-2026-12-06,Rui Hachimura,player_assists,1.63,1.29,1.5,32.2,0.481,0.531,matchup v1
-2026-12-06,Rui Hachimura,player_threes,2.25,1.36,1.5,32.2,0.65,0.599,matchup v1
 2026-12-06,Ryan Rollins,player_points,15.25,6.14,15.5,30.9,0.441,0.459,matchup v1
 2026-12-06,Ryan Rollins,player_rebounds,5.17,2.54,4.5,30.9,0.568,0.439,matchup v1
 2026-12-06,Ryan Rollins,player_assists,5.55,2.5,5.5,30.9,0.474,0.452,matchup v1
@@ -301,20 +186,10 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Sam Merrill,player_rebounds,2.79,1.68,2.5,24.0,0.523,0.476,matchup v1
 2026-12-06,Sam Merrill,player_assists,2.0,1.5,1.5,24.0,0.577,0.525,matchup v1
 2026-12-06,Sam Merrill,player_threes,2.12,1.7,1.5,24.0,0.583,0.563,matchup v1
-2026-12-06,Sandro Mamukelashvili,player_points,8.77,4.33,7.5,21.1,0.569,0.495,matchup v1
-2026-12-06,Sandro Mamukelashvili,player_rebounds,4.03,2.12,3.5,21.1,0.561,0.544,matchup v1
-2026-12-06,Sandro Mamukelashvili,player_threes,1.25,1.21,1.5,21.1,0.349,0.372,matchup v1
-2026-12-06,Shai Gilgeous-Alexander,player_points,32.08,7.15,30.5,34.9,0.568,0.513,matchup v1
-2026-12-06,Shai Gilgeous-Alexander,player_rebounds,4.05,2.07,4.5,34.9,0.381,0.445,matchup v1
-2026-12-06,Shai Gilgeous-Alexander,player_assists,5.65,3.05,6.5,34.9,0.347,0.418,matchup v1
-2026-12-06,Shai Gilgeous-Alexander,player_threes,2.25,1.28,1.5,34.9,0.651,0.609,matchup v1
 2026-12-06,Tari Eason,player_points,9.21,4.54,8.5,22.5,0.512,0.454,matchup v1
 2026-12-06,Tari Eason,player_rebounds,6.11,2.49,4.5,22.5,0.723,0.48,matchup v1
 2026-12-06,Tari Eason,player_threes,1.05,0.99,1.5,22.5,0.282,0.315,matchup v1
 2026-12-06,Terrence Shannon Jr.,player_points,13.76,5.46,16.5,26.2,0.282,0.503,matchup v1
-2026-12-06,Terrence Shannon Jr.,player_rebounds,3.09,1.86,3.5,26.2,0.371,0.528,matchup v1
-2026-12-06,Terrence Shannon Jr.,player_assists,2.74,1.7,3.5,26.2,0.296,0.45,matchup v1
-2026-12-06,Terrence Shannon Jr.,player_threes,1.6,1.43,1.5,26.2,0.451,0.506,matchup v1
 2026-12-06,Trae Young,player_points,17.08,8.17,15.5,31.8,0.523,0.476,matchup v1
 2026-12-06,Trae Young,player_rebounds,2.3,1.69,2.5,31.8,0.395,0.407,matchup v1
 2026-12-06,Trae Young,player_assists,8.3,3.34,7.5,31.8,0.563,0.541,matchup v1
@@ -323,7 +198,6 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Tre Johnson,player_threes,1.4,1.17,1.5,19.1,0.405,0.421,matchup v1
 2026-12-06,Trey Lyles,player_points,7.01,2.8,7.5,20.7,0.402,0.466,matchup v1
 2026-12-06,Trey Lyles,player_rebounds,4.58,2.72,4.5,20.7,0.456,0.513,matchup v1
-2026-12-06,Trey Lyles,player_threes,1.25,0.9,1.5,20.7,0.354,0.386,matchup v1
 2026-12-06,Tristan da Silva,player_points,11.31,5.18,12.5,26.8,0.365,0.468,matchup v1
 2026-12-06,Tristan da Silva,player_rebounds,3.14,1.97,3.5,26.8,0.381,0.533,matchup v1
 2026-12-06,Tristan da Silva,player_assists,1.55,1.64,1.5,26.8,0.408,0.446,matchup v1
@@ -333,9 +207,149 @@ date,player,market,ctx_mean,sd,line,proj_min,p_ctx,p_mkt,model_version
 2026-12-06,Tyler Herro,player_assists,4.74,2.43,4.5,32.8,0.497,0.57,matchup v1
 2026-12-06,Tyler Herro,player_threes,2.99,1.72,2.5,32.8,0.569,0.529,matchup v1
 2026-12-06,Walker Kessler,player_points,13.31,6.55,12.5,32.2,0.494,0.469,matchup v1
-2026-12-06,Walker Kessler,player_rebounds,10.72,2.96,11.5,32.2,0.388,0.499,matchup v1
-2026-12-06,Walker Kessler,player_assists,1.96,1.51,1.5,32.2,0.562,0.529,matchup v1
 2026-12-06,Wendell Carter Jr,player_points,12.45,6.05,11.5,32.7,0.509,0.512,matchup v1
 2026-12-06,Wendell Carter Jr,player_rebounds,8.5,2.65,8.5,32.7,0.475,0.437,matchup v1
 2026-12-06,Wendell Carter Jr,player_assists,1.73,1.32,1.5,32.7,0.51,0.543,matchup v1
 2026-12-06,Wendell Carter Jr,player_threes,0.96,0.99,0.5,32.7,0.61,0.607,matchup v1
+2026-12-06,Aaron Gordon,player_points,12.63,6.89,11.5,28.7,0.503,0.557,matchup v1
+2026-12-06,Aaron Gordon,player_rebounds,4.8,2.44,4.5,28.7,0.509,0.531,matchup v1
+2026-12-06,Aaron Gordon,player_assists,2.55,1.92,2.5,28.7,0.443,0.371,matchup v1
+2026-12-06,Aaron Gordon,player_threes,1.16,1.34,1.5,28.7,0.306,0.345,matchup v1
+2026-12-06,Aday Mara,player_points,11.8,4.15,8.5,25.7,0.779,0.529,matchup v1
+2026-12-06,Aday Mara,player_rebounds,7.59,3.65,6.5,25.7,0.576,0.529,matchup v1
+2026-12-06,Ajay Mitchell,player_points,17.43,6.89,17.5,30.8,0.453,0.475,matchup v1
+2026-12-06,Ajay Mitchell,player_rebounds,3.68,2.36,3.5,30.8,0.473,0.523,matchup v1
+2026-12-06,Ajay Mitchell,player_assists,4.16,1.98,3.5,30.8,0.591,0.561,matchup v1
+2026-12-06,Ajay Mitchell,player_threes,1.14,1.04,1.5,30.8,0.316,0.371,matchup v1
+2026-12-06,Alex Caruso,player_points,9.3,4.8,8.5,22.9,0.512,0.467,matchup v1
+2026-12-06,Alex Caruso,player_rebounds,3.5,2.7,3.5,22.9,0.421,0.425,matchup v1
+2026-12-06,Alex Caruso,player_assists,2.84,1.72,2.5,22.9,0.535,0.449,matchup v1
+2026-12-06,Alex Caruso,player_threes,1.65,1.02,1.5,22.9,0.488,0.473,matchup v1
+2026-12-06,Austin Reaves,player_points,23.67,8.11,20.5,37.0,0.622,0.519,matchup v1
+2026-12-06,Austin Reaves,player_rebounds,4.02,2.37,3.5,37.0,0.538,0.581,matchup v1
+2026-12-06,Austin Reaves,player_assists,4.6,2.76,4.5,37.0,0.457,0.51,matchup v1
+2026-12-06,Austin Reaves,player_threes,2.5,1.52,2.5,37.0,0.454,0.418,matchup v1
+2026-12-06,Ayo Dosunmu,player_points,18.12,6.59,21.5,33.4,0.279,0.469,matchup v1
+2026-12-06,Ayo Dosunmu,player_rebounds,4.18,2.92,4.5,33.4,0.387,0.502,matchup v1
+2026-12-06,Ayo Dosunmu,player_assists,3.93,2.89,4.5,33.4,0.352,0.467,matchup v1
+2026-12-06,Ayo Dosunmu,player_threes,2.19,1.59,2.5,33.4,0.371,0.417,matchup v1
+2026-12-06,Bennett Stirtz,player_points,8.25,4.08,7.5,20.5,0.524,0.529,matchup v1
+2026-12-06,Bennett Stirtz,player_rebounds,1.61,1.2,2.5,20.5,0.221,0.384,matchup v1
+2026-12-06,Bennett Stirtz,player_assists,1.66,1.2,1.5,20.5,0.489,0.545,matchup v1
+2026-12-06,Bennett Stirtz,player_threes,1.82,1.21,1.5,20.5,0.537,0.539,matchup v1
+2026-12-06,Bones Hyland,player_points,12.36,5.59,17.5,19.8,0.171,0.467,matchup v1
+2026-12-06,Bones Hyland,player_rebounds,2.0,1.61,2.5,19.8,0.322,0.496,matchup v1
+2026-12-06,Bones Hyland,player_assists,3.57,2.21,4.5,19.8,0.298,0.546,matchup v1
+2026-12-06,Bones Hyland,player_threes,2.42,1.35,2.5,19.8,0.432,0.581,matchup v1
+2026-12-06,Brandon Ingram,player_points,17.77,6.6,18.5,31.6,0.418,0.526,matchup v1
+2026-12-06,Brandon Ingram,player_rebounds,5.12,2.23,5.5,31.6,0.404,0.479,matchup v1
+2026-12-06,Brandon Ingram,player_assists,3.88,1.89,3.5,31.6,0.539,0.524,matchup v1
+2026-12-06,Brandon Ingram,player_threes,1.46,1.4,1.5,31.6,0.407,0.459,matchup v1
+2026-12-06,Brook Lopez,player_points,12.71,6.56,11.5,23.9,0.516,0.489,matchup v1
+2026-12-06,Brook Lopez,player_rebounds,4.48,2.31,4.5,23.9,0.456,0.532,matchup v1
+2026-12-06,Brook Lopez,player_assists,1.61,1.28,1.5,23.9,0.472,0.487,matchup v1
+2026-12-06,Brook Lopez,player_threes,1.71,1.46,1.5,23.9,0.487,0.423,matchup v1
+2026-12-06,Cameron Johnson,player_points,12.83,5.54,13.5,30.0,0.407,0.469,matchup v1
+2026-12-06,Cameron Johnson,player_rebounds,3.5,1.76,3.5,30.0,0.461,0.5,matchup v1
+2026-12-06,Cameron Johnson,player_assists,2.6,1.59,2.5,30.0,0.477,0.417,matchup v1
+2026-12-06,Cameron Johnson,player_threes,1.93,1.51,2.5,30.0,0.306,0.361,matchup v1
+2026-12-06,Christian Braun,player_points,13.88,6.27,11.5,33.8,0.607,0.513,matchup v1
+2026-12-06,Christian Braun,player_rebounds,4.44,2.13,4.5,33.8,0.455,0.484,matchup v1
+2026-12-06,Christian Braun,player_assists,2.74,1.67,2.5,33.8,0.513,0.457,matchup v1
+2026-12-06,Christian Braun,player_threes,1.48,1.29,1.5,33.8,0.426,0.414,matchup v1
+2026-12-06,Darius Acuff Jr.,player_points,25.34,7.59,23.5,37.0,0.567,0.524,matchup v1
+2026-12-06,Darius Acuff Jr.,player_rebounds,3.39,1.64,3.5,37.0,0.437,0.466,matchup v1
+2026-12-06,Darius Acuff Jr.,player_assists,7.1,2.75,7.5,37.0,0.416,0.475,matchup v1
+2026-12-06,Darius Acuff Jr.,player_threes,2.95,1.97,2.5,37.0,0.535,0.563,matchup v1
+2026-12-06,Darius Garland,player_points,18.2,6.22,18.5,30.5,0.446,0.493,matchup v1
+2026-12-06,Darius Garland,player_rebounds,1.93,1.65,2.5,30.5,0.304,0.458,matchup v1
+2026-12-06,Darius Garland,player_assists,6.15,2.45,6.5,30.5,0.417,0.476,matchup v1
+2026-12-06,Darius Garland,player_threes,2.43,1.61,2.5,30.5,0.434,0.454,matchup v1
+2026-12-06,De'Andre Hunter,player_points,14.7,7.53,15.5,33.3,0.4,0.473,matchup v1
+2026-12-06,De'Andre Hunter,player_rebounds,4.41,2.67,4.5,33.3,0.43,0.473,matchup v1
+2026-12-06,De'Andre Hunter,player_threes,1.94,1.6,1.5,33.3,0.542,0.59,matchup v1
+2026-12-06,DeMar DeRozan,player_points,10.7,4.78,8.5,21.3,0.644,0.517,matchup v1
+2026-12-06,Derrick Jones,player_points,10.62,5.04,8.5,28.5,0.624,0.488,matchup v1
+2026-12-06,Derrick Jones,player_rebounds,3.85,2.26,3.5,28.5,0.513,0.55,matchup v1
+2026-12-06,Derrick Jones,player_threes,1.45,1.19,0.5,28.5,0.758,0.625,matchup v1
+2026-12-06,Domantas Sabonis,player_points,14.15,6.07,13.5,29.4,0.497,0.548,matchup v1
+2026-12-06,Domantas Sabonis,player_rebounds,11.33,3.74,11.5,29.4,0.455,0.501,matchup v1
+2026-12-06,Domantas Sabonis,player_assists,4.58,2.3,4.5,29.4,0.476,0.574,matchup v1
+2026-12-06,Emanuel Sharp,player_points,6.45,3.3,7.5,20.3,0.335,0.504,matchup v1
+2026-12-06,Emanuel Sharp,player_threes,1.49,1.01,1.5,20.3,0.435,0.5,matchup v1
+2026-12-06,Isaiah Hartenstein,player_points,8.85,5.77,7.5,28.2,0.521,0.493,matchup v1
+2026-12-06,Isaiah Hartenstein,player_rebounds,10.9,4.0,10.5,28.2,0.507,0.48,matchup v1
+2026-12-06,Isaiah Hartenstein,player_assists,4.06,2.88,3.5,28.2,0.508,0.518,matchup v1
+2026-12-06,Jake LaRavia,player_points,6.26,4.49,6.5,24.6,0.398,0.46,matchup v1
+2026-12-06,Jake LaRavia,player_rebounds,3.95,2.29,4.5,24.6,0.362,0.406,matchup v1
+2026-12-06,Jake LaRavia,player_assists,1.64,1.34,1.5,24.6,0.477,0.472,matchup v1
+2026-12-06,Jake LaRavia,player_threes,0.9,0.96,0.5,24.6,0.583,0.624,matchup v1
+2026-12-06,Jamal Murray,player_points,27.36,9.21,24.5,36.4,0.589,0.49,matchup v1
+2026-12-06,Jamal Murray,player_rebounds,4.66,2.33,4.5,36.4,0.488,0.45,matchup v1
+2026-12-06,Jamal Murray,player_assists,6.14,3.19,5.5,36.4,0.532,0.483,matchup v1
+2026-12-06,Jamal Murray,player_threes,3.61,2.33,2.5,36.4,0.641,0.523,matchup v1
+2026-12-06,Jared McCain,player_points,13.27,5.74,13.5,27.1,0.438,0.499,matchup v1
+2026-12-06,Jared McCain,player_rebounds,2.93,1.89,2.5,27.1,0.541,0.57,matchup v1
+2026-12-06,Jared McCain,player_assists,1.65,1.36,1.5,27.1,0.48,0.449,matchup v1
+2026-12-06,Jared McCain,player_threes,2.13,1.7,2.5,27.1,0.352,0.413,matchup v1
+2026-12-06,Joan Beringer,player_points,7.28,4.24,5.5,21.7,0.614,0.515,matchup v1
+2026-12-06,Joan Beringer,player_rebounds,6.73,3.07,5.5,21.7,0.624,0.471,matchup v1
+2026-12-06,Jonathan Kuminga,player_points,14.32,7.17,17.5,32.3,0.288,0.478,matchup v1
+2026-12-06,Jonathan Kuminga,player_rebounds,5.88,2.93,6.5,32.3,0.376,0.494,matchup v1
+2026-12-06,Jonathan Kuminga,player_assists,2.8,1.55,2.5,32.3,0.526,0.583,matchup v1
+2026-12-06,Jonathan Kuminga,player_threes,1.49,1.46,1.5,32.3,0.408,0.484,matchup v1
+2026-12-06,Julian Strawther,player_points,10.9,3.22,7.5,20.7,0.844,0.529,matchup v1
+2026-12-06,Keaton Wagler,player_points,10.87,4.78,8.5,21.2,0.659,0.513,matchup v1
+2026-12-06,Keaton Wagler,player_rebounds,2.95,1.48,2.5,21.2,0.559,0.512,matchup v1
+2026-12-06,Keaton Wagler,player_assists,2.51,1.28,2.5,21.2,0.457,0.406,matchup v1
+2026-12-06,Keegan Murray,player_points,10.86,4.57,12.5,29.5,0.326,0.489,matchup v1
+2026-12-06,Keegan Murray,player_rebounds,4.36,2.56,4.5,29.5,0.425,0.497,matchup v1
+2026-12-06,Kenrich Williams,player_points,8.62,3.7,8.5,21.5,0.474,0.491,matchup v1
+2026-12-06,Kenrich Williams,player_rebounds,3.88,2.1,4.5,21.5,0.349,0.412,matchup v1
+2026-12-06,Kenrich Williams,player_assists,1.59,1.44,1.5,21.5,0.447,0.513,matchup v1
+2026-12-06,Kenrich Williams,player_threes,1.46,0.99,1.5,21.5,0.423,0.465,matchup v1
+2026-12-06,Kris Dunn,player_points,6.48,3.8,4.5,24.9,0.66,0.524,matchup v1
+2026-12-06,Kris Dunn,player_rebounds,3.4,1.93,3.5,24.9,0.437,0.424,matchup v1
+2026-12-06,Kris Dunn,player_assists,3.51,1.8,3.5,24.9,0.463,0.394,matchup v1
+2026-12-06,Kris Dunn,player_threes,0.67,0.9,0.5,24.9,0.457,0.462,matchup v1
+2026-12-06,Luka Doncic,player_points,34.58,9.12,31.5,36.7,0.609,0.515,matchup v1
+2026-12-06,Luka Doncic,player_rebounds,6.59,3.04,6.5,36.7,0.472,0.509,matchup v1
+2026-12-06,Luka Doncic,player_assists,7.4,2.92,7.5,36.7,0.457,0.458,matchup v1
+2026-12-06,Luka Doncic,player_threes,4.43,2.12,4.5,36.7,0.453,0.454,matchup v1
+2026-12-06,Matisse Thybulle,player_points,6.48,4.2,5.5,20.8,0.525,0.531,matchup v1
+2026-12-06,Matisse Thybulle,player_rebounds,2.11,1.85,2.5,20.8,0.343,0.463,matchup v1
+2026-12-06,Matisse Thybulle,player_threes,1.41,1.01,1.5,20.8,0.41,0.425,matchup v1
+2026-12-06,Max Strus,player_points,9.19,8.32,7.5,26.1,0.471,0.543,matchup v1
+2026-12-06,Max Strus,player_threes,2.36,2.3,1.5,26.1,0.557,0.5,matchup v1
+2026-12-06,Nikola Jokic,player_points,26.46,8.58,23.5,37.4,0.605,0.525,matchup v1
+2026-12-06,Nikola Jokic,player_rebounds,11.59,4.13,11.5,37.4,0.477,0.519,matchup v1
+2026-12-06,Nikola Jokic,player_assists,10.55,3.87,8.5,37.4,0.682,0.557,matchup v1
+2026-12-06,Nikola Jokic,player_threes,1.37,1.38,1.5,37.4,0.374,0.386,matchup v1
+2026-12-06,Quentin Grimes,player_points,11.21,5.81,9.5,27.3,0.564,0.471,matchup v1
+2026-12-06,Quentin Grimes,player_rebounds,2.82,1.83,2.5,27.3,0.518,0.519,matchup v1
+2026-12-06,Quentin Grimes,player_assists,2.67,1.81,2.5,27.3,0.483,0.417,matchup v1
+2026-12-06,Quentin Grimes,player_threes,1.62,1.34,1.5,27.3,0.472,0.475,matchup v1
+2026-12-06,Rudy Gobert,player_points,8.8,4.95,10.5,30.0,0.316,0.496,matchup v1
+2026-12-06,Rudy Gobert,player_rebounds,10.14,3.57,10.5,30.0,0.432,0.504,matchup v1
+2026-12-06,Rudy Gobert,player_assists,1.85,1.31,1.5,30.0,0.545,0.571,matchup v1
+2026-12-06,Rui Hachimura,player_points,14.28,6.09,13.5,32.2,0.506,0.472,matchup v1
+2026-12-06,Rui Hachimura,player_rebounds,5.14,2.79,5.5,32.2,0.401,0.492,matchup v1
+2026-12-06,Rui Hachimura,player_assists,1.63,1.29,1.5,32.2,0.481,0.538,matchup v1
+2026-12-06,Rui Hachimura,player_threes,2.25,1.36,1.5,32.2,0.65,0.589,matchup v1
+2026-12-06,Sandro Mamukelashvili,player_points,8.75,4.33,7.5,21.1,0.567,0.472,matchup v1
+2026-12-06,Sandro Mamukelashvili,player_rebounds,4.03,2.12,3.5,21.1,0.561,0.544,matchup v1
+2026-12-06,Sandro Mamukelashvili,player_threes,1.25,1.21,1.5,21.1,0.348,0.368,matchup v1
+2026-12-06,Shai Gilgeous-Alexander,player_points,32.01,7.15,30.5,34.9,0.564,0.505,matchup v1
+2026-12-06,Shai Gilgeous-Alexander,player_rebounds,4.05,2.07,4.5,34.9,0.381,0.432,matchup v1
+2026-12-06,Shai Gilgeous-Alexander,player_assists,5.64,3.05,6.5,34.9,0.345,0.421,matchup v1
+2026-12-06,Shai Gilgeous-Alexander,player_threes,2.25,1.28,1.5,34.9,0.65,0.609,matchup v1
+2026-12-06,Terrence Shannon Jr.,player_points,13.76,5.46,17.5,26.2,0.229,0.518,matchup v1
+2026-12-06,Terrence Shannon Jr.,player_rebounds,3.09,1.86,3.5,26.2,0.371,0.572,matchup v1
+2026-12-06,Terrence Shannon Jr.,player_assists,2.74,1.7,3.5,26.2,0.296,0.5,matchup v1
+2026-12-06,Terrence Shannon Jr.,player_threes,1.6,1.43,1.5,26.2,0.451,0.52,matchup v1
+2026-12-06,Trey Lyles,player_points,7.01,2.8,8.5,20.7,0.279,0.481,matchup v1
+2026-12-06,Trey Lyles,player_rebounds,4.58,2.72,5.5,20.7,0.323,0.467,matchup v1
+2026-12-06,Trey Lyles,player_threes,1.25,0.9,1.5,20.7,0.354,0.463,matchup v1
+2026-12-06,Walker Kessler,player_points,13.28,6.54,11.5,32.2,0.556,0.5,matchup v1
+2026-12-06,Walker Kessler,player_rebounds,10.72,2.96,11.5,32.2,0.388,0.495,matchup v1
+2026-12-06,Walker Kessler,player_assists,1.95,1.51,1.5,32.2,0.56,0.53,matchup v1
