@@ -1,40 +1,40 @@
 {
-  "morning_settlement": {
-    "last_ok": "2026-12-07T08:42:00-05:00",
-    "date": "2026-12-06",
-    "settled": 12,
-    "flags": 7,
-    "shadow_graded_total": 14564,
-    "nba_logs_through": "2026-12-06",
-    "nba_logs_incomplete": [
-      "MIL 2026-11-06",
-      "CLE 2026-11-07",
-      "MIN 2026-11-12",
-      "CLE 2026-11-16",
-      "NOP 2026-11-16",
-      "DEN 2026-11-24"
-    ],
-    "tracker_settled": 73,
-    "unsettled_single_source": [
-      "#640 McCain 3PM",
-      "#638 slip",
-      "#645 Bailey 3PM",
-      "#647 A. Mitchell 3PM"
-    ],
-    "tracker_unsettled": [
-      "Courtland Sutton",
-      "Rachaad White",
-      "Tee Higgins"
-    ]
-  },
-  "afternoon_card": {
-    "last_ok": "2026-12-07T15:45:00-05:00",
-    "date": "2026-12-07",
-    "slips": 2,
-    "legs": 5,
-    "shadow_rows": 703,
-    "matchup_rows": 200,
-    "nfl_shadow_rows": 153,
-    "note": "4 NBA + MNF DAL@SEA; board+pregame dispatched 14:52 (board_1453: 1771 NBA / 440 NFL), credits 18959; edge_scan 5 NBA sides +2% (1 usable: Okoro O2.5 reb); pick6 0 at 58%+; steam n/a (single snapshot); both slips boost-only (SAFE Miller U4.5 reb + MPJ U7.5 reb +184 $1.75; LONG SHOT Okoro O2.5 reb + Oubre O3.5 reb + Fears U1.5 3PM +435 $1); official NBA PDF unreachable; sportbusy listed Curry/Barrett OUT but books hang props -> not in outs; NBA logs end 12-01..12-03; 0 tracker rows"
-  }
+ "morning_settlement": {
+  "last_ok": "2026-12-08T08:30:06-05:00",
+  "date": "2026-12-07",
+  "settled": 17,
+  "flags": 6,
+  "shadow_graded_total": 14695,
+  "nba_logs_through": "2026-12-07",
+  "nba_logs_incomplete": [
+   "MIL 2026-11-06",
+   "CLE 2026-11-07",
+   "MIN 2026-11-12",
+   "CLE 2026-11-16",
+   "NOP 2026-11-16",
+   "DEN 2026-11-24"
+  ],
+  "tracker_settled": 0,
+  "unsettled_single_source": [
+   "#640 McCain 3PM",
+   "#638 slip",
+   "#645 Bailey 3PM",
+   "#647 A. Mitchell 3PM"
+  ],
+  "tracker_unsettled": [
+   "Courtland Sutton",
+   "Rachaad White",
+   "Tee Higgins"
+  ]
+ },
+ "afternoon_card": {
+  "last_ok": "2026-12-07T15:45:00-05:00",
+  "date": "2026-12-07",
+  "slips": 2,
+  "legs": 5,
+  "shadow_rows": 703,
+  "matchup_rows": 200,
+  "nfl_shadow_rows": 153,
+  "note": "4 NBA + MNF DAL@SEA; board+pregame dispatched 14:52 (board_1453: 1771 NBA / 440 NFL), credits 18959; edge_scan 5 NBA sides +2% (1 usable: Okoro O2.5 reb); pick6 0 at 58%+; steam n/a (single snapshot); both slips boost-only (SAFE Miller U4.5 reb + MPJ U7.5 reb +184 $1.75; LONG SHOT Okoro O2.5 reb + Oubre O3.5 reb + Fears U1.5 3PM +435 $1); official NBA PDF unreachable; sportbusy listed Curry/Barrett OUT but books hang props -> not in outs; NBA logs end 12-01..12-03; 0 tracker rows"
+ }
 }
