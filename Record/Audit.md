@@ -1,6 +1,6 @@
 # Audit (real money)
 
-Updated 2026-12-08 08:18 ET. Built by engine/audit.py.
+Updated 2026-12-08 17:19 ET. Built by engine/audit.py.
 
 - Settled bets: **139**, staked **$884.82**, profit **$+196.48** (+22%).
 - Without the single biggest win ($105.67): **$+90.81**. That is the number to judge the method by.
@@ -57,6 +57,6 @@ Updated 2026-12-08 08:18 ET. Built by engine/audit.py.
 
 ## Closing-line value (singles with a recorded close)
 
-- 99 bets. Average CLV **-2.9%**; beat the close **24%** of the time.
-- Our stated chance averaged 56.9%, the closing no-vig price 55.8%, and 53.5% won.
+- 103 bets. Average CLV **-3.0%**; beat the close **23%** of the time.
+- Our stated chance averaged 57.0%, the closing no-vig price 55.8%, and 53.4% won.
 - Positive average CLV over 50+ bets is the proof of an edge. Negative means the picks are not beating the market.
