@@ -30,12 +30,12 @@
   "needs_user": "confirm real DK balance (ledger $46.29 vs ~$10.69 implied by 12-08 log) and #677 payout"
  },
  "afternoon_card": {
-  "last_ok": "2026-12-08T15:30:00-05:00",
-  "date": "2026-12-08",
-  "slips": 2,
-  "legs": 4,
-  "shadow_rows": 416,
-  "matchup_rows": 127,
-  "note": "NBA Cup semis BOS@ATL 19:10, SAS@MEM 21:40; board dispatched 14:52 (board_1453: 1016 NBA rows), credits 18617; edge_scan 0; pick6 0 at 58%+; steam 00:46->14:53; SAFE Pritchard U3.5 reb + Wemby U3.5 ast +163 (boost-only $1.25-1.75); SAFE B White U2.5 3PM + Harper U4.5 ast +168 (2nd boost >=30% only, $1-1.50); no long shot (2-game slate, 4-leg concentration cap); official NBA PDF unreachable; 0 tracker rows"
+  "last_ok": "2026-12-09T15:05:00-05:00",
+  "date": "2026-12-09",
+  "slips": 0,
+  "legs": 0,
+  "shadow_rows": 0,
+  "matchup_rows": 0,
+  "note": "No NBA games (next 12-10) and no NFL; board dispatched 14:52 (0 NBA/NFL props), credits 18338; game_scan ncaab 38 games 0 qualify; no slips; bankroll conflict ($46.29 vs ~$10.69) still open"
  }
 }
