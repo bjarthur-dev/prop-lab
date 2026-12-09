@@ -2,29 +2,29 @@
 
 Opening = first saved snapshot, closing = last saved snapshot before start (no-vig consensus, Pinnacle 2x, FanDuel 1.5x).
 
-## Game moneylines (ncaab 1167, ncaaf 165, nfl 35)
-1075 games with 2+ snapshots. Brier (lower = more accurate): open 0.1657, close 0.1634 -> close more accurate.
+## Game moneylines (ncaab 1125, ncaaf 162, nfl 36)
+1034 games with 2+ snapshots. Brier (lower = more accurate): open 0.1635, close 0.1614 -> close more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
-| 1-2 pts | 194 | 47.2% | 48.7% | 53.1% | +5.9 | 3.0 |
-| 2-4 pts | 203 | 52.1% | 54.9% | 57.1% | +5.1 | 3.2 |
-| 4-8 pts | 136 | 47.3% | 52.8% | 52.9% | +5.6 | 4.0 |
+| 1-2 pts | 190 | 46.9% | 48.4% | 52.6% | +5.8 | 3.0 |
+| 2-4 pts | 191 | 51.8% | 54.7% | 56.0% | +4.2 | 3.3 |
+| 4-8 pts | 132 | 47.4% | 52.8% | 52.3% | +4.9 | 4.1 |
 | 8-100 pts | 41 | 49.7% | 61.7% | 63.4% | +13.7 | 7.4 |
 
 ## NBA player props (over side, same line at open and close)
-241 props with 2+ snapshots. Brier (lower = more accurate): open 0.2423, close 0.2446 -> open more accurate.
+243 props with 2+ snapshots. Brier (lower = more accurate): open 0.2424, close 0.2449 -> open more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
 | 1-2 pts | 58 | 50.4% | 51.8% | 50.0% | -0.4 | 6.5 |
-| 2-4 pts | 58 | 50.2% | 53.0% | 46.6% | -3.7 | 6.5 |
+| 2-4 pts | 60 | 50.2% | 53.0% | 45.0% | -5.2 | 6.4 |
 | 4-8 pts | 30 | 47.1% | 52.4% | 50.0% | +2.9 | 9.1 |
 | 8-100 pts | 6 | 46.3% | 56.2% | 16.7% | -29.7 | 20.3 |
 
 Read: if 'that side won' beats 'open said' by more than ~2x noise, line moves carry information -> bet early with the move / avoid betting against it. If close is more accurate than open, our prices should always come from the latest snapshot.
 ## NBA props by implied mean (line changes included)
-14258 player-stat-days with an open and a close snapshot (median gap 5.2 h).
+14400 player-stat-days with an open and a close snapshot (median gap 5.2 h).
 Average miss: open mean 3.06, close mean 3.05 (close more accurate).
 
 ### Found on (Oct 24 - Nov 14)
@@ -44,22 +44,22 @@ Average miss: open mean 3.06, close mean 3.05 (close more accurate).
 | ALL | 0.75-1.5 | 251 | 1.02 | +1.36 ± 0.44 | 133% |
 | ALL | 1.5-99 | 111 | 2.32 | +1.47 ± 0.73 | 63% |
 
-### Forward test (from Nov 15, 7785 so far)
+### Forward test (from Nov 15, 7927 so far)
 | stat | mean moved by | n | avg move | result vs open, in move direction | share of move realised |
 |---|---|---|---|---|---|
 | 3pm | 0.25-0.75 | 29 | 0.32 | +0.47 ± 0.32 | 148% |
-| ast | 0.25-0.75 | 152 | 0.38 | +0.48 ± 0.19 | 126% |
-| ast | 0.75-1.5 | 15 | 0.90 | +0.33 ± 0.69 | 37% |
-| pra | 0.25-0.75 | 293 | 0.45 | +0.06 ± 0.45 | 14% |
-| pra | 0.75-1.5 | 100 | 0.99 | +0.48 ± 0.76 | 49% |
-| pra | 1.5-99 | 32 | 2.35 | +2.25 ± 1.38 | 95% |
-| pts | 0.25-0.75 | 422 | 0.46 | -0.02 ± 0.32 | -4% |
-| pts | 0.75-1.5 | 199 | 0.99 | +0.93 ± 0.50 | 95% |
-| pts | 1.5-99 | 50 | 2.11 | +2.57 ± 0.83 | 121% |
-| reb | 0.25-0.75 | 204 | 0.38 | +0.39 ± 0.20 | 105% |
+| ast | 0.25-0.75 | 155 | 0.38 | +0.48 ± 0.19 | 127% |
+| ast | 0.75-1.5 | 16 | 0.93 | +0.33 ± 0.65 | 36% |
+| pra | 0.25-0.75 | 304 | 0.46 | -0.13 ± 0.45 | -28% |
+| pra | 0.75-1.5 | 105 | 0.99 | +0.42 ± 0.72 | 43% |
+| pra | 1.5-99 | 35 | 2.37 | +2.26 ± 1.26 | 95% |
+| pts | 0.25-0.75 | 429 | 0.46 | -0.02 ± 0.31 | -4% |
+| pts | 0.75-1.5 | 206 | 0.99 | +0.82 ± 0.49 | 82% |
+| pts | 1.5-99 | 51 | 2.12 | +2.53 ± 0.81 | 120% |
+| reb | 0.25-0.75 | 209 | 0.38 | +0.37 ± 0.20 | 99% |
 | reb | 0.75-1.5 | 18 | 0.95 | +0.12 ± 0.82 | 13% |
-| ALL | 0.25-0.75 | 1100 | 0.43 | +0.16 ± 0.18 | 38% |
-| ALL | 0.75-1.5 | 332 | 0.98 | +0.73 ± 0.38 | 74% |
-| ALL | 1.5-99 | 85 | 2.19 | +2.41 ± 0.71 | 110% |
+| ALL | 0.25-0.75 | 1126 | 0.43 | +0.11 ± 0.18 | 25% |
+| ALL | 0.75-1.5 | 345 | 0.98 | +0.64 ± 0.37 | 65% |
+| ALL | 1.5-99 | 89 | 2.20 | +2.39 ± 0.68 | 108% |
 
 Share realised ~100% = the move was right and the close is fair; >100% = moves under-react (bet with moves early); <0% = moves are noise/overreaction.
