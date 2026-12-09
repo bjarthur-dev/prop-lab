@@ -1,417 +1,417 @@
-player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,p_blend,decision,blend_edge_pts,path,why,stake_pct
-Aaron Wiggins,ATL,BOS,ast,1.5,over,betmgm,-160.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.668,0.64,0.028,0.594,3.0,0.615,8.6,2.11,7.5,-2.2,0.598,WATCH,-1.71,,edge below the Rules §3 bar,0.0
-Aaron Wiggins,ATL,BOS,ast,1.5,under,draftkings,146.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.332,0.36,0.028,0.422,3.0,0.407,-18.4,-2.99,-9.0,1.5,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,ast,2.5,over,espnbet,145.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.445,0.417,0.028,0.391,1.0,0.408,9.0,1.47,5.4,-1.7,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,ast,2.5,under,betrivers,-190.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.555,0.583,0.028,0.618,1.0,0.655,-15.3,-4.0,-6.3,-3.7,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,fg3m,2.5,over,pinnacle,-115.0,2026-12-08T14:53:32-05:00,29.6,2.34,0.435,0.408,0.028,0.532,7.0,0.535,-18.6,-3.98,-9.6,-0.3,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,fg3m,2.5,under,betmgm,105.0,2026-12-08T14:53:32-05:00,29.6,2.34,0.565,0.592,0.028,0.472,7.0,0.488,15.7,3.07,9.3,-1.6,0.5,WATCH,1.17,,edge below the Rules §3 bar,0.0
-Aaron Wiggins,ATL,BOS,pra,20.5,over,betonlineag,-103.0,2026-12-08T14:53:32-05:00,29.6,20.04,0.467,0.439,0.028,0.49,5.0,0.507,-7.9,-1.6,-2.3,-1.8,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,pra,20.5,under,betmgm,-115.0,2026-12-08T14:53:32-05:00,29.6,20.04,0.533,0.561,0.028,0.515,5.0,0.535,-0.4,-0.09,1.8,-2.0,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,pts,13.5,over,betrivers,-129.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.484,0.457,0.028,0.528,1.0,0.563,-14.0,-3.16,-4.4,-3.5,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,pts,13.5,under,fanduel,-102.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.516,0.543,0.028,0.477,1.0,0.505,2.1,0.42,3.8,-2.8,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,pts,14.5,over,betonlineag,104.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.421,0.394,0.028,0.482,5.0,0.49,-14.0,-2.75,-6.1,-0.8,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,pts,14.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.579,0.607,0.028,0.52,5.0,0.524,10.5,2.19,5.8,-0.4,0.536,WATCH,1.26,,edge below the Rules §3 bar,0.0
-Aaron Wiggins,ATL,BOS,reb,3.5,over,betonlineag,-122.0,2026-12-08T14:53:32-05:00,29.6,4.1,0.562,0.534,0.028,0.521,6.0,0.55,2.2,0.49,4.0,-2.8,,PASS,,,no edge,0.0
-Aaron Wiggins,ATL,BOS,reb,3.5,under,fanduel,100.0,2026-12-08T14:53:32-05:00,29.6,4.1,0.438,0.466,0.028,0.48,6.0,0.5,-12.4,-2.47,-4.1,-2.0,,PASS,,,no edge,0.0
-Baylor Scheierman,BOS,ATL,ast,0.5,over,espnbet,-225.0,2026-12-08T14:53:32-05:00,18.1,1.5,0.728,0.7,0.028,0.647,1.0,0.692,5.2,1.43,8.1,-4.5,,PASS,,,no edge,0.0
-Baylor Scheierman,BOS,ATL,ast,0.5,under,espnbet,165.0,2026-12-08T14:53:32-05:00,18.1,1.5,0.272,0.3,0.028,0.353,1.0,0.377,-28.0,-4.22,-8.1,-2.5,,PASS,,,no edge,0.0
-Baylor Scheierman,BOS,ATL,fg3m,0.5,over,betmgm,-210.0,2026-12-08T14:53:32-05:00,18.1,1.16,0.679,0.651,0.028,0.647,2.0,0.677,0.2,0.05,3.1,-3.0,,PASS,,,no edge,0.0
-Baylor Scheierman,BOS,ATL,fg3m,0.5,under,draftkings,166.0,2026-12-08T14:53:32-05:00,18.1,1.16,0.321,0.349,0.028,0.36,2.0,0.376,-14.5,-2.18,-3.8,-1.6,,PASS,,,no edge,0.0
-Baylor Scheierman,BOS,ATL,pra,8.5,over,betonlineag,-122.0,2026-12-08T14:53:32-05:00,18.1,10.85,0.652,0.624,0.028,0.521,2.0,0.55,18.6,4.09,13.0,-2.8,0.552,WATCH,0.25,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Baylor Scheierman,BOS,ATL,pra,8.5,under,draftkings,-104.0,2026-12-08T14:53:32-05:00,18.1,10.85,0.348,0.376,0.028,0.482,2.0,0.51,-31.7,-6.47,-13.3,-2.8,,PASS,,,no edge,0.0
-Baylor Scheierman,BOS,ATL,pts,4.5,over,betmgm,-125.0,2026-12-08T14:53:32-05:00,18.1,5.9,0.6,0.572,0.028,0.531,4.0,0.556,8.0,1.78,6.9,-2.4,0.538,WATCH,-1.72,,edge below the Rules §3 bar,0.0
-Baylor Scheierman,BOS,ATL,pts,4.5,under,draftkings,103.0,2026-12-08T14:53:32-05:00,18.1,5.9,0.4,0.428,0.028,0.471,4.0,0.493,-18.8,-3.71,-7.1,-2.2,,PASS,,,no edge,0.0
-Baylor Scheierman,BOS,ATL,reb,2.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,18.1,3.46,0.617,0.59,0.028,0.526,2.0,0.556,11.1,2.48,9.2,-3.0,0.547,WATCH,-0.83,,edge below the Rules §3 bar,0.0
-Baylor Scheierman,BOS,ATL,reb,2.5,under,draftkings,100.0,2026-12-08T14:53:32-05:00,18.1,3.46,0.383,0.41,0.028,0.48,2.0,0.5,-23.5,-4.7,-9.7,-2.0,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,ast,6.5,over,betrivers,-132.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.404,0.376,0.028,0.55,6.0,0.569,-29.0,-6.61,-14.6,-1.9,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,ast,6.5,under,pinnacle,114.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.596,0.624,0.028,0.454,6.0,0.467,27.6,5.16,14.3,-1.4,0.503,WATCH,3.58,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cam Spencer,MEM,SAS,ast,7.5,over,betmgm,110.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.302,0.275,0.028,0.442,1.0,0.476,-36.5,-6.95,-14.0,-3.4,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,ast,7.5,under,betmgm,-150.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.698,0.726,0.028,0.558,1.0,0.6,16.3,3.9,14.0,-4.2,0.604,WATCH,0.37,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cam Spencer,MEM,SAS,fg3m,1.5,over,pinnacle,-181.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.567,0.539,0.028,0.602,1.0,0.644,-12.0,-3.09,-3.5,-4.2,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,fg3m,1.5,under,pinnacle,135.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.433,0.461,0.028,0.398,1.0,0.426,1.8,0.3,3.5,-2.8,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,fg3m,2.5,over,betonlineag,132.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.321,0.293,0.028,0.418,5.0,0.431,-25.6,-4.41,-9.7,-1.3,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,fg3m,2.5,under,betmgm,-160.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.679,0.707,0.028,0.592,5.0,0.615,10.4,2.55,8.8,-2.4,0.621,WATCH,0.56,,edge below the Rules §3 bar,0.0
-Cam Spencer,MEM,SAS,pra,26.5,over,fanduel,-120.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.281,0.254,0.028,0.51,1.0,0.545,-48.4,-10.56,-22.9,-3.5,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,pra,26.5,under,fanduel,-110.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.719,0.746,0.028,0.49,1.0,0.524,37.2,7.79,22.9,-3.4,0.55,WATCH,2.59,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cam Spencer,MEM,SAS,pra,27.5,over,betonlineag,-108.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.249,0.221,0.028,0.49,3.0,0.519,-52.1,-10.82,-24.1,-2.9,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,pra,27.5,under,draftkings,-120.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.751,0.779,0.028,0.51,3.0,0.545,37.7,8.23,24.1,-3.5,0.561,WATCH,1.58,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cam Spencer,MEM,SAS,pra,28.5,over,espnbet,115.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.219,0.191,0.028,0.437,1.0,0.465,-53.0,-9.85,-21.8,-2.8,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,pra,28.5,under,espnbet,-150.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.781,0.809,0.028,0.563,1.0,0.6,30.2,7.25,21.8,-3.7,0.622,WATCH,2.17,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cam Spencer,MEM,SAS,pts,15.5,over,pinnacle,-102.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.302,0.274,0.028,0.508,2.0,0.505,-40.2,-8.11,-20.6,0.3,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,pts,15.5,under,espnbet,-110.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.698,0.726,0.028,0.511,2.0,0.524,33.2,6.96,18.7,-1.3,0.543,WATCH,1.91,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cam Spencer,MEM,SAS,pts,16.5,over,williamhill_us,-104.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.256,0.229,0.028,0.488,4.0,0.51,-49.7,-10.13,-23.1,-2.2,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,pts,16.5,under,betrivers,-117.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.744,0.771,0.028,0.516,4.0,0.539,37.9,8.17,22.8,-2.4,0.577,WATCH,3.77,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cam Spencer,MEM,SAS,reb,3.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,27.8,3.32,0.438,0.41,0.028,0.51,6.0,0.512,-14.5,-2.97,-7.2,-0.2,,PASS,,,no edge,0.0
-Cam Spencer,MEM,SAS,reb,3.5,under,betrivers,-109.0,2026-12-08T14:53:32-05:00,27.8,3.32,0.562,0.59,0.028,0.498,6.0,0.522,7.8,1.63,6.5,-2.4,0.513,WATCH,-0.85,,edge below the Rules §3 bar,0.0
-Cedric Coward,MEM,SAS,ast,3.5,over,pinnacle,122.0,2026-12-08T14:53:32-05:00,27.6,2.83,0.349,0.321,0.028,0.455,7.0,0.45,-22.5,-4.05,-10.6,0.5,,PASS,,,no edge,0.0
-Cedric Coward,MEM,SAS,ast,3.5,under,betrivers,-129.0,2026-12-08T14:53:32-05:00,27.6,2.83,0.651,0.679,0.028,0.545,7.0,0.563,15.5,3.5,10.6,-1.9,0.587,WATCH,2.34,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cedric Coward,MEM,SAS,fg3m,1.5,over,betrivers,-177.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.534,0.506,0.028,0.61,6.0,0.639,-16.5,-4.21,-7.6,-2.9,,PASS,,,no edge,0.0
-Cedric Coward,MEM,SAS,fg3m,1.5,under,fanduel,146.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.466,0.494,0.028,0.393,6.0,0.407,14.7,2.39,7.3,-1.3,0.414,WATCH,0.77,,edge below the Rules §3 bar,0.0
-Cedric Coward,MEM,SAS,fg3m,2.5,over,betmgm,140.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.288,0.26,0.028,0.389,1.0,0.417,-30.8,-5.14,-10.1,-2.8,,PASS,,,no edge,0.0
-Cedric Coward,MEM,SAS,fg3m,2.5,under,betmgm,-190.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.712,0.74,0.028,0.611,1.0,0.655,8.6,2.26,10.1,-4.4,0.644,WATCH,-1.1,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cedric Coward,MEM,SAS,pra,27.5,over,draftkings,-116.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.296,0.268,0.028,0.51,5.0,0.537,-44.9,-9.65,-21.4,-2.7,,PASS,,,no edge,0.0
-Cedric Coward,MEM,SAS,pra,27.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.704,0.732,0.028,0.492,5.0,0.512,37.5,7.68,21.2,-2.0,0.549,WATCH,3.72,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cedric Coward,MEM,SAS,pra,28.5,over,fanduel,-104.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.262,0.234,0.028,0.476,1.0,0.51,-48.5,-9.9,-21.3,-3.4,,PASS,,,no edge,0.0
-Cedric Coward,MEM,SAS,pra,28.5,under,fanduel,-128.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.738,0.766,0.028,0.524,1.0,0.561,31.4,7.05,21.3,-3.7,0.591,WATCH,2.92,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cedric Coward,MEM,SAS,pts,16.5,over,draftkings,-109.0,2026-12-08T14:53:32-05:00,27.6,13.58,0.314,0.286,0.028,0.511,7.0,0.522,-39.9,-8.32,-19.7,-1.0,,PASS,,,no edge,0.0
-Cedric Coward,MEM,SAS,pts,16.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,27.6,13.58,0.686,0.714,0.028,0.494,7.0,0.512,34.0,6.97,19.2,-1.8,0.543,WATCH,3.07,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Cedric Coward,MEM,SAS,reb,7.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,27.6,6.53,0.373,0.345,0.028,0.486,7.0,0.505,-26.1,-5.27,-11.3,-1.9,,PASS,,,no edge,0.0
-Cedric Coward,MEM,SAS,reb,7.5,under,espnbet,-120.0,2026-12-08T14:53:32-05:00,27.6,6.53,0.627,0.655,0.028,0.515,7.0,0.545,14.9,3.25,11.2,-3.0,0.541,WATCH,-0.4,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Corey Kispert,ATL,BOS,ast,1.5,over,espnbet,135.0,2026-12-08T14:53:32-05:00,14.8,1.18,0.343,0.315,0.028,0.394,1.0,0.426,-19.3,-3.29,-5.1,-3.2,,PASS,,,no edge,0.0
-Corey Kispert,ATL,BOS,ast,1.5,under,espnbet,-190.0,2026-12-08T14:53:32-05:00,14.8,1.18,0.657,0.685,0.028,0.606,1.0,0.655,0.2,0.06,5.1,-4.9,,PASS,,,no edge,0.0
-Corey Kispert,ATL,BOS,fg3m,1.5,over,betrivers,-137.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.383,0.355,0.028,0.553,5.0,0.578,-33.8,-7.81,-17.0,-2.5,,PASS,,,no edge,0.0
-Corey Kispert,ATL,BOS,fg3m,1.5,under,draftkings,114.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.617,0.645,0.028,0.451,5.0,0.467,32.1,6.0,16.6,-1.6,0.492,WATCH,2.48,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Corey Kispert,ATL,BOS,fg3m,2.5,over,pinnacle,209.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.187,0.159,0.028,0.303,1.0,0.324,-42.4,-5.48,-11.6,-2.1,,PASS,,,no edge,0.0
-Corey Kispert,ATL,BOS,fg3m,2.5,under,pinnacle,-294.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.813,0.841,0.028,0.697,1.0,0.746,9.0,2.69,11.6,-4.9,0.733,WATCH,-1.28,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Corey Kispert,ATL,BOS,pra,12.5,over,betonlineag,-102.0,2026-12-08T14:53:32-05:00,14.8,10.54,0.36,0.333,0.028,0.478,2.0,0.505,-28.6,-5.78,-11.7,-2.7,,PASS,,,no edge,0.0
-Corey Kispert,ATL,BOS,pra,12.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,14.8,10.54,0.64,0.667,0.028,0.525,2.0,0.556,15.1,3.36,11.5,-3.1,0.553,WATCH,-0.29,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Corey Kispert,ATL,BOS,pts,8.5,over,pinnacle,-104.0,2026-12-08T14:53:32-05:00,14.8,7.27,0.373,0.345,0.028,0.505,7.0,0.51,-26.8,-5.48,-13.2,-0.5,,PASS,,,no edge,0.0
-Corey Kispert,ATL,BOS,pts,8.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,14.8,7.27,0.627,0.655,0.028,0.51,7.0,0.512,22.4,4.6,11.7,-0.2,0.543,WATCH,3.04,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Corey Kispert,ATL,BOS,reb,1.5,over,espnbet,-165.0,2026-12-08T14:53:32-05:00,14.8,2.08,0.561,0.533,0.028,0.587,1.0,0.623,-9.9,-2.46,-2.6,-3.6,,PASS,,,no edge,0.0
-Corey Kispert,ATL,BOS,reb,1.5,under,betonlineag,127.0,2026-12-08T14:53:32-05:00,14.8,2.08,0.439,0.467,0.028,0.417,1.0,0.441,-0.4,-0.06,2.2,-2.4,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,ast,5.5,over,betrivers,-105.0,2026-12-08T14:53:32-05:00,28.7,5.16,0.43,0.402,0.028,0.503,7.0,0.512,-16.1,-3.29,-7.3,-0.9,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,ast,5.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,28.7,5.16,0.57,0.598,0.028,0.497,7.0,0.524,8.8,1.85,7.3,-2.7,0.525,WATCH,0.13,,edge below the Rules §3 bar,0.0
-De'Aaron Fox,SAS,MEM,fg3m,0.5,over,fanatics,-210.0,2026-12-08T14:53:32-05:00,28.7,1.27,0.722,0.694,0.028,0.651,4.0,0.677,6.6,1.8,7.1,-2.6,0.66,WATCH,-1.72,,edge below the Rules §3 bar,0.0
-De'Aaron Fox,SAS,MEM,fg3m,0.5,under,espnbet,175.0,2026-12-08T14:53:32-05:00,28.7,1.27,0.278,0.306,0.028,0.355,4.0,0.364,-23.7,-3.44,-7.8,-0.8,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pra,22.5,over,draftkings,-124.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.499,0.471,0.028,0.535,1.0,0.554,-9.9,-2.2,-3.6,-1.9,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pra,22.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.501,0.529,0.028,0.482,1.0,0.5,0.3,0.05,2.0,-1.8,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pra,23.5,over,betrivers,-103.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.448,0.42,0.028,0.483,4.0,0.507,-11.7,-2.38,-3.5,-2.4,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pra,23.5,under,fanduel,-118.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.552,0.58,0.028,0.519,4.0,0.541,2.0,0.44,3.4,-2.3,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pts,12.5,over,betmgm,-155.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.559,0.531,0.028,0.567,1.0,0.608,-8.1,-1.97,-0.8,-4.1,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pts,12.5,under,betmgm,115.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.441,0.469,0.028,0.433,1.0,0.465,-5.1,-0.95,0.8,-3.2,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pts,13.5,over,draftkings,-104.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.494,0.466,0.028,0.507,6.0,0.51,-3.1,-0.63,-1.2,-0.3,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,pts,13.5,under,pinnacle,-107.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.506,0.534,0.028,0.498,6.0,0.517,-2.1,-0.44,0.7,-1.8,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,reb,3.5,over,pinnacle,-126.0,2026-12-08T14:53:32-05:00,28.7,3.69,0.494,0.466,0.028,0.54,7.0,0.558,-11.3,-2.53,-4.6,-1.8,,PASS,,,no edge,0.0
-De'Aaron Fox,SAS,MEM,reb,3.5,under,fanduel,110.0,2026-12-08T14:53:32-05:00,28.7,3.69,0.506,0.534,0.028,0.466,7.0,0.476,6.2,1.18,4.0,-1.0,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,ast,4.5,over,fanduel,-140.0,2026-12-08T14:53:32-05:00,31.4,4.9,0.537,0.509,0.028,0.554,7.0,0.583,-8.0,-1.86,-1.7,-2.9,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,ast,4.5,under,betonlineag,118.0,2026-12-08T14:53:32-05:00,31.4,4.9,0.463,0.491,0.028,0.448,7.0,0.459,1.0,0.18,1.6,-1.1,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,fg3m,1.5,over,betmgm,-190.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.653,0.625,0.028,0.613,1.0,0.655,-0.3,-0.07,4.0,-4.2,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,fg3m,1.5,under,betrivers,140.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.347,0.375,0.028,0.389,1.0,0.417,-16.8,-2.8,-4.2,-2.8,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,fg3m,2.5,over,pinnacle,142.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.405,0.377,0.028,0.398,5.0,0.413,-2.0,-0.32,0.7,-1.5,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,fg3m,2.5,under,draftkings,-174.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.595,0.623,0.028,0.604,5.0,0.635,-6.3,-1.61,-0.9,-3.1,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,pra,20.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.619,0.592,0.028,0.526,1.0,0.556,11.5,2.55,9.3,-2.9,0.54,WATCH,-1.54,,edge below the Rules §3 bar,0.0
-Derrick White,BOS,ATL,pra,20.5,under,draftkings,-102.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.381,0.408,0.028,0.48,1.0,0.505,-24.6,-4.98,-9.9,-2.5,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,pra,21.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.565,0.537,0.028,0.48,3.0,0.505,11.8,2.39,8.5,-2.5,0.496,WATCH,-0.93,,edge below the Rules §3 bar,0.0
-Derrick White,BOS,ATL,pra,21.5,under,betrivers,-114.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.435,0.463,0.028,0.523,3.0,0.533,-18.3,-3.89,-8.7,-1.0,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,pts,12.5,over,espnbet,-105.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.594,0.566,0.028,0.508,6.0,0.512,16.0,3.28,8.6,-0.5,0.524,WATCH,1.16,,edge below the Rules §3 bar,0.0
-Derrick White,BOS,ATL,pts,12.5,under,betrivers,-104.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.406,0.434,0.028,0.5,6.0,0.51,-20.4,-4.16,-9.5,-0.9,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,pts,13.5,over,pinnacle,117.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.527,0.499,0.028,0.431,1.0,0.461,14.3,2.63,9.5,-3.0,0.44,WATCH,-2.1,,edge below the Rules §3 bar,0.0
-Derrick White,BOS,ATL,pts,13.5,under,pinnacle,-155.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.473,0.501,0.028,0.569,1.0,0.608,-22.1,-5.38,-9.5,-3.9,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,reb,3.5,over,draftkings,100.0,2026-12-08T14:53:32-05:00,31.4,3.83,0.522,0.494,0.028,0.478,8.0,0.5,4.4,0.88,4.4,-2.2,,PASS,,,no edge,0.0
-Derrick White,BOS,ATL,reb,3.5,under,williamhill_us,-118.0,2026-12-08T14:53:32-05:00,31.4,3.83,0.478,0.506,0.028,0.523,8.0,0.541,-11.7,-2.53,-4.5,-1.8,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,ast,2.5,over,draftkings,-108.0,2026-12-08T14:53:32-05:00,29.5,2.6,0.48,0.452,0.028,0.5,5.0,0.519,-7.5,-1.56,-2.0,-1.9,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,ast,2.5,under,fanduel,-112.0,2026-12-08T14:53:32-05:00,29.5,2.6,0.52,0.548,0.028,0.5,5.0,0.528,-1.6,-0.35,2.0,-2.8,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,fg3m,1.5,over,betmgm,-130.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.556,0.528,0.028,0.566,6.0,0.565,-1.6,-0.36,-1.0,0.1,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,fg3m,1.5,under,draftkings,117.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.444,0.472,0.028,0.435,6.0,0.461,-3.7,-0.68,0.8,-2.5,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,fg3m,2.5,over,pinnacle,200.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.304,0.276,0.028,0.312,1.0,0.333,-8.9,-1.19,-0.8,-2.2,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,fg3m,2.5,under,pinnacle,-279.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.696,0.724,0.028,0.688,1.0,0.736,-5.4,-1.59,0.8,-4.8,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pra,17.5,over,draftkings,-109.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.513,0.485,0.028,0.51,3.0,0.522,-1.7,-0.35,0.3,-1.1,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pra,17.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.487,0.515,0.028,0.505,3.0,0.512,-4.9,-1.0,-1.8,-0.7,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pra,18.5,over,betrivers,100.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.454,0.426,0.028,0.472,1.0,0.5,-9.3,-1.85,-1.8,-2.8,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pra,18.5,under,fanduel,-130.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.546,0.574,0.028,0.536,1.0,0.565,-3.4,-0.76,1.0,-2.9,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pts,10.5,over,draftkings,-128.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.558,0.53,0.028,0.533,2.0,0.561,-0.5,-0.12,2.6,-2.9,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pts,10.5,under,draftkings,101.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.442,0.47,0.028,0.467,2.0,0.498,-11.2,-2.24,-2.6,-3.0,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pts,11.5,over,pinnacle,-101.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.483,0.455,0.028,0.493,4.0,0.502,-3.9,-0.77,-1.0,-0.9,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,pts,11.5,under,fanduel,-114.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.517,0.545,0.028,0.522,4.0,0.533,-3.0,-0.63,-0.5,-1.1,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,reb,3.5,over,betmgm,-120.0,2026-12-08T14:53:32-05:00,29.5,3.8,0.515,0.487,0.028,0.524,6.0,0.545,-5.7,-1.24,-0.9,-2.2,,PASS,,,no edge,0.0
-Devin Vassell,SAS,MEM,reb,3.5,under,betrivers,106.0,2026-12-08T14:53:32-05:00,29.5,3.8,0.485,0.513,0.028,0.481,6.0,0.485,0.0,0.0,0.5,-0.5,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,ast,4.5,over,fanduel,120.0,2026-12-08T14:53:32-05:00,28.2,3.95,0.388,0.36,0.028,0.446,7.0,0.455,-14.6,-2.66,-5.8,-0.8,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,ast,4.5,under,draftkings,-142.0,2026-12-08T14:53:32-05:00,28.2,3.95,0.612,0.64,0.028,0.554,7.0,0.587,4.3,1.01,5.8,-3.3,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,fg3m,1.5,over,draftkings,163.0,2026-12-08T14:53:32-05:00,28.2,1.08,0.319,0.291,0.028,0.375,7.0,0.38,-16.2,-2.47,-5.6,-0.5,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,fg3m,1.5,under,pinnacle,-198.0,2026-12-08T14:53:32-05:00,28.2,1.08,0.681,0.709,0.028,0.632,7.0,0.664,2.6,0.68,4.9,-3.2,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,pra,27.5,over,betrivers,-118.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.292,0.264,0.028,0.52,1.0,0.541,-46.0,-9.96,-22.8,-2.1,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,pra,27.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.708,0.736,0.028,0.496,1.0,0.512,38.2,7.82,21.2,-1.6,0.556,WATCH,4.43,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Dylan Harper,SAS,MEM,pra,28.5,over,pinnacle,106.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.257,0.229,0.028,0.48,4.0,0.485,-47.0,-9.13,-22.3,-0.5,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,pra,28.5,under,draftkings,-124.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.743,0.771,0.028,0.524,4.0,0.554,34.2,7.57,21.9,-3.0,0.582,WATCH,2.79,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Dylan Harper,SAS,MEM,pts,18.5,over,betrivers,-114.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.276,0.248,0.028,0.52,3.0,0.533,-48.2,-10.27,-24.4,-1.2,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,pts,18.5,under,draftkings,-102.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.724,0.752,0.028,0.481,3.0,0.505,43.4,8.76,24.3,-2.4,0.553,WATCH,4.85,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Dylan Harper,SAS,MEM,pts,19.5,over,betonlineag,-101.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.234,0.206,0.028,0.475,3.0,0.502,-53.4,-10.73,-24.1,-2.7,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,pts,19.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.766,0.794,0.028,0.528,3.0,0.556,37.8,8.41,23.8,-2.8,0.595,WATCH,3.93,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Dylan Harper,SAS,MEM,reb,4.5,over,pinnacle,-108.0,2026-12-08T14:53:32-05:00,28.2,4.35,0.451,0.423,0.028,0.5,7.0,0.519,-13.1,-2.71,-4.9,-1.9,,PASS,,,no edge,0.0
-Dylan Harper,SAS,MEM,reb,4.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,28.2,4.35,0.549,0.577,0.028,0.5,7.0,0.524,4.7,0.99,4.9,-2.4,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,ast,5.5,over,espnbet,-105.0,2026-12-08T14:53:32-05:00,33.0,5.47,0.478,0.45,0.028,0.504,7.0,0.512,-6.7,-1.38,-2.6,-0.8,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,ast,5.5,under,betrivers,-110.0,2026-12-08T14:53:32-05:00,33.0,5.47,0.522,0.55,0.028,0.5,7.0,0.524,-0.3,-0.06,2.2,-2.4,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,fg3m,0.5,over,betonlineag,112.0,2026-12-08T14:53:32-05:00,33.0,0.6,0.465,0.437,0.028,0.455,3.0,0.472,-1.3,-0.25,1.0,-1.6,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,fg3m,0.5,under,espnbet,-140.0,2026-12-08T14:53:32-05:00,33.0,0.6,0.535,0.563,0.028,0.552,3.0,0.583,-8.4,-1.95,-1.8,-3.1,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,pra,23.5,over,fanduel,-114.0,2026-12-08T14:53:32-05:00,33.0,23.83,0.507,0.479,0.028,0.503,5.0,0.533,-4.8,-1.02,0.4,-3.0,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,pra,23.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,33.0,23.83,0.493,0.521,0.028,0.498,5.0,0.512,-3.8,-0.78,-0.5,-1.4,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,pts,9.5,over,fanduel,-108.0,2026-12-08T14:53:32-05:00,33.0,11.07,0.597,0.57,0.028,0.507,8.0,0.519,15.1,3.13,9.1,-1.3,0.522,WATCH,0.3,,edge below the Rules §3 bar,0.0
-Dyson Daniels,ATL,BOS,pts,9.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,33.0,11.07,0.403,0.43,0.028,0.5,8.0,0.5,-19.5,-3.9,-9.8,0.0,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,reb,7.5,over,betmgm,-135.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.458,0.43,0.028,0.547,4.0,0.574,-20.2,-4.64,-8.9,-2.7,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,reb,7.5,under,draftkings,108.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.542,0.57,0.028,0.455,4.0,0.481,12.7,2.43,8.7,-2.6,0.486,WATCH,0.54,,edge below the Rules §3 bar,0.0
-Dyson Daniels,ATL,BOS,reb,8.5,over,pinnacle,127.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.36,0.332,0.028,0.442,2.0,0.441,-18.4,-3.24,-8.2,0.1,,PASS,,,no edge,0.0
-Dyson Daniels,ATL,BOS,reb,8.5,under,betrivers,-148.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.64,0.668,0.028,0.576,2.0,0.597,7.3,1.74,6.4,-2.1,0.592,WATCH,-0.45,,edge below the Rules §3 bar,0.0
-Isaiah Stewart,MEM,SAS,ast,0.5,over,espnbet,-145.0,2026-12-08T14:53:32-05:00,21.9,1.1,0.624,0.596,0.028,0.554,1.0,0.592,5.5,1.3,7.0,-3.8,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,ast,0.5,under,espnbet,110.0,2026-12-08T14:53:32-05:00,21.9,1.1,0.376,0.404,0.028,0.446,1.0,0.476,-21.1,-4.02,-7.0,-3.0,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,fg3m,0.5,over,betonlineag,-149.0,2026-12-08T14:53:32-05:00,21.9,0.81,0.558,0.53,0.028,0.578,3.0,0.598,-6.7,-1.61,-2.0,-2.0,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,fg3m,0.5,under,betrivers,125.0,2026-12-08T14:53:32-05:00,21.9,0.81,0.442,0.47,0.028,0.425,3.0,0.444,-0.6,-0.1,1.7,-2.0,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,pra,14.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.538,0.51,0.028,0.52,1.0,0.556,-3.1,-0.69,1.8,-3.5,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,pra,14.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.462,0.49,0.028,0.48,1.0,0.512,-9.9,-2.02,-1.8,-3.2,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,pra,15.5,over,betonlineag,-102.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.481,0.453,0.028,0.475,1.0,0.505,-4.7,-0.94,0.7,-3.0,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,pra,15.5,under,betonlineag,-127.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.519,0.547,0.028,0.525,1.0,0.559,-7.3,-1.63,-0.7,-3.4,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,pts,9.5,over,fanduel,100.0,2026-12-08T14:53:32-05:00,21.9,9.85,0.502,0.474,0.028,0.496,6.0,0.5,0.4,0.07,0.5,-0.4,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,pts,9.5,under,draftkings,-111.0,2026-12-08T14:53:32-05:00,21.9,9.85,0.498,0.526,0.028,0.511,6.0,0.526,-5.3,-1.12,-1.3,-1.5,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,reb,4.5,over,betonlineag,104.0,2026-12-08T14:53:32-05:00,21.9,4.43,0.459,0.431,0.028,0.476,5.0,0.49,-6.3,-1.24,-1.7,-1.5,,PASS,,,no edge,0.0
-Isaiah Stewart,MEM,SAS,reb,4.5,under,betrivers,-115.0,2026-12-08T14:53:32-05:00,21.9,4.43,0.541,0.569,0.028,0.531,5.0,0.535,1.1,0.24,1.0,-0.4,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,ast,5.5,over,draftkings,-130.0,2026-12-08T14:53:32-05:00,33.7,6.49,0.612,0.584,0.028,0.535,7.0,0.565,8.3,1.87,7.6,-3.0,0.54,WATCH,-2.5,,edge below the Rules §3 bar,0.0
-Jalen Johnson,ATL,BOS,ast,5.5,under,betmgm,110.0,2026-12-08T14:53:32-05:00,33.7,6.49,0.388,0.416,0.028,0.468,7.0,0.476,-18.5,-3.52,-8.0,-0.8,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,fg3m,1.5,over,betrivers,138.0,2026-12-08T14:53:32-05:00,33.7,1.37,0.419,0.391,0.028,0.408,7.0,0.42,-0.3,-0.05,1.0,-1.2,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,fg3m,1.5,under,betmgm,-145.0,2026-12-08T14:53:32-05:00,33.7,1.37,0.581,0.609,0.028,0.594,7.0,0.592,-1.8,-0.43,-1.2,0.2,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,pra,36.5,over,pinnacle,-113.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.452,0.424,0.028,0.509,5.0,0.531,-14.8,-3.14,-5.7,-2.2,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,pra,36.5,under,fanduel,-110.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.548,0.576,0.028,0.493,5.0,0.524,4.6,0.97,5.5,-3.1,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,pra,37.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.416,0.388,0.028,0.48,1.0,0.512,-18.8,-3.85,-6.4,-3.2,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,pra,37.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.584,0.612,0.028,0.52,1.0,0.556,5.2,1.14,6.4,-3.5,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,pts,20.5,over,draftkings,-118.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.446,0.418,0.028,0.524,5.0,0.541,-17.6,-3.82,-7.8,-1.8,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,pts,20.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.554,0.582,0.028,0.477,5.0,0.5,10.8,2.17,7.7,-2.3,0.502,WATCH,0.22,,edge below the Rules §3 bar,0.0
-Jalen Johnson,ATL,BOS,pts,21.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.395,0.367,0.028,0.48,1.0,0.505,-21.8,-4.4,-8.5,-2.5,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,pts,21.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.605,0.633,0.028,0.528,1.0,0.556,8.9,1.98,7.7,-2.7,0.552,WATCH,-0.36,,edge below the Rules §3 bar,0.0
-Jalen Johnson,ATL,BOS,reb,9.5,over,betrivers,-113.0,2026-12-08T14:53:32-05:00,33.7,9.06,0.444,0.416,0.028,0.51,7.0,0.531,-16.3,-3.45,-6.6,-2.0,,PASS,,,no edge,0.0
-Jalen Johnson,ATL,BOS,reb,9.5,under,draftkings,-107.0,2026-12-08T14:53:32-05:00,33.7,9.06,0.556,0.584,0.028,0.492,7.0,0.517,7.5,1.56,6.4,-2.5,0.514,WATCH,-0.33,,edge below the Rules §3 bar,0.0
-Jaylen Wells,MEM,SAS,ast,1.5,over,espnbet,130.0,2026-12-08T14:53:32-05:00,28.0,1.51,0.442,0.414,0.028,0.413,1.0,0.435,1.7,0.29,2.9,-2.2,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,ast,1.5,under,draftkings,-168.0,2026-12-08T14:53:32-05:00,28.0,1.51,0.558,0.586,0.028,0.592,1.0,0.627,-11.0,-2.76,-3.4,-3.5,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,fg3m,1.5,over,fanduel,-122.0,2026-12-08T14:53:32-05:00,28.0,1.86,0.56,0.532,0.028,0.531,7.0,0.55,1.9,0.42,2.9,-1.9,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,fg3m,1.5,under,betmgm,105.0,2026-12-08T14:53:32-05:00,28.0,1.86,0.44,0.468,0.028,0.47,7.0,0.488,-9.8,-1.91,-3.0,-1.8,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,pra,14.5,over,betonlineag,-120.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.62,0.592,0.028,0.51,1.0,0.545,13.6,2.97,11.0,-3.5,0.529,WATCH,-1.67,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Jaylen Wells,MEM,SAS,pra,14.5,under,betonlineag,-108.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.38,0.408,0.028,0.49,1.0,0.519,-26.8,-5.56,-11.0,-2.9,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,pra,15.5,over,draftkings,-104.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.559,0.531,0.028,0.48,1.0,0.51,9.7,1.97,7.9,-3.0,0.498,WATCH,-1.22,,edge below the Rules §3 bar,0.0
-Jaylen Wells,MEM,SAS,pra,15.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.441,0.469,0.028,0.523,1.0,0.556,-20.7,-4.59,-8.2,-3.2,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,pts,9.5,over,espnbet,-120.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.642,0.614,0.028,0.516,1.0,0.545,17.7,3.87,12.6,-2.9,0.534,WATCH,-1.16,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Jaylen Wells,MEM,SAS,pts,9.5,under,fanduel,-106.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.358,0.386,0.028,0.49,1.0,0.515,-30.5,-6.27,-13.2,-2.5,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,pts,10.5,over,williamhill_us,-102.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.57,0.542,0.028,0.492,5.0,0.505,12.9,2.62,7.9,-1.3,0.506,WATCH,0.09,,edge below the Rules §3 bar,0.0
-Jaylen Wells,MEM,SAS,pts,10.5,under,betmgm,-115.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.43,0.458,0.028,0.516,5.0,0.535,-19.7,-4.21,-8.7,-1.8,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,reb,2.5,over,betmgm,-175.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.631,0.603,0.028,0.594,1.0,0.636,-0.8,-0.21,3.7,-4.2,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,reb,2.5,under,betmgm,130.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.369,0.397,0.028,0.406,1.0,0.435,-15.2,-2.64,-3.7,-2.9,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,reb,3.5,over,espnbet,125.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.453,0.425,0.028,0.427,5.0,0.444,2.0,0.36,2.6,-1.7,,PASS,,,no edge,0.0
-Jaylen Wells,MEM,SAS,reb,3.5,under,betrivers,-150.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.547,0.575,0.028,0.576,5.0,0.6,-8.9,-2.14,-3.0,-2.4,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,ast,6.5,over,betrivers,-127.0,2026-12-08T14:53:32-05:00,34.4,6.17,0.441,0.413,0.028,0.545,7.0,0.559,-21.2,-4.74,-10.4,-1.5,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,ast,6.5,under,fanduel,116.0,2026-12-08T14:53:32-05:00,34.4,6.17,0.559,0.587,0.028,0.457,7.0,0.463,20.8,3.85,10.2,-0.6,0.475,WATCH,1.2,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Jayson Tatum,BOS,ATL,fg3m,2.5,over,pinnacle,-109.0,2026-12-08T14:53:32-05:00,34.4,2.74,0.528,0.5,0.028,0.506,8.0,0.522,1.1,0.24,2.2,-1.6,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,fg3m,2.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,34.4,2.74,0.472,0.5,0.028,0.497,8.0,0.5,-5.5,-1.1,-2.5,-0.3,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,pra,41.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,34.4,37.65,0.369,0.341,0.028,0.491,6.0,0.512,-27.9,-5.72,-12.2,-2.1,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,pra,41.5,under,fanduel,-118.0,2026-12-08T14:53:32-05:00,34.4,37.65,0.631,0.659,0.028,0.51,6.0,0.541,16.5,3.58,12.1,-3.2,0.543,WATCH,0.21,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Jayson Tatum,BOS,ATL,pts,25.5,over,draftkings,-120.0,2026-12-08T14:53:32-05:00,34.4,23.95,0.425,0.398,0.028,0.52,7.0,0.545,-22.0,-4.8,-9.5,-2.5,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,pts,25.5,under,pinnacle,-101.0,2026-12-08T14:53:32-05:00,34.4,23.95,0.575,0.602,0.028,0.485,7.0,0.502,14.3,2.88,8.9,-1.7,0.518,WATCH,1.51,,edge below the Rules §3 bar,0.0
-Jayson Tatum,BOS,ATL,reb,7.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.488,0.46,0.028,0.545,5.0,0.556,-12.2,-2.72,-5.7,-1.1,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,reb,7.5,under,fanduel,116.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.512,0.54,0.028,0.458,5.0,0.463,10.7,1.97,5.5,-0.5,0.47,WATCH,0.73,,edge below the Rules §3 bar,0.0
-Jayson Tatum,BOS,ATL,reb,8.5,over,betonlineag,120.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.387,0.359,0.028,0.431,1.0,0.455,-14.9,-2.7,-4.4,-2.4,,PASS,,,no edge,0.0
-Jayson Tatum,BOS,ATL,reb,8.5,under,betonlineag,-156.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.613,0.641,0.028,0.569,1.0,0.609,0.6,0.15,4.4,-4.0,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,fg3m,0.5,over,betonlineag,-130.0,2026-12-08T14:53:32-05:00,15.7,0.75,0.524,0.496,0.028,0.534,1.0,0.565,-7.3,-1.65,-1.0,-3.1,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,fg3m,0.5,under,draftkings,101.0,2026-12-08T14:53:32-05:00,15.7,0.75,0.476,0.504,0.028,0.469,1.0,0.498,-4.3,-0.86,0.7,-2.8,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,pra,8.5,over,betonlineag,-123.0,2026-12-08T14:53:32-05:00,15.7,9.01,0.518,0.49,0.028,0.523,1.0,0.552,-6.1,-1.35,-0.5,-2.8,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,pra,8.5,under,draftkings,-104.0,2026-12-08T14:53:32-05:00,15.7,9.01,0.482,0.51,0.028,0.48,1.0,0.51,-5.4,-1.11,0.2,-2.9,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,pts,4.5,over,betrivers,-115.0,2026-12-08T14:53:32-05:00,15.7,5.15,0.525,0.497,0.028,0.512,3.0,0.535,-1.9,-0.41,1.2,-2.3,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,pts,4.5,under,draftkings,102.0,2026-12-08T14:53:32-05:00,15.7,5.15,0.475,0.503,0.028,0.494,3.0,0.495,-4.0,-0.79,-1.9,-0.1,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,reb,3.5,over,betonlineag,126.0,2026-12-08T14:53:32-05:00,15.7,3.17,0.409,0.381,0.028,0.429,3.0,0.442,-7.5,-1.33,-2.0,-1.3,,PASS,,,no edge,0.0
-Jordan Walsh,BOS,ATL,reb,3.5,under,betrivers,-148.0,2026-12-08T14:53:32-05:00,15.7,3.17,0.591,0.619,0.028,0.572,3.0,0.597,-1.0,-0.24,1.9,-2.5,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,ast,1.5,over,betonlineag,109.0,2026-12-08T14:53:32-05:00,28.2,1.67,0.485,0.457,0.028,0.455,2.0,0.478,1.4,0.26,3.0,-2.3,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,ast,1.5,under,draftkings,-139.0,2026-12-08T14:53:32-05:00,28.2,1.67,0.515,0.543,0.028,0.547,2.0,0.582,-11.4,-2.66,-3.2,-3.4,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,fg3m,1.5,over,draftkings,-181.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.667,0.639,0.028,0.611,3.0,0.644,3.5,0.9,5.5,-3.3,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,fg3m,1.5,under,williamhill_us,143.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.333,0.361,0.028,0.396,3.0,0.412,-19.0,-3.13,-6.2,-1.6,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,fg3m,2.5,over,fanduel,164.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.415,0.387,0.028,0.389,3.0,0.379,9.4,1.43,2.6,1.0,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,fg3m,2.5,under,pinnacle,-186.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.585,0.613,0.028,0.622,3.0,0.65,-10.0,-2.6,-3.7,-2.8,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,pra,13.5,over,draftkings,-103.0,2026-12-08T14:53:32-05:00,28.2,17.04,0.705,0.677,0.028,0.494,3.0,0.507,38.9,7.9,21.1,-1.3,0.537,WATCH,2.97,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Julian Champagnie,SAS,MEM,pra,13.5,under,betonlineag,-105.0,2026-12-08T14:53:32-05:00,28.2,17.04,0.295,0.323,0.028,0.51,3.0,0.512,-42.4,-8.68,-21.5,-0.2,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,pts,7.5,over,draftkings,-125.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.706,0.678,0.028,0.528,3.0,0.556,27.0,6.01,17.8,-2.7,0.567,WATCH,1.18,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Julian Champagnie,SAS,MEM,pts,7.5,under,espnbet,100.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.294,0.322,0.028,0.476,3.0,0.5,-41.2,-8.23,-18.2,-2.4,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,pts,8.5,over,betmgm,105.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.626,0.598,0.028,0.463,3.0,0.488,28.3,5.52,16.2,-2.5,0.497,WATCH,0.88,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Julian Champagnie,SAS,MEM,pts,8.5,under,betrivers,-129.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.374,0.402,0.028,0.542,3.0,0.563,-33.6,-7.56,-16.8,-2.1,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,reb,3.5,over,draftkings,-130.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.687,0.659,0.028,0.556,4.0,0.565,21.6,4.88,13.1,-0.9,0.594,WATCH,2.83,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Julian Champagnie,SAS,MEM,reb,3.5,under,williamhill_us,113.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.313,0.341,0.028,0.447,4.0,0.469,-33.4,-6.27,-13.4,-2.3,,PASS,,,no edge,0.0
-Julian Champagnie,SAS,MEM,reb,4.5,over,fanduel,136.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.543,0.515,0.028,0.406,3.0,0.424,28.1,4.77,13.7,-1.8,0.438,WATCH,1.39,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Julian Champagnie,SAS,MEM,reb,4.5,under,betrivers,-162.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.457,0.485,0.028,0.601,3.0,0.618,-26.1,-6.45,-14.4,-1.8,,PASS,,,no edge,0.0
-Keldon Johnson,SAS,MEM,ast,1.5,over,espnbet,100.0,2026-12-08T14:53:32-05:00,21.4,1.58,0.459,0.431,0.028,0.469,1.0,0.5,-8.2,-1.64,-1.1,-3.1,,PASS,,,no edge,0.0
-Keldon Johnson,SAS,MEM,ast,1.5,under,espnbet,-130.0,2026-12-08T14:53:32-05:00,21.4,1.58,0.541,0.569,0.028,0.531,1.0,0.565,-4.3,-0.96,1.1,-3.5,,PASS,,,no edge,0.0
-Keldon Johnson,SAS,MEM,fg3m,0.5,over,betonlineag,120.0,2026-12-08T14:53:32-05:00,21.4,0.82,0.565,0.537,0.028,0.425,3.0,0.455,24.2,4.4,14.0,-3.0,0.46,WATCH,0.58,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Keldon Johnson,SAS,MEM,fg3m,0.5,under,draftkings,-156.0,2026-12-08T14:53:32-05:00,21.4,0.82,0.435,0.463,0.028,0.575,3.0,0.609,-28.5,-6.96,-14.0,-3.4,,PASS,,,no edge,0.0
-Keldon Johnson,SAS,MEM,pra,12.5,over,betonlineag,-116.0,2026-12-08T14:53:32-05:00,21.4,15.06,0.643,0.615,0.028,0.508,2.0,0.537,19.8,4.25,13.5,-2.9,0.532,WATCH,-0.53,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Keldon Johnson,SAS,MEM,pra,12.5,under,espnbet,-110.0,2026-12-08T14:53:32-05:00,21.4,15.06,0.357,0.385,0.028,0.494,2.0,0.524,-31.9,-6.68,-13.8,-2.9,,PASS,,,no edge,0.0
-Keldon Johnson,SAS,MEM,pts,6.5,over,betrivers,-118.0,2026-12-08T14:53:32-05:00,21.4,8.97,0.677,0.649,0.028,0.519,7.0,0.541,25.1,5.44,15.8,-2.3,0.546,WATCH,0.51,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Keldon Johnson,SAS,MEM,pts,6.5,under,pinnacle,100.0,2026-12-08T14:53:32-05:00,21.4,8.97,0.323,0.351,0.028,0.484,7.0,0.5,-35.4,-7.09,-16.1,-1.6,,PASS,,,no edge,0.0
-Keldon Johnson,SAS,MEM,reb,3.5,over,betrivers,-141.0,2026-12-08T14:53:32-05:00,21.4,4.51,0.612,0.584,0.028,0.566,7.0,0.585,4.6,1.08,4.6,-1.9,,PASS,,,no edge,0.0
-Keldon Johnson,SAS,MEM,reb,3.5,under,fanduel,120.0,2026-12-08T14:53:32-05:00,21.4,4.51,0.388,0.416,0.028,0.437,7.0,0.455,-14.6,-2.66,-4.9,-1.8,,PASS,,,no edge,0.0
-Kingston Flemings,ATL,BOS,ast,4.5,over,williamhill_us,110.0,2026-12-08T14:53:32-05:00,30.2,4.92,0.537,0.509,0.028,0.462,7.0,0.476,12.8,2.43,7.5,-1.4,0.475,WATCH,-0.08,,edge below the Rules §3 bar,0.0
-Kingston Flemings,ATL,BOS,ast,4.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,30.2,4.92,0.463,0.491,0.028,0.54,7.0,0.556,-16.7,-3.7,-7.7,-1.6,,PASS,,,no edge,0.0
-Kingston Flemings,ATL,BOS,fg3m,0.5,over,betrivers,-115.0,2026-12-08T14:53:32-05:00,30.2,0.93,0.609,0.581,0.028,0.512,3.0,0.535,13.8,2.96,9.7,-2.3,0.522,WATCH,-1.28,,edge below the Rules §3 bar,0.0
-Kingston Flemings,ATL,BOS,fg3m,0.5,under,draftkings,105.0,2026-12-08T14:53:32-05:00,30.2,0.93,0.391,0.419,0.028,0.49,3.0,0.488,-19.8,-3.87,-9.9,0.2,,PASS,,,no edge,0.0
-Kingston Flemings,ATL,BOS,pra,16.5,over,betrivers,100.0,2026-12-08T14:53:32-05:00,30.2,18.5,0.61,0.582,0.028,0.486,5.0,0.5,22.0,4.4,12.4,-1.4,0.514,WATCH,1.4,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Kingston Flemings,ATL,BOS,pra,16.5,under,betmgm,-115.0,2026-12-08T14:53:32-05:00,30.2,18.5,0.39,0.418,0.028,0.519,5.0,0.535,-27.1,-5.79,-12.8,-1.6,,PASS,,,no edge,0.0
-Kingston Flemings,ATL,BOS,pts,7.5,over,betrivers,-124.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.633,0.605,0.028,0.53,6.0,0.554,14.4,3.19,10.3,-2.3,0.549,WATCH,-0.42,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Kingston Flemings,ATL,BOS,pts,7.5,under,draftkings,101.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.367,0.395,0.028,0.471,6.0,0.498,-26.3,-5.24,-10.4,-2.7,,PASS,,,no edge,0.0
-Kingston Flemings,ATL,BOS,pts,8.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.549,0.521,0.028,0.48,1.0,0.512,7.2,1.47,6.9,-3.2,,PASS,,,no edge,0.0
-Kingston Flemings,ATL,BOS,pts,8.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.451,0.479,0.028,0.52,1.0,0.556,-18.8,-4.18,-6.9,-3.5,,PASS,,,no edge,0.0
-Kingston Flemings,ATL,BOS,reb,3.5,over,betonlineag,103.0,2026-12-08T14:53:32-05:00,30.2,4.16,0.567,0.539,0.028,0.475,6.0,0.493,15.1,2.97,9.2,-1.8,0.495,WATCH,0.21,,edge below the Rules §3 bar,0.0
-Kingston Flemings,ATL,BOS,reb,3.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,30.2,4.16,0.433,0.461,0.028,0.529,6.0,0.556,-22.0,-4.9,-9.6,-2.7,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,ast,1.5,over,draftkings,-120.0,2026-12-08T14:53:32-05:00,24.5,1.64,0.467,0.439,0.028,0.524,4.0,0.545,-14.3,-3.13,-5.7,-2.1,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,ast,1.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,24.5,1.64,0.533,0.561,0.028,0.484,4.0,0.5,6.5,1.31,4.8,-1.6,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,fg3m,0.5,over,draftkings,-128.0,2026-12-08T14:53:32-05:00,24.5,0.84,0.555,0.527,0.028,0.54,4.0,0.561,-1.2,-0.27,1.4,-2.1,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,fg3m,0.5,under,betmgm,125.0,2026-12-08T14:53:32-05:00,24.5,0.84,0.445,0.473,0.028,0.47,4.0,0.444,0.2,0.03,-2.5,2.6,0.467,BET,2.26,stale price,clears Rules §3 (stale price vs sharp consensus),0.5
-Kris Murray,MEM,SAS,pra,12.5,over,betonlineag,-110.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.431,0.403,0.028,0.497,4.0,0.524,-17.8,-3.73,-6.6,-2.7,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,pra,12.5,under,draftkings,-113.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.569,0.597,0.028,0.507,4.0,0.531,7.3,1.56,6.2,-2.3,0.528,WATCH,-0.21,,edge below the Rules §3 bar,0.0
-Kris Murray,MEM,SAS,pra,13.5,over,betrivers,107.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.379,0.351,0.028,0.447,1.0,0.483,-21.5,-4.15,-6.8,-3.6,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,pra,13.5,under,betrivers,-148.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.621,0.649,0.028,0.553,1.0,0.597,4.0,0.96,6.8,-4.4,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,pts,5.5,over,espnbet,-120.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.523,0.495,0.028,0.538,1.0,0.545,-4.2,-0.91,-1.5,-0.8,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,pts,5.5,under,fanduel,102.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.477,0.505,0.028,0.49,1.0,0.495,-3.6,-0.71,-1.3,-0.5,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,pts,6.5,over,pinnacle,104.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.438,0.41,0.028,0.48,5.0,0.49,-10.7,-2.11,-4.2,-1.1,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,pts,6.5,under,draftkings,-117.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.562,0.59,0.028,0.523,5.0,0.539,4.3,0.93,4.0,-1.7,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,reb,3.5,over,betmgm,-155.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.484,0.456,0.028,0.567,1.0,0.608,-20.4,-4.96,-8.3,-4.1,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,reb,3.5,under,betmgm,115.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.516,0.544,0.028,0.433,1.0,0.465,11.0,2.04,8.3,-3.2,0.455,WATCH,-1.01,,edge below the Rules §3 bar,0.0
-Kris Murray,MEM,SAS,reb,4.5,over,betonlineag,115.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.362,0.334,0.028,0.438,5.0,0.465,-22.2,-4.14,-7.6,-2.7,,PASS,,,no edge,0.0
-Kris Murray,MEM,SAS,reb,4.5,under,betrivers,-141.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.638,0.666,0.028,0.563,5.0,0.585,9.1,2.13,7.6,-2.2,0.58,WATCH,-0.47,,edge below the Rules §3 bar,0.0
-Luguentz Dort,,,fg3m,1.5,,,,,,,,,,,,,,,,,,PASS,,,no projection (not in rotation / name mismatch),0.0
-Luguentz Dort,,,pts,7.5,,,,,,,,,,,,,,,,,,PASS,,,no projection (not in rotation / name mismatch),0.0
-Mitchell Robinson,BOS,ATL,ast,0.5,over,espnbet,-150.0,2026-12-08T14:53:32-05:00,18.8,0.89,0.549,0.521,0.028,0.563,1.0,0.6,-8.4,-2.03,-1.4,-3.7,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,ast,0.5,under,espnbet,115.0,2026-12-08T14:53:32-05:00,18.8,0.89,0.451,0.479,0.028,0.437,1.0,0.465,-3.1,-0.58,1.4,-2.8,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,pra,12.5,over,draftkings,-103.0,2026-12-08T14:53:32-05:00,18.8,13.02,0.518,0.49,0.028,0.479,2.0,0.507,2.0,0.42,3.9,-2.9,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,pra,12.5,under,betonlineag,-125.0,2026-12-08T14:53:32-05:00,18.8,13.02,0.482,0.51,0.028,0.522,2.0,0.556,-13.2,-2.93,-4.0,-3.3,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,pts,4.5,over,betrivers,-115.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.581,0.553,0.028,0.505,2.0,0.535,8.5,1.83,7.5,-3.0,0.525,WATCH,-0.96,,edge below the Rules §3 bar,0.0
-Mitchell Robinson,BOS,ATL,pts,4.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.419,0.447,0.028,0.501,2.0,0.524,-19.9,-4.17,-8.2,-2.3,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,pts,5.5,over,williamhill_us,103.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.471,0.443,0.028,0.472,4.0,0.493,-4.5,-0.88,-0.1,-2.1,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,pts,5.5,under,draftkings,-120.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.529,0.557,0.028,0.534,4.0,0.545,-2.9,-0.64,-0.5,-1.1,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,reb,5.5,over,draftkings,-139.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.588,0.56,0.028,0.545,4.0,0.582,1.2,0.27,4.3,-3.6,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,reb,5.5,under,williamhill_us,108.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.412,0.44,0.028,0.455,4.0,0.481,-14.4,-2.77,-4.4,-2.5,,PASS,,,no edge,0.0
-Mitchell Robinson,BOS,ATL,reb,6.5,over,pinnacle,129.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.48,0.452,0.028,0.46,1.0,0.437,9.8,1.72,2.0,2.3,0.469,WATCH,3.22,,edge below the Rules §3 bar,0.0
-Mitchell Robinson,BOS,ATL,reb,6.5,under,betrivers,-139.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.52,0.548,0.028,0.592,1.0,0.582,-10.5,-2.45,-7.1,1.0,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,ast,1.5,over,espnbet,-140.0,2026-12-08T14:53:32-05:00,24.7,1.86,0.539,0.511,0.028,0.558,3.0,0.583,-7.6,-1.78,-1.9,-2.6,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,ast,1.5,under,draftkings,112.0,2026-12-08T14:53:32-05:00,24.7,1.86,0.461,0.489,0.028,0.451,3.0,0.472,-2.3,-0.43,1.0,-2.1,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,fg3m,0.5,over,draftkings,548.0,2026-12-08T14:53:32-05:00,24.7,0.22,0.218,0.19,0.028,0.147,1.0,0.154,41.0,2.53,7.0,-0.7,0.163,WATCH,0.84,,edge below the Rules §3 bar,0.0
-Neemias Queta,BOS,ATL,fg3m,0.5,under,draftkings,-830.0,2026-12-08T14:53:32-05:00,24.7,0.22,0.782,0.81,0.028,0.853,1.0,0.892,-12.3,-4.4,-7.0,-4.0,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pra,18.5,over,betonlineag,-114.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.561,0.533,0.028,0.514,2.0,0.533,5.2,1.12,4.7,-1.9,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pra,18.5,under,fanduel,-102.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.439,0.467,0.028,0.5,2.0,0.505,-13.0,-2.62,-6.1,-0.5,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pra,19.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.506,0.478,0.028,0.49,2.0,0.512,-1.3,-0.26,1.6,-2.2,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pra,19.5,under,draftkings,-120.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.494,0.522,0.028,0.515,2.0,0.545,-9.4,-2.05,-2.1,-3.0,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pts,9.5,over,betrivers,-120.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.553,0.525,0.028,0.531,5.0,0.545,1.3,0.28,2.2,-1.5,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pts,9.5,under,williamhill_us,105.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.447,0.475,0.028,0.474,5.0,0.488,-8.3,-1.61,-2.7,-1.3,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pts,10.5,over,draftkings,103.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.477,0.45,0.028,0.465,1.0,0.493,-3.1,-0.61,1.2,-2.7,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,pts,10.5,under,draftkings,-132.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.523,0.55,0.028,0.535,1.0,0.569,-8.2,-1.86,-1.2,-3.4,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,reb,6.5,over,betrivers,-137.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.584,0.556,0.028,0.555,3.0,0.578,1.1,0.25,3.0,-2.3,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,reb,6.5,under,pinnacle,111.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.416,0.444,0.028,0.447,3.0,0.474,-12.3,-2.33,-3.2,-2.7,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,reb,7.5,over,espnbet,115.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.478,0.45,0.028,0.447,3.0,0.465,2.8,0.51,3.1,-1.8,,PASS,,,no edge,0.0
-Neemias Queta,BOS,ATL,reb,7.5,under,draftkings,-140.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.522,0.55,0.028,0.558,3.0,0.583,-10.5,-2.45,-3.5,-2.6,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,ast,2.5,over,draftkings,111.0,2026-12-08T14:53:32-05:00,31.3,3.09,0.58,0.552,0.028,0.474,6.0,0.474,22.4,4.25,10.6,-0.0,0.49,WATCH,1.62,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Nickeil Alexander-Walker,ATL,BOS,ast,2.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,31.3,3.09,0.42,0.448,0.028,0.532,6.0,0.556,-24.4,-5.43,-11.3,-2.3,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,fg3m,3.5,over,pinnacle,119.0,2026-12-08T14:53:32-05:00,31.3,2.81,0.341,0.313,0.028,0.446,7.0,0.457,-25.4,-4.64,-10.5,-1.1,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,fg3m,3.5,under,betrivers,-132.0,2026-12-08T14:53:32-05:00,31.3,2.81,0.659,0.687,0.028,0.558,7.0,0.569,15.9,3.62,10.2,-1.1,0.603,WATCH,3.42,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Nickeil Alexander-Walker,ATL,BOS,pra,25.5,over,fanatics,-110.0,2026-12-08T14:53:32-05:00,31.3,25.11,0.477,0.449,0.028,0.5,7.0,0.524,-9.0,-1.89,-2.3,-2.4,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,pra,25.5,under,pinnacle,-106.0,2026-12-08T14:53:32-05:00,31.3,25.11,0.523,0.551,0.028,0.5,7.0,0.515,1.7,0.35,2.3,-1.5,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,pts,19.5,over,betmgm,-115.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.45,0.422,0.028,0.518,6.0,0.535,-15.8,-3.38,-6.7,-1.7,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,pts,19.5,under,fanduel,-104.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.55,0.578,0.028,0.488,6.0,0.51,7.8,1.59,6.1,-2.2,0.512,WATCH,0.18,,edge below the Rules §3 bar,0.0
-Nickeil Alexander-Walker,ATL,BOS,pts,20.5,over,pinnacle,-106.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.4,0.372,0.028,0.482,1.0,0.515,-22.2,-4.58,-8.2,-3.3,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,pts,20.5,under,pinnacle,-124.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.6,0.628,0.028,0.518,1.0,0.554,8.4,1.85,8.2,-3.5,0.544,WATCH,-0.94,,edge below the Rules §3 bar,0.0
-Nickeil Alexander-Walker,ATL,BOS,reb,2.5,over,betonlineag,-159.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.605,0.577,0.028,0.583,4.0,0.614,-1.5,-0.36,2.2,-3.1,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,reb,2.5,under,draftkings,125.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.395,0.423,0.028,0.42,4.0,0.444,-11.1,-1.98,-2.5,-2.4,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,reb,3.5,over,fanduel,128.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.429,0.401,0.028,0.41,1.0,0.439,-2.3,-0.4,1.9,-2.9,,PASS,,,no edge,0.0
-Nickeil Alexander-Walker,ATL,BOS,reb,3.5,under,fanduel,-172.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.571,0.599,0.028,0.59,1.0,0.632,-9.6,-2.44,-1.9,-4.2,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,ast,2.5,over,draftkings,136.0,2026-12-08T14:53:32-05:00,30.5,2.64,0.491,0.463,0.028,0.402,5.0,0.424,15.9,2.7,8.9,-2.1,0.414,WATCH,-0.92,,edge below the Rules §3 bar,0.0
-Onyeka Okongwu,ATL,BOS,ast,2.5,under,betrivers,-165.0,2026-12-08T14:53:32-05:00,30.5,2.64,0.509,0.537,0.028,0.598,5.0,0.623,-18.3,-4.55,-8.9,-2.4,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,fg3m,1.5,over,pinnacle,-149.0,2026-12-08T14:53:32-05:00,30.5,1.68,0.512,0.485,0.028,0.575,7.0,0.598,-14.4,-3.44,-6.3,-2.3,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,fg3m,1.5,under,espnbet,130.0,2026-12-08T14:53:32-05:00,30.5,1.68,0.488,0.515,0.028,0.427,7.0,0.435,12.1,2.11,6.0,-0.8,0.453,WATCH,1.82,,edge below the Rules §3 bar,0.0
-Onyeka Okongwu,ATL,BOS,pra,22.5,over,draftkings,-112.0,2026-12-08T14:53:32-05:00,30.5,23.23,0.529,0.501,0.028,0.5,5.0,0.528,0.1,0.02,2.9,-2.8,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,pra,22.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,30.5,23.23,0.471,0.499,0.028,0.503,5.0,0.512,-8.0,-1.64,-3.2,-0.9,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,pts,12.5,over,pinnacle,-111.0,2026-12-08T14:53:32-05:00,30.5,13.43,0.545,0.517,0.028,0.512,7.0,0.526,3.6,0.75,3.2,-1.4,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,pts,12.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,30.5,13.43,0.455,0.483,0.028,0.49,7.0,0.5,-9.0,-1.79,-3.4,-1.0,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,reb,7.5,over,fanduel,110.0,2026-12-08T14:53:32-05:00,30.5,7.15,0.443,0.415,0.028,0.458,7.0,0.476,-6.9,-1.32,-1.5,-1.9,,PASS,,,no edge,0.0
-Onyeka Okongwu,ATL,BOS,reb,7.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,30.5,7.15,0.557,0.585,0.028,0.545,7.0,0.556,0.2,0.05,1.2,-1.1,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,ast,3.5,over,draftkings,110.0,2026-12-08T14:53:32-05:00,30.7,3.82,0.525,0.497,0.028,0.452,7.0,0.476,10.3,1.95,7.3,-2.4,0.46,WATCH,-1.61,,edge below the Rules §3 bar,0.0
-Paul George,BOS,ATL,ast,3.5,under,betrivers,-129.0,2026-12-08T14:53:32-05:00,30.7,3.82,0.475,0.503,0.028,0.553,7.0,0.563,-15.7,-3.53,-7.8,-1.1,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,fg3m,2.5,over,williamhill_us,-140.0,2026-12-08T14:53:32-05:00,30.7,2.67,0.511,0.483,0.028,0.559,7.0,0.583,-12.4,-2.89,-4.8,-2.4,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,fg3m,2.5,under,draftkings,123.0,2026-12-08T14:53:32-05:00,30.7,2.67,0.489,0.517,0.028,0.445,7.0,0.448,9.0,1.62,4.4,-0.3,0.469,WATCH,2.09,,edge below the Rules §3 bar,0.0
-Paul George,BOS,ATL,pra,27.5,over,fanduel,-106.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.476,0.448,0.028,0.492,5.0,0.515,-7.5,-1.55,-1.6,-2.3,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,pra,27.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.524,0.552,0.028,0.51,5.0,0.512,2.3,0.48,1.4,-0.2,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,pra,28.5,over,betrivers,-103.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.436,0.408,0.028,0.47,1.0,0.507,-14.1,-2.87,-3.4,-3.8,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,pra,28.5,under,betrivers,-134.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.564,0.592,0.028,0.53,1.0,0.573,-1.4,-0.33,3.4,-4.2,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,pts,18.5,over,pinnacle,-101.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.464,0.436,0.028,0.493,6.0,0.502,-7.6,-1.53,-2.9,-0.9,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,pts,18.5,under,draftkings,-111.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.536,0.564,0.028,0.514,6.0,0.526,1.8,0.39,2.1,-1.2,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,pts,19.5,over,betmgm,105.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.415,0.387,0.028,0.452,1.0,0.488,-14.9,-2.91,-3.7,-3.6,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,pts,19.5,under,betmgm,-145.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.585,0.613,0.028,0.548,1.0,0.592,-1.2,-0.28,3.7,-4.4,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,reb,5.5,over,espnbet,110.0,2026-12-08T14:53:32-05:00,30.7,5.14,0.429,0.401,0.028,0.454,7.0,0.476,-9.9,-1.88,-2.5,-2.2,,PASS,,,no edge,0.0
-Paul George,BOS,ATL,reb,5.5,under,betrivers,-134.0,2026-12-08T14:53:32-05:00,30.7,5.14,0.571,0.599,0.028,0.55,7.0,0.573,-0.3,-0.08,2.1,-2.3,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,ast,4.5,over,betrivers,110.0,2026-12-08T14:53:32-05:00,30.1,4.54,0.484,0.456,0.028,0.48,7.0,0.476,1.6,0.3,0.4,0.4,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,ast,4.5,under,espnbet,-120.0,2026-12-08T14:53:32-05:00,30.1,4.54,0.516,0.544,0.028,0.522,7.0,0.545,-5.3,-1.17,-0.6,-2.3,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,fg3m,2.5,over,betonlineag,120.0,2026-12-08T14:53:32-05:00,30.1,2.36,0.442,0.414,0.028,0.445,7.0,0.455,-2.8,-0.51,-0.3,-0.9,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,fg3m,2.5,under,betrivers,-132.0,2026-12-08T14:53:32-05:00,30.1,2.36,0.558,0.586,0.028,0.562,7.0,0.569,-1.9,-0.43,-0.4,-0.7,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,pra,21.5,over,betonlineag,-112.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.574,0.546,0.028,0.5,4.0,0.528,8.6,1.83,7.4,-2.8,0.507,WATCH,-2.12,,edge below the Rules §3 bar,0.0
-Payton Pritchard,BOS,ATL,pra,21.5,under,draftkings,-114.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.426,0.454,0.028,0.5,4.0,0.533,-20.0,-4.27,-7.4,-3.3,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,pra,22.5,over,betrivers,102.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.523,0.495,0.028,0.46,1.0,0.495,5.7,1.12,6.3,-3.5,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,pra,22.5,under,betrivers,-139.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.477,0.505,0.028,0.54,1.0,0.582,-18.0,-4.19,-6.3,-4.1,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,pts,13.5,over,draftkings,-116.0,2026-12-08T14:53:32-05:00,30.1,15.21,0.594,0.566,0.028,0.51,7.0,0.537,10.6,2.28,8.4,-2.7,0.525,WATCH,-1.17,,edge below the Rules §3 bar,0.0
-Payton Pritchard,BOS,ATL,pts,13.5,under,betonlineag,100.0,2026-12-08T14:53:32-05:00,30.1,15.21,0.406,0.434,0.028,0.49,7.0,0.5,-18.8,-3.76,-8.4,-1.0,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,reb,3.5,over,fanduel,142.0,2026-12-08T14:53:32-05:00,30.1,3.37,0.444,0.416,0.028,0.406,6.0,0.413,7.5,1.24,3.9,-0.8,,PASS,,,no edge,0.0
-Payton Pritchard,BOS,ATL,reb,3.5,under,betrivers,-150.0,2026-12-08T14:53:32-05:00,30.1,3.37,0.556,0.584,0.028,0.598,6.0,0.6,-7.4,-1.77,-4.2,-0.2,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,ast,0.5,over,espnbet,-190.0,2026-12-08T14:53:32-05:00,22.2,1.34,0.69,0.662,0.028,0.611,1.0,0.655,5.4,1.41,7.9,-4.4,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,ast,0.5,under,espnbet,140.0,2026-12-08T14:53:32-05:00,22.2,1.34,0.31,0.338,0.028,0.389,1.0,0.417,-25.7,-4.28,-7.9,-2.8,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,fg3m,1.5,over,betrivers,-109.0,2026-12-08T14:53:32-05:00,22.2,2.1,0.617,0.589,0.028,0.5,5.0,0.522,18.3,3.82,11.7,-2.2,0.523,WATCH,0.13,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Sam Hauser,BOS,ATL,fg3m,1.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,22.2,2.1,0.383,0.411,0.028,0.505,5.0,0.512,-25.2,-5.17,-12.2,-0.7,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,pra,9.5,over,betonlineag,-115.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.72,0.692,0.028,0.515,2.0,0.535,34.6,7.4,20.5,-2.0,0.565,WATCH,2.96,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Sam Hauser,BOS,ATL,pra,9.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.28,0.308,0.028,0.493,2.0,0.512,-45.3,-9.29,-21.3,-1.9,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,pra,10.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.653,0.625,0.028,0.472,1.0,0.505,29.4,5.93,18.1,-3.3,0.514,WATCH,0.87,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Sam Hauser,BOS,ATL,pra,10.5,under,fanduel,-130.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.347,0.375,0.028,0.528,1.0,0.565,-38.6,-8.74,-18.1,-3.7,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,pts,5.5,over,betrivers,-124.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.715,0.687,0.028,0.549,3.0,0.554,29.2,6.47,16.6,-0.4,0.583,WATCH,2.91,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Sam Hauser,BOS,ATL,pts,5.5,under,betmgm,115.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.285,0.313,0.028,0.46,3.0,0.465,-38.8,-7.22,-17.6,-0.5,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,pts,6.5,over,fanduel,104.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.627,0.599,0.028,0.466,2.0,0.49,27.9,5.46,16.0,-2.4,0.499,WATCH,0.86,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Sam Hauser,BOS,ATL,pts,6.5,under,espnbet,-130.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.373,0.401,0.028,0.539,2.0,0.565,-34.0,-7.68,-16.6,-2.6,,PASS,,,no edge,0.0
-Sam Hauser,BOS,ATL,reb,2.5,over,betmgm,105.0,2026-12-08T14:53:32-05:00,22.2,3.29,0.599,0.571,0.028,0.491,5.0,0.488,22.7,4.43,10.7,0.3,0.519,WATCH,3.11,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Sam Hauser,BOS,ATL,reb,2.5,under,draftkings,-114.0,2026-12-08T14:53:32-05:00,22.2,3.29,0.401,0.429,0.028,0.51,5.0,0.533,-24.6,-5.25,-10.9,-2.3,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,ast,6.5,over,draftkings,103.0,2026-12-08T14:53:32-05:00,29.9,6.3,0.46,0.432,0.028,0.481,8.0,0.493,-6.6,-1.3,-2.1,-1.2,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,ast,6.5,under,fanatics,-120.0,2026-12-08T14:53:32-05:00,29.9,6.3,0.54,0.568,0.028,0.52,8.0,0.545,-1.0,-0.23,1.9,-2.5,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,fg3m,1.5,over,betmgm,-160.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.495,0.467,0.028,0.608,1.0,0.615,-19.5,-4.81,-11.3,-0.7,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,fg3m,1.5,under,williamhill_us,137.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.505,0.533,0.028,0.425,1.0,0.422,19.6,3.31,8.0,0.3,0.456,BET,3.43,model,clears Rules §3 (model edge),0.5
-Stephon Castle,SAS,MEM,fg3m,2.5,over,fanduel,162.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.259,0.231,0.028,0.382,5.0,0.382,-32.2,-4.92,-12.3,0.0,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,fg3m,2.5,under,draftkings,-176.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.741,0.769,0.028,0.618,5.0,0.638,16.3,4.15,12.3,-1.9,0.66,WATCH,2.22,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Stephon Castle,SAS,MEM,pra,27.5,over,fanduel,-130.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.477,0.449,0.028,0.528,1.0,0.565,-15.6,-3.52,-5.1,-3.7,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,pra,27.5,under,fanduel,-102.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.523,0.551,0.028,0.472,1.0,0.505,3.5,0.71,5.1,-3.3,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,pra,28.5,over,pinnacle,100.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.436,0.408,0.028,0.48,5.0,0.5,-12.9,-2.57,-4.4,-2.0,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,pra,28.5,under,betrivers,-121.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.564,0.592,0.028,0.52,5.0,0.548,3.1,0.67,4.4,-2.7,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,pts,16.5,over,fanduel,102.0,2026-12-08T14:53:32-05:00,29.9,15.48,0.428,0.4,0.028,0.477,7.0,0.495,-13.5,-2.67,-4.8,-1.8,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,pts,16.5,under,williamhill_us,-125.0,2026-12-08T14:53:32-05:00,29.9,15.48,0.572,0.6,0.028,0.527,7.0,0.556,2.9,0.65,4.5,-2.9,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,reb,5.5,over,fanduel,108.0,2026-12-08T14:53:32-05:00,29.9,5.32,0.45,0.422,0.028,0.465,7.0,0.481,-6.5,-1.24,-1.5,-1.6,,PASS,,,no edge,0.0
-Stephon Castle,SAS,MEM,reb,5.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,29.9,5.32,0.55,0.578,0.028,0.537,7.0,0.556,-1.0,-0.21,1.4,-1.9,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,ast,0.5,over,espnbet,-130.0,2026-12-08T14:53:32-05:00,21.5,1.1,0.622,0.595,0.028,0.531,1.0,0.565,10.1,2.29,9.2,-3.5,0.542,WATCH,-2.31,,edge below the Rules §3 bar,0.0
-Taylor Hendricks,MEM,SAS,ast,0.5,under,espnbet,100.0,2026-12-08T14:53:32-05:00,21.5,1.1,0.378,0.405,0.028,0.469,1.0,0.5,-24.5,-4.9,-9.2,-3.1,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,fg3m,0.5,over,betonlineag,-196.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.695,0.667,0.028,0.626,2.0,0.662,4.9,1.31,6.9,-3.6,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,fg3m,0.5,under,draftkings,152.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.305,0.333,0.028,0.376,2.0,0.397,-23.1,-3.67,-7.1,-2.1,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,fg3m,1.5,over,pinnacle,173.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.355,0.327,0.028,0.357,1.0,0.366,-3.2,-0.47,-0.3,-0.9,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,fg3m,1.5,under,betrivers,-225.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.645,0.673,0.028,0.658,1.0,0.692,-6.8,-1.88,-1.2,-3.5,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,pra,12.5,over,betonlineag,-101.0,2026-12-08T14:53:32-05:00,21.5,13.85,0.569,0.541,0.028,0.482,2.0,0.502,13.2,2.65,8.7,-2.1,0.496,WATCH,-0.6,,edge below the Rules §3 bar,0.0
-Taylor Hendricks,MEM,SAS,pra,12.5,under,draftkings,-123.0,2026-12-08T14:53:32-05:00,21.5,13.85,0.431,0.459,0.028,0.524,2.0,0.552,-21.8,-4.81,-9.3,-2.8,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,pts,7.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,21.5,8.63,0.564,0.536,0.028,0.488,6.0,0.505,11.6,2.35,7.5,-1.7,0.499,WATCH,-0.57,,edge below the Rules §3 bar,0.0
-Taylor Hendricks,MEM,SAS,pts,7.5,under,draftkings,-115.0,2026-12-08T14:53:32-05:00,21.5,8.63,0.436,0.464,0.028,0.515,6.0,0.535,-18.4,-3.94,-7.9,-2.0,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,reb,3.5,over,draftkings,-120.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.562,0.534,0.028,0.524,4.0,0.545,3.0,0.65,3.7,-2.1,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,reb,3.5,under,williamhill_us,101.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.438,0.466,0.028,0.481,4.0,0.498,-11.9,-2.37,-4.2,-1.7,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,reb,4.5,over,betrivers,114.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.415,0.387,0.028,0.433,1.0,0.467,-11.2,-2.09,-1.8,-3.4,,PASS,,,no edge,0.0
-Taylor Hendricks,MEM,SAS,reb,4.5,under,betrivers,-157.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.585,0.613,0.028,0.567,1.0,0.611,-4.2,-1.04,1.8,-4.4,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,ast,3.5,over,pinnacle,132.0,2026-12-08T14:53:32-05:00,29.7,2.96,0.369,0.341,0.028,0.418,7.0,0.431,-14.3,-2.47,-4.8,-1.3,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,ast,3.5,under,draftkings,-155.0,2026-12-08T14:53:32-05:00,29.7,2.96,0.631,0.659,0.028,0.583,7.0,0.608,3.8,0.92,4.8,-2.5,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,fg3m,2.5,over,fanduel,136.0,2026-12-08T14:53:32-05:00,29.7,1.86,0.319,0.291,0.028,0.406,7.0,0.424,-24.8,-4.2,-8.7,-1.8,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,fg3m,2.5,under,pinnacle,-169.0,2026-12-08T14:53:32-05:00,29.7,1.86,0.681,0.709,0.028,0.596,7.0,0.628,8.5,2.12,8.6,-3.3,0.631,WATCH,0.24,,edge below the Rules §3 bar,0.0
-Victor Wembanyama,SAS,MEM,pra,45.5,over,betrivers,-110.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.286,0.258,0.028,0.509,4.0,0.524,-45.5,-9.53,-22.4,-1.5,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,pra,45.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.714,0.742,0.028,0.493,4.0,0.512,39.5,8.09,22.2,-1.9,0.552,WATCH,4.03,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Victor Wembanyama,SAS,MEM,pra,46.5,over,pinnacle,-103.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.262,0.234,0.028,0.486,1.0,0.507,-48.4,-9.82,-22.4,-2.2,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,pra,46.5,under,fanduel,-122.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.738,0.766,0.028,0.525,1.0,0.55,34.3,7.54,21.3,-2.4,0.582,WATCH,3.28,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Victor Wembanyama,SAS,MEM,pts,29.5,over,betrivers,-117.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.296,0.269,0.028,0.518,1.0,0.539,-45.0,-9.71,-22.1,-2.2,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,pts,29.5,under,draftkings,-105.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.704,0.732,0.028,0.498,1.0,0.512,37.4,7.66,20.6,-1.4,0.559,WATCH,4.68,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Victor Wembanyama,SAS,MEM,pts,30.5,over,pinnacle,-103.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.264,0.236,0.028,0.49,6.0,0.507,-47.9,-9.72,-22.6,-1.7,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,pts,30.5,under,fanduel,-114.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.736,0.764,0.028,0.513,6.0,0.533,38.1,8.12,22.2,-1.9,0.577,WATCH,4.45,,"model-market gap >10 pts: likely missing info, investigate",0.0
-Victor Wembanyama,SAS,MEM,reb,12.5,over,pinnacle,111.0,2026-12-08T14:53:32-05:00,29.7,10.9,0.362,0.334,0.028,0.455,7.0,0.474,-23.6,-4.48,-9.3,-1.9,,PASS,,,no edge,0.0
-Victor Wembanyama,SAS,MEM,reb,12.5,under,draftkings,-132.0,2026-12-08T14:53:32-05:00,29.7,10.9,0.638,0.666,0.028,0.546,7.0,0.569,12.1,2.76,9.2,-2.3,0.572,WATCH,0.29,,edge below the Rules §3 bar,0.0
-Zach Edey,MEM,SAS,ast,0.5,over,espnbet,-215.0,2026-12-08T14:53:32-05:00,23.4,1.15,0.648,0.62,0.028,0.64,1.0,0.683,-5.0,-1.37,0.9,-4.3,,PASS,,,no edge,0.0
-Zach Edey,MEM,SAS,ast,0.5,under,espnbet,160.0,2026-12-08T14:53:32-05:00,23.4,1.15,0.352,0.38,0.028,0.36,1.0,0.385,-8.6,-1.32,-0.9,-2.4,,PASS,,,no edge,0.0
-Zach Edey,MEM,SAS,pra,17.5,over,betonlineag,-109.0,2026-12-08T14:53:32-05:00,23.4,18.73,0.558,0.53,0.028,0.491,2.0,0.522,7.0,1.47,6.7,-3.0,,PASS,,,no edge,0.0
-Zach Edey,MEM,SAS,pra,17.5,under,draftkings,-118.0,2026-12-08T14:53:32-05:00,23.4,18.73,0.442,0.47,0.028,0.51,2.0,0.541,-18.4,-3.98,-6.8,-3.1,,PASS,,,no edge,0.0
-Zach Edey,MEM,SAS,pts,8.5,over,espnbet,-105.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.591,0.563,0.028,0.491,6.0,0.512,15.3,3.14,9.9,-2.1,0.519,WATCH,0.68,,edge below the Rules §3 bar,0.0
-Zach Edey,MEM,SAS,pts,8.5,under,draftkings,-105.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.409,0.437,0.028,0.512,6.0,0.512,-20.1,-4.11,-10.2,-0.1,,PASS,,,no edge,0.0
-Zach Edey,MEM,SAS,pts,9.5,over,pinnacle,120.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.515,0.487,0.028,0.425,1.0,0.455,13.3,2.42,9.0,-3.0,0.434,WATCH,-2.08,,edge below the Rules §3 bar,0.0
-Zach Edey,MEM,SAS,pts,9.5,under,pinnacle,-160.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.485,0.513,0.028,0.575,1.0,0.615,-21.2,-5.22,-9.0,-4.0,,PASS,,,no edge,0.0
-Zach Edey,MEM,SAS,reb,7.5,over,pinnacle,107.0,2026-12-08T14:53:32-05:00,23.4,7.6,0.495,0.467,0.028,0.48,7.0,0.483,2.4,0.47,1.5,-0.3,,PASS,,,no edge,0.0
-Zach Edey,MEM,SAS,reb,7.5,under,betmgm,-120.0,2026-12-08T14:53:32-05:00,23.4,7.6,0.505,0.533,0.028,0.524,7.0,0.545,-7.4,-1.61,-1.9,-2.1,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,ast,1.5,over,espnbet,140.0,2026-12-08T14:53:32-05:00,13.9,1.35,0.391,0.364,0.028,0.389,1.0,0.417,-6.0,-1.01,0.3,-2.8,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,ast,1.5,under,espnbet,-190.0,2026-12-08T14:53:32-05:00,13.9,1.35,0.609,0.636,0.028,0.611,1.0,0.655,-7.1,-1.87,-0.3,-4.4,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,fg3m,0.5,over,betonlineag,118.0,2026-12-08T14:53:32-05:00,13.9,0.57,0.44,0.412,0.028,0.48,1.0,0.459,-4.1,-0.76,-4.0,2.1,0.468,WATCH,0.94,,edge below the Rules §3 bar,0.0
-Zuby Ejiofor,ATL,BOS,fg3m,0.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,13.9,0.57,0.56,0.588,0.028,0.569,1.0,0.556,0.8,0.18,-0.9,1.4,0.576,WATCH,2.07,,edge below the Rules §3 bar,0.0
-Zuby Ejiofor,ATL,BOS,pra,9.5,over,betonlineag,-122.0,2026-12-08T14:53:32-05:00,13.9,9.15,0.454,0.426,0.028,0.521,2.0,0.55,-17.3,-3.81,-6.7,-2.8,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,pra,9.5,under,draftkings,-104.0,2026-12-08T14:53:32-05:00,13.9,9.15,0.546,0.574,0.028,0.482,2.0,0.51,7.0,1.43,6.4,-2.8,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,pts,4.5,over,espnbet,-120.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.484,0.456,0.028,0.519,3.0,0.545,-11.3,-2.46,-3.5,-2.6,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,pts,4.5,under,betonlineag,103.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.516,0.544,0.028,0.483,3.0,0.493,4.8,0.94,3.3,-1.0,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,pts,5.5,over,draftkings,108.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.381,0.353,0.028,0.48,1.0,0.481,-20.8,-4.01,-9.9,-0.1,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,pts,5.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.619,0.647,0.028,0.547,1.0,0.556,11.5,2.55,7.3,-0.9,0.574,WATCH,1.86,,edge below the Rules §3 bar,0.0
-Zuby Ejiofor,ATL,BOS,reb,3.5,over,draftkings,103.0,2026-12-08T14:53:32-05:00,13.9,3.03,0.384,0.356,0.028,0.488,5.0,0.493,-22.0,-4.33,-10.3,-0.5,,PASS,,,no edge,0.0
-Zuby Ejiofor,ATL,BOS,reb,3.5,under,betrivers,-109.0,2026-12-08T14:53:32-05:00,13.9,3.03,0.616,0.644,0.028,0.52,5.0,0.522,18.0,3.76,9.5,-0.1,0.556,BET,3.48,model,clears Rules §3 (model edge),0.5
+date,player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,p_blend,decision,blend_edge_pts,path,why,stake_pct
+2026-12-08,Aaron Wiggins,ATL,BOS,ast,1.5,over,betmgm,-160.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.668,0.64,0.028,0.594,3.0,0.615,8.6,2.11,7.5,-2.2,0.598,WATCH,-1.71,,edge below the Rules §3 bar,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,ast,1.5,under,draftkings,146.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.332,0.36,0.028,0.422,3.0,0.407,-18.4,-2.99,-9.0,1.5,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,ast,2.5,over,espnbet,145.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.445,0.417,0.028,0.391,1.0,0.408,9.0,1.47,5.4,-1.7,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,ast,2.5,under,betrivers,-190.0,2026-12-08T14:53:32-05:00,29.6,2.43,0.555,0.583,0.028,0.618,1.0,0.655,-15.3,-4.0,-6.3,-3.7,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,fg3m,2.5,over,pinnacle,-115.0,2026-12-08T14:53:32-05:00,29.6,2.34,0.435,0.408,0.028,0.532,7.0,0.535,-18.6,-3.98,-9.6,-0.3,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,fg3m,2.5,under,betmgm,105.0,2026-12-08T14:53:32-05:00,29.6,2.34,0.565,0.592,0.028,0.472,7.0,0.488,15.7,3.07,9.3,-1.6,0.5,WATCH,1.17,,edge below the Rules §3 bar,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,pra,20.5,over,betonlineag,-103.0,2026-12-08T14:53:32-05:00,29.6,20.04,0.467,0.439,0.028,0.49,5.0,0.507,-7.9,-1.6,-2.3,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,pra,20.5,under,betmgm,-115.0,2026-12-08T14:53:32-05:00,29.6,20.04,0.533,0.561,0.028,0.515,5.0,0.535,-0.4,-0.09,1.8,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,pts,13.5,over,betrivers,-129.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.484,0.457,0.028,0.528,1.0,0.563,-14.0,-3.16,-4.4,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,pts,13.5,under,fanduel,-102.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.516,0.543,0.028,0.477,1.0,0.505,2.1,0.42,3.8,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,pts,14.5,over,betonlineag,104.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.421,0.394,0.028,0.482,5.0,0.49,-14.0,-2.75,-6.1,-0.8,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,pts,14.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,29.6,13.52,0.579,0.607,0.028,0.52,5.0,0.524,10.5,2.19,5.8,-0.4,0.536,WATCH,1.26,,edge below the Rules §3 bar,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,reb,3.5,over,betonlineag,-122.0,2026-12-08T14:53:32-05:00,29.6,4.1,0.562,0.534,0.028,0.521,6.0,0.55,2.2,0.49,4.0,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Aaron Wiggins,ATL,BOS,reb,3.5,under,fanduel,100.0,2026-12-08T14:53:32-05:00,29.6,4.1,0.438,0.466,0.028,0.48,6.0,0.5,-12.4,-2.47,-4.1,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,ast,0.5,over,espnbet,-225.0,2026-12-08T14:53:32-05:00,18.1,1.5,0.728,0.7,0.028,0.647,1.0,0.692,5.2,1.43,8.1,-4.5,,PASS,,,no edge,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,ast,0.5,under,espnbet,165.0,2026-12-08T14:53:32-05:00,18.1,1.5,0.272,0.3,0.028,0.353,1.0,0.377,-28.0,-4.22,-8.1,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,fg3m,0.5,over,betmgm,-210.0,2026-12-08T14:53:32-05:00,18.1,1.16,0.679,0.651,0.028,0.647,2.0,0.677,0.2,0.05,3.1,-3.0,,PASS,,,no edge,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,fg3m,0.5,under,draftkings,166.0,2026-12-08T14:53:32-05:00,18.1,1.16,0.321,0.349,0.028,0.36,2.0,0.376,-14.5,-2.18,-3.8,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,pra,8.5,over,betonlineag,-122.0,2026-12-08T14:53:32-05:00,18.1,10.85,0.652,0.624,0.028,0.521,2.0,0.55,18.6,4.09,13.0,-2.8,0.552,WATCH,0.25,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,pra,8.5,under,draftkings,-104.0,2026-12-08T14:53:32-05:00,18.1,10.85,0.348,0.376,0.028,0.482,2.0,0.51,-31.7,-6.47,-13.3,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,pts,4.5,over,betmgm,-125.0,2026-12-08T14:53:32-05:00,18.1,5.9,0.6,0.572,0.028,0.531,4.0,0.556,8.0,1.78,6.9,-2.4,0.538,WATCH,-1.72,,edge below the Rules §3 bar,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,pts,4.5,under,draftkings,103.0,2026-12-08T14:53:32-05:00,18.1,5.9,0.4,0.428,0.028,0.471,4.0,0.493,-18.8,-3.71,-7.1,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,reb,2.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,18.1,3.46,0.617,0.59,0.028,0.526,2.0,0.556,11.1,2.48,9.2,-3.0,0.547,WATCH,-0.83,,edge below the Rules §3 bar,0.0
+2026-12-08,Baylor Scheierman,BOS,ATL,reb,2.5,under,draftkings,100.0,2026-12-08T14:53:32-05:00,18.1,3.46,0.383,0.41,0.028,0.48,2.0,0.5,-23.5,-4.7,-9.7,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,ast,6.5,over,betrivers,-132.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.404,0.376,0.028,0.55,6.0,0.569,-29.0,-6.61,-14.6,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,ast,6.5,under,pinnacle,114.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.596,0.624,0.028,0.454,6.0,0.467,27.6,5.16,14.3,-1.4,0.503,WATCH,3.58,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cam Spencer,MEM,SAS,ast,7.5,over,betmgm,110.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.302,0.275,0.028,0.442,1.0,0.476,-36.5,-6.95,-14.0,-3.4,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,ast,7.5,under,betmgm,-150.0,2026-12-08T14:53:32-05:00,27.8,5.89,0.698,0.726,0.028,0.558,1.0,0.6,16.3,3.9,14.0,-4.2,0.604,WATCH,0.37,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cam Spencer,MEM,SAS,fg3m,1.5,over,pinnacle,-181.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.567,0.539,0.028,0.602,1.0,0.644,-12.0,-3.09,-3.5,-4.2,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,fg3m,1.5,under,pinnacle,135.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.433,0.461,0.028,0.398,1.0,0.426,1.8,0.3,3.5,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,fg3m,2.5,over,betonlineag,132.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.321,0.293,0.028,0.418,5.0,0.431,-25.6,-4.41,-9.7,-1.3,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,fg3m,2.5,under,betmgm,-160.0,2026-12-08T14:53:32-05:00,27.8,1.88,0.679,0.707,0.028,0.592,5.0,0.615,10.4,2.55,8.8,-2.4,0.621,WATCH,0.56,,edge below the Rules §3 bar,0.0
+2026-12-08,Cam Spencer,MEM,SAS,pra,26.5,over,fanduel,-120.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.281,0.254,0.028,0.51,1.0,0.545,-48.4,-10.56,-22.9,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,pra,26.5,under,fanduel,-110.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.719,0.746,0.028,0.49,1.0,0.524,37.2,7.79,22.9,-3.4,0.55,WATCH,2.59,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cam Spencer,MEM,SAS,pra,27.5,over,betonlineag,-108.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.249,0.221,0.028,0.49,3.0,0.519,-52.1,-10.82,-24.1,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,pra,27.5,under,draftkings,-120.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.751,0.779,0.028,0.51,3.0,0.545,37.7,8.23,24.1,-3.5,0.561,WATCH,1.58,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cam Spencer,MEM,SAS,pra,28.5,over,espnbet,115.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.219,0.191,0.028,0.437,1.0,0.465,-53.0,-9.85,-21.8,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,pra,28.5,under,espnbet,-150.0,2026-12-08T14:53:32-05:00,27.8,21.77,0.781,0.809,0.028,0.563,1.0,0.6,30.2,7.25,21.8,-3.7,0.622,WATCH,2.17,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cam Spencer,MEM,SAS,pts,15.5,over,pinnacle,-102.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.302,0.274,0.028,0.508,2.0,0.505,-40.2,-8.11,-20.6,0.3,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,pts,15.5,under,espnbet,-110.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.698,0.726,0.028,0.511,2.0,0.524,33.2,6.96,18.7,-1.3,0.543,WATCH,1.91,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cam Spencer,MEM,SAS,pts,16.5,over,williamhill_us,-104.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.256,0.229,0.028,0.488,4.0,0.51,-49.7,-10.13,-23.1,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,pts,16.5,under,betrivers,-117.0,2026-12-08T14:53:32-05:00,27.8,12.56,0.744,0.771,0.028,0.516,4.0,0.539,37.9,8.17,22.8,-2.4,0.577,WATCH,3.77,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cam Spencer,MEM,SAS,reb,3.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,27.8,3.32,0.438,0.41,0.028,0.51,6.0,0.512,-14.5,-2.97,-7.2,-0.2,,PASS,,,no edge,0.0
+2026-12-08,Cam Spencer,MEM,SAS,reb,3.5,under,betrivers,-109.0,2026-12-08T14:53:32-05:00,27.8,3.32,0.562,0.59,0.028,0.498,6.0,0.522,7.8,1.63,6.5,-2.4,0.513,WATCH,-0.85,,edge below the Rules §3 bar,0.0
+2026-12-08,Cedric Coward,MEM,SAS,ast,3.5,over,pinnacle,122.0,2026-12-08T14:53:32-05:00,27.6,2.83,0.349,0.321,0.028,0.455,7.0,0.45,-22.5,-4.05,-10.6,0.5,,PASS,,,no edge,0.0
+2026-12-08,Cedric Coward,MEM,SAS,ast,3.5,under,betrivers,-129.0,2026-12-08T14:53:32-05:00,27.6,2.83,0.651,0.679,0.028,0.545,7.0,0.563,15.5,3.5,10.6,-1.9,0.587,WATCH,2.34,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cedric Coward,MEM,SAS,fg3m,1.5,over,betrivers,-177.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.534,0.506,0.028,0.61,6.0,0.639,-16.5,-4.21,-7.6,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Cedric Coward,MEM,SAS,fg3m,1.5,under,fanduel,146.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.466,0.494,0.028,0.393,6.0,0.407,14.7,2.39,7.3,-1.3,0.414,WATCH,0.77,,edge below the Rules §3 bar,0.0
+2026-12-08,Cedric Coward,MEM,SAS,fg3m,2.5,over,betmgm,140.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.288,0.26,0.028,0.389,1.0,0.417,-30.8,-5.14,-10.1,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Cedric Coward,MEM,SAS,fg3m,2.5,under,betmgm,-190.0,2026-12-08T14:53:32-05:00,27.6,1.75,0.712,0.74,0.028,0.611,1.0,0.655,8.6,2.26,10.1,-4.4,0.644,WATCH,-1.1,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cedric Coward,MEM,SAS,pra,27.5,over,draftkings,-116.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.296,0.268,0.028,0.51,5.0,0.537,-44.9,-9.65,-21.4,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Cedric Coward,MEM,SAS,pra,27.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.704,0.732,0.028,0.492,5.0,0.512,37.5,7.68,21.2,-2.0,0.549,WATCH,3.72,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cedric Coward,MEM,SAS,pra,28.5,over,fanduel,-104.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.262,0.234,0.028,0.476,1.0,0.51,-48.5,-9.9,-21.3,-3.4,,PASS,,,no edge,0.0
+2026-12-08,Cedric Coward,MEM,SAS,pra,28.5,under,fanduel,-128.0,2026-12-08T14:53:32-05:00,27.6,22.94,0.738,0.766,0.028,0.524,1.0,0.561,31.4,7.05,21.3,-3.7,0.591,WATCH,2.92,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cedric Coward,MEM,SAS,pts,16.5,over,draftkings,-109.0,2026-12-08T14:53:32-05:00,27.6,13.58,0.314,0.286,0.028,0.511,7.0,0.522,-39.9,-8.32,-19.7,-1.0,,PASS,,,no edge,0.0
+2026-12-08,Cedric Coward,MEM,SAS,pts,16.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,27.6,13.58,0.686,0.714,0.028,0.494,7.0,0.512,34.0,6.97,19.2,-1.8,0.543,WATCH,3.07,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Cedric Coward,MEM,SAS,reb,7.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,27.6,6.53,0.373,0.345,0.028,0.486,7.0,0.505,-26.1,-5.27,-11.3,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Cedric Coward,MEM,SAS,reb,7.5,under,espnbet,-120.0,2026-12-08T14:53:32-05:00,27.6,6.53,0.627,0.655,0.028,0.515,7.0,0.545,14.9,3.25,11.2,-3.0,0.541,WATCH,-0.4,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Corey Kispert,ATL,BOS,ast,1.5,over,espnbet,135.0,2026-12-08T14:53:32-05:00,14.8,1.18,0.343,0.315,0.028,0.394,1.0,0.426,-19.3,-3.29,-5.1,-3.2,,PASS,,,no edge,0.0
+2026-12-08,Corey Kispert,ATL,BOS,ast,1.5,under,espnbet,-190.0,2026-12-08T14:53:32-05:00,14.8,1.18,0.657,0.685,0.028,0.606,1.0,0.655,0.2,0.06,5.1,-4.9,,PASS,,,no edge,0.0
+2026-12-08,Corey Kispert,ATL,BOS,fg3m,1.5,over,betrivers,-137.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.383,0.355,0.028,0.553,5.0,0.578,-33.8,-7.81,-17.0,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Corey Kispert,ATL,BOS,fg3m,1.5,under,draftkings,114.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.617,0.645,0.028,0.451,5.0,0.467,32.1,6.0,16.6,-1.6,0.492,WATCH,2.48,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Corey Kispert,ATL,BOS,fg3m,2.5,over,pinnacle,209.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.187,0.159,0.028,0.303,1.0,0.324,-42.4,-5.48,-11.6,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Corey Kispert,ATL,BOS,fg3m,2.5,under,pinnacle,-294.0,2026-12-08T14:53:32-05:00,14.8,1.28,0.813,0.841,0.028,0.697,1.0,0.746,9.0,2.69,11.6,-4.9,0.733,WATCH,-1.28,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Corey Kispert,ATL,BOS,pra,12.5,over,betonlineag,-102.0,2026-12-08T14:53:32-05:00,14.8,10.54,0.36,0.333,0.028,0.478,2.0,0.505,-28.6,-5.78,-11.7,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Corey Kispert,ATL,BOS,pra,12.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,14.8,10.54,0.64,0.667,0.028,0.525,2.0,0.556,15.1,3.36,11.5,-3.1,0.553,WATCH,-0.29,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Corey Kispert,ATL,BOS,pts,8.5,over,pinnacle,-104.0,2026-12-08T14:53:32-05:00,14.8,7.27,0.373,0.345,0.028,0.505,7.0,0.51,-26.8,-5.48,-13.2,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Corey Kispert,ATL,BOS,pts,8.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,14.8,7.27,0.627,0.655,0.028,0.51,7.0,0.512,22.4,4.6,11.7,-0.2,0.543,WATCH,3.04,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Corey Kispert,ATL,BOS,reb,1.5,over,espnbet,-165.0,2026-12-08T14:53:32-05:00,14.8,2.08,0.561,0.533,0.028,0.587,1.0,0.623,-9.9,-2.46,-2.6,-3.6,,PASS,,,no edge,0.0
+2026-12-08,Corey Kispert,ATL,BOS,reb,1.5,under,betonlineag,127.0,2026-12-08T14:53:32-05:00,14.8,2.08,0.439,0.467,0.028,0.417,1.0,0.441,-0.4,-0.06,2.2,-2.4,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,ast,5.5,over,betrivers,-105.0,2026-12-08T14:53:32-05:00,28.7,5.16,0.43,0.402,0.028,0.503,7.0,0.512,-16.1,-3.29,-7.3,-0.9,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,ast,5.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,28.7,5.16,0.57,0.598,0.028,0.497,7.0,0.524,8.8,1.85,7.3,-2.7,0.525,WATCH,0.13,,edge below the Rules §3 bar,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,fg3m,0.5,over,fanatics,-210.0,2026-12-08T14:53:32-05:00,28.7,1.27,0.722,0.694,0.028,0.651,4.0,0.677,6.6,1.8,7.1,-2.6,0.66,WATCH,-1.72,,edge below the Rules §3 bar,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,fg3m,0.5,under,espnbet,175.0,2026-12-08T14:53:32-05:00,28.7,1.27,0.278,0.306,0.028,0.355,4.0,0.364,-23.7,-3.44,-7.8,-0.8,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pra,22.5,over,draftkings,-124.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.499,0.471,0.028,0.535,1.0,0.554,-9.9,-2.2,-3.6,-1.9,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pra,22.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.501,0.529,0.028,0.482,1.0,0.5,0.3,0.05,2.0,-1.8,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pra,23.5,over,betrivers,-103.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.448,0.42,0.028,0.483,4.0,0.507,-11.7,-2.38,-3.5,-2.4,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pra,23.5,under,fanduel,-118.0,2026-12-08T14:53:32-05:00,28.7,22.49,0.552,0.58,0.028,0.519,4.0,0.541,2.0,0.44,3.4,-2.3,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pts,12.5,over,betmgm,-155.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.559,0.531,0.028,0.567,1.0,0.608,-8.1,-1.97,-0.8,-4.1,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pts,12.5,under,betmgm,115.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.441,0.469,0.028,0.433,1.0,0.465,-5.1,-0.95,0.8,-3.2,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pts,13.5,over,draftkings,-104.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.494,0.466,0.028,0.507,6.0,0.51,-3.1,-0.63,-1.2,-0.3,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,pts,13.5,under,pinnacle,-107.0,2026-12-08T14:53:32-05:00,28.7,13.64,0.506,0.534,0.028,0.498,6.0,0.517,-2.1,-0.44,0.7,-1.8,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,reb,3.5,over,pinnacle,-126.0,2026-12-08T14:53:32-05:00,28.7,3.69,0.494,0.466,0.028,0.54,7.0,0.558,-11.3,-2.53,-4.6,-1.8,,PASS,,,no edge,0.0
+2026-12-08,De'Aaron Fox,SAS,MEM,reb,3.5,under,fanduel,110.0,2026-12-08T14:53:32-05:00,28.7,3.69,0.506,0.534,0.028,0.466,7.0,0.476,6.2,1.18,4.0,-1.0,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,ast,4.5,over,fanduel,-140.0,2026-12-08T14:53:32-05:00,31.4,4.9,0.537,0.509,0.028,0.554,7.0,0.583,-8.0,-1.86,-1.7,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,ast,4.5,under,betonlineag,118.0,2026-12-08T14:53:32-05:00,31.4,4.9,0.463,0.491,0.028,0.448,7.0,0.459,1.0,0.18,1.6,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,fg3m,1.5,over,betmgm,-190.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.653,0.625,0.028,0.613,1.0,0.655,-0.3,-0.07,4.0,-4.2,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,fg3m,1.5,under,betrivers,140.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.347,0.375,0.028,0.389,1.0,0.417,-16.8,-2.8,-4.2,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,fg3m,2.5,over,pinnacle,142.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.405,0.377,0.028,0.398,5.0,0.413,-2.0,-0.32,0.7,-1.5,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,fg3m,2.5,under,draftkings,-174.0,2026-12-08T14:53:32-05:00,31.4,2.22,0.595,0.623,0.028,0.604,5.0,0.635,-6.3,-1.61,-0.9,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,pra,20.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.619,0.592,0.028,0.526,1.0,0.556,11.5,2.55,9.3,-2.9,0.54,WATCH,-1.54,,edge below the Rules §3 bar,0.0
+2026-12-08,Derrick White,BOS,ATL,pra,20.5,under,draftkings,-102.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.381,0.408,0.028,0.48,1.0,0.505,-24.6,-4.98,-9.9,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,pra,21.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.565,0.537,0.028,0.48,3.0,0.505,11.8,2.39,8.5,-2.5,0.496,WATCH,-0.93,,edge below the Rules §3 bar,0.0
+2026-12-08,Derrick White,BOS,ATL,pra,21.5,under,betrivers,-114.0,2026-12-08T14:53:32-05:00,31.4,22.94,0.435,0.463,0.028,0.523,3.0,0.533,-18.3,-3.89,-8.7,-1.0,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,pts,12.5,over,espnbet,-105.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.594,0.566,0.028,0.508,6.0,0.512,16.0,3.28,8.6,-0.5,0.524,WATCH,1.16,,edge below the Rules §3 bar,0.0
+2026-12-08,Derrick White,BOS,ATL,pts,12.5,under,betrivers,-104.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.406,0.434,0.028,0.5,6.0,0.51,-20.4,-4.16,-9.5,-0.9,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,pts,13.5,over,pinnacle,117.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.527,0.499,0.028,0.431,1.0,0.461,14.3,2.63,9.5,-3.0,0.44,WATCH,-2.1,,edge below the Rules §3 bar,0.0
+2026-12-08,Derrick White,BOS,ATL,pts,13.5,under,pinnacle,-155.0,2026-12-08T14:53:32-05:00,31.4,14.21,0.473,0.501,0.028,0.569,1.0,0.608,-22.1,-5.38,-9.5,-3.9,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,reb,3.5,over,draftkings,100.0,2026-12-08T14:53:32-05:00,31.4,3.83,0.522,0.494,0.028,0.478,8.0,0.5,4.4,0.88,4.4,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Derrick White,BOS,ATL,reb,3.5,under,williamhill_us,-118.0,2026-12-08T14:53:32-05:00,31.4,3.83,0.478,0.506,0.028,0.523,8.0,0.541,-11.7,-2.53,-4.5,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,ast,2.5,over,draftkings,-108.0,2026-12-08T14:53:32-05:00,29.5,2.6,0.48,0.452,0.028,0.5,5.0,0.519,-7.5,-1.56,-2.0,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,ast,2.5,under,fanduel,-112.0,2026-12-08T14:53:32-05:00,29.5,2.6,0.52,0.548,0.028,0.5,5.0,0.528,-1.6,-0.35,2.0,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,fg3m,1.5,over,betmgm,-130.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.556,0.528,0.028,0.566,6.0,0.565,-1.6,-0.36,-1.0,0.1,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,fg3m,1.5,under,draftkings,117.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.444,0.472,0.028,0.435,6.0,0.461,-3.7,-0.68,0.8,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,fg3m,2.5,over,pinnacle,200.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.304,0.276,0.028,0.312,1.0,0.333,-8.9,-1.19,-0.8,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,fg3m,2.5,under,pinnacle,-279.0,2026-12-08T14:53:32-05:00,29.5,1.81,0.696,0.724,0.028,0.688,1.0,0.736,-5.4,-1.59,0.8,-4.8,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pra,17.5,over,draftkings,-109.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.513,0.485,0.028,0.51,3.0,0.522,-1.7,-0.35,0.3,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pra,17.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.487,0.515,0.028,0.505,3.0,0.512,-4.9,-1.0,-1.8,-0.7,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pra,18.5,over,betrivers,100.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.454,0.426,0.028,0.472,1.0,0.5,-9.3,-1.85,-1.8,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pra,18.5,under,fanduel,-130.0,2026-12-08T14:53:32-05:00,29.5,17.96,0.546,0.574,0.028,0.536,1.0,0.565,-3.4,-0.76,1.0,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pts,10.5,over,draftkings,-128.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.558,0.53,0.028,0.533,2.0,0.561,-0.5,-0.12,2.6,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pts,10.5,under,draftkings,101.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.442,0.47,0.028,0.467,2.0,0.498,-11.2,-2.24,-2.6,-3.0,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pts,11.5,over,pinnacle,-101.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.483,0.455,0.028,0.493,4.0,0.502,-3.9,-0.77,-1.0,-0.9,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,pts,11.5,under,fanduel,-114.0,2026-12-08T14:53:32-05:00,29.5,11.56,0.517,0.545,0.028,0.522,4.0,0.533,-3.0,-0.63,-0.5,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,reb,3.5,over,betmgm,-120.0,2026-12-08T14:53:32-05:00,29.5,3.8,0.515,0.487,0.028,0.524,6.0,0.545,-5.7,-1.24,-0.9,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Devin Vassell,SAS,MEM,reb,3.5,under,betrivers,106.0,2026-12-08T14:53:32-05:00,29.5,3.8,0.485,0.513,0.028,0.481,6.0,0.485,0.0,0.0,0.5,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,ast,4.5,over,fanduel,120.0,2026-12-08T14:53:32-05:00,28.2,3.95,0.388,0.36,0.028,0.446,7.0,0.455,-14.6,-2.66,-5.8,-0.8,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,ast,4.5,under,draftkings,-142.0,2026-12-08T14:53:32-05:00,28.2,3.95,0.612,0.64,0.028,0.554,7.0,0.587,4.3,1.01,5.8,-3.3,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,fg3m,1.5,over,draftkings,163.0,2026-12-08T14:53:32-05:00,28.2,1.08,0.319,0.291,0.028,0.375,7.0,0.38,-16.2,-2.47,-5.6,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,fg3m,1.5,under,pinnacle,-198.0,2026-12-08T14:53:32-05:00,28.2,1.08,0.681,0.709,0.028,0.632,7.0,0.664,2.6,0.68,4.9,-3.2,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,pra,27.5,over,betrivers,-118.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.292,0.264,0.028,0.52,1.0,0.541,-46.0,-9.96,-22.8,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,pra,27.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.708,0.736,0.028,0.496,1.0,0.512,38.2,7.82,21.2,-1.6,0.556,WATCH,4.43,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Dylan Harper,SAS,MEM,pra,28.5,over,pinnacle,106.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.257,0.229,0.028,0.48,4.0,0.485,-47.0,-9.13,-22.3,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,pra,28.5,under,draftkings,-124.0,2026-12-08T14:53:32-05:00,28.2,22.85,0.743,0.771,0.028,0.524,4.0,0.554,34.2,7.57,21.9,-3.0,0.582,WATCH,2.79,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Dylan Harper,SAS,MEM,pts,18.5,over,betrivers,-114.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.276,0.248,0.028,0.52,3.0,0.533,-48.2,-10.27,-24.4,-1.2,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,pts,18.5,under,draftkings,-102.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.724,0.752,0.028,0.481,3.0,0.505,43.4,8.76,24.3,-2.4,0.553,WATCH,4.85,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Dylan Harper,SAS,MEM,pts,19.5,over,betonlineag,-101.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.234,0.206,0.028,0.475,3.0,0.502,-53.4,-10.73,-24.1,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,pts,19.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,28.2,14.56,0.766,0.794,0.028,0.528,3.0,0.556,37.8,8.41,23.8,-2.8,0.595,WATCH,3.93,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Dylan Harper,SAS,MEM,reb,4.5,over,pinnacle,-108.0,2026-12-08T14:53:32-05:00,28.2,4.35,0.451,0.423,0.028,0.5,7.0,0.519,-13.1,-2.71,-4.9,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Dylan Harper,SAS,MEM,reb,4.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,28.2,4.35,0.549,0.577,0.028,0.5,7.0,0.524,4.7,0.99,4.9,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,ast,5.5,over,espnbet,-105.0,2026-12-08T14:53:32-05:00,33.0,5.47,0.478,0.45,0.028,0.504,7.0,0.512,-6.7,-1.38,-2.6,-0.8,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,ast,5.5,under,betrivers,-110.0,2026-12-08T14:53:32-05:00,33.0,5.47,0.522,0.55,0.028,0.5,7.0,0.524,-0.3,-0.06,2.2,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,fg3m,0.5,over,betonlineag,112.0,2026-12-08T14:53:32-05:00,33.0,0.6,0.465,0.437,0.028,0.455,3.0,0.472,-1.3,-0.25,1.0,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,fg3m,0.5,under,espnbet,-140.0,2026-12-08T14:53:32-05:00,33.0,0.6,0.535,0.563,0.028,0.552,3.0,0.583,-8.4,-1.95,-1.8,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,pra,23.5,over,fanduel,-114.0,2026-12-08T14:53:32-05:00,33.0,23.83,0.507,0.479,0.028,0.503,5.0,0.533,-4.8,-1.02,0.4,-3.0,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,pra,23.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,33.0,23.83,0.493,0.521,0.028,0.498,5.0,0.512,-3.8,-0.78,-0.5,-1.4,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,pts,9.5,over,fanduel,-108.0,2026-12-08T14:53:32-05:00,33.0,11.07,0.597,0.57,0.028,0.507,8.0,0.519,15.1,3.13,9.1,-1.3,0.522,WATCH,0.3,,edge below the Rules §3 bar,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,pts,9.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,33.0,11.07,0.403,0.43,0.028,0.5,8.0,0.5,-19.5,-3.9,-9.8,0.0,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,reb,7.5,over,betmgm,-135.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.458,0.43,0.028,0.547,4.0,0.574,-20.2,-4.64,-8.9,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,reb,7.5,under,draftkings,108.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.542,0.57,0.028,0.455,4.0,0.481,12.7,2.43,8.7,-2.6,0.486,WATCH,0.54,,edge below the Rules §3 bar,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,reb,8.5,over,pinnacle,127.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.36,0.332,0.028,0.442,2.0,0.441,-18.4,-3.24,-8.2,0.1,,PASS,,,no edge,0.0
+2026-12-08,Dyson Daniels,ATL,BOS,reb,8.5,under,betrivers,-148.0,2026-12-08T14:53:32-05:00,33.0,7.29,0.64,0.668,0.028,0.576,2.0,0.597,7.3,1.74,6.4,-2.1,0.592,WATCH,-0.45,,edge below the Rules §3 bar,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,ast,0.5,over,espnbet,-145.0,2026-12-08T14:53:32-05:00,21.9,1.1,0.624,0.596,0.028,0.554,1.0,0.592,5.5,1.3,7.0,-3.8,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,ast,0.5,under,espnbet,110.0,2026-12-08T14:53:32-05:00,21.9,1.1,0.376,0.404,0.028,0.446,1.0,0.476,-21.1,-4.02,-7.0,-3.0,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,fg3m,0.5,over,betonlineag,-149.0,2026-12-08T14:53:32-05:00,21.9,0.81,0.558,0.53,0.028,0.578,3.0,0.598,-6.7,-1.61,-2.0,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,fg3m,0.5,under,betrivers,125.0,2026-12-08T14:53:32-05:00,21.9,0.81,0.442,0.47,0.028,0.425,3.0,0.444,-0.6,-0.1,1.7,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,pra,14.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.538,0.51,0.028,0.52,1.0,0.556,-3.1,-0.69,1.8,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,pra,14.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.462,0.49,0.028,0.48,1.0,0.512,-9.9,-2.02,-1.8,-3.2,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,pra,15.5,over,betonlineag,-102.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.481,0.453,0.028,0.475,1.0,0.505,-4.7,-0.94,0.7,-3.0,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,pra,15.5,under,betonlineag,-127.0,2026-12-08T14:53:32-05:00,21.9,15.38,0.519,0.547,0.028,0.525,1.0,0.559,-7.3,-1.63,-0.7,-3.4,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,pts,9.5,over,fanduel,100.0,2026-12-08T14:53:32-05:00,21.9,9.85,0.502,0.474,0.028,0.496,6.0,0.5,0.4,0.07,0.5,-0.4,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,pts,9.5,under,draftkings,-111.0,2026-12-08T14:53:32-05:00,21.9,9.85,0.498,0.526,0.028,0.511,6.0,0.526,-5.3,-1.12,-1.3,-1.5,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,reb,4.5,over,betonlineag,104.0,2026-12-08T14:53:32-05:00,21.9,4.43,0.459,0.431,0.028,0.476,5.0,0.49,-6.3,-1.24,-1.7,-1.5,,PASS,,,no edge,0.0
+2026-12-08,Isaiah Stewart,MEM,SAS,reb,4.5,under,betrivers,-115.0,2026-12-08T14:53:32-05:00,21.9,4.43,0.541,0.569,0.028,0.531,5.0,0.535,1.1,0.24,1.0,-0.4,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,ast,5.5,over,draftkings,-130.0,2026-12-08T14:53:32-05:00,33.7,6.49,0.612,0.584,0.028,0.535,7.0,0.565,8.3,1.87,7.6,-3.0,0.54,WATCH,-2.5,,edge below the Rules §3 bar,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,ast,5.5,under,betmgm,110.0,2026-12-08T14:53:32-05:00,33.7,6.49,0.388,0.416,0.028,0.468,7.0,0.476,-18.5,-3.52,-8.0,-0.8,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,fg3m,1.5,over,betrivers,138.0,2026-12-08T14:53:32-05:00,33.7,1.37,0.419,0.391,0.028,0.408,7.0,0.42,-0.3,-0.05,1.0,-1.2,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,fg3m,1.5,under,betmgm,-145.0,2026-12-08T14:53:32-05:00,33.7,1.37,0.581,0.609,0.028,0.594,7.0,0.592,-1.8,-0.43,-1.2,0.2,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pra,36.5,over,pinnacle,-113.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.452,0.424,0.028,0.509,5.0,0.531,-14.8,-3.14,-5.7,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pra,36.5,under,fanduel,-110.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.548,0.576,0.028,0.493,5.0,0.524,4.6,0.97,5.5,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pra,37.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.416,0.388,0.028,0.48,1.0,0.512,-18.8,-3.85,-6.4,-3.2,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pra,37.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,33.7,35.21,0.584,0.612,0.028,0.52,1.0,0.556,5.2,1.14,6.4,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pts,20.5,over,draftkings,-118.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.446,0.418,0.028,0.524,5.0,0.541,-17.6,-3.82,-7.8,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pts,20.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.554,0.582,0.028,0.477,5.0,0.5,10.8,2.17,7.7,-2.3,0.502,WATCH,0.22,,edge below the Rules §3 bar,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pts,21.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.395,0.367,0.028,0.48,1.0,0.505,-21.8,-4.4,-8.5,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,pts,21.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,33.7,19.65,0.605,0.633,0.028,0.528,1.0,0.556,8.9,1.98,7.7,-2.7,0.552,WATCH,-0.36,,edge below the Rules §3 bar,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,reb,9.5,over,betrivers,-113.0,2026-12-08T14:53:32-05:00,33.7,9.06,0.444,0.416,0.028,0.51,7.0,0.531,-16.3,-3.45,-6.6,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Jalen Johnson,ATL,BOS,reb,9.5,under,draftkings,-107.0,2026-12-08T14:53:32-05:00,33.7,9.06,0.556,0.584,0.028,0.492,7.0,0.517,7.5,1.56,6.4,-2.5,0.514,WATCH,-0.33,,edge below the Rules §3 bar,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,ast,1.5,over,espnbet,130.0,2026-12-08T14:53:32-05:00,28.0,1.51,0.442,0.414,0.028,0.413,1.0,0.435,1.7,0.29,2.9,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,ast,1.5,under,draftkings,-168.0,2026-12-08T14:53:32-05:00,28.0,1.51,0.558,0.586,0.028,0.592,1.0,0.627,-11.0,-2.76,-3.4,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,fg3m,1.5,over,fanduel,-122.0,2026-12-08T14:53:32-05:00,28.0,1.86,0.56,0.532,0.028,0.531,7.0,0.55,1.9,0.42,2.9,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,fg3m,1.5,under,betmgm,105.0,2026-12-08T14:53:32-05:00,28.0,1.86,0.44,0.468,0.028,0.47,7.0,0.488,-9.8,-1.91,-3.0,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pra,14.5,over,betonlineag,-120.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.62,0.592,0.028,0.51,1.0,0.545,13.6,2.97,11.0,-3.5,0.529,WATCH,-1.67,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pra,14.5,under,betonlineag,-108.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.38,0.408,0.028,0.49,1.0,0.519,-26.8,-5.56,-11.0,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pra,15.5,over,draftkings,-104.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.559,0.531,0.028,0.48,1.0,0.51,9.7,1.97,7.9,-3.0,0.498,WATCH,-1.22,,edge below the Rules §3 bar,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pra,15.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,28.0,16.73,0.441,0.469,0.028,0.523,1.0,0.556,-20.7,-4.59,-8.2,-3.2,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pts,9.5,over,espnbet,-120.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.642,0.614,0.028,0.516,1.0,0.545,17.7,3.87,12.6,-2.9,0.534,WATCH,-1.16,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pts,9.5,under,fanduel,-106.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.358,0.386,0.028,0.49,1.0,0.515,-30.5,-6.27,-13.2,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pts,10.5,over,williamhill_us,-102.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.57,0.542,0.028,0.492,5.0,0.505,12.9,2.62,7.9,-1.3,0.506,WATCH,0.09,,edge below the Rules §3 bar,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,pts,10.5,under,betmgm,-115.0,2026-12-08T14:53:32-05:00,28.0,11.76,0.43,0.458,0.028,0.516,5.0,0.535,-19.7,-4.21,-8.7,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,reb,2.5,over,betmgm,-175.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.631,0.603,0.028,0.594,1.0,0.636,-0.8,-0.21,3.7,-4.2,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,reb,2.5,under,betmgm,130.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.369,0.397,0.028,0.406,1.0,0.435,-15.2,-2.64,-3.7,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,reb,3.5,over,espnbet,125.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.453,0.425,0.028,0.427,5.0,0.444,2.0,0.36,2.6,-1.7,,PASS,,,no edge,0.0
+2026-12-08,Jaylen Wells,MEM,SAS,reb,3.5,under,betrivers,-150.0,2026-12-08T14:53:32-05:00,28.0,3.46,0.547,0.575,0.028,0.576,5.0,0.6,-8.9,-2.14,-3.0,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,ast,6.5,over,betrivers,-127.0,2026-12-08T14:53:32-05:00,34.4,6.17,0.441,0.413,0.028,0.545,7.0,0.559,-21.2,-4.74,-10.4,-1.5,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,ast,6.5,under,fanduel,116.0,2026-12-08T14:53:32-05:00,34.4,6.17,0.559,0.587,0.028,0.457,7.0,0.463,20.8,3.85,10.2,-0.6,0.475,WATCH,1.2,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Jayson Tatum,BOS,ATL,fg3m,2.5,over,pinnacle,-109.0,2026-12-08T14:53:32-05:00,34.4,2.74,0.528,0.5,0.028,0.506,8.0,0.522,1.1,0.24,2.2,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,fg3m,2.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,34.4,2.74,0.472,0.5,0.028,0.497,8.0,0.5,-5.5,-1.1,-2.5,-0.3,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,pra,41.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,34.4,37.65,0.369,0.341,0.028,0.491,6.0,0.512,-27.9,-5.72,-12.2,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,pra,41.5,under,fanduel,-118.0,2026-12-08T14:53:32-05:00,34.4,37.65,0.631,0.659,0.028,0.51,6.0,0.541,16.5,3.58,12.1,-3.2,0.543,WATCH,0.21,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Jayson Tatum,BOS,ATL,pts,25.5,over,draftkings,-120.0,2026-12-08T14:53:32-05:00,34.4,23.95,0.425,0.398,0.028,0.52,7.0,0.545,-22.0,-4.8,-9.5,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,pts,25.5,under,pinnacle,-101.0,2026-12-08T14:53:32-05:00,34.4,23.95,0.575,0.602,0.028,0.485,7.0,0.502,14.3,2.88,8.9,-1.7,0.518,WATCH,1.51,,edge below the Rules §3 bar,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,reb,7.5,over,espnbet,-125.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.488,0.46,0.028,0.545,5.0,0.556,-12.2,-2.72,-5.7,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,reb,7.5,under,fanduel,116.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.512,0.54,0.028,0.458,5.0,0.463,10.7,1.97,5.5,-0.5,0.47,WATCH,0.73,,edge below the Rules §3 bar,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,reb,8.5,over,betonlineag,120.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.387,0.359,0.028,0.431,1.0,0.455,-14.9,-2.7,-4.4,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Jayson Tatum,BOS,ATL,reb,8.5,under,betonlineag,-156.0,2026-12-08T14:53:32-05:00,34.4,7.54,0.613,0.641,0.028,0.569,1.0,0.609,0.6,0.15,4.4,-4.0,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,fg3m,0.5,over,betonlineag,-130.0,2026-12-08T14:53:32-05:00,15.7,0.75,0.524,0.496,0.028,0.534,1.0,0.565,-7.3,-1.65,-1.0,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,fg3m,0.5,under,draftkings,101.0,2026-12-08T14:53:32-05:00,15.7,0.75,0.476,0.504,0.028,0.469,1.0,0.498,-4.3,-0.86,0.7,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,pra,8.5,over,betonlineag,-123.0,2026-12-08T14:53:32-05:00,15.7,9.01,0.518,0.49,0.028,0.523,1.0,0.552,-6.1,-1.35,-0.5,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,pra,8.5,under,draftkings,-104.0,2026-12-08T14:53:32-05:00,15.7,9.01,0.482,0.51,0.028,0.48,1.0,0.51,-5.4,-1.11,0.2,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,pts,4.5,over,betrivers,-115.0,2026-12-08T14:53:32-05:00,15.7,5.15,0.525,0.497,0.028,0.512,3.0,0.535,-1.9,-0.41,1.2,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,pts,4.5,under,draftkings,102.0,2026-12-08T14:53:32-05:00,15.7,5.15,0.475,0.503,0.028,0.494,3.0,0.495,-4.0,-0.79,-1.9,-0.1,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,reb,3.5,over,betonlineag,126.0,2026-12-08T14:53:32-05:00,15.7,3.17,0.409,0.381,0.028,0.429,3.0,0.442,-7.5,-1.33,-2.0,-1.3,,PASS,,,no edge,0.0
+2026-12-08,Jordan Walsh,BOS,ATL,reb,3.5,under,betrivers,-148.0,2026-12-08T14:53:32-05:00,15.7,3.17,0.591,0.619,0.028,0.572,3.0,0.597,-1.0,-0.24,1.9,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,ast,1.5,over,betonlineag,109.0,2026-12-08T14:53:32-05:00,28.2,1.67,0.485,0.457,0.028,0.455,2.0,0.478,1.4,0.26,3.0,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,ast,1.5,under,draftkings,-139.0,2026-12-08T14:53:32-05:00,28.2,1.67,0.515,0.543,0.028,0.547,2.0,0.582,-11.4,-2.66,-3.2,-3.4,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,fg3m,1.5,over,draftkings,-181.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.667,0.639,0.028,0.611,3.0,0.644,3.5,0.9,5.5,-3.3,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,fg3m,1.5,under,williamhill_us,143.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.333,0.361,0.028,0.396,3.0,0.412,-19.0,-3.13,-6.2,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,fg3m,2.5,over,fanduel,164.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.415,0.387,0.028,0.389,3.0,0.379,9.4,1.43,2.6,1.0,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,fg3m,2.5,under,pinnacle,-186.0,2026-12-08T14:53:32-05:00,28.2,2.27,0.585,0.613,0.028,0.622,3.0,0.65,-10.0,-2.6,-3.7,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,pra,13.5,over,draftkings,-103.0,2026-12-08T14:53:32-05:00,28.2,17.04,0.705,0.677,0.028,0.494,3.0,0.507,38.9,7.9,21.1,-1.3,0.537,WATCH,2.97,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Julian Champagnie,SAS,MEM,pra,13.5,under,betonlineag,-105.0,2026-12-08T14:53:32-05:00,28.2,17.04,0.295,0.323,0.028,0.51,3.0,0.512,-42.4,-8.68,-21.5,-0.2,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,pts,7.5,over,draftkings,-125.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.706,0.678,0.028,0.528,3.0,0.556,27.0,6.01,17.8,-2.7,0.567,WATCH,1.18,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Julian Champagnie,SAS,MEM,pts,7.5,under,espnbet,100.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.294,0.322,0.028,0.476,3.0,0.5,-41.2,-8.23,-18.2,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,pts,8.5,over,betmgm,105.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.626,0.598,0.028,0.463,3.0,0.488,28.3,5.52,16.2,-2.5,0.497,WATCH,0.88,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Julian Champagnie,SAS,MEM,pts,8.5,under,betrivers,-129.0,2026-12-08T14:53:32-05:00,28.2,10.37,0.374,0.402,0.028,0.542,3.0,0.563,-33.6,-7.56,-16.8,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,reb,3.5,over,draftkings,-130.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.687,0.659,0.028,0.556,4.0,0.565,21.6,4.88,13.1,-0.9,0.594,WATCH,2.83,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Julian Champagnie,SAS,MEM,reb,3.5,under,williamhill_us,113.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.313,0.341,0.028,0.447,4.0,0.469,-33.4,-6.27,-13.4,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Julian Champagnie,SAS,MEM,reb,4.5,over,fanduel,136.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.543,0.515,0.028,0.406,3.0,0.424,28.1,4.77,13.7,-1.8,0.438,WATCH,1.39,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Julian Champagnie,SAS,MEM,reb,4.5,under,betrivers,-162.0,2026-12-08T14:53:32-05:00,28.2,5.0,0.457,0.485,0.028,0.601,3.0,0.618,-26.1,-6.45,-14.4,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Keldon Johnson,SAS,MEM,ast,1.5,over,espnbet,100.0,2026-12-08T14:53:32-05:00,21.4,1.58,0.459,0.431,0.028,0.469,1.0,0.5,-8.2,-1.64,-1.1,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Keldon Johnson,SAS,MEM,ast,1.5,under,espnbet,-130.0,2026-12-08T14:53:32-05:00,21.4,1.58,0.541,0.569,0.028,0.531,1.0,0.565,-4.3,-0.96,1.1,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Keldon Johnson,SAS,MEM,fg3m,0.5,over,betonlineag,120.0,2026-12-08T14:53:32-05:00,21.4,0.82,0.565,0.537,0.028,0.425,3.0,0.455,24.2,4.4,14.0,-3.0,0.46,WATCH,0.58,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Keldon Johnson,SAS,MEM,fg3m,0.5,under,draftkings,-156.0,2026-12-08T14:53:32-05:00,21.4,0.82,0.435,0.463,0.028,0.575,3.0,0.609,-28.5,-6.96,-14.0,-3.4,,PASS,,,no edge,0.0
+2026-12-08,Keldon Johnson,SAS,MEM,pra,12.5,over,betonlineag,-116.0,2026-12-08T14:53:32-05:00,21.4,15.06,0.643,0.615,0.028,0.508,2.0,0.537,19.8,4.25,13.5,-2.9,0.532,WATCH,-0.53,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Keldon Johnson,SAS,MEM,pra,12.5,under,espnbet,-110.0,2026-12-08T14:53:32-05:00,21.4,15.06,0.357,0.385,0.028,0.494,2.0,0.524,-31.9,-6.68,-13.8,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Keldon Johnson,SAS,MEM,pts,6.5,over,betrivers,-118.0,2026-12-08T14:53:32-05:00,21.4,8.97,0.677,0.649,0.028,0.519,7.0,0.541,25.1,5.44,15.8,-2.3,0.546,WATCH,0.51,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Keldon Johnson,SAS,MEM,pts,6.5,under,pinnacle,100.0,2026-12-08T14:53:32-05:00,21.4,8.97,0.323,0.351,0.028,0.484,7.0,0.5,-35.4,-7.09,-16.1,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Keldon Johnson,SAS,MEM,reb,3.5,over,betrivers,-141.0,2026-12-08T14:53:32-05:00,21.4,4.51,0.612,0.584,0.028,0.566,7.0,0.585,4.6,1.08,4.6,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Keldon Johnson,SAS,MEM,reb,3.5,under,fanduel,120.0,2026-12-08T14:53:32-05:00,21.4,4.51,0.388,0.416,0.028,0.437,7.0,0.455,-14.6,-2.66,-4.9,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,ast,4.5,over,williamhill_us,110.0,2026-12-08T14:53:32-05:00,30.2,4.92,0.537,0.509,0.028,0.462,7.0,0.476,12.8,2.43,7.5,-1.4,0.475,WATCH,-0.08,,edge below the Rules §3 bar,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,ast,4.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,30.2,4.92,0.463,0.491,0.028,0.54,7.0,0.556,-16.7,-3.7,-7.7,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,fg3m,0.5,over,betrivers,-115.0,2026-12-08T14:53:32-05:00,30.2,0.93,0.609,0.581,0.028,0.512,3.0,0.535,13.8,2.96,9.7,-2.3,0.522,WATCH,-1.28,,edge below the Rules §3 bar,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,fg3m,0.5,under,draftkings,105.0,2026-12-08T14:53:32-05:00,30.2,0.93,0.391,0.419,0.028,0.49,3.0,0.488,-19.8,-3.87,-9.9,0.2,,PASS,,,no edge,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,pra,16.5,over,betrivers,100.0,2026-12-08T14:53:32-05:00,30.2,18.5,0.61,0.582,0.028,0.486,5.0,0.5,22.0,4.4,12.4,-1.4,0.514,WATCH,1.4,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Kingston Flemings,ATL,BOS,pra,16.5,under,betmgm,-115.0,2026-12-08T14:53:32-05:00,30.2,18.5,0.39,0.418,0.028,0.519,5.0,0.535,-27.1,-5.79,-12.8,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,pts,7.5,over,betrivers,-124.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.633,0.605,0.028,0.53,6.0,0.554,14.4,3.19,10.3,-2.3,0.549,WATCH,-0.42,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Kingston Flemings,ATL,BOS,pts,7.5,under,draftkings,101.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.367,0.395,0.028,0.471,6.0,0.498,-26.3,-5.24,-10.4,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,pts,8.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.549,0.521,0.028,0.48,1.0,0.512,7.2,1.47,6.9,-3.2,,PASS,,,no edge,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,pts,8.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,30.2,9.43,0.451,0.479,0.028,0.52,1.0,0.556,-18.8,-4.18,-6.9,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,reb,3.5,over,betonlineag,103.0,2026-12-08T14:53:32-05:00,30.2,4.16,0.567,0.539,0.028,0.475,6.0,0.493,15.1,2.97,9.2,-1.8,0.495,WATCH,0.21,,edge below the Rules §3 bar,0.0
+2026-12-08,Kingston Flemings,ATL,BOS,reb,3.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,30.2,4.16,0.433,0.461,0.028,0.529,6.0,0.556,-22.0,-4.9,-9.6,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,ast,1.5,over,draftkings,-120.0,2026-12-08T14:53:32-05:00,24.5,1.64,0.467,0.439,0.028,0.524,4.0,0.545,-14.3,-3.13,-5.7,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,ast,1.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,24.5,1.64,0.533,0.561,0.028,0.484,4.0,0.5,6.5,1.31,4.8,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,fg3m,0.5,over,draftkings,-128.0,2026-12-08T14:53:32-05:00,24.5,0.84,0.555,0.527,0.028,0.54,4.0,0.561,-1.2,-0.27,1.4,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,fg3m,0.5,under,betmgm,125.0,2026-12-08T14:53:32-05:00,24.5,0.84,0.445,0.473,0.028,0.47,4.0,0.444,0.2,0.03,-2.5,2.6,0.467,BET,2.26,stale price,clears Rules §3 (stale price vs sharp consensus),0.5
+2026-12-08,Kris Murray,MEM,SAS,pra,12.5,over,betonlineag,-110.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.431,0.403,0.028,0.497,4.0,0.524,-17.8,-3.73,-6.6,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,pra,12.5,under,draftkings,-113.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.569,0.597,0.028,0.507,4.0,0.531,7.3,1.56,6.2,-2.3,0.528,WATCH,-0.21,,edge below the Rules §3 bar,0.0
+2026-12-08,Kris Murray,MEM,SAS,pra,13.5,over,betrivers,107.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.379,0.351,0.028,0.447,1.0,0.483,-21.5,-4.15,-6.8,-3.6,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,pra,13.5,under,betrivers,-148.0,2026-12-08T14:53:32-05:00,24.5,11.57,0.621,0.649,0.028,0.553,1.0,0.597,4.0,0.96,6.8,-4.4,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,pts,5.5,over,espnbet,-120.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.523,0.495,0.028,0.538,1.0,0.545,-4.2,-0.91,-1.5,-0.8,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,pts,5.5,under,fanduel,102.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.477,0.505,0.028,0.49,1.0,0.495,-3.6,-0.71,-1.3,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,pts,6.5,over,pinnacle,104.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.438,0.41,0.028,0.48,5.0,0.49,-10.7,-2.11,-4.2,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,pts,6.5,under,draftkings,-117.0,2026-12-08T14:53:32-05:00,24.5,6.23,0.562,0.59,0.028,0.523,5.0,0.539,4.3,0.93,4.0,-1.7,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,reb,3.5,over,betmgm,-155.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.484,0.456,0.028,0.567,1.0,0.608,-20.4,-4.96,-8.3,-4.1,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,reb,3.5,under,betmgm,115.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.516,0.544,0.028,0.433,1.0,0.465,11.0,2.04,8.3,-3.2,0.455,WATCH,-1.01,,edge below the Rules §3 bar,0.0
+2026-12-08,Kris Murray,MEM,SAS,reb,4.5,over,betonlineag,115.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.362,0.334,0.028,0.438,5.0,0.465,-22.2,-4.14,-7.6,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Kris Murray,MEM,SAS,reb,4.5,under,betrivers,-141.0,2026-12-08T14:53:32-05:00,24.5,3.7,0.638,0.666,0.028,0.563,5.0,0.585,9.1,2.13,7.6,-2.2,0.58,WATCH,-0.47,,edge below the Rules §3 bar,0.0
+2026-12-08,Luguentz Dort,,,fg3m,1.5,,,,,,,,,,,,,,,,,,PASS,,,no projection (not in rotation / name mismatch),0.0
+2026-12-08,Luguentz Dort,,,pts,7.5,,,,,,,,,,,,,,,,,,PASS,,,no projection (not in rotation / name mismatch),0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,ast,0.5,over,espnbet,-150.0,2026-12-08T14:53:32-05:00,18.8,0.89,0.549,0.521,0.028,0.563,1.0,0.6,-8.4,-2.03,-1.4,-3.7,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,ast,0.5,under,espnbet,115.0,2026-12-08T14:53:32-05:00,18.8,0.89,0.451,0.479,0.028,0.437,1.0,0.465,-3.1,-0.58,1.4,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,pra,12.5,over,draftkings,-103.0,2026-12-08T14:53:32-05:00,18.8,13.02,0.518,0.49,0.028,0.479,2.0,0.507,2.0,0.42,3.9,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,pra,12.5,under,betonlineag,-125.0,2026-12-08T14:53:32-05:00,18.8,13.02,0.482,0.51,0.028,0.522,2.0,0.556,-13.2,-2.93,-4.0,-3.3,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,pts,4.5,over,betrivers,-115.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.581,0.553,0.028,0.505,2.0,0.535,8.5,1.83,7.5,-3.0,0.525,WATCH,-0.96,,edge below the Rules §3 bar,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,pts,4.5,under,betmgm,-110.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.419,0.447,0.028,0.501,2.0,0.524,-19.9,-4.17,-8.2,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,pts,5.5,over,williamhill_us,103.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.471,0.443,0.028,0.472,4.0,0.493,-4.5,-0.88,-0.1,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,pts,5.5,under,draftkings,-120.0,2026-12-08T14:53:32-05:00,18.8,5.61,0.529,0.557,0.028,0.534,4.0,0.545,-2.9,-0.64,-0.5,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,reb,5.5,over,draftkings,-139.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.588,0.56,0.028,0.545,4.0,0.582,1.2,0.27,4.3,-3.6,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,reb,5.5,under,williamhill_us,108.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.412,0.44,0.028,0.455,4.0,0.481,-14.4,-2.77,-4.4,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,reb,6.5,over,pinnacle,129.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.48,0.452,0.028,0.46,1.0,0.437,9.8,1.72,2.0,2.3,0.469,WATCH,3.22,,edge below the Rules §3 bar,0.0
+2026-12-08,Mitchell Robinson,BOS,ATL,reb,6.5,under,betrivers,-139.0,2026-12-08T14:53:32-05:00,18.8,6.52,0.52,0.548,0.028,0.592,1.0,0.582,-10.5,-2.45,-7.1,1.0,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,ast,1.5,over,espnbet,-140.0,2026-12-08T14:53:32-05:00,24.7,1.86,0.539,0.511,0.028,0.558,3.0,0.583,-7.6,-1.78,-1.9,-2.6,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,ast,1.5,under,draftkings,112.0,2026-12-08T14:53:32-05:00,24.7,1.86,0.461,0.489,0.028,0.451,3.0,0.472,-2.3,-0.43,1.0,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,fg3m,0.5,over,draftkings,548.0,2026-12-08T14:53:32-05:00,24.7,0.22,0.218,0.19,0.028,0.147,1.0,0.154,41.0,2.53,7.0,-0.7,0.163,WATCH,0.84,,edge below the Rules §3 bar,0.0
+2026-12-08,Neemias Queta,BOS,ATL,fg3m,0.5,under,draftkings,-830.0,2026-12-08T14:53:32-05:00,24.7,0.22,0.782,0.81,0.028,0.853,1.0,0.892,-12.3,-4.4,-7.0,-4.0,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pra,18.5,over,betonlineag,-114.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.561,0.533,0.028,0.514,2.0,0.533,5.2,1.12,4.7,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pra,18.5,under,fanduel,-102.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.439,0.467,0.028,0.5,2.0,0.505,-13.0,-2.62,-6.1,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pra,19.5,over,betmgm,-105.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.506,0.478,0.028,0.49,2.0,0.512,-1.3,-0.26,1.6,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pra,19.5,under,draftkings,-120.0,2026-12-08T14:53:32-05:00,24.7,19.83,0.494,0.522,0.028,0.515,2.0,0.545,-9.4,-2.05,-2.1,-3.0,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pts,9.5,over,betrivers,-120.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.553,0.525,0.028,0.531,5.0,0.545,1.3,0.28,2.2,-1.5,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pts,9.5,under,williamhill_us,105.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.447,0.475,0.028,0.474,5.0,0.488,-8.3,-1.61,-2.7,-1.3,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pts,10.5,over,draftkings,103.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.477,0.45,0.028,0.465,1.0,0.493,-3.1,-0.61,1.2,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,pts,10.5,under,draftkings,-132.0,2026-12-08T14:53:32-05:00,24.7,10.52,0.523,0.55,0.028,0.535,1.0,0.569,-8.2,-1.86,-1.2,-3.4,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,reb,6.5,over,betrivers,-137.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.584,0.556,0.028,0.555,3.0,0.578,1.1,0.25,3.0,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,reb,6.5,under,pinnacle,111.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.416,0.444,0.028,0.447,3.0,0.474,-12.3,-2.33,-3.2,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,reb,7.5,over,espnbet,115.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.478,0.45,0.028,0.447,3.0,0.465,2.8,0.51,3.1,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Neemias Queta,BOS,ATL,reb,7.5,under,draftkings,-140.0,2026-12-08T14:53:32-05:00,24.7,7.45,0.522,0.55,0.028,0.558,3.0,0.583,-10.5,-2.45,-3.5,-2.6,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,ast,2.5,over,draftkings,111.0,2026-12-08T14:53:32-05:00,31.3,3.09,0.58,0.552,0.028,0.474,6.0,0.474,22.4,4.25,10.6,-0.0,0.49,WATCH,1.62,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,ast,2.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,31.3,3.09,0.42,0.448,0.028,0.532,6.0,0.556,-24.4,-5.43,-11.3,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,fg3m,3.5,over,pinnacle,119.0,2026-12-08T14:53:32-05:00,31.3,2.81,0.341,0.313,0.028,0.446,7.0,0.457,-25.4,-4.64,-10.5,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,fg3m,3.5,under,betrivers,-132.0,2026-12-08T14:53:32-05:00,31.3,2.81,0.659,0.687,0.028,0.558,7.0,0.569,15.9,3.62,10.2,-1.1,0.603,WATCH,3.42,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pra,25.5,over,fanatics,-110.0,2026-12-08T14:53:32-05:00,31.3,25.11,0.477,0.449,0.028,0.5,7.0,0.524,-9.0,-1.89,-2.3,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pra,25.5,under,pinnacle,-106.0,2026-12-08T14:53:32-05:00,31.3,25.11,0.523,0.551,0.028,0.5,7.0,0.515,1.7,0.35,2.3,-1.5,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pts,19.5,over,betmgm,-115.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.45,0.422,0.028,0.518,6.0,0.535,-15.8,-3.38,-6.7,-1.7,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pts,19.5,under,fanduel,-104.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.55,0.578,0.028,0.488,6.0,0.51,7.8,1.59,6.1,-2.2,0.512,WATCH,0.18,,edge below the Rules §3 bar,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pts,20.5,over,pinnacle,-106.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.4,0.372,0.028,0.482,1.0,0.515,-22.2,-4.58,-8.2,-3.3,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,pts,20.5,under,pinnacle,-124.0,2026-12-08T14:53:32-05:00,31.3,18.73,0.6,0.628,0.028,0.518,1.0,0.554,8.4,1.85,8.2,-3.5,0.544,WATCH,-0.94,,edge below the Rules §3 bar,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,reb,2.5,over,betonlineag,-159.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.605,0.577,0.028,0.583,4.0,0.614,-1.5,-0.36,2.2,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,reb,2.5,under,draftkings,125.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.395,0.423,0.028,0.42,4.0,0.444,-11.1,-1.98,-2.5,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,reb,3.5,over,fanduel,128.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.429,0.401,0.028,0.41,1.0,0.439,-2.3,-0.4,1.9,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Nickeil Alexander-Walker,ATL,BOS,reb,3.5,under,fanduel,-172.0,2026-12-08T14:53:32-05:00,31.3,3.29,0.571,0.599,0.028,0.59,1.0,0.632,-9.6,-2.44,-1.9,-4.2,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,ast,2.5,over,draftkings,136.0,2026-12-08T14:53:32-05:00,30.5,2.64,0.491,0.463,0.028,0.402,5.0,0.424,15.9,2.7,8.9,-2.1,0.414,WATCH,-0.92,,edge below the Rules §3 bar,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,ast,2.5,under,betrivers,-165.0,2026-12-08T14:53:32-05:00,30.5,2.64,0.509,0.537,0.028,0.598,5.0,0.623,-18.3,-4.55,-8.9,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,fg3m,1.5,over,pinnacle,-149.0,2026-12-08T14:53:32-05:00,30.5,1.68,0.512,0.485,0.028,0.575,7.0,0.598,-14.4,-3.44,-6.3,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,fg3m,1.5,under,espnbet,130.0,2026-12-08T14:53:32-05:00,30.5,1.68,0.488,0.515,0.028,0.427,7.0,0.435,12.1,2.11,6.0,-0.8,0.453,WATCH,1.82,,edge below the Rules §3 bar,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,pra,22.5,over,draftkings,-112.0,2026-12-08T14:53:32-05:00,30.5,23.23,0.529,0.501,0.028,0.5,5.0,0.528,0.1,0.02,2.9,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,pra,22.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,30.5,23.23,0.471,0.499,0.028,0.503,5.0,0.512,-8.0,-1.64,-3.2,-0.9,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,pts,12.5,over,pinnacle,-111.0,2026-12-08T14:53:32-05:00,30.5,13.43,0.545,0.517,0.028,0.512,7.0,0.526,3.6,0.75,3.2,-1.4,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,pts,12.5,under,betmgm,100.0,2026-12-08T14:53:32-05:00,30.5,13.43,0.455,0.483,0.028,0.49,7.0,0.5,-9.0,-1.79,-3.4,-1.0,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,reb,7.5,over,fanduel,110.0,2026-12-08T14:53:32-05:00,30.5,7.15,0.443,0.415,0.028,0.458,7.0,0.476,-6.9,-1.32,-1.5,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Onyeka Okongwu,ATL,BOS,reb,7.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,30.5,7.15,0.557,0.585,0.028,0.545,7.0,0.556,0.2,0.05,1.2,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,ast,3.5,over,draftkings,110.0,2026-12-08T14:53:32-05:00,30.7,3.82,0.525,0.497,0.028,0.452,7.0,0.476,10.3,1.95,7.3,-2.4,0.46,WATCH,-1.61,,edge below the Rules §3 bar,0.0
+2026-12-08,Paul George,BOS,ATL,ast,3.5,under,betrivers,-129.0,2026-12-08T14:53:32-05:00,30.7,3.82,0.475,0.503,0.028,0.553,7.0,0.563,-15.7,-3.53,-7.8,-1.1,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,fg3m,2.5,over,williamhill_us,-140.0,2026-12-08T14:53:32-05:00,30.7,2.67,0.511,0.483,0.028,0.559,7.0,0.583,-12.4,-2.89,-4.8,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,fg3m,2.5,under,draftkings,123.0,2026-12-08T14:53:32-05:00,30.7,2.67,0.489,0.517,0.028,0.445,7.0,0.448,9.0,1.62,4.4,-0.3,0.469,WATCH,2.09,,edge below the Rules §3 bar,0.0
+2026-12-08,Paul George,BOS,ATL,pra,27.5,over,fanduel,-106.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.476,0.448,0.028,0.492,5.0,0.515,-7.5,-1.55,-1.6,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,pra,27.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.524,0.552,0.028,0.51,5.0,0.512,2.3,0.48,1.4,-0.2,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,pra,28.5,over,betrivers,-103.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.436,0.408,0.028,0.47,1.0,0.507,-14.1,-2.87,-3.4,-3.8,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,pra,28.5,under,betrivers,-134.0,2026-12-08T14:53:32-05:00,30.7,27.04,0.564,0.592,0.028,0.53,1.0,0.573,-1.4,-0.33,3.4,-4.2,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,pts,18.5,over,pinnacle,-101.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.464,0.436,0.028,0.493,6.0,0.502,-7.6,-1.53,-2.9,-0.9,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,pts,18.5,under,draftkings,-111.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.536,0.564,0.028,0.514,6.0,0.526,1.8,0.39,2.1,-1.2,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,pts,19.5,over,betmgm,105.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.415,0.387,0.028,0.452,1.0,0.488,-14.9,-2.91,-3.7,-3.6,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,pts,19.5,under,betmgm,-145.0,2026-12-08T14:53:32-05:00,30.7,18.08,0.585,0.613,0.028,0.548,1.0,0.592,-1.2,-0.28,3.7,-4.4,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,reb,5.5,over,espnbet,110.0,2026-12-08T14:53:32-05:00,30.7,5.14,0.429,0.401,0.028,0.454,7.0,0.476,-9.9,-1.88,-2.5,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Paul George,BOS,ATL,reb,5.5,under,betrivers,-134.0,2026-12-08T14:53:32-05:00,30.7,5.14,0.571,0.599,0.028,0.55,7.0,0.573,-0.3,-0.08,2.1,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,ast,4.5,over,betrivers,110.0,2026-12-08T14:53:32-05:00,30.1,4.54,0.484,0.456,0.028,0.48,7.0,0.476,1.6,0.3,0.4,0.4,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,ast,4.5,under,espnbet,-120.0,2026-12-08T14:53:32-05:00,30.1,4.54,0.516,0.544,0.028,0.522,7.0,0.545,-5.3,-1.17,-0.6,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,fg3m,2.5,over,betonlineag,120.0,2026-12-08T14:53:32-05:00,30.1,2.36,0.442,0.414,0.028,0.445,7.0,0.455,-2.8,-0.51,-0.3,-0.9,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,fg3m,2.5,under,betrivers,-132.0,2026-12-08T14:53:32-05:00,30.1,2.36,0.558,0.586,0.028,0.562,7.0,0.569,-1.9,-0.43,-0.4,-0.7,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,pra,21.5,over,betonlineag,-112.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.574,0.546,0.028,0.5,4.0,0.528,8.6,1.83,7.4,-2.8,0.507,WATCH,-2.12,,edge below the Rules §3 bar,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,pra,21.5,under,draftkings,-114.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.426,0.454,0.028,0.5,4.0,0.533,-20.0,-4.27,-7.4,-3.3,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,pra,22.5,over,betrivers,102.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.523,0.495,0.028,0.46,1.0,0.495,5.7,1.12,6.3,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,pra,22.5,under,betrivers,-139.0,2026-12-08T14:53:32-05:00,30.1,23.13,0.477,0.505,0.028,0.54,1.0,0.582,-18.0,-4.19,-6.3,-4.1,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,pts,13.5,over,draftkings,-116.0,2026-12-08T14:53:32-05:00,30.1,15.21,0.594,0.566,0.028,0.51,7.0,0.537,10.6,2.28,8.4,-2.7,0.525,WATCH,-1.17,,edge below the Rules §3 bar,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,pts,13.5,under,betonlineag,100.0,2026-12-08T14:53:32-05:00,30.1,15.21,0.406,0.434,0.028,0.49,7.0,0.5,-18.8,-3.76,-8.4,-1.0,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,reb,3.5,over,fanduel,142.0,2026-12-08T14:53:32-05:00,30.1,3.37,0.444,0.416,0.028,0.406,6.0,0.413,7.5,1.24,3.9,-0.8,,PASS,,,no edge,0.0
+2026-12-08,Payton Pritchard,BOS,ATL,reb,3.5,under,betrivers,-150.0,2026-12-08T14:53:32-05:00,30.1,3.37,0.556,0.584,0.028,0.598,6.0,0.6,-7.4,-1.77,-4.2,-0.2,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,ast,0.5,over,espnbet,-190.0,2026-12-08T14:53:32-05:00,22.2,1.34,0.69,0.662,0.028,0.611,1.0,0.655,5.4,1.41,7.9,-4.4,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,ast,0.5,under,espnbet,140.0,2026-12-08T14:53:32-05:00,22.2,1.34,0.31,0.338,0.028,0.389,1.0,0.417,-25.7,-4.28,-7.9,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,fg3m,1.5,over,betrivers,-109.0,2026-12-08T14:53:32-05:00,22.2,2.1,0.617,0.589,0.028,0.5,5.0,0.522,18.3,3.82,11.7,-2.2,0.523,WATCH,0.13,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Sam Hauser,BOS,ATL,fg3m,1.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,22.2,2.1,0.383,0.411,0.028,0.505,5.0,0.512,-25.2,-5.17,-12.2,-0.7,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,pra,9.5,over,betonlineag,-115.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.72,0.692,0.028,0.515,2.0,0.535,34.6,7.4,20.5,-2.0,0.565,WATCH,2.96,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Sam Hauser,BOS,ATL,pra,9.5,under,espnbet,-105.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.28,0.308,0.028,0.493,2.0,0.512,-45.3,-9.29,-21.3,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,pra,10.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.653,0.625,0.028,0.472,1.0,0.505,29.4,5.93,18.1,-3.3,0.514,WATCH,0.87,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Sam Hauser,BOS,ATL,pra,10.5,under,fanduel,-130.0,2026-12-08T14:53:32-05:00,22.2,12.93,0.347,0.375,0.028,0.528,1.0,0.565,-38.6,-8.74,-18.1,-3.7,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,pts,5.5,over,betrivers,-124.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.715,0.687,0.028,0.549,3.0,0.554,29.2,6.47,16.6,-0.4,0.583,WATCH,2.91,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Sam Hauser,BOS,ATL,pts,5.5,under,betmgm,115.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.285,0.313,0.028,0.46,3.0,0.465,-38.8,-7.22,-17.6,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,pts,6.5,over,fanduel,104.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.627,0.599,0.028,0.466,2.0,0.49,27.9,5.46,16.0,-2.4,0.499,WATCH,0.86,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Sam Hauser,BOS,ATL,pts,6.5,under,espnbet,-130.0,2026-12-08T14:53:32-05:00,22.2,8.3,0.373,0.401,0.028,0.539,2.0,0.565,-34.0,-7.68,-16.6,-2.6,,PASS,,,no edge,0.0
+2026-12-08,Sam Hauser,BOS,ATL,reb,2.5,over,betmgm,105.0,2026-12-08T14:53:32-05:00,22.2,3.29,0.599,0.571,0.028,0.491,5.0,0.488,22.7,4.43,10.7,0.3,0.519,WATCH,3.11,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Sam Hauser,BOS,ATL,reb,2.5,under,draftkings,-114.0,2026-12-08T14:53:32-05:00,22.2,3.29,0.401,0.429,0.028,0.51,5.0,0.533,-24.6,-5.25,-10.9,-2.3,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,ast,6.5,over,draftkings,103.0,2026-12-08T14:53:32-05:00,29.9,6.3,0.46,0.432,0.028,0.481,8.0,0.493,-6.6,-1.3,-2.1,-1.2,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,ast,6.5,under,fanatics,-120.0,2026-12-08T14:53:32-05:00,29.9,6.3,0.54,0.568,0.028,0.52,8.0,0.545,-1.0,-0.23,1.9,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,fg3m,1.5,over,betmgm,-160.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.495,0.467,0.028,0.608,1.0,0.615,-19.5,-4.81,-11.3,-0.7,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,fg3m,1.5,under,williamhill_us,137.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.505,0.533,0.028,0.425,1.0,0.422,19.6,3.31,8.0,0.3,0.456,BET,3.43,model,clears Rules §3 (model edge),0.5
+2026-12-08,Stephon Castle,SAS,MEM,fg3m,2.5,over,fanduel,162.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.259,0.231,0.028,0.382,5.0,0.382,-32.2,-4.92,-12.3,0.0,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,fg3m,2.5,under,draftkings,-176.0,2026-12-08T14:53:32-05:00,29.9,1.62,0.741,0.769,0.028,0.618,5.0,0.638,16.3,4.15,12.3,-1.9,0.66,WATCH,2.22,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Stephon Castle,SAS,MEM,pra,27.5,over,fanduel,-130.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.477,0.449,0.028,0.528,1.0,0.565,-15.6,-3.52,-5.1,-3.7,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,pra,27.5,under,fanduel,-102.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.523,0.551,0.028,0.472,1.0,0.505,3.5,0.71,5.1,-3.3,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,pra,28.5,over,pinnacle,100.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.436,0.408,0.028,0.48,5.0,0.5,-12.9,-2.57,-4.4,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,pra,28.5,under,betrivers,-121.0,2026-12-08T14:53:32-05:00,29.9,27.1,0.564,0.592,0.028,0.52,5.0,0.548,3.1,0.67,4.4,-2.7,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,pts,16.5,over,fanduel,102.0,2026-12-08T14:53:32-05:00,29.9,15.48,0.428,0.4,0.028,0.477,7.0,0.495,-13.5,-2.67,-4.8,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,pts,16.5,under,williamhill_us,-125.0,2026-12-08T14:53:32-05:00,29.9,15.48,0.572,0.6,0.028,0.527,7.0,0.556,2.9,0.65,4.5,-2.9,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,reb,5.5,over,fanduel,108.0,2026-12-08T14:53:32-05:00,29.9,5.32,0.45,0.422,0.028,0.465,7.0,0.481,-6.5,-1.24,-1.5,-1.6,,PASS,,,no edge,0.0
+2026-12-08,Stephon Castle,SAS,MEM,reb,5.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,29.9,5.32,0.55,0.578,0.028,0.537,7.0,0.556,-1.0,-0.21,1.4,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,ast,0.5,over,espnbet,-130.0,2026-12-08T14:53:32-05:00,21.5,1.1,0.622,0.595,0.028,0.531,1.0,0.565,10.1,2.29,9.2,-3.5,0.542,WATCH,-2.31,,edge below the Rules §3 bar,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,ast,0.5,under,espnbet,100.0,2026-12-08T14:53:32-05:00,21.5,1.1,0.378,0.405,0.028,0.469,1.0,0.5,-24.5,-4.9,-9.2,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,fg3m,0.5,over,betonlineag,-196.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.695,0.667,0.028,0.626,2.0,0.662,4.9,1.31,6.9,-3.6,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,fg3m,0.5,under,draftkings,152.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.305,0.333,0.028,0.376,2.0,0.397,-23.1,-3.67,-7.1,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,fg3m,1.5,over,pinnacle,173.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.355,0.327,0.028,0.357,1.0,0.366,-3.2,-0.47,-0.3,-0.9,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,fg3m,1.5,under,betrivers,-225.0,2026-12-08T14:53:32-05:00,21.5,1.18,0.645,0.673,0.028,0.658,1.0,0.692,-6.8,-1.88,-1.2,-3.5,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,pra,12.5,over,betonlineag,-101.0,2026-12-08T14:53:32-05:00,21.5,13.85,0.569,0.541,0.028,0.482,2.0,0.502,13.2,2.65,8.7,-2.1,0.496,WATCH,-0.6,,edge below the Rules §3 bar,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,pra,12.5,under,draftkings,-123.0,2026-12-08T14:53:32-05:00,21.5,13.85,0.431,0.459,0.028,0.524,2.0,0.552,-21.8,-4.81,-9.3,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,pts,7.5,over,fanduel,-102.0,2026-12-08T14:53:32-05:00,21.5,8.63,0.564,0.536,0.028,0.488,6.0,0.505,11.6,2.35,7.5,-1.7,0.499,WATCH,-0.57,,edge below the Rules §3 bar,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,pts,7.5,under,draftkings,-115.0,2026-12-08T14:53:32-05:00,21.5,8.63,0.436,0.464,0.028,0.515,6.0,0.535,-18.4,-3.94,-7.9,-2.0,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,reb,3.5,over,draftkings,-120.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.562,0.534,0.028,0.524,4.0,0.545,3.0,0.65,3.7,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,reb,3.5,under,williamhill_us,101.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.438,0.466,0.028,0.481,4.0,0.498,-11.9,-2.37,-4.2,-1.7,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,reb,4.5,over,betrivers,114.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.415,0.387,0.028,0.433,1.0,0.467,-11.2,-2.09,-1.8,-3.4,,PASS,,,no edge,0.0
+2026-12-08,Taylor Hendricks,MEM,SAS,reb,4.5,under,betrivers,-157.0,2026-12-08T14:53:32-05:00,21.5,4.12,0.585,0.613,0.028,0.567,1.0,0.611,-4.2,-1.04,1.8,-4.4,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,ast,3.5,over,pinnacle,132.0,2026-12-08T14:53:32-05:00,29.7,2.96,0.369,0.341,0.028,0.418,7.0,0.431,-14.3,-2.47,-4.8,-1.3,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,ast,3.5,under,draftkings,-155.0,2026-12-08T14:53:32-05:00,29.7,2.96,0.631,0.659,0.028,0.583,7.0,0.608,3.8,0.92,4.8,-2.5,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,fg3m,2.5,over,fanduel,136.0,2026-12-08T14:53:32-05:00,29.7,1.86,0.319,0.291,0.028,0.406,7.0,0.424,-24.8,-4.2,-8.7,-1.8,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,fg3m,2.5,under,pinnacle,-169.0,2026-12-08T14:53:32-05:00,29.7,1.86,0.681,0.709,0.028,0.596,7.0,0.628,8.5,2.12,8.6,-3.3,0.631,WATCH,0.24,,edge below the Rules §3 bar,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pra,45.5,over,betrivers,-110.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.286,0.258,0.028,0.509,4.0,0.524,-45.5,-9.53,-22.4,-1.5,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pra,45.5,under,betmgm,-105.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.714,0.742,0.028,0.493,4.0,0.512,39.5,8.09,22.2,-1.9,0.552,WATCH,4.03,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pra,46.5,over,pinnacle,-103.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.262,0.234,0.028,0.486,1.0,0.507,-48.4,-9.82,-22.4,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pra,46.5,under,fanduel,-122.0,2026-12-08T14:53:32-05:00,29.7,38.42,0.738,0.766,0.028,0.525,1.0,0.55,34.3,7.54,21.3,-2.4,0.582,WATCH,3.28,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pts,29.5,over,betrivers,-117.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.296,0.269,0.028,0.518,1.0,0.539,-45.0,-9.71,-22.1,-2.2,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pts,29.5,under,draftkings,-105.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.704,0.732,0.028,0.498,1.0,0.512,37.4,7.66,20.6,-1.4,0.559,WATCH,4.68,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pts,30.5,over,pinnacle,-103.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.264,0.236,0.028,0.49,6.0,0.507,-47.9,-9.72,-22.6,-1.7,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,pts,30.5,under,fanduel,-114.0,2026-12-08T14:53:32-05:00,29.7,24.56,0.736,0.764,0.028,0.513,6.0,0.533,38.1,8.12,22.2,-1.9,0.577,WATCH,4.45,,"model-market gap >10 pts: likely missing info, investigate",0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,reb,12.5,over,pinnacle,111.0,2026-12-08T14:53:32-05:00,29.7,10.9,0.362,0.334,0.028,0.455,7.0,0.474,-23.6,-4.48,-9.3,-1.9,,PASS,,,no edge,0.0
+2026-12-08,Victor Wembanyama,SAS,MEM,reb,12.5,under,draftkings,-132.0,2026-12-08T14:53:32-05:00,29.7,10.9,0.638,0.666,0.028,0.546,7.0,0.569,12.1,2.76,9.2,-2.3,0.572,WATCH,0.29,,edge below the Rules §3 bar,0.0
+2026-12-08,Zach Edey,MEM,SAS,ast,0.5,over,espnbet,-215.0,2026-12-08T14:53:32-05:00,23.4,1.15,0.648,0.62,0.028,0.64,1.0,0.683,-5.0,-1.37,0.9,-4.3,,PASS,,,no edge,0.0
+2026-12-08,Zach Edey,MEM,SAS,ast,0.5,under,espnbet,160.0,2026-12-08T14:53:32-05:00,23.4,1.15,0.352,0.38,0.028,0.36,1.0,0.385,-8.6,-1.32,-0.9,-2.4,,PASS,,,no edge,0.0
+2026-12-08,Zach Edey,MEM,SAS,pra,17.5,over,betonlineag,-109.0,2026-12-08T14:53:32-05:00,23.4,18.73,0.558,0.53,0.028,0.491,2.0,0.522,7.0,1.47,6.7,-3.0,,PASS,,,no edge,0.0
+2026-12-08,Zach Edey,MEM,SAS,pra,17.5,under,draftkings,-118.0,2026-12-08T14:53:32-05:00,23.4,18.73,0.442,0.47,0.028,0.51,2.0,0.541,-18.4,-3.98,-6.8,-3.1,,PASS,,,no edge,0.0
+2026-12-08,Zach Edey,MEM,SAS,pts,8.5,over,espnbet,-105.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.591,0.563,0.028,0.491,6.0,0.512,15.3,3.14,9.9,-2.1,0.519,WATCH,0.68,,edge below the Rules §3 bar,0.0
+2026-12-08,Zach Edey,MEM,SAS,pts,8.5,under,draftkings,-105.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.409,0.437,0.028,0.512,6.0,0.512,-20.1,-4.11,-10.2,-0.1,,PASS,,,no edge,0.0
+2026-12-08,Zach Edey,MEM,SAS,pts,9.5,over,pinnacle,120.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.515,0.487,0.028,0.425,1.0,0.455,13.3,2.42,9.0,-3.0,0.434,WATCH,-2.08,,edge below the Rules §3 bar,0.0
+2026-12-08,Zach Edey,MEM,SAS,pts,9.5,under,pinnacle,-160.0,2026-12-08T14:53:32-05:00,23.4,9.97,0.485,0.513,0.028,0.575,1.0,0.615,-21.2,-5.22,-9.0,-4.0,,PASS,,,no edge,0.0
+2026-12-08,Zach Edey,MEM,SAS,reb,7.5,over,pinnacle,107.0,2026-12-08T14:53:32-05:00,23.4,7.6,0.495,0.467,0.028,0.48,7.0,0.483,2.4,0.47,1.5,-0.3,,PASS,,,no edge,0.0
+2026-12-08,Zach Edey,MEM,SAS,reb,7.5,under,betmgm,-120.0,2026-12-08T14:53:32-05:00,23.4,7.6,0.505,0.533,0.028,0.524,7.0,0.545,-7.4,-1.61,-1.9,-2.1,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,ast,1.5,over,espnbet,140.0,2026-12-08T14:53:32-05:00,13.9,1.35,0.391,0.364,0.028,0.389,1.0,0.417,-6.0,-1.01,0.3,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,ast,1.5,under,espnbet,-190.0,2026-12-08T14:53:32-05:00,13.9,1.35,0.609,0.636,0.028,0.611,1.0,0.655,-7.1,-1.87,-0.3,-4.4,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,fg3m,0.5,over,betonlineag,118.0,2026-12-08T14:53:32-05:00,13.9,0.57,0.44,0.412,0.028,0.48,1.0,0.459,-4.1,-0.76,-4.0,2.1,0.468,WATCH,0.94,,edge below the Rules §3 bar,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,fg3m,0.5,under,espnbet,-125.0,2026-12-08T14:53:32-05:00,13.9,0.57,0.56,0.588,0.028,0.569,1.0,0.556,0.8,0.18,-0.9,1.4,0.576,WATCH,2.07,,edge below the Rules §3 bar,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,pra,9.5,over,betonlineag,-122.0,2026-12-08T14:53:32-05:00,13.9,9.15,0.454,0.426,0.028,0.521,2.0,0.55,-17.3,-3.81,-6.7,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,pra,9.5,under,draftkings,-104.0,2026-12-08T14:53:32-05:00,13.9,9.15,0.546,0.574,0.028,0.482,2.0,0.51,7.0,1.43,6.4,-2.8,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,pts,4.5,over,espnbet,-120.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.484,0.456,0.028,0.519,3.0,0.545,-11.3,-2.46,-3.5,-2.6,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,pts,4.5,under,betonlineag,103.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.516,0.544,0.028,0.483,3.0,0.493,4.8,0.94,3.3,-1.0,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,pts,5.5,over,draftkings,108.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.381,0.353,0.028,0.48,1.0,0.481,-20.8,-4.01,-9.9,-0.1,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,pts,5.5,under,betmgm,-125.0,2026-12-08T14:53:32-05:00,13.9,4.78,0.619,0.647,0.028,0.547,1.0,0.556,11.5,2.55,7.3,-0.9,0.574,WATCH,1.86,,edge below the Rules §3 bar,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,reb,3.5,over,draftkings,103.0,2026-12-08T14:53:32-05:00,13.9,3.03,0.384,0.356,0.028,0.488,5.0,0.493,-22.0,-4.33,-10.3,-0.5,,PASS,,,no edge,0.0
+2026-12-08,Zuby Ejiofor,ATL,BOS,reb,3.5,under,betrivers,-109.0,2026-12-08T14:53:32-05:00,13.9,3.03,0.616,0.644,0.028,0.52,5.0,0.522,18.0,3.76,9.5,-0.1,0.556,BET,3.48,model,clears Rules §3 (model edge),0.5

@@ -1,11 +1,11 @@
 {
  "morning_settlement": {
-  "last_ok": "2026-12-08T08:30:06-05:00",
-  "date": "2026-12-07",
-  "settled": 17,
+  "last_ok": "2026-12-09T08:30:43-05:00",
+  "date": "2026-12-08",
+  "settled": 13,
   "flags": 6,
-  "shadow_graded_total": 14695,
-  "nba_logs_through": "2026-12-07",
+  "shadow_graded_total": 14738,
+  "nba_logs_through": "2026-12-08",
   "nba_logs_incomplete": [
    "MIL 2026-11-06",
    "CLE 2026-11-07",
@@ -16,6 +16,7 @@
   ],
   "tracker_settled": 0,
   "unsettled_single_source": [
+   "#676 Keldon Johnson reb",
    "#640 McCain 3PM",
    "#638 slip",
    "#645 Bailey 3PM",
@@ -25,7 +26,8 @@
    "Courtland Sutton",
    "Rachaad White",
    "Tee Higgins"
-  ]
+  ],
+  "needs_user": "confirm real DK balance (ledger $46.29 vs ~$10.69 implied by 12-08 log) and #677 payout"
  },
  "afternoon_card": {
   "last_ok": "2026-12-08T15:30:00-05:00",
