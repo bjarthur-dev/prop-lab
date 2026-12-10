@@ -2,15 +2,15 @@
 
 Opening = first saved snapshot, closing = last saved snapshot before start (no-vig consensus, Pinnacle 2x, FanDuel 1.5x).
 
-## Game moneylines (ncaab 1125, ncaaf 162, nfl 36)
-1034 games with 2+ snapshots. Brier (lower = more accurate): open 0.1635, close 0.1614 -> close more accurate.
+## Game moneylines (ncaab 1204, ncaaf 162, nfl 36)
+1102 games with 2+ snapshots. Brier (lower = more accurate): open 0.1618, close 0.1597 -> close more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
-| 1-2 pts | 190 | 46.9% | 48.4% | 52.6% | +5.8 | 3.0 |
-| 2-4 pts | 191 | 51.8% | 54.7% | 56.0% | +4.2 | 3.3 |
-| 4-8 pts | 132 | 47.4% | 52.8% | 52.3% | +4.9 | 4.1 |
-| 8-100 pts | 41 | 49.7% | 61.7% | 63.4% | +13.7 | 7.4 |
+| 1-2 pts | 206 | 46.8% | 48.3% | 53.4% | +6.6 | 2.9 |
+| 2-4 pts | 197 | 51.8% | 54.6% | 55.8% | +4.1 | 3.2 |
+| 4-8 pts | 141 | 47.8% | 53.2% | 51.8% | +4.0 | 3.9 |
+| 8-100 pts | 42 | 49.5% | 61.4% | 64.3% | +14.8 | 7.3 |
 
 ## NBA player props (over side, same line at open and close)
 243 props with 2+ snapshots. Brier (lower = more accurate): open 0.2424, close 0.2449 -> open more accurate.
