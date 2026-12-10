@@ -30,12 +30,12 @@
   "needs_user": "confirm real DK balance (ledger $46.29 vs ~$10.69 implied by 12-08 log) and #677 payout"
  },
  "afternoon_card": {
-  "last_ok": "2026-12-09T15:05:00-05:00",
-  "date": "2026-12-09",
-  "slips": 0,
-  "legs": 0,
-  "shadow_rows": 0,
-  "matchup_rows": 0,
-  "note": "No NBA games (next 12-10) and no NFL; board dispatched 14:52 (0 NBA/NFL props), credits 18338; game_scan ncaab 38 games 0 qualify; no slips; bankroll conflict ($46.29 vs ~$10.69) still open"
+  "last_ok": "2026-12-10T15:38:00-05:00",
+  "date": "2026-12-10",
+  "slips": 2,
+  "legs": 5,
+  "shadow_rows": 1529,
+  "matchup_rows": 632,
+  "note": "13 NBA + TNF MIN@NE; board dispatched 14:53 (4913 NBA / 478 NFL), credits 17845; odds pregame STALE in health; 0 straight bets; SAFE Durant/Mitchell +193 and LONG Porter/Barnes/Braun +329 boost-only; NFL capped (user Pick6 #684/#685); NFL steam_scan crashes; bankroll conflict open, sized off $10.69"
  }
 }
