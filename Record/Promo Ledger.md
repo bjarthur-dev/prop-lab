@@ -4,9 +4,9 @@ Every settled real-money bet, split into promo/boosted vs plain. Expected = stak
 | kind | bets | staked | expected profit | actual profit | predicted hit | actual hit |
 |---|---|---|---|---|---|---|
 | plain | 74 | $677.47 | $+3.93 | $-46.43 | 36.6% | 29.7% |
-| promo / boost | 94 | $426.19 | $+65.18 | $+202.67 | 29.9% | 30.9% |
+| promo / boost | 96 | $427.69 | $+65.45 | $+203.36 | 30.1% | 31.2% |
 
-Promo profit without the single biggest win ($105.67): $+97.00.
+Promo profit without the single biggest win ($105.67): $+97.69.
 From 2026-11-09 (calibrated pricer) on:
 - plain: 46 bets, expected $-4.03, actual $+7.35, predicted hit 33.2% vs actual 28.3%
-- promo / boost: 62 bets, expected $+52.16, actual $+83.45, predicted hit 27.8% vs actual 30.6%
+- promo / boost: 64 bets, expected $+52.42, actual $+84.14, predicted hit 28.0% vs actual 31.2%
