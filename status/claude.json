@@ -31,12 +31,12 @@
   "note": "afternoon card wrote data/shadow/{nba,nfl}/2026-12-10.csv without date column; patched"
  },
  "afternoon_card": {
-  "last_ok": "2026-12-10T15:38:00-05:00",
-  "date": "2026-12-10",
+  "last_ok": "2026-12-11T15:35:00-05:00",
+  "date": "2026-12-11",
   "slips": 2,
-  "legs": 5,
-  "shadow_rows": 1529,
-  "matchup_rows": 632,
-  "note": "13 NBA + TNF MIN@NE; board dispatched 14:53 (4913 NBA / 478 NFL), credits 17845; odds pregame STALE in health; 0 straight bets; SAFE Durant/Mitchell +193 and LONG Porter/Barnes/Braun +329 boost-only; NFL capped (user Pick6 #684/#685); NFL steam_scan crashes; bankroll conflict open, sized off $10.69"
+  "legs": 3,
+  "shadow_rows": 117,
+  "matchup_rows": 47,
+  "note": "1 NBA game (SAS@BOS Cup Final); board dispatched 14:53 (454 rows), credits 17615; health ok; 0 new bets: game capped by user #706/#707 (both re-priced +EV, hold); paper Pritchard U2.5 3PM boost-only + paper SGP; Wemby/Harper questionable; bankroll conflict open"
  }
 }
