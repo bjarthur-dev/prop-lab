@@ -1,11 +1,11 @@
 {
  "morning_settlement": {
-  "last_ok": "2026-12-10T08:26:36-05:00",
-  "date": "2026-12-09",
-  "settled": 0,
+  "last_ok": "2026-12-11T08:36:00-05:00",
+  "date": "2026-12-10",
+  "settled": 22,
   "flags": 5,
-  "shadow_graded_total": 14738,
-  "nba_logs_through": "2026-12-08",
+  "shadow_graded_total": 15352,
+  "nba_logs_through": "2026-12-10",
   "nba_logs_incomplete": [
    "MIL 2026-11-06",
    "CLE 2026-11-07",
@@ -14,7 +14,7 @@
    "NOP 2026-11-16",
    "DEN 2026-11-24"
   ],
-  "tracker_settled": 0,
+  "tracker_settled": 2,
   "unsettled_single_source": [
    "#676 Keldon Johnson reb",
    "#640 McCain 3PM",
@@ -27,7 +27,8 @@
    "Rachaad White",
    "Tee Higgins"
   ],
-  "needs_user": "confirm real DK balance (ledger $46.29 vs ~$10.69 implied by 12-08 log) and #677 payout"
+  "needs_user": "confirm real DK balance (ledger $47.29 vs ~$11.69 implied by 12-08 log)",
+  "note": "afternoon card wrote data/shadow/{nba,nfl}/2026-12-10.csv without date column; patched"
  },
  "afternoon_card": {
   "last_ok": "2026-12-10T15:38:00-05:00",
