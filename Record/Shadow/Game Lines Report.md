@@ -7,19 +7,19 @@ tags: [record, shadow, game-lines]
 Written by `engine/game_grade.py`. Sharp fair = Pinnacle devig (FanDuel if missing) at the last snapshot. ROI is per 1-unit DK bet; the boost column shows the same bets with a 30% profit boost.
 
 ## College basketball
-1279 games, 7422 DK sides graded (3996 with the sharp book at the same number).
+1293 games, 7506 DK sides graded (4046 with the sharp book at the same number).
 
 | slice | n | win | sharp fair | ROI flat | ROI with 30% boost |
 |---|---:|---:|---:|---:|---:|
-| spreads | 1048 | 50.0% | 50.0% | -4.8% | +8.7% |
-| totals | 832 | 50.0% | 50.0% | -4.5% | +9.1% |
-| h2h | 2116 | 50.0% | 50.0% | -13.8% | -2.9% |
-| unders | 416 | 51.9% | 50.0% | -0.8% | +13.3% |
-| overs | 416 | 48.1% | 50.0% | -8.3% | +4.8% |
-| favorites (fair >= 55%) | 917 | 81.1% | 79.4% | -0.4% | +5.1% |
-| underdogs (fair < 45%) | 917 | 18.9% | 20.6% | -29.9% | -14.5% |
-| DK beats sharp (EV >= 2%) | 173 | 24.9% | 30.4% | -30.6% | -17.3% |
-| steam side (sharp moved >= 2 pts toward) | 392 | 56.1% | 56.9% | -5.9% | +5.5% |
+| spreads | 1064 | 50.0% | 50.0% | -4.8% | +8.7% |
+| totals | 838 | 50.0% | 50.0% | -4.5% | +9.1% |
+| h2h | 2144 | 50.0% | 50.0% | -13.9% | -3.1% |
+| unders | 419 | 51.8% | 50.0% | -1.1% | +13.0% |
+| overs | 419 | 48.2% | 50.0% | -8.0% | +5.1% |
+| favorites (fair >= 55%) | 929 | 81.1% | 79.4% | -0.6% | +4.9% |
+| underdogs (fair < 45%) | 929 | 18.9% | 20.6% | -29.9% | -14.6% |
+| DK beats sharp (EV >= 2%) | 177 | 24.3% | 29.8% | -32.2% | -19.1% |
+| steam side (sharp moved >= 2 pts toward) | 400 | 56.2% | 56.8% | -5.4% | +6.0% |
 | steam + DK lagging | 50 | 52.0% | 58.6% | -1.1% | +13.0% |
 
 ## NFL
