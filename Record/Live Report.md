@@ -6,7 +6,7 @@ tags: [record, live]
 
 Written by `engine/live_report.py` each morning. Tool costs come from `Record/expenses.csv`.
 
-**90 settled bets, staked $353.89, profit $+51.92 (ROI +14.7%). Tool costs $60.00. Net after tools $-8.08.** Bankroll now $46.29.
+**90 settled bets, staked $353.89, profit $+51.92 (ROI +14.7%). Tool costs $60.00. Net after tools $-8.08.** Bankroll now $47.29.
 
 | method | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
@@ -39,7 +39,7 @@ Without the single biggest win (2026-11-01, $+105.67) profit would be $-53.75: o
 
 ## Next upgrade gate
 
-- Profit last 30 days $-10.93 vs tool costs this month $0.00.
+- Profit last 30 days $+0.00 vs tool costs this month $0.00.
 - Odds API paid tier (~$30/mo, confirm price): buy only when the price-edge report shows mean CLV > 0 over 50+ legs, 30-day profit excluding the biggest win >= $60, and bankroll >= $150 (cost <= 15%, bankroll stays >= $60).
 - Status: **not yet**
 
