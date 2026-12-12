@@ -1,118 +1,118 @@
-player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,decision,why,p_blend,blend_edge_pts,path,stake_pct
-Baylor Scheierman,BOS,SAS,fg3m,0.5,over,draftkings,-166.0,2026-12-11T14:53:37-05:00,18.2,1.09,0.658,0.63,0.027,0.596,4.0,0.624,5.4,1.34,6.1,-2.8,PASS,no edge,,,,0.0
-Baylor Scheierman,BOS,SAS,fg3m,0.5,under,draftkings,126.0,2026-12-11T14:53:37-05:00,18.2,1.09,0.342,0.37,0.027,0.404,4.0,0.442,-22.6,-4.0,-6.1,-3.9,PASS,no edge,,,,0.0
-Baylor Scheierman,BOS,SAS,pts,4.5,over,draftkings,-108.0,2026-12-11T14:53:37-05:00,18.2,5.53,0.569,0.541,0.027,0.486,5.0,0.519,9.5,1.97,8.3,-3.3,WATCH,edge below the Rules §3 bar,0.507,-1.19,,0.0
-Baylor Scheierman,BOS,SAS,pts,4.5,under,draftkings,-118.0,2026-12-11T14:53:37-05:00,18.2,5.53,0.431,0.459,0.027,0.514,5.0,0.541,-20.3,-4.39,-8.3,-2.7,PASS,no edge,,,,0.0
-Baylor Scheierman,BOS,SAS,reb,2.5,over,draftkings,-139.0,2026-12-11T14:53:37-05:00,18.2,3.39,0.603,0.576,0.027,0.553,3.0,0.582,3.7,0.87,5.1,-2.9,PASS,no edge,,,,0.0
-Baylor Scheierman,BOS,SAS,reb,2.5,under,draftkings,105.0,2026-12-11T14:53:37-05:00,18.2,3.39,0.397,0.424,0.027,0.447,3.0,0.488,-18.7,-3.65,-5.1,-4.1,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,ast,5.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,30.3,5.25,0.445,0.418,0.027,0.516,8.0,0.55,-19.0,-4.18,-7.1,-3.3,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,ast,5.5,under,draftkings,-108.0,2026-12-11T14:53:37-05:00,30.3,5.25,0.555,0.582,0.027,0.484,8.0,0.519,6.9,1.43,7.1,-3.5,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,fg3m,1.5,over,draftkings,158.0,2026-12-11T14:53:37-05:00,30.3,1.29,0.389,0.362,0.027,0.372,7.0,0.388,0.5,0.07,1.7,-1.5,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,fg3m,1.5,under,draftkings,-211.0,2026-12-11T14:53:37-05:00,30.3,1.29,0.611,0.638,0.027,0.628,7.0,0.678,-10.0,-2.72,-1.7,-5.1,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,pra,22.5,over,draftkings,-114.0,2026-12-11T14:53:37-05:00,30.3,22.89,0.516,0.489,0.027,0.502,6.0,0.533,-3.1,-0.67,1.4,-3.1,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,pra,22.5,under,draftkings,-115.0,2026-12-11T14:53:37-05:00,30.3,22.89,0.484,0.511,0.027,0.498,6.0,0.535,-9.5,-2.03,-1.4,-3.6,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,pts,12.5,over,draftkings,-117.0,2026-12-11T14:53:37-05:00,30.3,13.76,0.569,0.542,0.027,0.514,7.0,0.539,5.6,1.21,5.5,-2.5,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,pts,12.5,under,draftkings,-109.0,2026-12-11T14:53:37-05:00,30.3,13.76,0.431,0.458,0.027,0.486,7.0,0.522,-17.4,-3.64,-5.5,-3.6,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,reb,3.5,over,draftkings,-127.0,2026-12-11T14:53:37-05:00,30.3,3.88,0.524,0.497,0.027,0.51,7.0,0.559,-6.4,-1.43,1.4,-4.9,PASS,no edge,,,,0.0
-De'Aaron Fox,SAS,BOS,reb,3.5,under,draftkings,-104.0,2026-12-11T14:53:37-05:00,30.3,3.88,0.476,0.503,0.027,0.49,7.0,0.51,-6.6,-1.34,-1.4,-2.0,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,ast,4.5,over,draftkings,-103.0,2026-12-11T14:53:37-05:00,31.5,4.71,0.508,0.481,0.027,0.483,7.0,0.507,0.1,0.02,2.5,-2.5,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,ast,4.5,under,draftkings,-128.0,2026-12-11T14:53:37-05:00,31.5,4.71,0.492,0.519,0.027,0.517,7.0,0.561,-12.4,-2.77,-2.5,-4.4,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,fg3m,1.5,over,draftkings,-168.0,2026-12-11T14:53:37-05:00,31.5,2.1,0.627,0.6,0.027,0.601,6.0,0.627,0.1,0.01,2.6,-2.6,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,fg3m,1.5,under,draftkings,127.0,2026-12-11T14:53:37-05:00,31.5,2.1,0.373,0.4,0.027,0.399,6.0,0.441,-15.4,-2.71,-2.6,-4.1,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,pra,20.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,31.5,21.96,0.568,0.541,0.027,0.495,7.0,0.55,3.4,0.75,7.3,-5.5,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,pra,20.5,under,draftkings,-107.0,2026-12-11T14:53:37-05:00,31.5,21.96,0.432,0.459,0.027,0.505,7.0,0.517,-16.5,-3.4,-7.3,-1.2,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,pts,12.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,31.5,13.49,0.548,0.521,0.027,0.478,8.0,0.531,3.3,0.71,7.1,-5.3,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,pts,12.5,under,draftkings,-113.0,2026-12-11T14:53:37-05:00,31.5,13.49,0.452,0.479,0.027,0.522,8.0,0.531,-14.9,-3.15,-7.1,-0.8,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,reb,3.5,over,draftkings,109.0,2026-12-11T14:53:37-05:00,31.5,3.75,0.508,0.481,0.027,0.456,7.0,0.478,6.2,1.19,5.2,-2.2,PASS,no edge,,,,0.0
-Derrick White,BOS,SAS,reb,3.5,under,draftkings,-144.0,2026-12-11T14:53:37-05:00,31.5,3.75,0.492,0.519,0.027,0.544,7.0,0.59,-16.7,-3.94,-5.2,-4.7,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,ast,2.5,over,draftkings,-106.0,2026-12-11T14:53:37-05:00,31.2,2.69,0.499,0.472,0.027,0.492,5.0,0.515,-3.0,-0.62,0.7,-2.3,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,ast,2.5,under,draftkings,-124.0,2026-12-11T14:53:37-05:00,31.2,2.69,0.501,0.528,0.027,0.508,5.0,0.554,-9.5,-2.11,-0.7,-4.5,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,fg3m,1.5,over,draftkings,-155.0,2026-12-11T14:53:37-05:00,31.2,1.87,0.566,0.539,0.027,0.575,7.0,0.608,-6.9,-1.68,-0.9,-3.3,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,fg3m,1.5,under,draftkings,117.0,2026-12-11T14:53:37-05:00,31.2,1.87,0.434,0.461,0.027,0.425,7.0,0.461,-5.8,-1.07,0.9,-3.5,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,pra,19.5,over,draftkings,-102.0,2026-12-11T14:53:37-05:00,31.2,18.52,0.436,0.409,0.027,0.481,1.0,0.505,-13.7,-2.76,-4.5,-2.4,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,pra,19.5,under,draftkings,-129.0,2026-12-11T14:53:37-05:00,31.2,18.52,0.564,0.591,0.027,0.519,1.0,0.563,0.1,0.03,4.5,-4.4,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,pts,12.5,over,draftkings,-103.0,2026-12-11T14:53:37-05:00,31.2,11.87,0.439,0.412,0.027,0.482,3.0,0.507,-13.5,-2.74,-4.3,-2.5,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,pts,12.5,under,draftkings,-124.0,2026-12-11T14:53:37-05:00,31.2,11.87,0.561,0.588,0.027,0.518,3.0,0.554,1.4,0.3,4.3,-3.6,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,reb,3.5,over,draftkings,-145.0,2026-12-11T14:53:37-05:00,31.2,3.96,0.538,0.511,0.027,0.56,7.0,0.592,-9.1,-2.15,-2.2,-3.2,PASS,no edge,,,,0.0
-Devin Vassell,SAS,BOS,reb,3.5,under,draftkings,110.0,2026-12-11T14:53:37-05:00,31.2,3.96,0.462,0.489,0.027,0.44,7.0,0.476,-3.0,-0.57,2.2,-3.6,PASS,no edge,,,,0.0
-Dylan Harper,SAS,BOS,ast,3.5,over,draftkings,-156.0,2026-12-11T14:53:37-05:00,25.5,3.42,0.452,0.425,0.027,0.553,5.0,0.609,-25.8,-6.3,-10.1,-5.7,PASS,no edge,,,,0.0
-Dylan Harper,SAS,BOS,ast,3.5,under,draftkings,118.0,2026-12-11T14:53:37-05:00,25.5,3.42,0.548,0.575,0.027,0.447,5.0,0.459,19.5,3.58,10.1,-1.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.491,3.23,,0.0
-Dylan Harper,SAS,BOS,fg3m,1.5,over,draftkings,115.0,2026-12-11T14:53:37-05:00,25.5,0.94,0.278,0.251,0.027,0.425,7.0,0.465,-40.2,-7.47,-14.7,-4.0,PASS,no edge,,,,0.0
-Dylan Harper,SAS,BOS,fg3m,1.5,under,draftkings,-152.0,2026-12-11T14:53:37-05:00,25.5,0.94,0.722,0.749,0.027,0.575,7.0,0.603,19.6,4.74,14.7,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.612,0.87,,0.0
-Dylan Harper,SAS,BOS,pra,24.5,over,draftkings,-126.0,2026-12-11T14:53:37-05:00,25.5,20.08,0.314,0.287,0.027,0.505,2.0,0.558,-43.7,-9.75,-19.1,-5.2,PASS,no edge,,,,0.0
-Dylan Harper,SAS,BOS,pra,24.5,under,draftkings,-105.0,2026-12-11T14:53:37-05:00,25.5,20.08,0.686,0.713,0.027,0.495,2.0,0.512,34.0,6.96,19.1,-1.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.54,2.82,,0.0
-Dylan Harper,SAS,BOS,pts,16.5,over,draftkings,-106.0,2026-12-11T14:53:37-05:00,25.5,12.76,0.29,0.263,0.027,0.5,8.0,0.515,-43.7,-9.0,-21.0,-1.5,PASS,no edge,,,,0.0
-Dylan Harper,SAS,BOS,pts,16.5,under,draftkings,-120.0,2026-12-11T14:53:37-05:00,25.5,12.76,0.71,0.737,0.027,0.5,8.0,0.545,30.2,6.6,21.0,-4.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.548,0.28,,0.0
-Dylan Harper,SAS,BOS,reb,4.5,over,draftkings,-102.0,2026-12-11T14:53:37-05:00,25.5,3.9,0.381,0.354,0.027,0.477,7.0,0.505,-24.5,-4.94,-9.5,-2.8,PASS,no edge,,,,0.0
-Dylan Harper,SAS,BOS,reb,4.5,under,draftkings,-130.0,2026-12-11T14:53:37-05:00,25.5,3.9,0.619,0.646,0.027,0.523,7.0,0.565,9.4,2.13,9.5,-4.2,WATCH,edge below the Rules §3 bar,0.554,-1.16,,0.0
-Jayson Tatum,BOS,SAS,ast,6.5,over,draftkings,108.0,2026-12-11T14:53:37-05:00,34.6,5.88,0.404,0.377,0.027,0.446,6.0,0.481,-15.9,-3.07,-4.1,-3.5,PASS,no edge,,,,0.0
-Jayson Tatum,BOS,SAS,ast,6.5,under,draftkings,-142.0,2026-12-11T14:53:37-05:00,34.6,5.88,0.596,0.623,0.027,0.554,6.0,0.587,1.5,0.36,4.1,-3.2,PASS,no edge,,,,0.0
-Jayson Tatum,BOS,SAS,fg3m,2.5,over,draftkings,-127.0,2026-12-11T14:53:37-05:00,34.6,2.67,0.512,0.484,0.027,0.545,7.0,0.559,-8.6,-1.92,-3.3,-1.5,PASS,no edge,,,,0.0
-Jayson Tatum,BOS,SAS,fg3m,2.5,under,draftkings,-103.0,2026-12-11T14:53:37-05:00,34.6,2.67,0.488,0.516,0.027,0.455,7.0,0.507,-3.7,-0.76,3.3,-5.2,PASS,no edge,,,,0.0
-Jayson Tatum,BOS,SAS,pra,39.5,over,draftkings,-124.0,2026-12-11T14:53:37-05:00,34.6,36.61,0.399,0.372,0.027,0.5,8.0,0.554,-27.9,-6.18,-10.1,-5.4,PASS,no edge,,,,0.0
-Jayson Tatum,BOS,SAS,pra,39.5,under,draftkings,-106.0,2026-12-11T14:53:37-05:00,34.6,36.61,0.601,0.628,0.027,0.5,8.0,0.515,16.8,3.46,10.1,-1.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.525,1.06,,0.0
-Jayson Tatum,BOS,SAS,pts,25.5,over,draftkings,-118.0,2026-12-11T14:53:37-05:00,34.6,23.1,0.383,0.356,0.027,0.5,7.0,0.541,-29.2,-6.32,-11.7,-4.1,PASS,no edge,,,,0.0
-Jayson Tatum,BOS,SAS,pts,25.5,under,draftkings,-108.0,2026-12-11T14:53:37-05:00,34.6,23.1,0.617,0.644,0.027,0.5,7.0,0.519,18.8,3.9,11.7,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.544,2.46,,0.0
-Jayson Tatum,BOS,SAS,reb,7.5,over,draftkings,-109.0,2026-12-11T14:53:37-05:00,34.6,7.63,0.498,0.47,0.027,0.48,7.0,0.522,-4.6,-0.96,1.8,-4.2,PASS,no edge,,,,0.0
-Jayson Tatum,BOS,SAS,reb,7.5,under,draftkings,-121.0,2026-12-11T14:53:37-05:00,34.6,7.63,0.502,0.53,0.027,0.52,7.0,0.548,-8.2,-1.8,-1.8,-2.7,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,BOS,fg3m,2.5,over,draftkings,117.0,2026-12-11T14:53:37-05:00,28.1,2.16,0.388,0.361,0.027,0.437,3.0,0.461,-15.7,-2.9,-4.8,-2.4,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,BOS,fg3m,2.5,under,draftkings,-154.0,2026-12-11T14:53:37-05:00,28.1,2.16,0.612,0.639,0.027,0.563,3.0,0.606,0.9,0.21,4.8,-4.3,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,BOS,pts,9.5,over,draftkings,-108.0,2026-12-11T14:53:37-05:00,28.1,9.83,0.501,0.473,0.027,0.488,3.0,0.519,-3.6,-0.75,1.3,-3.2,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,BOS,pts,9.5,under,draftkings,-118.0,2026-12-11T14:53:37-05:00,28.1,9.83,0.499,0.526,0.027,0.512,3.0,0.541,-7.7,-1.67,-1.3,-2.9,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,BOS,reb,4.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,28.1,5.0,0.54,0.513,0.027,0.49,3.0,0.531,1.9,0.39,5.1,-4.1,PASS,no edge,,,,0.0
-Julian Champagnie,SAS,BOS,reb,4.5,under,draftkings,-116.0,2026-12-11T14:53:37-05:00,28.1,5.0,0.46,0.487,0.027,0.51,3.0,0.537,-14.4,-3.1,-5.1,-2.7,PASS,no edge,,,,0.0
-Mitchell Robinson,BOS,SAS,pts,4.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,18.9,5.39,0.553,0.525,0.027,0.505,4.0,0.55,0.5,0.12,4.8,-4.5,PASS,no edge,,,,0.0
-Mitchell Robinson,BOS,SAS,pts,4.5,under,draftkings,-104.0,2026-12-11T14:53:37-05:00,18.9,5.39,0.447,0.475,0.027,0.495,4.0,0.51,-12.2,-2.49,-4.8,-1.4,PASS,no edge,,,,0.0
-Mitchell Robinson,BOS,SAS,reb,6.5,over,draftkings,-138.0,2026-12-11T14:53:37-05:00,18.9,6.79,0.508,0.481,0.027,0.531,5.0,0.58,-12.4,-2.87,-2.3,-4.9,PASS,no edge,,,,0.0
-Mitchell Robinson,BOS,SAS,reb,6.5,under,draftkings,104.0,2026-12-11T14:53:37-05:00,18.9,6.79,0.492,0.519,0.027,0.469,5.0,0.49,0.4,0.07,2.3,-2.1,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,ast,1.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,24.9,1.83,0.525,0.498,0.027,0.513,6.0,0.531,-1.0,-0.21,1.3,-1.8,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,ast,1.5,under,draftkings,-116.0,2026-12-11T14:53:37-05:00,24.9,1.83,0.475,0.502,0.027,0.487,6.0,0.537,-11.6,-2.49,-1.3,-5.0,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,pra,17.5,over,draftkings,-118.0,2026-12-11T14:53:37-05:00,24.9,19.09,0.575,0.548,0.027,0.49,3.0,0.541,6.3,1.36,8.5,-5.1,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,pra,17.5,under,draftkings,-112.0,2026-12-11T14:53:37-05:00,24.9,19.09,0.425,0.452,0.027,0.51,3.0,0.528,-19.6,-4.14,-8.5,-1.8,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,pts,9.5,over,draftkings,-104.0,2026-12-11T14:53:37-05:00,24.9,9.91,0.501,0.474,0.027,0.469,6.0,0.51,-1.7,-0.34,3.2,-4.1,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,pts,9.5,under,draftkings,-123.0,2026-12-11T14:53:37-05:00,24.9,9.91,0.499,0.526,0.027,0.531,6.0,0.552,-9.6,-2.11,-3.2,-2.0,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,reb,6.5,over,draftkings,-121.0,2026-12-11T14:53:37-05:00,24.9,7.35,0.572,0.544,0.027,0.503,7.0,0.548,4.4,0.96,6.8,-4.4,PASS,no edge,,,,0.0
-Neemias Queta,BOS,SAS,reb,6.5,under,draftkings,-108.0,2026-12-11T14:53:37-05:00,24.9,7.35,0.428,0.456,0.027,0.497,7.0,0.519,-17.5,-3.63,-6.8,-2.2,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,ast,3.5,over,draftkings,100.0,2026-12-11T14:53:37-05:00,31.0,3.6,0.481,0.454,0.027,0.465,7.0,0.5,-3.8,-0.75,1.6,-3.5,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,ast,3.5,under,draftkings,-132.0,2026-12-11T14:53:37-05:00,31.0,3.6,0.519,0.546,0.027,0.535,7.0,0.569,-8.8,-2.01,-1.6,-3.4,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,fg3m,2.5,over,draftkings,105.0,2026-12-11T14:53:37-05:00,31.0,2.52,0.475,0.448,0.027,0.47,8.0,0.488,-2.6,-0.52,0.5,-1.8,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,fg3m,2.5,under,draftkings,-139.0,2026-12-11T14:53:37-05:00,31.0,2.52,0.525,0.552,0.027,0.53,8.0,0.582,-9.7,-2.26,-0.5,-5.1,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,pra,26.5,over,draftkings,-118.0,2026-12-11T14:53:37-05:00,31.0,25.64,0.454,0.427,0.027,0.492,3.0,0.541,-16.2,-3.5,-3.8,-4.9,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,pra,26.5,under,draftkings,-111.0,2026-12-11T14:53:37-05:00,31.0,25.64,0.546,0.573,0.027,0.508,3.0,0.526,3.8,0.81,3.8,-1.8,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,pts,17.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,31.0,16.93,0.453,0.425,0.027,0.503,8.0,0.55,-17.7,-3.88,-5.0,-4.7,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,pts,17.5,under,draftkings,-104.0,2026-12-11T14:53:37-05:00,31.0,16.93,0.547,0.575,0.027,0.497,8.0,0.51,7.4,1.51,5.0,-1.2,WATCH,edge below the Rules §3 bar,0.521,1.12,,0.0
-Paul George,BOS,SAS,reb,4.5,over,draftkings,-156.0,2026-12-11T14:53:37-05:00,31.0,5.11,0.562,0.535,0.027,0.572,5.0,0.609,-7.8,-1.89,-1.0,-3.8,PASS,no edge,,,,0.0
-Paul George,BOS,SAS,reb,4.5,under,draftkings,118.0,2026-12-11T14:53:37-05:00,31.0,5.11,0.438,0.465,0.027,0.428,5.0,0.459,-4.5,-0.83,1.0,-3.0,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,ast,4.5,over,draftkings,123.0,2026-12-11T14:53:37-05:00,30.4,4.41,0.46,0.433,0.027,0.422,4.0,0.448,2.7,0.48,3.9,-2.7,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,ast,4.5,under,draftkings,-162.0,2026-12-11T14:53:37-05:00,30.4,4.41,0.54,0.567,0.027,0.578,4.0,0.618,-12.7,-3.15,-3.9,-4.0,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,fg3m,2.5,over,draftkings,119.0,2026-12-11T14:53:37-05:00,30.4,2.25,0.412,0.385,0.027,0.425,7.0,0.457,-9.9,-1.8,-1.3,-3.2,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,fg3m,2.5,under,draftkings,-157.0,2026-12-11T14:53:37-05:00,30.4,2.25,0.588,0.615,0.027,0.575,7.0,0.611,-3.7,-0.9,1.3,-3.6,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,pra,21.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,30.4,22.38,0.534,0.507,0.027,0.49,3.0,0.531,0.6,0.13,4.4,-4.1,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,pra,21.5,under,draftkings,-116.0,2026-12-11T14:53:37-05:00,30.4,22.38,0.466,0.493,0.027,0.51,3.0,0.537,-13.2,-2.84,-4.4,-2.7,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,pts,13.5,over,draftkings,-125.0,2026-12-11T14:53:37-05:00,30.4,14.62,0.554,0.527,0.027,0.5,8.0,0.556,-0.2,-0.05,5.4,-5.6,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,pts,13.5,under,draftkings,-102.0,2026-12-11T14:53:37-05:00,30.4,14.62,0.446,0.473,0.027,0.5,8.0,0.505,-11.7,-2.37,-5.4,-0.5,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,reb,3.5,over,draftkings,129.0,2026-12-11T14:53:37-05:00,30.4,3.35,0.437,0.41,0.027,0.414,2.0,0.437,0.2,0.03,2.3,-2.2,PASS,no edge,,,,0.0
-Payton Pritchard,BOS,SAS,reb,3.5,under,draftkings,-170.0,2026-12-11T14:53:37-05:00,30.4,3.35,0.563,0.59,0.027,0.586,2.0,0.63,-10.7,-2.68,-2.3,-4.4,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,ast,6.5,over,draftkings,-107.0,2026-12-11T14:53:37-05:00,31.3,6.32,0.461,0.434,0.027,0.485,8.0,0.517,-10.8,-2.24,-2.4,-3.2,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,ast,6.5,under,draftkings,-123.0,2026-12-11T14:53:37-05:00,31.3,6.32,0.539,0.566,0.027,0.515,8.0,0.552,-2.3,-0.5,2.4,-3.6,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,fg3m,2.5,over,draftkings,128.0,2026-12-11T14:53:37-05:00,31.3,1.64,0.261,0.234,0.027,0.399,7.0,0.439,-40.5,-7.11,-13.9,-3.9,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,fg3m,2.5,under,draftkings,-169.0,2026-12-11T14:53:37-05:00,31.3,1.64,0.739,0.766,0.027,0.601,7.0,0.628,17.7,4.44,13.9,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.65,2.2,,0.0
-Stephon Castle,SAS,BOS,pra,29.5,over,draftkings,-105.0,2026-12-11T14:53:37-05:00,31.3,27.49,0.412,0.385,0.027,0.489,4.0,0.512,-19.5,-4.0,-7.7,-2.3,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,pra,29.5,under,draftkings,-126.0,2026-12-11T14:53:37-05:00,31.3,27.49,0.588,0.615,0.027,0.511,4.0,0.558,5.5,1.22,7.7,-4.6,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,pts,16.5,over,draftkings,-121.0,2026-12-11T14:53:37-05:00,31.3,15.66,0.436,0.409,0.027,0.505,7.0,0.548,-20.4,-4.47,-6.9,-4.2,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,pts,16.5,under,draftkings,-105.0,2026-12-11T14:53:37-05:00,31.3,15.66,0.564,0.591,0.027,0.495,7.0,0.512,10.2,2.08,6.9,-1.7,WATCH,edge below the Rules §3 bar,0.518,0.63,,0.0
-Stephon Castle,SAS,BOS,reb,5.5,over,draftkings,101.0,2026-12-11T14:53:37-05:00,31.3,5.51,0.476,0.448,0.027,0.478,7.0,0.498,-4.4,-0.88,-0.2,-2.0,PASS,no edge,,,,0.0
-Stephon Castle,SAS,BOS,reb,5.5,under,draftkings,-133.0,2026-12-11T14:53:37-05:00,31.3,5.51,0.524,0.552,0.027,0.522,7.0,0.571,-8.1,-1.85,0.2,-4.9,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,ast,3.5,over,draftkings,126.0,2026-12-11T14:53:37-05:00,31.3,2.98,0.375,0.348,0.027,0.412,6.0,0.442,-15.2,-2.69,-3.7,-3.1,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,ast,3.5,under,draftkings,-166.0,2026-12-11T14:53:37-05:00,31.3,2.98,0.625,0.652,0.027,0.588,6.0,0.624,0.1,0.02,3.7,-3.6,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,fg3m,2.5,over,draftkings,133.0,2026-12-11T14:53:37-05:00,31.3,1.92,0.33,0.303,0.027,0.417,7.0,0.429,-23.2,-3.98,-8.7,-1.2,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,fg3m,2.5,under,draftkings,-176.0,2026-12-11T14:53:37-05:00,31.3,1.92,0.67,0.697,0.027,0.583,7.0,0.638,5.1,1.31,8.7,-5.5,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,pra,45.5,over,draftkings,-110.0,2026-12-11T14:53:37-05:00,31.3,39.46,0.314,0.287,0.027,0.5,6.0,0.524,-40.1,-8.41,-18.6,-2.4,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,pra,45.5,under,draftkings,-120.0,2026-12-11T14:53:37-05:00,31.3,39.46,0.686,0.713,0.027,0.5,6.0,0.545,25.8,5.64,18.6,-4.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.555,0.99,,0.0
-Victor Wembanyama,SAS,BOS,pts,29.5,over,draftkings,-121.0,2026-12-11T14:53:37-05:00,31.3,25.08,0.314,0.287,0.027,0.507,1.0,0.548,-42.6,-9.33,-19.3,-4.0,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,pts,29.5,under,draftkings,-105.0,2026-12-11T14:53:37-05:00,31.3,25.08,0.686,0.713,0.027,0.493,1.0,0.512,33.9,6.94,19.3,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.549,3.72,,0.0
-Victor Wembanyama,SAS,BOS,reb,11.5,over,draftkings,-119.0,2026-12-11T14:53:37-05:00,31.3,11.4,0.481,0.454,0.027,0.523,6.0,0.543,-11.5,-2.51,-4.2,-2.1,PASS,no edge,,,,0.0
-Victor Wembanyama,SAS,BOS,reb,11.5,under,draftkings,-111.0,2026-12-11T14:53:37-05:00,31.3,11.4,0.519,0.546,0.027,0.477,6.0,0.526,-1.3,-0.27,4.2,-4.9,PASS,no edge,,,,0.0
-Jordan Walsh,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
-Jordan Walsh,,,pts,3.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
-Jordan Walsh,,,reb,2.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+date,player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,decision,why,p_blend,blend_edge_pts,path,stake_pct
+2026-12-11,Baylor Scheierman,BOS,SAS,fg3m,0.5,over,draftkings,-166.0,2026-12-11T14:53:37-05:00,18.2,1.09,0.658,0.63,0.027,0.596,4.0,0.624,5.4,1.34,6.1,-2.8,PASS,no edge,,,,0.0
+2026-12-11,Baylor Scheierman,BOS,SAS,fg3m,0.5,under,draftkings,126.0,2026-12-11T14:53:37-05:00,18.2,1.09,0.342,0.37,0.027,0.404,4.0,0.442,-22.6,-4.0,-6.1,-3.9,PASS,no edge,,,,0.0
+2026-12-11,Baylor Scheierman,BOS,SAS,pts,4.5,over,draftkings,-108.0,2026-12-11T14:53:37-05:00,18.2,5.53,0.569,0.541,0.027,0.486,5.0,0.519,9.5,1.97,8.3,-3.3,WATCH,edge below the Rules §3 bar,0.507,-1.19,,0.0
+2026-12-11,Baylor Scheierman,BOS,SAS,pts,4.5,under,draftkings,-118.0,2026-12-11T14:53:37-05:00,18.2,5.53,0.431,0.459,0.027,0.514,5.0,0.541,-20.3,-4.39,-8.3,-2.7,PASS,no edge,,,,0.0
+2026-12-11,Baylor Scheierman,BOS,SAS,reb,2.5,over,draftkings,-139.0,2026-12-11T14:53:37-05:00,18.2,3.39,0.603,0.576,0.027,0.553,3.0,0.582,3.7,0.87,5.1,-2.9,PASS,no edge,,,,0.0
+2026-12-11,Baylor Scheierman,BOS,SAS,reb,2.5,under,draftkings,105.0,2026-12-11T14:53:37-05:00,18.2,3.39,0.397,0.424,0.027,0.447,3.0,0.488,-18.7,-3.65,-5.1,-4.1,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,ast,5.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,30.3,5.25,0.445,0.418,0.027,0.516,8.0,0.55,-19.0,-4.18,-7.1,-3.3,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,ast,5.5,under,draftkings,-108.0,2026-12-11T14:53:37-05:00,30.3,5.25,0.555,0.582,0.027,0.484,8.0,0.519,6.9,1.43,7.1,-3.5,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,fg3m,1.5,over,draftkings,158.0,2026-12-11T14:53:37-05:00,30.3,1.29,0.389,0.362,0.027,0.372,7.0,0.388,0.5,0.07,1.7,-1.5,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,fg3m,1.5,under,draftkings,-211.0,2026-12-11T14:53:37-05:00,30.3,1.29,0.611,0.638,0.027,0.628,7.0,0.678,-10.0,-2.72,-1.7,-5.1,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,pra,22.5,over,draftkings,-114.0,2026-12-11T14:53:37-05:00,30.3,22.89,0.516,0.489,0.027,0.502,6.0,0.533,-3.1,-0.67,1.4,-3.1,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,pra,22.5,under,draftkings,-115.0,2026-12-11T14:53:37-05:00,30.3,22.89,0.484,0.511,0.027,0.498,6.0,0.535,-9.5,-2.03,-1.4,-3.6,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,pts,12.5,over,draftkings,-117.0,2026-12-11T14:53:37-05:00,30.3,13.76,0.569,0.542,0.027,0.514,7.0,0.539,5.6,1.21,5.5,-2.5,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,pts,12.5,under,draftkings,-109.0,2026-12-11T14:53:37-05:00,30.3,13.76,0.431,0.458,0.027,0.486,7.0,0.522,-17.4,-3.64,-5.5,-3.6,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,reb,3.5,over,draftkings,-127.0,2026-12-11T14:53:37-05:00,30.3,3.88,0.524,0.497,0.027,0.51,7.0,0.559,-6.4,-1.43,1.4,-4.9,PASS,no edge,,,,0.0
+2026-12-11,De'Aaron Fox,SAS,BOS,reb,3.5,under,draftkings,-104.0,2026-12-11T14:53:37-05:00,30.3,3.88,0.476,0.503,0.027,0.49,7.0,0.51,-6.6,-1.34,-1.4,-2.0,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,ast,4.5,over,draftkings,-103.0,2026-12-11T14:53:37-05:00,31.5,4.71,0.508,0.481,0.027,0.483,7.0,0.507,0.1,0.02,2.5,-2.5,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,ast,4.5,under,draftkings,-128.0,2026-12-11T14:53:37-05:00,31.5,4.71,0.492,0.519,0.027,0.517,7.0,0.561,-12.4,-2.77,-2.5,-4.4,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,fg3m,1.5,over,draftkings,-168.0,2026-12-11T14:53:37-05:00,31.5,2.1,0.627,0.6,0.027,0.601,6.0,0.627,0.1,0.01,2.6,-2.6,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,fg3m,1.5,under,draftkings,127.0,2026-12-11T14:53:37-05:00,31.5,2.1,0.373,0.4,0.027,0.399,6.0,0.441,-15.4,-2.71,-2.6,-4.1,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,pra,20.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,31.5,21.96,0.568,0.541,0.027,0.495,7.0,0.55,3.4,0.75,7.3,-5.5,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,pra,20.5,under,draftkings,-107.0,2026-12-11T14:53:37-05:00,31.5,21.96,0.432,0.459,0.027,0.505,7.0,0.517,-16.5,-3.4,-7.3,-1.2,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,pts,12.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,31.5,13.49,0.548,0.521,0.027,0.478,8.0,0.531,3.3,0.71,7.1,-5.3,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,pts,12.5,under,draftkings,-113.0,2026-12-11T14:53:37-05:00,31.5,13.49,0.452,0.479,0.027,0.522,8.0,0.531,-14.9,-3.15,-7.1,-0.8,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,reb,3.5,over,draftkings,109.0,2026-12-11T14:53:37-05:00,31.5,3.75,0.508,0.481,0.027,0.456,7.0,0.478,6.2,1.19,5.2,-2.2,PASS,no edge,,,,0.0
+2026-12-11,Derrick White,BOS,SAS,reb,3.5,under,draftkings,-144.0,2026-12-11T14:53:37-05:00,31.5,3.75,0.492,0.519,0.027,0.544,7.0,0.59,-16.7,-3.94,-5.2,-4.7,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,ast,2.5,over,draftkings,-106.0,2026-12-11T14:53:37-05:00,31.2,2.69,0.499,0.472,0.027,0.492,5.0,0.515,-3.0,-0.62,0.7,-2.3,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,ast,2.5,under,draftkings,-124.0,2026-12-11T14:53:37-05:00,31.2,2.69,0.501,0.528,0.027,0.508,5.0,0.554,-9.5,-2.11,-0.7,-4.5,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,fg3m,1.5,over,draftkings,-155.0,2026-12-11T14:53:37-05:00,31.2,1.87,0.566,0.539,0.027,0.575,7.0,0.608,-6.9,-1.68,-0.9,-3.3,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,fg3m,1.5,under,draftkings,117.0,2026-12-11T14:53:37-05:00,31.2,1.87,0.434,0.461,0.027,0.425,7.0,0.461,-5.8,-1.07,0.9,-3.5,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,pra,19.5,over,draftkings,-102.0,2026-12-11T14:53:37-05:00,31.2,18.52,0.436,0.409,0.027,0.481,1.0,0.505,-13.7,-2.76,-4.5,-2.4,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,pra,19.5,under,draftkings,-129.0,2026-12-11T14:53:37-05:00,31.2,18.52,0.564,0.591,0.027,0.519,1.0,0.563,0.1,0.03,4.5,-4.4,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,pts,12.5,over,draftkings,-103.0,2026-12-11T14:53:37-05:00,31.2,11.87,0.439,0.412,0.027,0.482,3.0,0.507,-13.5,-2.74,-4.3,-2.5,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,pts,12.5,under,draftkings,-124.0,2026-12-11T14:53:37-05:00,31.2,11.87,0.561,0.588,0.027,0.518,3.0,0.554,1.4,0.3,4.3,-3.6,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,reb,3.5,over,draftkings,-145.0,2026-12-11T14:53:37-05:00,31.2,3.96,0.538,0.511,0.027,0.56,7.0,0.592,-9.1,-2.15,-2.2,-3.2,PASS,no edge,,,,0.0
+2026-12-11,Devin Vassell,SAS,BOS,reb,3.5,under,draftkings,110.0,2026-12-11T14:53:37-05:00,31.2,3.96,0.462,0.489,0.027,0.44,7.0,0.476,-3.0,-0.57,2.2,-3.6,PASS,no edge,,,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,ast,3.5,over,draftkings,-156.0,2026-12-11T14:53:37-05:00,25.5,3.42,0.452,0.425,0.027,0.553,5.0,0.609,-25.8,-6.3,-10.1,-5.7,PASS,no edge,,,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,ast,3.5,under,draftkings,118.0,2026-12-11T14:53:37-05:00,25.5,3.42,0.548,0.575,0.027,0.447,5.0,0.459,19.5,3.58,10.1,-1.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.491,3.23,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,fg3m,1.5,over,draftkings,115.0,2026-12-11T14:53:37-05:00,25.5,0.94,0.278,0.251,0.027,0.425,7.0,0.465,-40.2,-7.47,-14.7,-4.0,PASS,no edge,,,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,fg3m,1.5,under,draftkings,-152.0,2026-12-11T14:53:37-05:00,25.5,0.94,0.722,0.749,0.027,0.575,7.0,0.603,19.6,4.74,14.7,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.612,0.87,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,pra,24.5,over,draftkings,-126.0,2026-12-11T14:53:37-05:00,25.5,20.08,0.314,0.287,0.027,0.505,2.0,0.558,-43.7,-9.75,-19.1,-5.2,PASS,no edge,,,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,pra,24.5,under,draftkings,-105.0,2026-12-11T14:53:37-05:00,25.5,20.08,0.686,0.713,0.027,0.495,2.0,0.512,34.0,6.96,19.1,-1.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.54,2.82,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,pts,16.5,over,draftkings,-106.0,2026-12-11T14:53:37-05:00,25.5,12.76,0.29,0.263,0.027,0.5,8.0,0.515,-43.7,-9.0,-21.0,-1.5,PASS,no edge,,,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,pts,16.5,under,draftkings,-120.0,2026-12-11T14:53:37-05:00,25.5,12.76,0.71,0.737,0.027,0.5,8.0,0.545,30.2,6.6,21.0,-4.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.548,0.28,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,reb,4.5,over,draftkings,-102.0,2026-12-11T14:53:37-05:00,25.5,3.9,0.381,0.354,0.027,0.477,7.0,0.505,-24.5,-4.94,-9.5,-2.8,PASS,no edge,,,,0.0
+2026-12-11,Dylan Harper,SAS,BOS,reb,4.5,under,draftkings,-130.0,2026-12-11T14:53:37-05:00,25.5,3.9,0.619,0.646,0.027,0.523,7.0,0.565,9.4,2.13,9.5,-4.2,WATCH,edge below the Rules §3 bar,0.554,-1.16,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,ast,6.5,over,draftkings,108.0,2026-12-11T14:53:37-05:00,34.6,5.88,0.404,0.377,0.027,0.446,6.0,0.481,-15.9,-3.07,-4.1,-3.5,PASS,no edge,,,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,ast,6.5,under,draftkings,-142.0,2026-12-11T14:53:37-05:00,34.6,5.88,0.596,0.623,0.027,0.554,6.0,0.587,1.5,0.36,4.1,-3.2,PASS,no edge,,,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,fg3m,2.5,over,draftkings,-127.0,2026-12-11T14:53:37-05:00,34.6,2.67,0.512,0.484,0.027,0.545,7.0,0.559,-8.6,-1.92,-3.3,-1.5,PASS,no edge,,,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,fg3m,2.5,under,draftkings,-103.0,2026-12-11T14:53:37-05:00,34.6,2.67,0.488,0.516,0.027,0.455,7.0,0.507,-3.7,-0.76,3.3,-5.2,PASS,no edge,,,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,pra,39.5,over,draftkings,-124.0,2026-12-11T14:53:37-05:00,34.6,36.61,0.399,0.372,0.027,0.5,8.0,0.554,-27.9,-6.18,-10.1,-5.4,PASS,no edge,,,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,pra,39.5,under,draftkings,-106.0,2026-12-11T14:53:37-05:00,34.6,36.61,0.601,0.628,0.027,0.5,8.0,0.515,16.8,3.46,10.1,-1.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.525,1.06,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,pts,25.5,over,draftkings,-118.0,2026-12-11T14:53:37-05:00,34.6,23.1,0.383,0.356,0.027,0.5,7.0,0.541,-29.2,-6.32,-11.7,-4.1,PASS,no edge,,,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,pts,25.5,under,draftkings,-108.0,2026-12-11T14:53:37-05:00,34.6,23.1,0.617,0.644,0.027,0.5,7.0,0.519,18.8,3.9,11.7,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.544,2.46,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,reb,7.5,over,draftkings,-109.0,2026-12-11T14:53:37-05:00,34.6,7.63,0.498,0.47,0.027,0.48,7.0,0.522,-4.6,-0.96,1.8,-4.2,PASS,no edge,,,,0.0
+2026-12-11,Jayson Tatum,BOS,SAS,reb,7.5,under,draftkings,-121.0,2026-12-11T14:53:37-05:00,34.6,7.63,0.502,0.53,0.027,0.52,7.0,0.548,-8.2,-1.8,-1.8,-2.7,PASS,no edge,,,,0.0
+2026-12-11,Julian Champagnie,SAS,BOS,fg3m,2.5,over,draftkings,117.0,2026-12-11T14:53:37-05:00,28.1,2.16,0.388,0.361,0.027,0.437,3.0,0.461,-15.7,-2.9,-4.8,-2.4,PASS,no edge,,,,0.0
+2026-12-11,Julian Champagnie,SAS,BOS,fg3m,2.5,under,draftkings,-154.0,2026-12-11T14:53:37-05:00,28.1,2.16,0.612,0.639,0.027,0.563,3.0,0.606,0.9,0.21,4.8,-4.3,PASS,no edge,,,,0.0
+2026-12-11,Julian Champagnie,SAS,BOS,pts,9.5,over,draftkings,-108.0,2026-12-11T14:53:37-05:00,28.1,9.83,0.501,0.473,0.027,0.488,3.0,0.519,-3.6,-0.75,1.3,-3.2,PASS,no edge,,,,0.0
+2026-12-11,Julian Champagnie,SAS,BOS,pts,9.5,under,draftkings,-118.0,2026-12-11T14:53:37-05:00,28.1,9.83,0.499,0.526,0.027,0.512,3.0,0.541,-7.7,-1.67,-1.3,-2.9,PASS,no edge,,,,0.0
+2026-12-11,Julian Champagnie,SAS,BOS,reb,4.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,28.1,5.0,0.54,0.513,0.027,0.49,3.0,0.531,1.9,0.39,5.1,-4.1,PASS,no edge,,,,0.0
+2026-12-11,Julian Champagnie,SAS,BOS,reb,4.5,under,draftkings,-116.0,2026-12-11T14:53:37-05:00,28.1,5.0,0.46,0.487,0.027,0.51,3.0,0.537,-14.4,-3.1,-5.1,-2.7,PASS,no edge,,,,0.0
+2026-12-11,Mitchell Robinson,BOS,SAS,pts,4.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,18.9,5.39,0.553,0.525,0.027,0.505,4.0,0.55,0.5,0.12,4.8,-4.5,PASS,no edge,,,,0.0
+2026-12-11,Mitchell Robinson,BOS,SAS,pts,4.5,under,draftkings,-104.0,2026-12-11T14:53:37-05:00,18.9,5.39,0.447,0.475,0.027,0.495,4.0,0.51,-12.2,-2.49,-4.8,-1.4,PASS,no edge,,,,0.0
+2026-12-11,Mitchell Robinson,BOS,SAS,reb,6.5,over,draftkings,-138.0,2026-12-11T14:53:37-05:00,18.9,6.79,0.508,0.481,0.027,0.531,5.0,0.58,-12.4,-2.87,-2.3,-4.9,PASS,no edge,,,,0.0
+2026-12-11,Mitchell Robinson,BOS,SAS,reb,6.5,under,draftkings,104.0,2026-12-11T14:53:37-05:00,18.9,6.79,0.492,0.519,0.027,0.469,5.0,0.49,0.4,0.07,2.3,-2.1,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,ast,1.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,24.9,1.83,0.525,0.498,0.027,0.513,6.0,0.531,-1.0,-0.21,1.3,-1.8,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,ast,1.5,under,draftkings,-116.0,2026-12-11T14:53:37-05:00,24.9,1.83,0.475,0.502,0.027,0.487,6.0,0.537,-11.6,-2.49,-1.3,-5.0,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,pra,17.5,over,draftkings,-118.0,2026-12-11T14:53:37-05:00,24.9,19.09,0.575,0.548,0.027,0.49,3.0,0.541,6.3,1.36,8.5,-5.1,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,pra,17.5,under,draftkings,-112.0,2026-12-11T14:53:37-05:00,24.9,19.09,0.425,0.452,0.027,0.51,3.0,0.528,-19.6,-4.14,-8.5,-1.8,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,pts,9.5,over,draftkings,-104.0,2026-12-11T14:53:37-05:00,24.9,9.91,0.501,0.474,0.027,0.469,6.0,0.51,-1.7,-0.34,3.2,-4.1,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,pts,9.5,under,draftkings,-123.0,2026-12-11T14:53:37-05:00,24.9,9.91,0.499,0.526,0.027,0.531,6.0,0.552,-9.6,-2.11,-3.2,-2.0,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,reb,6.5,over,draftkings,-121.0,2026-12-11T14:53:37-05:00,24.9,7.35,0.572,0.544,0.027,0.503,7.0,0.548,4.4,0.96,6.8,-4.4,PASS,no edge,,,,0.0
+2026-12-11,Neemias Queta,BOS,SAS,reb,6.5,under,draftkings,-108.0,2026-12-11T14:53:37-05:00,24.9,7.35,0.428,0.456,0.027,0.497,7.0,0.519,-17.5,-3.63,-6.8,-2.2,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,ast,3.5,over,draftkings,100.0,2026-12-11T14:53:37-05:00,31.0,3.6,0.481,0.454,0.027,0.465,7.0,0.5,-3.8,-0.75,1.6,-3.5,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,ast,3.5,under,draftkings,-132.0,2026-12-11T14:53:37-05:00,31.0,3.6,0.519,0.546,0.027,0.535,7.0,0.569,-8.8,-2.01,-1.6,-3.4,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,fg3m,2.5,over,draftkings,105.0,2026-12-11T14:53:37-05:00,31.0,2.52,0.475,0.448,0.027,0.47,8.0,0.488,-2.6,-0.52,0.5,-1.8,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,fg3m,2.5,under,draftkings,-139.0,2026-12-11T14:53:37-05:00,31.0,2.52,0.525,0.552,0.027,0.53,8.0,0.582,-9.7,-2.26,-0.5,-5.1,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,pra,26.5,over,draftkings,-118.0,2026-12-11T14:53:37-05:00,31.0,25.64,0.454,0.427,0.027,0.492,3.0,0.541,-16.2,-3.5,-3.8,-4.9,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,pra,26.5,under,draftkings,-111.0,2026-12-11T14:53:37-05:00,31.0,25.64,0.546,0.573,0.027,0.508,3.0,0.526,3.8,0.81,3.8,-1.8,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,pts,17.5,over,draftkings,-122.0,2026-12-11T14:53:37-05:00,31.0,16.93,0.453,0.425,0.027,0.503,8.0,0.55,-17.7,-3.88,-5.0,-4.7,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,pts,17.5,under,draftkings,-104.0,2026-12-11T14:53:37-05:00,31.0,16.93,0.547,0.575,0.027,0.497,8.0,0.51,7.4,1.51,5.0,-1.2,WATCH,edge below the Rules §3 bar,0.521,1.12,,0.0
+2026-12-11,Paul George,BOS,SAS,reb,4.5,over,draftkings,-156.0,2026-12-11T14:53:37-05:00,31.0,5.11,0.562,0.535,0.027,0.572,5.0,0.609,-7.8,-1.89,-1.0,-3.8,PASS,no edge,,,,0.0
+2026-12-11,Paul George,BOS,SAS,reb,4.5,under,draftkings,118.0,2026-12-11T14:53:37-05:00,31.0,5.11,0.438,0.465,0.027,0.428,5.0,0.459,-4.5,-0.83,1.0,-3.0,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,ast,4.5,over,draftkings,123.0,2026-12-11T14:53:37-05:00,30.4,4.41,0.46,0.433,0.027,0.422,4.0,0.448,2.7,0.48,3.9,-2.7,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,ast,4.5,under,draftkings,-162.0,2026-12-11T14:53:37-05:00,30.4,4.41,0.54,0.567,0.027,0.578,4.0,0.618,-12.7,-3.15,-3.9,-4.0,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,fg3m,2.5,over,draftkings,119.0,2026-12-11T14:53:37-05:00,30.4,2.25,0.412,0.385,0.027,0.425,7.0,0.457,-9.9,-1.8,-1.3,-3.2,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,fg3m,2.5,under,draftkings,-157.0,2026-12-11T14:53:37-05:00,30.4,2.25,0.588,0.615,0.027,0.575,7.0,0.611,-3.7,-0.9,1.3,-3.6,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,pra,21.5,over,draftkings,-113.0,2026-12-11T14:53:37-05:00,30.4,22.38,0.534,0.507,0.027,0.49,3.0,0.531,0.6,0.13,4.4,-4.1,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,pra,21.5,under,draftkings,-116.0,2026-12-11T14:53:37-05:00,30.4,22.38,0.466,0.493,0.027,0.51,3.0,0.537,-13.2,-2.84,-4.4,-2.7,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,pts,13.5,over,draftkings,-125.0,2026-12-11T14:53:37-05:00,30.4,14.62,0.554,0.527,0.027,0.5,8.0,0.556,-0.2,-0.05,5.4,-5.6,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,pts,13.5,under,draftkings,-102.0,2026-12-11T14:53:37-05:00,30.4,14.62,0.446,0.473,0.027,0.5,8.0,0.505,-11.7,-2.37,-5.4,-0.5,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,reb,3.5,over,draftkings,129.0,2026-12-11T14:53:37-05:00,30.4,3.35,0.437,0.41,0.027,0.414,2.0,0.437,0.2,0.03,2.3,-2.2,PASS,no edge,,,,0.0
+2026-12-11,Payton Pritchard,BOS,SAS,reb,3.5,under,draftkings,-170.0,2026-12-11T14:53:37-05:00,30.4,3.35,0.563,0.59,0.027,0.586,2.0,0.63,-10.7,-2.68,-2.3,-4.4,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,ast,6.5,over,draftkings,-107.0,2026-12-11T14:53:37-05:00,31.3,6.32,0.461,0.434,0.027,0.485,8.0,0.517,-10.8,-2.24,-2.4,-3.2,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,ast,6.5,under,draftkings,-123.0,2026-12-11T14:53:37-05:00,31.3,6.32,0.539,0.566,0.027,0.515,8.0,0.552,-2.3,-0.5,2.4,-3.6,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,fg3m,2.5,over,draftkings,128.0,2026-12-11T14:53:37-05:00,31.3,1.64,0.261,0.234,0.027,0.399,7.0,0.439,-40.5,-7.11,-13.9,-3.9,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,fg3m,2.5,under,draftkings,-169.0,2026-12-11T14:53:37-05:00,31.3,1.64,0.739,0.766,0.027,0.601,7.0,0.628,17.7,4.44,13.9,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.65,2.2,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,pra,29.5,over,draftkings,-105.0,2026-12-11T14:53:37-05:00,31.3,27.49,0.412,0.385,0.027,0.489,4.0,0.512,-19.5,-4.0,-7.7,-2.3,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,pra,29.5,under,draftkings,-126.0,2026-12-11T14:53:37-05:00,31.3,27.49,0.588,0.615,0.027,0.511,4.0,0.558,5.5,1.22,7.7,-4.6,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,pts,16.5,over,draftkings,-121.0,2026-12-11T14:53:37-05:00,31.3,15.66,0.436,0.409,0.027,0.505,7.0,0.548,-20.4,-4.47,-6.9,-4.2,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,pts,16.5,under,draftkings,-105.0,2026-12-11T14:53:37-05:00,31.3,15.66,0.564,0.591,0.027,0.495,7.0,0.512,10.2,2.08,6.9,-1.7,WATCH,edge below the Rules §3 bar,0.518,0.63,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,reb,5.5,over,draftkings,101.0,2026-12-11T14:53:37-05:00,31.3,5.51,0.476,0.448,0.027,0.478,7.0,0.498,-4.4,-0.88,-0.2,-2.0,PASS,no edge,,,,0.0
+2026-12-11,Stephon Castle,SAS,BOS,reb,5.5,under,draftkings,-133.0,2026-12-11T14:53:37-05:00,31.3,5.51,0.524,0.552,0.027,0.522,7.0,0.571,-8.1,-1.85,0.2,-4.9,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,ast,3.5,over,draftkings,126.0,2026-12-11T14:53:37-05:00,31.3,2.98,0.375,0.348,0.027,0.412,6.0,0.442,-15.2,-2.69,-3.7,-3.1,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,ast,3.5,under,draftkings,-166.0,2026-12-11T14:53:37-05:00,31.3,2.98,0.625,0.652,0.027,0.588,6.0,0.624,0.1,0.02,3.7,-3.6,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,fg3m,2.5,over,draftkings,133.0,2026-12-11T14:53:37-05:00,31.3,1.92,0.33,0.303,0.027,0.417,7.0,0.429,-23.2,-3.98,-8.7,-1.2,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,fg3m,2.5,under,draftkings,-176.0,2026-12-11T14:53:37-05:00,31.3,1.92,0.67,0.697,0.027,0.583,7.0,0.638,5.1,1.31,8.7,-5.5,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,pra,45.5,over,draftkings,-110.0,2026-12-11T14:53:37-05:00,31.3,39.46,0.314,0.287,0.027,0.5,6.0,0.524,-40.1,-8.41,-18.6,-2.4,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,pra,45.5,under,draftkings,-120.0,2026-12-11T14:53:37-05:00,31.3,39.46,0.686,0.713,0.027,0.5,6.0,0.545,25.8,5.64,18.6,-4.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.555,0.99,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,pts,29.5,over,draftkings,-121.0,2026-12-11T14:53:37-05:00,31.3,25.08,0.314,0.287,0.027,0.507,1.0,0.548,-42.6,-9.33,-19.3,-4.0,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,pts,29.5,under,draftkings,-105.0,2026-12-11T14:53:37-05:00,31.3,25.08,0.686,0.713,0.027,0.493,1.0,0.512,33.9,6.94,19.3,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.549,3.72,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,reb,11.5,over,draftkings,-119.0,2026-12-11T14:53:37-05:00,31.3,11.4,0.481,0.454,0.027,0.523,6.0,0.543,-11.5,-2.51,-4.2,-2.1,PASS,no edge,,,,0.0
+2026-12-11,Victor Wembanyama,SAS,BOS,reb,11.5,under,draftkings,-111.0,2026-12-11T14:53:37-05:00,31.3,11.4,0.519,0.546,0.027,0.477,6.0,0.526,-1.3,-0.27,4.2,-4.9,PASS,no edge,,,,0.0
+2026-12-11,Jordan Walsh,,,fg3m,0.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+2026-12-11,Jordan Walsh,,,pts,3.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
+2026-12-11,Jordan Walsh,,,reb,2.5,over,,,,,,,,,,,,,,,,PASS,no executable (DraftKings) price at this line,,,,0.0
