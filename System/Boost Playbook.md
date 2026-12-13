@@ -18,3 +18,18 @@
 4. Injury status from the official NBA injury report only.
 5. **Sizing (small bankroll):** stake = min(boost max, ~half-Kelly, 30% of balance). Never more than ~50% of the balance out on one night. Long shots (< 20% hit) get the smallest stakes.
 6. Boost math: EV = p * (1 + (1+b)(D-1)) - 1. For a 30% boost to pay +100, the base price must be -130 or longer (so "favored + plus money" caps out ~53-55% hit).
+
+## Dec 12 review (added Dec 13)
+- Night: 11 bets, $14.77 staked, **+$5.37** (balance $12.63 -> ~$18). Without the all-in Oliveira ML (-$3.77, -EV, no boost) it was +$9.14.
+- Pick6 Brunson-gimme entries: 3/9 hit (expected ~2.4), $10 in -> $18 back (+80%; pre-game EV +62%). Real legs went 10-7 (59%) vs ~52.5% expected; Tyson DNP voided one leg.
+- Texas ML 30% boost: W (+$1.14) after trailing late.
+- Structure check: nine independent $1 3-pick entries beat the alternatives. One big entry = same EV but 72% bust risk; 4-pick 10x with gimme = +47% EV vs +64%.
+- Errors: (1) quoted 7-8 books for Burries/Podziemski when only 2-3 priced the exact line; (2) whole balance on an unboosted -166 favorite.
+
+## Standing rules going forward
+1. Bet only when a promo makes the math positive: Pick6 discounts/gimmes, profit boosts >= 25% on near-fair prices, super boosts priced above the no-vig consensus.
+2. Pick6 multiplier follows DK's price: a DK outlier that is cheaper than the market keeps a ~53% pick at full 1x. Use it.
+3. DK juices favorites hardest (UFC 335: every DK favorite -3% to -7%); without a boost, skip DK favorites.
+4. Sizing: 1-3% of bankroll on ordinary +EV, up to half-Kelly on big promo edges, never the whole balance, night cap 50% unless the bets are independent +EV promo entries.
+5. Count books at the exact line (>= 5) before quoting a fair %.
+6. Score the process with CLV and leg hit-rate, not single-night results.
