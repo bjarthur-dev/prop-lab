@@ -208,6 +208,21 @@ def main():
             pd.DataFrame(rows).to_csv(f"data/odds/ncaab/{today}/cbbalt_{now:%H%M}.csv", index=False)
         print(f"::notice::ncaab cbbalt: {len(rows)} rows")
         info["ncaab"] = len(rows); sports = {}
+    if tag == "mma":   # on-demand: MMA moneylines (+ totals where offered) for fights in the next 24 h; per-event pull adds method/round markets when books post them
+        key = "mma_mixed_martial_arts"; rows = []
+        for e in get(f"sports/{key}/odds", regions="us,eu", markets="h2h", oddsFormat="american") or []:
+            t = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")).astimezone(ET)
+            if not (-60 < (t - now).total_seconds() / 60 <= 1440): continue
+            for b in e.get("bookmakers", []):
+                for m in b.get("markets", []):
+                    for oc in m.get("outcomes", []):
+                        rows.append(dict(snap_et=now.isoformat(timespec="seconds"), event_id=e["id"], away=e["away_team"], home=e["home_team"], start_et=t.isoformat(timespec="minutes"),
+                                         book=b["key"], market=m["key"], name=oc.get("name"), point=oc.get("point"), price=oc.get("price")))
+        if rows:
+            os.makedirs(f"data/odds/mma/{today}", exist_ok=True)
+            pd.DataFrame(rows).to_csv(f"data/odds/mma/{today}/mma_{now:%H%M}.csv", index=False)
+        print(f"::notice::mma: {len(rows)} rows")
+        info["mma"] = len(rows); sports = {}
     if tag == "nhlprops":   # on-demand: NHL player props (Pick6 promo hunting); ~6 credits per game
         sports = {"nhl": ("icehockey_nhl", "player_points,player_shots_on_goal,player_assists,player_goals,player_blocked_shots,player_total_saves,player_shots_on_goal_alternate,player_points_alternate,player_assists_alternate,player_total_saves_alternate")}
     if tag == "nflalt":   # on-demand: NFL alternate yardage/reception ladders (Sundays)
