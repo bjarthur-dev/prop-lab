@@ -1,11 +1,11 @@
 {
  "morning_settlement": {
-  "last_ok": "2026-12-12T08:50:00-05:00",
-  "date": "2026-12-11",
-  "settled": 8,
-  "flags": 6,
-  "shadow_graded_total": 15352,
-  "nba_logs_through": "2026-12-10",
+  "last_ok": "2026-12-13T08:34:00-05:00",
+  "date": "2026-12-12",
+  "settled": 19,
+  "flags": 7,
+  "shadow_graded_total": 15703,
+  "nba_logs_through": "2026-12-12",
   "nba_logs_incomplete": [
    "MIL 2026-11-06",
    "CLE 2026-11-07",
@@ -14,8 +14,9 @@
    "NOP 2026-11-16",
    "DEN 2026-11-24"
   ],
-  "tracker_settled": 0,
+  "tracker_settled": 4,
   "unsettled_single_source": [
+   "#717 Mobley 3PM",
    "#710 Castle 3PM",
    "#676 Keldon Johnson reb",
    "#640 McCain 3PM",
@@ -28,8 +29,8 @@
    "Rachaad White",
    "Tee Higgins"
   ],
-  "needs_user": "confirm real DK balance (ledger $48.22 vs ~$12.62 implied); API-NBA key 1 account suspended",
-  "note": "Cup Final (0062600001) not in API-NBA/season logs by design; afternoon card wrote data/shadow/nba/2026-12-11.csv without date column; patched"
+  "needs_user": "confirm real DK balance (ledger $53.59 vs ~$18.00 implied by #738 whole-balance stake); <$20 kill switch may be tripped; API-NBA key 1 suspended",
+  "note": "PHI 12-12 gap filled (Tacko Fall 2 pts, digestsports + VAVEL); no close_ snapshots since 12-08, CLV vs last pre-tip board"
  },
  "afternoon_card": {
   "last_ok": "2026-12-12T15:10:00-05:00",
