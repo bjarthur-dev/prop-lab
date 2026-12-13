@@ -1,0 +1,853 @@
+sport,game,start,player,market,line,side,dk_price,fair_sharp,fair_all,token_ev_5,ev_sharp,ev_all,n_books,snap
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_assists,1.5,over,-175,,0.601,1.12,,-5.5,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_assists,1.5,under,132,,0.399,1.73,,-7.5,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_points,11.5,over,-127,0.512,0.513,1.29,-8.4,-8.3,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_points,11.5,under,100,0.488,0.487,1.66,-2.5,-2.7,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_points_rebounds_assists,18.5,over,-117,0.481,0.495,1.36,-10.7,-8.1,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_points_rebounds_assists,18.5,under,-112,0.519,0.505,1.51,-1.8,-4.5,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_rebounds,3.5,over,-166,,0.581,1.12,,-6.9,2,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_rebounds,3.5,under,125,,0.419,1.75,,-5.7,2,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_threes,1.5,over,-153,0.569,0.565,1.19,-5.9,-6.5,8,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Aaron Nesmith,player_threes,1.5,under,116,0.431,0.435,1.67,-7.0,-6.1,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Aday Mara,player_points,11.5,over,-128,0.504,0.508,1.25,-10.2,-9.5,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Aday Mara,player_points,11.5,under,100,0.496,0.492,1.7,-0.8,-1.6,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Aday Mara,player_rebounds,9.5,over,-136,,0.511,1.15,,-11.3,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Aday Mara,player_rebounds,9.5,under,103,,0.489,1.75,,-0.7,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_assists,3.5,over,-129,0.552,0.545,1.43,-2.1,-3.3,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_assists,3.5,under,-102,0.448,0.455,1.41,-11.2,-9.9,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_points,17.5,over,-101,0.481,0.483,1.61,-4.3,-4.0,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_points,17.5,under,-126,0.519,0.517,1.33,-6.9,-7.2,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_rebounds,3.5,over,-115,0.52,0.514,1.51,-2.8,-3.8,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_rebounds,3.5,under,-114,0.48,0.486,1.36,-9.9,-8.9,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_threes,0.5,over,-228,,0.643,0.87,,-7.5,4,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ajay Mitchell,player_threes,0.5,under,171,,0.357,2.09,,-3.2,4,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_assists,2.5,over,-113,0.524,0.521,1.59,-1.3,-1.8,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_assists,2.5,under,-117,0.476,0.479,1.26,-11.7,-11.2,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_points,7.5,over,-131,0.547,0.529,1.31,-3.6,-6.7,2,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_points,7.5,under,103,0.453,0.471,1.63,-7.9,-4.4,2,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_points_rebounds_assists,14.5,over,-110,0.519,0.505,1.55,-1.0,-3.6,4,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_points_rebounds_assists,14.5,under,-119,0.481,0.495,1.32,-11.4,-8.9,4,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_rebounds,3.5,over,-117,0.5,0.51,1.45,-7.3,-5.4,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_rebounds,3.5,under,-113,0.5,0.49,1.4,-5.8,-7.7,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_threes,1.5,over,136,0.416,0.412,1.92,-1.9,-2.8,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Alex Caruso,player_threes,1.5,under,-181,0.584,0.588,1.01,-9.3,-8.7,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_points,8.5,over,-110,0.467,0.474,1.36,-10.9,-9.6,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_points,8.5,under,-116,0.533,0.526,1.56,-0.7,-2.0,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_points_rebounds_assists,14.5,over,-113,0.476,0.485,1.37,-10.2,-8.7,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_points_rebounds_assists,14.5,under,-116,0.524,0.515,1.49,-2.5,-4.0,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_rebounds,4.5,over,-111,0.472,0.475,1.35,-10.3,-9.7,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_rebounds,4.5,under,-118,0.528,0.525,1.51,-2.4,-3.0,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_threes,1.5,over,116,0.422,0.416,1.54,-8.9,-10.1,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Allen Graves,player_threes,1.5,under,-153,0.578,0.584,1.28,-4.4,-3.5,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_assists,6.5,over,-127,0.534,0.528,1.37,-4.5,-5.6,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_assists,6.5,under,-103,0.466,0.472,1.5,-8.2,-7.0,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_points,21.5,over,-110,0.5,0.504,1.55,-4.5,-3.8,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_points,21.5,under,-116,0.5,0.496,1.38,-6.9,-7.6,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_points_rebounds_assists,38.5,over,-111,0.468,0.479,1.38,-11.1,-9.0,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_points_rebounds_assists,38.5,under,-119,0.532,0.521,1.47,-2.0,-4.1,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_rebounds,9.5,over,-110,0.478,0.49,1.46,-8.7,-6.4,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_rebounds,9.5,under,-119,0.522,0.51,1.41,-4.0,-6.2,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_threes,0.5,over,-111,,0.497,1.49,,-5.5,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Alperen Sengun,player_threes,0.5,under,-118,,0.503,1.38,,-7.1,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_assists,3.5,over,123,0.435,0.438,1.85,-3.0,-2.4,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_assists,3.5,under,-162,0.565,0.562,1.08,-8.6,-9.0,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_points,16.5,over,-106,0.495,0.501,1.61,-3.8,-2.7,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_points,16.5,under,-120,0.505,0.499,1.33,-7.4,-8.4,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_points_rebounds_assists,26.5,over,-117,,0.51,1.45,,-5.4,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_points_rebounds_assists,26.5,under,-112,,0.49,1.42,,-7.3,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_rebounds,6.5,over,-127,0.545,0.539,1.43,-2.6,-3.7,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Amen Thompson,player_rebounds,6.5,under,-104,0.455,0.461,1.41,-10.7,-9.5,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_assists,5.5,over,-146,,0.547,1.19,,-7.8,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_assists,5.5,under,111,,0.453,1.69,,-4.5,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_points,12.5,over,-103,0.469,0.471,1.49,-7.5,-7.2,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_points,12.5,under,-124,0.531,0.529,1.43,-4.1,-4.4,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_points_rebounds_assists,21.5,over,-108,0.481,0.493,1.52,-7.3,-5.1,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_points_rebounds_assists,21.5,under,-122,0.519,0.507,1.34,-5.6,-7.7,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_rebounds,2.5,over,-125,0.529,0.507,1.29,-4.8,-8.7,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_rebounds,2.5,under,-105,0.471,0.493,1.59,-8.0,-3.8,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_threes,1.5,over,115,0.449,0.446,1.73,-3.6,-4.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Andrew Nembhard,player_threes,1.5,under,-151,0.551,0.554,1.17,-8.3,-7.9,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_assists,5.5,over,-141,0.547,0.549,1.27,-6.6,-6.2,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_assists,5.5,under,107,0.453,0.451,1.59,-6.2,-6.5,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_points,11.5,over,-103,0.472,0.483,1.57,-7.0,-4.8,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_points,11.5,under,-124,0.528,0.517,1.36,-4.6,-6.6,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,over,-117,0.521,0.512,1.46,-3.3,-5.0,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,under,-112,0.479,0.488,1.41,-9.4,-7.7,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_rebounds,8.5,over,110,0.446,0.456,1.69,-6.3,-4.3,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ausar Thompson,player_rebounds,8.5,under,-145,0.554,0.544,1.19,-6.4,-8.0,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_assists,2.5,over,122,0.417,0.428,1.75,-7.4,-5.0,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_assists,2.5,under,-161,0.583,0.572,1.14,-5.5,-7.2,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_points,8.5,over,-114,0.504,0.503,1.46,-5.4,-5.5,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_points,8.5,under,-112,0.496,0.497,1.46,-6.1,-6.0,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_points_rebounds_assists,16.5,over,-116,0.49,0.489,1.34,-8.8,-9.0,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_points_rebounds_assists,16.5,under,-114,0.51,0.511,1.51,-4.2,-4.0,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_rebounds,5.5,over,108,0.415,0.42,1.4,-13.7,-12.7,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_rebounds,5.5,under,-142,0.585,0.58,1.41,-0.3,-1.1,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_threes,1.5,over,-129,0.556,0.539,1.4,-1.3,-4.3,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Baylor Scheierman,player_threes,1.5,under,-102,0.444,0.461,1.45,-12.0,-8.7,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_assists,4.5,over,118,0.447,0.447,1.81,-2.6,-2.5,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_assists,4.5,under,-156,0.553,0.553,1.1,-9.2,-9.3,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_points,20.5,over,-108,0.475,0.486,1.48,-8.5,-6.4,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_points,20.5,under,-118,0.525,0.514,1.45,-3.1,-5.1,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_points_rebounds_assists,30.5,over,-114,0.494,0.497,1.43,-7.3,-6.7,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_points_rebounds_assists,30.5,under,-115,0.506,0.503,1.44,-5.4,-6.0,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_rebounds,5.5,over,-132,0.524,0.528,1.29,-8.0,-7.3,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_rebounds,5.5,under,101,0.476,0.472,1.59,-4.3,-5.1,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_threes,1.5,over,-131,0.535,0.529,1.31,-5.6,-6.7,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brandon Ingram,player_threes,1.5,under,-101,0.465,0.471,1.54,-7.5,-6.3,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brook Lopez,player_points,10.5,over,-116,,0.493,1.36,,-8.2,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brook Lopez,player_points,10.5,under,-110,,0.507,1.57,,-3.2,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brook Lopez,player_rebounds,4.5,over,-136,0.528,0.529,1.24,-8.3,-8.1,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brook Lopez,player_rebounds,4.5,under,104,0.472,0.471,1.65,-3.7,-4.0,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brook Lopez,player_threes,1.5,over,113,0.423,0.42,1.51,-9.9,-10.5,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Brook Lopez,player_threes,1.5,under,-149,0.577,0.58,1.31,-3.6,-3.1,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_assists,1.5,over,-177,,0.604,1.11,,-5.4,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_assists,1.5,under,134,,0.396,1.75,,-7.4,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_points,11.5,over,-122,,0.52,1.41,,-5.4,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_points,11.5,under,-105,,0.48,1.51,,-6.3,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_points_rebounds_assists,17.5,over,-117,0.5,0.496,1.36,-7.3,-8.1,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_points_rebounds_assists,17.5,under,-113,0.5,0.504,1.49,-5.8,-4.9,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_rebounds,3.5,over,105,0.467,0.448,1.52,-4.3,-8.2,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_rebounds,3.5,under,-138,0.533,0.552,1.33,-8.1,-4.8,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_threes,2.5,over,-131,0.517,0.506,1.19,-8.8,-10.7,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Buddy Hield,player_threes,2.5,under,-101,0.483,0.494,1.68,-3.9,-1.8,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_assists,4.5,over,-135,0.521,0.521,1.21,-9.2,-9.3,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_assists,4.5,under,102,0.479,0.479,1.66,-3.3,-3.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_points,15.5,over,-107,0.471,0.483,1.48,-8.9,-6.5,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_points,15.5,under,-119,0.529,0.517,1.45,-2.6,-4.9,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_points_rebounds_assists,23.5,over,-116,0.51,0.501,1.41,-5.0,-6.8,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_points_rebounds_assists,23.5,under,-114,0.49,0.499,1.44,-8.1,-6.3,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_rebounds,3.5,over,130,0.422,0.425,1.9,-2.8,-2.3,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_rebounds,3.5,under,-173,0.578,0.575,1.03,-8.9,-9.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_threes,1.5,over,-185,0.6,0.588,0.97,-7.5,-9.4,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Daniss Jenkins,player_threes,1.5,under,139,0.4,0.412,1.98,-4.5,-1.6,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_assists,2.5,over,131,,0.388,1.62,,-10.3,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_assists,2.5,under,-173,,0.612,1.19,,-3.4,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_points,8.5,over,-115,0.533,0.526,1.58,-0.4,-1.7,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_points,8.5,under,-111,0.467,0.474,1.35,-11.2,-9.9,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_points_rebounds_assists,16.5,over,-124,0.524,0.52,1.38,-5.4,-6.0,3,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_points_rebounds_assists,16.5,under,-106,0.476,0.48,1.48,-7.5,-6.8,3,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_rebounds,5.5,over,-124,0.519,0.52,1.38,-6.2,-6.1,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_rebounds,5.5,under,-106,0.481,0.48,1.48,-6.5,-6.7,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_threes,1.5,over,-132,0.54,0.534,1.32,-5.1,-6.2,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Danny Wolf,player_threes,1.5,under,100,0.46,0.466,1.53,-8.0,-6.7,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_assists,7.5,over,-108,0.5,0.497,1.55,-3.8,-4.2,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_assists,7.5,under,-122,0.5,0.503,1.31,-8.9,-8.5,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_points,24.5,over,-117,0.522,0.52,1.5,-3.3,-3.5,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_points,24.5,under,-109,0.478,0.48,1.42,-8.3,-8.0,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_rebounds,3.5,over,109,0.456,0.455,1.66,-4.7,-4.9,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_rebounds,3.5,under,-144,0.544,0.545,1.21,-7.8,-7.7,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_threes,2.5,over,-141,0.567,0.559,1.32,-3.1,-4.5,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Darius Acuff Jr.,player_threes,2.5,under,107,0.433,0.441,1.52,-10.4,-8.7,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_assists,6.5,over,-112,0.498,0.498,1.47,-5.7,-5.7,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_assists,6.5,under,-117,0.502,0.502,1.4,-6.9,-6.9,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_points_rebounds_assists,27.5,over,-112,0.51,0.503,1.5,-3.4,-4.9,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_points_rebounds_assists,27.5,under,-118,0.49,0.497,1.35,-9.5,-8.1,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_rebounds,2.5,over,109,0.441,0.447,1.61,-7.7,-6.6,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_rebounds,2.5,under,-144,0.559,0.553,1.25,-5.4,-6.3,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_threes,2.5,over,109,0.465,0.46,1.7,-2.8,-3.9,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Darius Garland,player_threes,2.5,under,-144,0.535,0.54,1.19,-9.3,-8.5,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_assists,3.5,over,116,,0.426,1.61,,-7.9,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_assists,3.5,under,-153,,0.574,1.24,,-5.1,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_points,8.5,over,-122,0.516,0.518,1.4,-6.0,-5.7,6,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_points,8.5,under,-104,0.484,0.482,1.54,-5.2,-5.5,6,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_points_rebounds_assists,20.5,over,-114,0.496,0.5,1.44,-6.9,-6.1,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_points_rebounds_assists,20.5,under,-116,0.504,0.5,1.4,-6.1,-7.0,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_rebounds,7.5,over,-142,0.565,0.562,1.32,-3.6,-4.2,3,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Day'Ron Sharpe,player_rebounds,7.5,under,108,0.435,0.438,1.52,-9.6,-8.9,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,De'Andre Hunter,player_points,15.5,over,100,0.481,0.481,1.62,-3.8,-3.9,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,De'Andre Hunter,player_points,15.5,under,-127,0.519,0.519,1.32,-7.2,-7.2,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,De'Andre Hunter,player_rebounds,4.5,over,101,0.479,0.478,1.63,-3.7,-3.9,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,De'Andre Hunter,player_rebounds,4.5,under,-133,0.521,0.522,1.24,-8.8,-8.6,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,De'Andre Hunter,player_threes,1.5,over,-132,0.555,0.554,1.43,-2.4,-2.7,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,De'Andre Hunter,player_threes,1.5,under,100,0.445,0.446,1.4,-11.0,-10.7,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Derik Queen,player_points,10.5,over,103,0.468,0.473,1.64,-5.0,-4.0,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Derik Queen,player_points,10.5,under,-132,0.532,0.527,1.29,-6.5,-7.3,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Derik Queen,player_rebounds,5.5,over,-144,0.546,0.55,1.24,-7.4,-6.7,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Derik Queen,player_rebounds,5.5,under,109,0.454,0.45,1.62,-5.2,-6.0,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Derrick Jones,player_points,8.5,over,-101,0.5,0.494,1.68,-0.5,-1.8,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Derrick Jones,player_points,8.5,under,-126,0.5,0.506,1.27,-10.3,-9.2,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Derrick Jones,player_rebounds,4.5,over,118,0.417,0.429,1.67,-9.1,-6.5,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Derrick Jones,player_rebounds,4.5,under,-156,0.583,0.571,1.19,-4.3,-6.3,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Derrick Jones,player_threes,0.5,over,-225,,0.626,0.83,,-9.5,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Derrick Jones,player_threes,0.5,under,168,,0.374,2.2,,0.2,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_assists,5.5,over,-105,0.515,0.508,1.68,0.5,-0.9,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_assists,5.5,under,-125,0.485,0.492,1.21,-12.7,-11.4,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_points,16.5,over,-119,0.506,0.504,1.37,-6.9,-7.3,9,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_points,16.5,under,-107,0.494,0.496,1.56,-4.4,-4.0,9,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_points_rebounds_assists,26.5,over,-106,0.504,0.487,1.53,-2.0,-5.3,3,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_points_rebounds_assists,26.5,under,-125,0.496,0.513,1.32,-10.7,-7.7,3,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_rebounds,3.5,over,-107,0.471,0.471,1.4,-8.8,-9.0,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_rebounds,3.5,under,-123,0.529,0.529,1.45,-4.2,-4.0,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_threes,2.5,over,125,0.447,0.439,1.9,0.6,-1.2,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Derrick White,player_threes,2.5,under,-165,0.553,0.561,1.04,-11.2,-9.9,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_assists,3.5,over,-112,0.496,0.5,1.48,-6.0,-5.4,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_assists,3.5,under,-117,0.504,0.5,1.39,-6.6,-7.2,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_points,15.5,over,-116,0.491,0.499,1.4,-8.7,-7.1,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_points,15.5,under,-110,0.509,0.501,1.53,-2.7,-4.3,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_points_rebounds_assists,23.5,over,-112,0.506,0.492,1.44,-4.2,-6.8,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_points_rebounds_assists,23.5,under,-117,0.494,0.508,1.43,-8.4,-5.9,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_rebounds,3.5,over,-144,0.569,0.556,1.27,-3.5,-5.7,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_rebounds,3.5,under,109,0.431,0.444,1.58,-10.0,-7.3,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_threes,2.5,over,133,0.416,0.405,1.8,-3.2,-5.7,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Devin Vassell,player_threes,2.5,under,-176,0.584,0.595,1.08,-8.3,-6.7,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Domantas Sabonis,player_assists,4.5,over,-149,0.549,0.542,1.13,-8.3,-9.4,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Domantas Sabonis,player_assists,4.5,under,113,0.451,0.458,1.77,-3.9,-2.5,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Domantas Sabonis,player_points_rebounds_assists,31.5,over,-111,0.502,0.49,1.44,-4.6,-6.9,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Domantas Sabonis,player_points_rebounds_assists,31.5,under,-119,0.498,0.51,1.41,-8.4,-6.1,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Domantas Sabonis,player_rebounds,11.5,over,-123,0.545,0.53,1.45,-1.2,-3.8,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Domantas Sabonis,player_rebounds,11.5,under,-107,0.455,0.47,1.4,-11.9,-9.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_assists,2.5,over,144,0.391,0.394,1.93,-4.6,-3.9,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_assists,2.5,under,-192,0.609,0.606,0.99,-7.4,-7.8,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_points,14.5,over,-102,0.476,0.479,1.56,-5.7,-5.2,8,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_points,14.5,under,-125,0.524,0.521,1.37,-5.7,-6.2,8,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_rebounds,2.5,over,-103,0.476,0.474,1.51,-6.2,-6.7,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_rebounds,2.5,under,-128,0.524,0.526,1.35,-6.7,-6.2,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_threes,3.5,over,133,0.414,0.412,1.86,-3.4,-4.0,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Duncan Robinson,player_threes,3.5,under,-175,0.586,0.588,1.06,-8.0,-7.6,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Egor Demin,player_points,8.5,over,-116,0.457,0.479,1.28,-14.9,-10.9,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Egor Demin,player_points,8.5,under,-110,0.543,0.521,1.65,3.6,-0.5,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Egor Demin,player_threes,1.5,over,102,0.519,0.505,1.83,4.8,2.0,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Egor Demin,player_threes,1.5,under,-134,0.481,0.495,1.09,-16.0,-13.5,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_assists,5.5,over,105,0.467,0.461,1.61,-4.3,-5.5,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_assists,5.5,under,-138,0.533,0.539,1.26,-8.1,-7.0,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_points,11.5,over,-111,0.512,0.5,1.5,-2.6,-4.9,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_points,11.5,under,-114,0.488,0.5,1.44,-8.5,-6.2,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_points_rebounds_assists,19.5,over,-119,0.512,0.503,1.37,-5.7,-7.5,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_points_rebounds_assists,19.5,under,-111,0.488,0.497,1.49,-7.3,-5.5,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_rebounds,2.5,over,-104,0.471,0.482,1.54,-7.5,-5.4,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_rebounds,2.5,under,-126,0.529,0.518,1.33,-5.2,-7.2,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_threes,2.5,over,105,0.437,0.442,1.48,-10.5,-9.5,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Fred VanVleet,player_threes,2.5,under,-138,0.563,0.558,1.36,-2.9,-3.7,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_assists,1.5,over,-164,,0.572,1.1,,-8.0,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_assists,1.5,under,124,,0.428,1.8,,-4.0,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_points,5.5,over,-126,0.519,0.52,1.34,-6.9,-6.7,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_points,5.5,under,-101,0.481,0.48,1.6,-4.3,-4.5,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_points_rebounds_assists,10.5,over,-122,0.5,0.503,1.32,-9.0,-8.5,4,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_points_rebounds_assists,10.5,under,-107,0.5,0.497,1.57,-3.3,-3.8,4,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_rebounds,2.5,over,-117,0.494,0.495,1.36,-8.4,-8.1,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_rebounds,2.5,under,-112,0.506,0.505,1.51,-4.2,-4.5,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_threes,0.5,over,-217,,0.634,0.91,,-7.4,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Herb Jones,player_threes,0.5,under,163,,0.366,2.04,,-3.6,3,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Hugo Gonzalez,player_points,6.5,over,-126,,0.486,1.16,,-12.9,2,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Hugo Gonzalez,player_points,6.5,under,-101,,0.514,1.82,,2.3,2,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Hugo Gonzalez,player_rebounds,4.5,over,112,0.42,0.433,1.58,-10.9,-8.1,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Hugo Gonzalez,player_rebounds,4.5,under,-147,0.58,0.567,1.28,-2.6,-4.8,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_assists,6.5,over,-117,0.511,0.508,1.43,-5.3,-5.8,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_assists,6.5,under,-113,0.489,0.492,1.42,-7.7,-7.2,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_points,15.5,over,-109,0.514,0.508,1.59,-1.4,-2.6,9,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_points,15.5,under,-117,0.486,0.492,1.34,-9.9,-8.7,9,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_points_rebounds_assists,26.5,over,-108,0.507,0.499,1.56,-2.3,-3.9,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_points_rebounds_assists,26.5,under,-122,0.493,0.501,1.3,-10.3,-8.8,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_rebounds,3.5,over,-138,0.559,0.559,1.36,-3.6,-3.6,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_rebounds,3.5,under,105,0.441,0.441,1.48,-9.6,-9.6,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_threes,2.5,over,-132,0.521,0.529,1.3,-8.5,-6.9,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Immanuel Quickley,player_threes,2.5,under,100,0.479,0.471,1.56,-4.1,-5.9,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_assists,1.5,over,-121,,0.509,1.37,,-7.1,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_assists,1.5,under,-109,,0.491,1.49,,-5.8,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_points,8.5,over,-113,0.471,0.48,1.35,-11.2,-9.5,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_points,8.5,under,-113,0.529,0.52,1.58,-0.3,-2.0,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_points_rebounds_assists,13.5,over,-107,,0.459,1.34,,-11.2,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_points_rebounds_assists,13.5,under,-123,,0.541,1.51,,-2.0,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_rebounds,2.5,over,-138,0.524,0.528,1.2,-9.7,-9.0,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_rebounds,2.5,under,105,0.476,0.472,1.69,-2.4,-3.2,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_threes,1.5,over,140,,0.392,1.83,,-5.9,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Isaac Okoro,player_threes,1.5,under,-185,,0.608,1.05,,-6.3,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Isaiah Jackson,player_points,7.5,over,-104,0.465,0.471,1.47,-8.9,-7.6,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Isaiah Jackson,player_points,7.5,under,-122,0.535,0.529,1.46,-2.6,-3.8,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Isaiah Jackson,player_rebounds,4.5,over,-150,0.563,0.56,1.21,-6.1,-6.6,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Isaiah Jackson,player_rebounds,4.5,under,114,0.437,0.44,1.67,-6.6,-5.9,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_assists,2.5,over,-146,0.554,0.562,1.27,-6.6,-5.3,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_assists,2.5,under,111,0.446,0.438,1.59,-6.0,-7.6,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_points,17.5,over,-109,0.494,0.494,1.51,-5.3,-5.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_points,17.5,under,-117,0.506,0.506,1.42,-6.1,-6.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_points_rebounds_assists,24.5,over,-108,0.481,0.487,1.48,-7.3,-6.3,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_points_rebounds_assists,24.5,under,-122,0.519,0.513,1.37,-5.6,-6.6,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_rebounds,3.5,over,-113,0.5,0.502,1.47,-5.8,-5.4,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_rebounds,3.5,under,-116,0.5,0.498,1.4,-6.9,-7.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_threes,3.5,over,-109,0.5,0.495,1.52,-4.1,-5.0,8,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Isaiah Joe,player_threes,3.5,under,-121,0.5,0.505,1.34,-8.7,-7.8,8,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_assists,1.5,over,-182,0.611,0.608,1.08,-5.4,-5.8,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_assists,1.5,under,138,0.389,0.392,1.79,-7.3,-6.7,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_points,11.5,over,-109,0.484,0.486,1.46,-7.3,-6.7,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_points,11.5,under,-117,0.516,0.514,1.47,-4.2,-4.7,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_points_rebounds_assists,24.5,over,-122,0.5,0.5,1.3,-9.0,-9.0,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_points_rebounds_assists,24.5,under,-108,0.5,0.5,1.56,-3.7,-3.8,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_rebounds,11.5,over,105,0.446,0.457,1.59,-8.6,-6.2,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Ivica Zubac,player_rebounds,11.5,under,-139,0.554,0.543,1.27,-4.8,-6.7,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ja'Kobe Walter,player_points_rebounds_assists,15.5,over,-106,,0.478,1.47,,-7.2,2,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ja'Kobe Walter,player_points_rebounds_assists,15.5,under,-124,,0.522,1.39,,-5.6,2,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ja'Kobe Walter,player_rebounds,3.5,over,125,0.411,0.423,1.78,-7.6,-4.7,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ja'Kobe Walter,player_rebounds,3.5,under,-165,0.589,0.577,1.11,-5.3,-7.4,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ja'Kobe Walter,player_threes,1.5,over,-190,0.612,0.61,1.02,-6.6,-6.9,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Ja'Kobe Walter,player_threes,1.5,under,143,0.388,0.39,1.87,-5.7,-5.2,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_points,13.5,over,-120,0.496,0.496,1.31,-9.1,-9.0,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_points,13.5,under,-106,0.504,0.504,1.63,-2.0,-2.1,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_points_rebounds_assists,21.5,over,-123,0.504,0.501,1.29,-8.6,-9.1,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_points_rebounds_assists,21.5,under,-107,0.496,0.499,1.58,-4.1,-3.5,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_rebounds,5.5,over,-146,0.565,0.558,1.25,-4.8,-5.9,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_rebounds,5.5,under,111,0.435,0.442,1.61,-8.2,-6.8,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_threes,1.5,over,-193,0.6,0.601,0.96,-8.9,-8.7,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jabari Smith Jr,player_threes,1.5,under,146,0.4,0.399,2.01,-1.7,-1.9,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jakob Poeltl,player_points,10.5,over,-124,0.524,0.512,1.33,-5.4,-7.6,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jakob Poeltl,player_points,10.5,under,-103,0.476,0.488,1.6,-6.2,-3.7,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jakob Poeltl,player_points_rebounds_assists,21.5,over,-121,0.515,0.504,1.34,-6.0,-8.0,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jakob Poeltl,player_points_rebounds_assists,21.5,under,-109,0.485,0.496,1.52,-6.9,-4.8,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jakob Poeltl,player_rebounds,8.5,over,-112,0.498,0.499,1.48,-5.7,-5.6,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jakob Poeltl,player_rebounds,8.5,under,-117,0.502,0.501,1.39,-6.9,-7.1,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_assists,2.5,over,-147,0.567,0.558,1.24,-4.7,-6.2,4,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_assists,2.5,under,112,0.433,0.442,1.64,-8.2,-6.4,4,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_points,14.5,over,-112,0.504,0.496,1.46,-4.7,-6.1,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_points,14.5,under,-114,0.496,0.504,1.47,-6.8,-5.4,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_points_rebounds_assists,21.5,over,-103,0.481,0.483,1.57,-5.2,-4.9,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_points_rebounds_assists,21.5,under,-127,0.519,0.517,1.31,-7.2,-7.5,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_rebounds,3.5,over,-101,0.476,0.468,1.52,-5.3,-6.9,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_rebounds,3.5,under,-131,0.524,0.532,1.33,-7.6,-6.1,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_threes,1.5,over,-117,0.492,0.496,1.37,-8.8,-8.0,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jalen Green,player_threes,1.5,under,-113,0.508,0.504,1.48,-4.2,-5.0,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_assists,1.5,over,-137,,0.54,1.28,,-6.7,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_assists,1.5,under,104,,0.46,1.58,,-6.1,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_points_rebounds_assists,20.5,over,-121,0.524,0.513,1.39,-4.3,-6.4,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_points_rebounds_assists,20.5,under,-109,0.476,0.487,1.47,-8.7,-6.6,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_rebounds,6.5,over,-138,0.519,0.516,1.14,-10.5,-11.1,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_rebounds,6.5,under,105,0.481,0.484,1.77,-1.4,-0.7,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_threes,1.5,over,-136,0.551,0.546,1.33,-4.3,-5.2,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Jalen Smith,player_threes,1.5,under,103,0.449,0.454,1.52,-8.9,-7.9,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jared McCain,player_points,13.5,over,-118,0.533,0.52,1.48,-1.6,-4.0,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jared McCain,player_points,13.5,under,-108,0.467,0.48,1.44,-10.0,-7.5,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jared McCain,player_points_rebounds_assists,18.5,over,-118,0.504,0.5,1.37,-6.9,-7.7,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jared McCain,player_points_rebounds_assists,18.5,under,-112,0.496,0.5,1.48,-6.1,-5.3,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jared McCain,player_threes,2.5,over,129,0.425,0.424,1.87,-2.7,-2.9,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Jared McCain,player_threes,2.5,under,-171,0.575,0.576,1.05,-8.8,-8.7,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_assists,6.5,over,-115,0.521,0.519,1.54,-2.6,-2.9,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_assists,6.5,under,-114,0.479,0.481,1.33,-10.1,-9.7,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_points,28.5,over,-111,0.476,0.488,1.43,-9.5,-7.2,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_points,28.5,under,-114,0.524,0.512,1.51,-1.7,-3.9,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_points_rebounds_assists,43.5,over,-114,0.476,0.488,1.37,-10.6,-8.3,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_points_rebounds_assists,43.5,under,-115,0.524,0.512,1.49,-2.1,-4.4,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_rebounds,7.5,over,-135,0.545,0.529,1.25,-5.1,-7.9,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_rebounds,7.5,under,103,0.455,0.471,1.63,-7.7,-4.3,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_threes,2.5,over,-141,0.565,0.565,1.35,-3.4,-3.5,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jayson Tatum,player_threes,2.5,under,107,0.435,0.435,1.48,-10.0,-9.9,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_assists,4.5,over,-161,0.572,0.573,1.14,-7.3,-7.0,2,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_assists,4.5,under,122,0.428,0.427,1.74,-4.9,-5.3,2,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_points,14.5,over,-121,0.489,0.492,1.27,-10.6,-10.2,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_points,14.5,under,-105,0.511,0.508,1.68,-0.3,-0.8,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_points_rebounds_assists,24.5,over,-106,,0.481,1.49,,-6.6,2,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_points_rebounds_assists,24.5,under,-124,,0.519,1.37,,-6.2,2,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_rebounds,3.5,over,-161,0.567,0.566,1.11,-8.1,-8.3,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_rebounds,3.5,under,122,0.433,0.434,1.8,-3.9,-3.6,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_threes,1.5,over,134,0.368,0.377,1.59,-14.0,-11.7,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Jeremiah Fears,player_threes,1.5,under,-177,0.632,0.623,1.19,-1.0,-2.5,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,John Collins,player_points,13.5,over,-101,0.483,0.485,1.63,-3.9,-3.6,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,John Collins,player_points,13.5,under,-127,0.517,0.515,1.3,-7.6,-7.9,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,John Collins,player_rebounds,5.5,over,-137,0.533,0.535,1.25,-7.9,-7.5,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,John Collins,player_rebounds,5.5,under,104,0.467,0.465,1.62,-4.7,-5.0,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,John Collins,player_threes,1.5,over,113,0.458,0.447,1.7,-2.5,-4.8,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,John Collins,player_threes,1.5,under,-149,0.542,0.553,1.19,-9.4,-7.6,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jordan Walsh,player_points,7.5,over,-111,0.496,0.494,1.46,-5.7,-6.1,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jordan Walsh,player_points,7.5,under,-115,0.504,0.506,1.46,-5.7,-5.4,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jordan Walsh,player_rebounds,3.5,over,-115,,0.487,1.35,,-9.0,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jordan Walsh,player_rebounds,3.5,under,-114,,0.513,1.52,,-3.7,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jordan Walsh,player_threes,1.5,over,178,,0.337,2.01,,-6.2,2,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Jordan Walsh,player_threes,1.5,under,-239,,0.663,0.88,,-6.0,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_assists,8.5,over,101,0.463,0.475,1.61,-6.9,-4.6,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_assists,8.5,under,-134,0.537,0.525,1.25,-6.3,-8.3,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_points,12.5,over,-121,0.523,0.523,1.44,-4.4,-4.6,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_points,12.5,under,-105,0.477,0.477,1.49,-7.0,-6.8,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_points_rebounds_assists,28.5,over,-105,0.429,0.46,1.38,-16.3,-10.2,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_points_rebounds_assists,28.5,under,-126,0.571,0.54,1.45,2.4,-3.1,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_rebounds,6.5,over,-106,0.454,0.459,1.35,-11.7,-10.8,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_rebounds,6.5,under,-125,0.546,0.541,1.48,-1.7,-2.6,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_threes,1.5,over,134,0.41,0.412,1.88,-4.0,-3.6,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Josh Giddey,player_threes,1.5,under,-178,0.59,0.588,1.03,-7.9,-8.1,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Julian Champagnie,player_points,11.5,over,-128,,0.51,1.25,,-9.2,2,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Julian Champagnie,player_points,11.5,under,100,,0.49,1.69,,-1.9,2,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Julian Champagnie,player_rebounds,5.5,over,-112,0.503,0.497,1.47,-4.8,-5.9,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Julian Champagnie,player_rebounds,5.5,under,-117,0.497,0.503,1.4,-7.8,-6.7,8,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Julian Champagnie,player_threes,2.5,over,-152,0.56,0.571,1.23,-7.2,-5.4,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Julian Champagnie,player_threes,2.5,under,115,0.44,0.429,1.61,-5.4,-7.7,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_assists,4.5,over,103,0.462,0.464,1.59,-6.3,-5.8,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_assists,4.5,under,-136,0.538,0.536,1.27,-6.6,-7.0,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_points,20.5,over,-102,,0.493,1.66,,-2.3,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_points,20.5,under,-125,,0.507,1.29,,-8.8,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_points_rebounds_assists,30.5,over,-121,0.516,0.514,1.39,-5.7,-6.1,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_points_rebounds_assists,30.5,under,-108,0.484,0.486,1.48,-6.9,-6.4,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_rebounds,5.5,over,-143,0.577,0.565,1.32,-1.9,-3.9,6,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_rebounds,5.5,under,108,0.423,0.435,1.5,-12.1,-9.6,6,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_threes,1.5,over,-137,0.515,0.512,1.14,-10.9,-11.4,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Julius Randle,player_threes,1.5,under,104,0.485,0.488,1.77,-1.0,-0.5,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_assists,2.5,over,138,0.39,0.405,1.9,-7.3,-3.5,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_assists,2.5,under,-183,0.61,0.595,1.02,-5.6,-8.0,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_points,8.5,over,103,0.5,0.5,1.82,1.5,1.5,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_points,8.5,under,-131,0.5,0.5,1.16,-11.8,-11.8,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_points_rebounds_assists,13.5,over,-110,0.528,0.516,1.62,0.8,-1.5,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_points_rebounds_assists,13.5,under,-119,0.472,0.484,1.26,-13.2,-10.9,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_rebounds,2.5,over,-152,,0.53,1.04,,-12.1,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_rebounds,2.5,under,116,,0.47,1.93,,1.5,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_threes,0.5,over,-194,,0.627,1.06,,-4.9,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Keaton Wagler,player_threes,0.5,under,146,,0.373,1.78,,-8.3,4,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Keegan Murray,player_points,13.5,over,-112,0.462,0.475,1.33,-12.5,-10.1,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Keegan Murray,player_points,13.5,under,-113,0.538,0.525,1.61,1.4,-1.0,5,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Keegan Murray,player_rebounds,5.5,over,113,0.445,0.448,1.7,-5.2,-4.5,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Keegan Murray,player_rebounds,5.5,under,-148,0.555,0.552,1.19,-7.0,-7.5,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Keegan Murray,player_threes,1.5,over,-118,0.477,0.482,1.26,-11.8,-11.0,9,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Keegan Murray,player_threes,1.5,under,-112,0.523,0.518,1.59,-1.1,-1.9,9,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_assists,1.5,over,147,,0.38,1.86,,-6.2,2,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_assists,1.5,under,-195,,0.62,1.02,,-6.2,2,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_points,11.5,over,-112,,0.499,1.47,,-5.6,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_points,11.5,under,-114,,0.501,1.45,,-5.9,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_points_rebounds_assists,17.5,over,-104,,0.487,1.57,,-4.5,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_points_rebounds_assists,17.5,under,-126,,0.513,1.3,,-8.0,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_rebounds,4.5,over,119,,0.422,1.65,,-7.5,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_rebounds,4.5,under,-156,,0.578,1.22,,-5.2,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_threes,1.5,over,136,,0.396,1.79,,-6.5,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kelly Oubre Jr.,player_threes,1.5,under,-180,,0.604,1.08,,-6.0,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Kenrich Williams,player_points,7.5,over,-119,0.528,0.523,1.48,-2.9,-3.7,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Kenrich Williams,player_points,7.5,under,-107,0.472,0.477,1.44,-8.6,-7.8,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Kenrich Williams,player_rebounds,4.5,over,-106,,0.508,1.66,,-1.3,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Kenrich Williams,player_rebounds,4.5,under,-124,,0.492,1.22,,-11.1,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Kenrich Williams,player_threes,1.5,over,140,0.397,0.396,1.87,-4.7,-5.0,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Kenrich Williams,player_threes,1.5,under,-186,0.603,0.604,1.03,-7.3,-7.1,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_assists,3.5,over,-136,0.552,0.542,1.31,-4.1,-6.0,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_assists,3.5,under,103,0.448,0.458,1.55,-9.1,-7.0,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_points_rebounds_assists,29.5,over,-109,0.498,0.498,1.53,-4.5,-4.6,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_points_rebounds_assists,29.5,under,-121,0.502,0.502,1.33,-8.3,-8.2,5,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_rebounds,5.5,over,111,0.428,0.429,1.52,-9.6,-9.5,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_rebounds,5.5,under,-146,0.572,0.571,1.31,-3.7,-3.8,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_threes,1.5,over,-124,0.533,0.524,1.4,-3.8,-5.4,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Kevin Durant,player_threes,1.5,under,-106,0.467,0.476,1.46,-9.2,-7.5,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_assists,3.5,over,105,0.453,0.449,1.53,-7.1,-7.9,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_assists,3.5,under,-139,0.547,0.551,1.31,-6.0,-5.3,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_points,9.5,over,-128,,0.535,1.39,,-4.8,2,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_points,9.5,under,101,,0.465,1.55,,-6.5,2,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_points_rebounds_assists,17.5,over,-108,0.496,0.49,1.5,-4.5,-5.7,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_points_rebounds_assists,17.5,under,-122,0.504,0.51,1.36,-8.3,-7.1,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_rebounds,3.5,over,-121,0.522,0.513,1.39,-4.7,-6.3,8,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_rebounds,3.5,under,-109,0.478,0.487,1.46,-8.3,-6.6,8,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_threes,1.5,over,109,0.462,0.455,1.66,-3.5,-5.0,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Kevin Huerter,player_threes,1.5,under,-143,0.538,0.545,1.23,-8.6,-7.3,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_assists,1.5,over,-141,,0.56,1.33,,-4.2,3,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_assists,1.5,under,107,,0.44,1.51,,-9.0,3,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_points,7.5,over,-123,0.514,0.515,1.37,-6.9,-6.6,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_points,7.5,under,-103,0.486,0.485,1.58,-4.1,-4.4,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_points_rebounds_assists,16.5,over,-113,0.5,0.495,1.43,-5.8,-6.7,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_points_rebounds_assists,16.5,under,-117,0.5,0.505,1.41,-7.3,-6.4,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_rebounds,6.5,over,-125,0.494,0.501,1.25,-11.1,-9.9,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Luke Kornet,player_rebounds,6.5,under,-105,0.506,0.499,1.63,-1.2,-2.5,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_assists,2.5,over,-113,0.5,0.5,1.46,-5.8,-5.8,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_assists,2.5,under,-116,0.5,0.5,1.41,-6.9,-6.8,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_points,5.5,over,-128,,0.523,1.33,,-6.8,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_points,5.5,under,101,,0.477,1.62,,-4.2,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_rebounds,2.5,over,140,0.373,0.386,1.78,-10.4,-7.3,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_rebounds,2.5,under,-185,0.627,0.614,1.08,-3.4,-5.5,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_threes,0.5,over,-191,,0.642,1.14,,-2.2,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Marcus Smart,player_threes,0.5,under,144,,0.358,1.62,,-12.6,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_assists,1.5,over,-157,,0.559,1.12,,-8.6,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_assists,1.5,under,119,,0.441,1.79,,-3.3,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_points,16.5,over,-111,0.514,0.503,1.52,-2.4,-4.3,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_points,16.5,under,-115,0.486,0.497,1.4,-9.1,-7.1,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_points_rebounds_assists,23.5,over,-111,0.515,0.504,1.53,-2.2,-4.1,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_points_rebounds_assists,23.5,under,-119,0.485,0.496,1.33,-10.7,-8.8,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_rebounds,4.5,over,-139,,0.55,1.3,,-5.4,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_rebounds,4.5,under,105,,0.45,1.54,,-7.8,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_threes,1.5,over,-173,0.618,0.61,1.18,-2.5,-3.8,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Matas Buzelis,player_threes,1.5,under,131,0.382,0.39,1.64,-11.8,-9.8,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_assists,2.5,over,111,0.454,0.456,1.72,-4.2,-3.7,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_assists,2.5,under,-146,0.546,0.544,1.18,-8.0,-8.4,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_points,6.5,over,-109,0.509,0.509,1.6,-2.5,-2.4,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_points,6.5,under,-117,0.491,0.491,1.33,-8.9,-9.0,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_points_rebounds_assists,13.5,over,-115,0.506,0.506,1.46,-5.4,-5.4,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_points_rebounds_assists,13.5,under,-115,0.494,0.494,1.39,-7.7,-7.7,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_threes,1.5,over,-131,0.531,0.524,1.28,-6.3,-7.7,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Max Strus,player_threes,1.5,under,-101,0.469,0.476,1.57,-6.7,-5.2,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_assists,3.5,over,-120,0.504,0.506,1.37,-7.6,-7.2,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_assists,3.5,under,-109,0.496,0.494,1.51,-4.9,-5.3,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_points,13.5,over,-113,0.472,0.495,1.43,-11.0,-6.7,6,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_points,13.5,under,-113,0.528,0.505,1.49,-0.5,-4.8,6,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_points_rebounds_assists,19.5,over,-118,0.5,0.506,1.41,-7.6,-6.5,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_points_rebounds_assists,19.5,under,-111,0.5,0.494,1.46,-5.0,-6.2,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_rebounds,2.5,over,121,0.422,0.429,1.74,-6.8,-5.3,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_rebounds,2.5,under,-160,0.578,0.571,1.14,-6.0,-7.2,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_threes,2.5,over,122,0.401,0.403,1.57,-10.9,-10.4,8,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Mikel Brown Jr.,player_threes,2.5,under,-162,0.599,0.597,1.24,-3.2,-3.5,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Nic Claxton,player_points,6.5,over,-114,0.491,0.494,1.41,-7.7,-7.2,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Nic Claxton,player_points,6.5,under,-112,0.509,0.506,1.52,-3.7,-4.3,6,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Nic Claxton,player_points_rebounds_assists,13.5,over,-103,,0.473,1.51,,-6.7,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Nic Claxton,player_points_rebounds_assists,13.5,under,-127,,0.527,1.36,,-5.9,2,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Nic Claxton,player_rebounds,4.5,over,-115,0.479,0.483,1.32,-10.5,-9.7,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Nic Claxton,player_rebounds,4.5,under,-114,0.521,0.517,1.54,-2.2,-3.0,7,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Noah Clowney,player_points,7.5,over,-126,0.519,0.518,1.33,-7.0,-7.0,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Noah Clowney,player_points,7.5,under,-101,0.481,0.482,1.61,-4.2,-4.1,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Noah Clowney,player_rebounds,3.5,over,-147,0.563,0.559,1.24,-5.4,-6.1,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Noah Clowney,player_rebounds,3.5,under,112,0.437,0.441,1.63,-7.4,-6.4,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Noah Clowney,player_threes,1.5,over,122,0.422,0.426,1.74,-6.4,-5.4,4,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Noah Clowney,player_threes,1.5,under,-162,0.578,0.574,1.13,-6.5,-7.2,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_assists,2.5,over,-165,0.59,0.578,1.12,-5.3,-7.1,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_assists,2.5,under,125,0.41,0.422,1.77,-7.7,-5.1,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_points,20.5,over,-101,0.486,0.487,1.64,-3.4,-3.1,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_points,20.5,under,-126,0.514,0.513,1.31,-7.7,-8.0,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_points_rebounds_assists,29.5,over,-106,0.488,0.486,1.52,-5.2,-5.6,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_points_rebounds_assists,29.5,under,-125,0.512,0.514,1.33,-7.8,-7.4,5,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_rebounds,5.5,over,-129,0.511,0.513,1.26,-9.2,-8.9,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_rebounds,5.5,under,-102,0.489,0.487,1.62,-3.2,-3.6,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_threes,1.5,over,104,0.454,0.453,1.54,-7.4,-7.5,7,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Pascal Siakam,player_threes,1.5,under,-137,0.546,0.547,1.32,-5.5,-5.4,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_assists,3.5,over,118,0.441,0.444,1.78,-3.8,-3.3,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_assists,3.5,under,-155,0.559,0.556,1.13,-8.1,-8.5,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_points,17.5,over,-107,,0.485,1.49,,-6.2,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_points,17.5,under,-119,,0.515,1.44,,-5.2,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_points_rebounds_assists,25.5,over,-114,0.481,0.488,1.37,-9.7,-8.5,4,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_points_rebounds_assists,25.5,under,-115,0.519,0.512,1.5,-3.0,-4.2,4,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_rebounds,4.5,over,-125,0.51,0.515,1.33,-8.3,-7.2,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_rebounds,4.5,under,-105,0.49,0.485,1.53,-4.3,-5.4,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_threes,1.5,over,-124,0.505,0.502,1.28,-8.8,-9.4,8,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,R.J. Barrett,player_threes,1.5,under,-106,0.495,0.498,1.6,-3.8,-3.1,8,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Reed Sheppard,player_points,8.5,over,-117,0.498,0.502,1.4,-7.6,-7.0,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Reed Sheppard,player_points,8.5,under,-109,0.502,0.498,1.53,-3.7,-4.4,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Reed Sheppard,player_threes,1.5,over,-165,0.585,0.584,1.15,-6.1,-6.2,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Reed Sheppard,player_threes,1.5,under,125,0.415,0.416,1.72,-6.5,-6.4,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Rui Hachimura,player_points,12.5,over,-102,0.486,0.487,1.62,-3.7,-3.6,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Rui Hachimura,player_points,12.5,under,-125,0.514,0.513,1.32,-7.5,-7.6,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Rui Hachimura,player_rebounds,5.5,over,107,0.414,0.422,1.39,-14.2,-12.7,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Rui Hachimura,player_rebounds,5.5,under,-140,0.586,0.578,1.43,0.4,-0.9,5,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Rui Hachimura,player_threes,1.5,over,-141,0.575,0.565,1.35,-1.7,-3.4,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Rui Hachimura,player_threes,1.5,under,107,0.425,0.435,1.48,-12.1,-10.0,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Saddiq Bey,player_points,12.5,over,-106,0.47,0.476,1.46,-8.7,-7.6,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Saddiq Bey,player_points,12.5,under,-120,0.53,0.524,1.47,-2.8,-3.8,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Saddiq Bey,player_rebounds,3.5,over,-146,0.567,0.559,1.25,-4.5,-5.8,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Saddiq Bey,player_rebounds,3.5,under,111,0.433,0.441,1.61,-8.6,-7.0,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Saddiq Bey,player_threes,1.5,over,-154,0.57,0.57,1.21,-6.0,-5.9,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Saddiq Bey,player_threes,1.5,under,117,0.43,0.43,1.66,-6.6,-6.8,6,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Sam Hauser,player_points,8.5,over,-124,0.519,0.516,1.35,-6.3,-6.9,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Sam Hauser,player_points,8.5,under,-103,0.481,0.484,1.58,-5.2,-4.5,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Sam Hauser,player_rebounds,3.5,over,-103,,0.475,1.52,,-6.3,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Sam Hauser,player_rebounds,3.5,under,-128,,0.525,1.34,,-6.6,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Sam Hauser,player_threes,2.5,over,125,,0.455,2.03,,2.4,5,2026-12-13T14:53:53-05:00
+NBA,Boston Celtics@Brooklyn Nets,2026-12-13T15:10-05:00,Sam Hauser,player_threes,2.5,under,-165,,0.545,0.97,,-12.5,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_assists,5.5,over,-150,0.567,0.565,1.23,-5.5,-5.9,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_assists,5.5,under,114,0.433,0.435,1.64,-7.4,-6.8,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_points,24.5,over,-124,0.515,0.511,1.32,-7.0,-7.8,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_points,24.5,under,-103,0.485,0.489,1.61,-4.3,-3.5,6,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_points_rebounds_assists,38.5,over,-113,0.483,0.491,1.41,-8.9,-7.4,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_points_rebounds_assists,38.5,under,-116,0.517,0.509,1.46,-3.8,-5.3,5,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_rebounds,6.5,over,-130,0.518,0.53,1.33,-8.3,-6.3,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_rebounds,6.5,under,-101,0.482,0.47,1.53,-4.1,-6.4,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_threes,1.5,over,131,0.38,0.382,1.58,-12.1,-11.7,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Scottie Barnes,player_threes,1.5,under,-173,0.62,0.618,1.21,-2.2,-2.5,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_assists,5.5,over,-106,0.449,0.458,1.35,-12.7,-11.0,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_assists,5.5,under,-124,0.551,0.542,1.5,-0.5,-2.1,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_points,31.5,over,-103,,0.495,1.65,,-2.5,2,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_points,31.5,under,-123,,0.505,1.31,,-8.4,2,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_points_rebounds_assists,41.5,over,-110,,0.496,1.5,,-5.3,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_points_rebounds_assists,41.5,under,-120,,0.504,1.36,,-7.6,3,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_rebounds,4.5,over,-104,0.464,0.465,1.43,-9.0,-8.8,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_rebounds,4.5,under,-127,0.536,0.535,1.41,-4.2,-4.4,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_threes,1.5,over,-158,0.596,0.588,1.24,-2.7,-4.0,7,2026-12-13T14:53:53-05:00
+NBA,Toronto Raptors@Oklahoma City Thunder,2026-12-13T15:40-05:00,Shai Gilgeous-Alexander,player_threes,1.5,under,119,0.404,0.412,1.57,-11.6,-9.7,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_assists,8.5,over,109,,0.445,1.6,,-6.9,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_assists,8.5,under,-144,,0.555,1.26,,-6.0,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_points,22.5,over,-107,0.495,0.497,1.57,-4.3,-3.9,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_points,22.5,under,-119,0.505,0.503,1.37,-7.1,-7.4,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_points_rebounds_assists,36.5,over,-121,,0.5,1.32,,-8.7,3,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_points_rebounds_assists,36.5,under,-109,,0.5,1.54,,-4.1,3,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_rebounds,6.5,over,104,,0.445,1.48,,-9.3,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_rebounds,6.5,under,-138,,0.555,1.34,,-4.2,4,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_threes,2.5,over,126,0.421,0.421,1.78,-4.8,-4.9,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Stephon Castle,player_threes,2.5,under,-167,0.579,0.579,1.1,-7.5,-7.4,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_assists,1.5,over,132,,0.423,1.93,,-1.8,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_assists,1.5,under,-175,,0.577,1.01,,-9.4,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_points,8.5,over,-111,0.517,0.514,1.59,-1.7,-2.3,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_points,8.5,under,-115,0.483,0.486,1.34,-9.7,-9.1,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_points_rebounds_assists,15.5,over,-109,0.529,0.517,1.65,1.4,-0.8,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_points_rebounds_assists,15.5,under,-121,0.471,0.483,1.22,-14.0,-11.9,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_rebounds,5.5,over,107,0.485,0.477,1.77,0.3,-1.2,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_rebounds,5.5,under,-141,0.515,0.523,1.14,-11.9,-10.7,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_threes,0.5,over,-214,,0.65,0.99,,-4.6,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tari Eason,player_threes,0.5,under,160,,0.35,1.82,,-9.0,3,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Tobias Harris,player_points,9.5,over,-102,0.498,0.494,1.66,-1.4,-2.2,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Tobias Harris,player_points,9.5,under,-125,0.502,0.506,1.28,-9.6,-8.9,7,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Tobias Harris,player_rebounds,3.5,over,-124,0.5,0.508,1.31,-9.7,-8.2,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Tobias Harris,player_rebounds,3.5,under,-106,0.5,0.492,1.56,-2.8,-4.4,6,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Tobias Harris,player_threes,0.5,over,-172,,0.59,1.1,,-6.6,3,2026-12-13T14:53:53-05:00
+NBA,Los Angeles Clippers@San Antonio Spurs,2026-12-13T19:10-05:00,Tobias Harris,player_threes,0.5,under,130,,0.41,1.78,,-5.8,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tolu Smith,player_points,7.5,over,-115,0.5,0.503,1.44,-6.5,-6.0,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tolu Smith,player_points,7.5,under,-111,0.5,0.497,1.48,-5.0,-5.5,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tolu Smith,player_rebounds,6.5,over,107,0.441,0.447,1.56,-8.8,-7.5,3,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tolu Smith,player_rebounds,6.5,under,-141,0.559,0.553,1.29,-4.4,-5.5,3,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_assists,4.5,over,106,0.481,0.474,1.73,-0.9,-2.3,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_assists,4.5,under,-140,0.519,0.526,1.17,-11.0,-9.9,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_points,12.5,over,-102,0.486,0.486,1.61,-3.8,-3.8,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_points,12.5,under,-126,0.514,0.514,1.31,-7.7,-7.7,7,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_points_rebounds_assists,19.5,over,-107,,0.498,1.57,,-3.7,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_points_rebounds_assists,19.5,under,-123,,0.502,1.3,,-8.9,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_rebounds,2.5,over,-106,,0.47,1.42,,-8.6,4,2026-12-13T14:53:53-05:00
+NBA,Houston Rockets@Chicago Bulls,2026-12-13T18:10-05:00,Tre Jones,player_rebounds,2.5,under,-124,,0.53,1.43,,-4.3,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_assists,6.5,over,-110,0.504,0.51,1.58,-3.8,-2.6,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_assists,6.5,under,-120,0.496,0.49,1.28,-9.1,-10.2,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_points,15.5,over,-102,,0.482,1.59,,-4.5,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_points,15.5,under,-125,,0.518,1.35,,-6.8,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_points_rebounds_assists,25.5,over,-104,0.513,0.507,1.7,0.6,-0.6,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_points_rebounds_assists,25.5,under,-126,0.487,0.493,1.2,-12.7,-11.5,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_rebounds,2.5,over,-175,0.612,0.606,1.14,-3.8,-4.7,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_rebounds,2.5,under,132,0.388,0.394,1.69,-10.0,-8.7,4,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_threes,1.5,over,-189,0.604,0.608,1.02,-7.7,-7.0,6,2026-12-13T14:53:53-05:00
+NBA,Detroit Pistons@Indiana Pacers,2026-12-13T17:10-05:00,Tyrese Haliburton,player_threes,1.5,under,142,0.396,0.392,1.87,-4.1,-5.3,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Yves Missi,player_rebounds,5.5,over,-131,0.503,0.509,1.21,-11.3,-10.3,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Yves Missi,player_rebounds,5.5,under,-101,0.497,0.491,1.67,-1.1,-2.3,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_assists,2.5,over,125,,0.416,1.72,,-6.5,2,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_assists,2.5,under,-165,,0.584,1.15,,-6.1,2,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_points,14.5,over,-120,0.527,0.524,1.47,-3.4,-3.9,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_points,14.5,under,-106,0.473,0.476,1.46,-8.1,-7.5,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_points_rebounds_assists,19.5,over,-125,0.524,0.517,1.34,-5.7,-6.9,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_points_rebounds_assists,19.5,under,-106,0.476,0.483,1.5,-7.5,-6.2,3,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_rebounds,2.5,over,-120,0.528,0.514,1.41,-3.2,-5.7,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_rebounds,2.5,under,-109,0.472,0.486,1.46,-9.5,-6.9,6,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_threes,1.5,over,-146,0.578,0.582,1.36,-2.6,-2.0,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zach LaVine,player_threes,1.5,under,111,0.422,0.418,1.45,-11.0,-11.7,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_assists,3.5,over,-105,0.486,0.488,1.56,-5.2,-4.7,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_assists,3.5,under,-125,0.514,0.512,1.32,-7.4,-7.8,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_points,23.5,over,-117,0.497,0.496,1.36,-7.8,-8.1,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_points,23.5,under,-109,0.503,0.504,1.57,-3.5,-3.3,8,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_points_rebounds_assists,33.5,over,-114,0.476,0.484,1.35,-10.7,-9.1,4,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_points_rebounds_assists,33.5,under,-115,0.524,0.516,1.52,-2.0,-3.5,4,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_rebounds,5.5,over,-141,0.543,0.547,1.26,-7.2,-6.5,7,2026-12-13T14:53:53-05:00
+NBA,New Orleans Pelicans@Sacramento Kings,2026-12-13T21:10-05:00,Zion Williamson,player_rebounds,5.5,under,107,0.457,0.453,1.6,-5.4,-6.2,7,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,AJ Barner,player_receptions,2.5,over,-132,0.538,0.531,1.31,-5.4,-6.6,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,AJ Barner,player_receptions,2.5,under,104,0.462,0.469,1.64,-5.8,-4.4,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,AJ Barner,player_rush_attempts,0.5,over,-123,0.502,0.507,1.32,-9.0,-8.2,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,AJ Barner,player_rush_attempts,0.5,under,-103,0.498,0.493,1.64,-1.9,-2.7,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_reception_yds,26.5,over,-109,,0.505,1.57,,-3.2,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_reception_yds,26.5,under,-115,,0.495,1.39,,-7.5,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_receptions,3.5,over,-101,0.467,0.474,1.56,-7.0,-5.7,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_receptions,3.5,under,-127,0.533,0.526,1.36,-4.7,-6.0,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_rush_attempts,12.5,over,-118,0.511,0.509,1.42,-5.6,-6.0,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_rush_attempts,12.5,under,-108,0.489,0.491,1.51,-5.8,-5.4,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_rush_yds,43.5,over,-112,,0.499,1.48,,-5.5,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ashton Jeanty,player_rush_yds,43.5,under,-112,,0.501,1.49,,-5.3,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Blake Corum,player_receptions,2.5,over,-119,0.5,0.505,1.38,-8.0,-7.1,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Blake Corum,player_receptions,2.5,under,-107,0.5,0.495,1.56,-3.2,-4.2,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Blake Corum,player_rush_attempts,18.5,over,-102,,0.469,1.5,,-7.2,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Blake Corum,player_rush_attempts,18.5,under,-125,,0.531,1.42,,-4.3,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Brock Bowers,player_receptions,5.5,over,106,0.448,0.454,1.59,-7.7,-6.5,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Brock Bowers,player_receptions,5.5,under,-135,0.552,0.546,1.34,-3.9,-5.0,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Brock Purdy,player_rush_attempts,3.5,over,-141,0.572,0.561,1.33,-2.2,-4.1,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Brock Purdy,player_rush_attempts,3.5,under,111,0.428,0.439,1.59,-9.8,-7.4,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Brock Purdy,player_rush_yds,17.5,over,-112,0.5,0.498,1.47,-5.4,-5.8,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Brock Purdy,player_rush_yds,17.5,under,-112,0.5,0.502,1.5,-5.4,-4.9,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,CJ Daniels,player_reception_yds,6.5,over,-109,,0.495,1.51,,-5.1,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,CJ Daniels,player_reception_yds,6.5,under,-115,,0.505,1.45,,-5.6,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,CJ Daniels,player_receptions,0.5,over,-162,0.61,0.599,1.25,-1.3,-3.1,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,CJ Daniels,player_receptions,0.5,under,127,0.39,0.401,1.64,-11.6,-9.1,5,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cam Skattebo,player_reception_yds,9.5,over,-106,0.467,0.475,1.45,-9.2,-7.6,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cam Skattebo,player_reception_yds,9.5,under,-118,0.533,0.525,1.51,-1.5,-3.1,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cam Skattebo,player_receptions,1.5,over,113,0.442,0.44,1.65,-5.9,-6.2,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cam Skattebo,player_receptions,1.5,under,-145,0.558,0.56,1.27,-5.7,-5.4,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cam Skattebo,player_rush_yds,31.5,over,-110,,0.5,1.52,,-4.5,4,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cam Skattebo,player_rush_yds,31.5,under,-115,,0.5,1.42,,-6.6,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Charlie Kolar,player_reception_yds,7.5,over,-106,0.512,0.506,1.64,-0.4,-1.7,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Charlie Kolar,player_reception_yds,7.5,under,-118,0.488,0.494,1.34,-9.9,-8.7,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Charlie Kolar,player_receptions,0.5,over,-228,0.637,0.64,0.87,-8.4,-7.9,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Charlie Kolar,player_receptions,0.5,under,176,0.363,0.36,2.2,0.3,-0.8,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_reception_yds,34.5,over,-115,0.502,0.504,1.44,-6.1,-5.9,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_reception_yds,34.5,under,-109,0.498,0.496,1.52,-4.5,-4.8,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_receptions,4.5,over,125,,0.422,1.77,,-5.1,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_receptions,4.5,under,-160,,0.578,1.17,,-6.1,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_rush_attempts,13.5,over,-127,,0.534,1.4,,-4.5,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_rush_attempts,13.5,under,100,,0.466,1.53,,-6.8,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_rush_yds,55.5,over,-109,0.5,0.5,1.54,-4.1,-4.1,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Christian McCaffrey,player_rush_yds,55.5,under,-115,0.5,0.5,1.42,-6.5,-6.5,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Christian Watson,player_receptions,4.5,over,-114,0.493,0.499,1.44,-7.4,-6.3,7,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Christian Watson,player_receptions,4.5,under,-112,0.507,0.501,1.49,-4.1,-5.2,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Colby Parkinson,player_reception_yds,21.5,over,-114,0.509,0.503,1.46,-4.5,-5.6,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Colby Parkinson,player_reception_yds,21.5,under,-110,0.491,0.497,1.5,-6.2,-5.1,3,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cooper Kupp,player_receptions,2.5,over,144,0.369,0.375,1.76,-9.9,-8.4,5,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Cooper Kupp,player_receptions,2.5,under,-185,0.631,0.625,1.13,-2.9,-3.8,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,DJ Moore,player_reception_yds,50.5,over,-114,,0.503,1.46,,-5.5,3,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,DJ Moore,player_reception_yds,50.5,under,-110,,0.497,1.5,,-5.2,3,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,DJ Moore,player_receptions,4.5,over,128,0.427,0.424,1.85,-2.6,-3.4,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,DJ Moore,player_receptions,4.5,under,-164,0.573,0.576,1.12,-7.8,-7.2,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dalton Kincaid,player_reception_yds,37.5,over,-113,,0.503,1.48,,-5.2,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dalton Kincaid,player_reception_yds,37.5,under,-111,,0.497,1.48,,-5.5,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dalton Kincaid,player_receptions,3.5,over,126,0.396,0.411,1.7,-10.6,-7.2,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dalton Kincaid,player_receptions,3.5,under,-161,0.604,0.589,1.21,-2.0,-4.5,5,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Darnell Mooney,player_receptions,1.5,over,-111,0.47,0.474,1.35,-10.7,-9.9,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Darnell Mooney,player_receptions,1.5,under,-115,0.53,0.526,1.58,-0.9,-1.7,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,David Njoku,player_reception_yds,20.5,over,-114,,0.507,1.49,,-4.7,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,David Njoku,player_reception_yds,20.5,under,-110,,0.493,1.48,,-6.0,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,David Njoku,player_receptions,2.5,over,-112,0.472,0.479,1.35,-10.6,-9.4,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,David Njoku,player_receptions,2.5,under,-113,0.528,0.521,1.59,-0.5,-1.7,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dawson Knox,player_reception_yds,11.5,over,-107,0.491,0.5,1.58,-4.9,-3.4,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dawson Knox,player_reception_yds,11.5,under,-117,0.509,0.5,1.39,-5.7,-7.2,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dawson Knox,player_receptions,1.5,over,114,0.433,0.438,1.66,-7.4,-6.2,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Dawson Knox,player_receptions,1.5,under,-145,0.567,0.562,1.28,-4.2,-5.1,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Deebo Samuel,player_reception_yds,27.5,over,-116,0.5,0.502,1.42,-6.9,-6.6,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Deebo Samuel,player_reception_yds,27.5,under,-109,0.5,0.498,1.53,-4.1,-4.5,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Deebo Samuel,player_receptions,2.5,over,-163,0.572,0.573,1.12,-7.7,-7.5,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Deebo Samuel,player_receptions,2.5,under,127,0.428,0.427,1.85,-2.8,-3.1,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Fernando Mendoza,player_rush_attempts,4.5,over,-138,0.527,0.537,1.25,-9.1,-7.4,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Fernando Mendoza,player_rush_attempts,4.5,under,108,0.473,0.463,1.7,-1.6,-3.7,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Fernando Mendoza,player_rush_yds,18.5,over,-108,,0.496,1.54,,-4.5,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Fernando Mendoza,player_rush_yds,18.5,under,-116,,0.504,1.43,,-6.1,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,George Kittle,player_reception_yds,49.5,over,-111,0.5,0.505,1.53,-5.0,-4.0,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,George Kittle,player_reception_yds,49.5,under,-113,0.5,0.495,1.43,-5.8,-6.7,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,George Kittle,player_receptions,3.5,over,-146,0.547,0.552,1.22,-7.8,-7.1,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,George Kittle,player_receptions,3.5,under,114,0.453,0.448,1.73,-3.1,-4.0,5,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Isaiah Likely,player_receptions,4.5,over,-109,0.469,0.469,1.36,-10.1,-10.0,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Isaiah Likely,player_receptions,4.5,under,-117,0.531,0.531,1.56,-1.5,-1.6,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,J.J. McCarthy,player_rush_yds,13.5,over,-112,0.499,0.499,1.48,-5.6,-5.5,5,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,J.J. McCarthy,player_rush_yds,13.5,under,-112,0.501,0.501,1.49,-5.2,-5.2,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jack Bech,player_reception_yds,12.5,over,-116,,0.498,1.39,,-7.4,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jack Bech,player_reception_yds,12.5,under,-108,,0.502,1.58,,-3.2,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jack Bech,player_receptions,1.5,over,-112,0.5,0.499,1.47,-5.4,-5.6,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jack Bech,player_receptions,1.5,under,-113,0.5,0.501,1.47,-5.8,-5.5,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jalen Nailor,player_reception_yds,9.5,over,-112,,0.49,1.42,,-7.3,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jalen Nailor,player_reception_yds,9.5,under,-112,,0.51,1.54,,-3.4,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jalen Nailor,player_receptions,1.5,over,138,0.386,0.384,1.73,-8.2,-8.5,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Jalen Nailor,player_receptions,1.5,under,-177,0.614,0.616,1.16,-3.9,-3.7,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_reception_yds,6.5,over,-121,0.501,0.506,1.35,-8.5,-7.7,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_reception_yds,6.5,under,-103,0.499,0.494,1.64,-1.7,-2.5,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_receptions,1.5,over,124,0.4,0.401,1.59,-10.5,-10.2,7,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_receptions,1.5,under,-158,0.6,0.599,1.29,-2.0,-2.2,7,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_rush_attempts,20.5,over,-128,,0.508,1.25,,-9.6,3,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_rush_attempts,20.5,under,100,,0.492,1.7,,-1.6,3,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_rush_yds,95.5,over,-112,,0.497,1.47,,-5.8,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,James Cook,player_rush_yds,95.5,under,-112,,0.503,1.5,,-4.9,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Jaxon Smith-Njigba,player_reception_yds,100.5,over,-111,0.496,0.5,1.5,-5.8,-5.0,3,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Jaxon Smith-Njigba,player_reception_yds,100.5,under,-113,0.504,0.5,1.46,-4.9,-5.7,3,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Jaxon Smith-Njigba,player_receptions,6.5,over,-148,0.538,0.546,1.16,-9.8,-8.6,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Jaxon Smith-Njigba,player_receptions,6.5,under,116,0.462,0.454,1.82,-0.2,-1.9,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Jordan Love,player_rush_yds,2.5,over,-109,0.5,0.498,1.53,-4.1,-4.6,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Jordan Love,player_rush_yds,2.5,under,-115,0.5,0.502,1.44,-6.5,-6.1,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Jordan Watkins,player_receptions,0.5,over,-178,0.594,0.599,1.08,-7.3,-6.4,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Jordan Watkins,player_receptions,0.5,under,139,0.406,0.401,1.89,-2.9,-4.2,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Allen,player_rush_attempts,6.5,over,-122,0.543,0.533,1.48,-1.2,-3.1,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Allen,player_rush_attempts,6.5,under,-105,0.457,0.467,1.43,-10.8,-8.8,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Allen,player_rush_yds,31.5,over,-112,0.501,0.503,1.5,-5.2,-4.7,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Allen,player_rush_yds,31.5,under,-112,0.499,0.497,1.46,-5.6,-6.0,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Jacobs,player_receptions,3.5,over,125,0.419,0.425,1.79,-5.7,-4.4,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Jacobs,player_receptions,3.5,under,-160,0.581,0.575,1.16,-5.6,-6.5,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Jacobs,player_rush_attempts,15.5,over,-128,0.502,0.517,1.29,-10.6,-7.9,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Jacobs,player_rush_attempts,15.5,under,101,0.498,0.483,1.66,0.1,-2.9,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Jacobs,player_rush_yds,55.5,over,-111,,0.499,1.49,,-5.2,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Josh Jacobs,player_rush_yds,55.5,under,-113,,0.501,1.47,,-5.5,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Justin Herbert,player_rush_attempts,4.5,over,-150,,0.562,1.21,,-6.4,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Justin Herbert,player_rush_attempts,4.5,under,117,,0.438,1.72,,-4.8,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Justin Herbert,player_rush_yds,24.5,over,-117,,0.509,1.44,,-5.6,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Justin Herbert,player_rush_yds,24.5,under,-108,,0.491,1.51,,-5.4,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kaelon Black,player_rush_yds,20.5,over,-112,,0.5,1.48,,-5.3,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kaelon Black,player_rush_yds,20.5,under,-112,,0.5,1.48,,-5.4,3,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Kaleb Johnson,player_rush_yds,6.5,over,-108,0.497,0.497,1.54,-4.3,-4.4,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Kaleb Johnson,player_rush_yds,6.5,under,-116,0.503,0.503,1.43,-6.3,-6.3,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Keaton Mitchell,player_reception_yds,9.5,over,-116,0.5,0.504,1.43,-6.9,-6.1,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Keaton Mitchell,player_reception_yds,9.5,under,-108,0.5,0.496,1.54,-3.7,-4.5,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Keaton Mitchell,player_receptions,1.5,over,-147,0.561,0.566,1.28,-5.7,-4.8,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Keaton Mitchell,player_receptions,1.5,under,115,0.439,0.434,1.64,-5.6,-6.8,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Keaton Mitchell,player_rush_yds,11.5,over,-120,0.5,0.502,1.34,-8.3,-8.0,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Keaton Mitchell,player_rush_yds,11.5,under,-105,0.5,0.498,1.62,-2.4,-2.8,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Keenan Allen,player_receptions,2.5,over,-149,0.583,0.576,1.3,-2.6,-3.7,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Keenan Allen,player_receptions,2.5,under,117,0.417,0.424,1.61,-9.5,-8.1,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Keon Coleman,player_receptions,1.5,over,102,0.46,0.456,1.51,-7.1,-7.9,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Keon Coleman,player_receptions,1.5,under,-130,0.54,0.544,1.41,-4.5,-3.7,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Khalil Shakir,player_receptions,3.5,over,-137,0.555,0.553,1.35,-4.0,-4.3,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Khalil Shakir,player_receptions,3.5,under,108,0.445,0.447,1.58,-7.4,-7.1,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Konata Mumpfield,player_reception_yds,51.5,over,-110,0.5,0.501,1.53,-4.5,-4.3,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Konata Mumpfield,player_reception_yds,51.5,under,-114,0.5,0.499,1.43,-6.1,-6.4,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Konata Mumpfield,player_receptions,3.5,over,-125,0.513,0.506,1.28,-7.7,-9.0,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Konata Mumpfield,player_receptions,3.5,under,-102,0.487,0.494,1.66,-3.5,-2.1,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_reception_yds,16.5,over,-117,,0.49,1.33,,-9.1,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_reception_yds,16.5,under,-107,,0.51,1.65,,-1.4,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_receptions,2.5,over,-141,0.536,0.539,1.22,-8.5,-7.9,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_receptions,2.5,under,111,0.464,0.461,1.75,-2.0,-2.7,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_rush_attempts,6.5,over,102,0.45,0.45,1.47,-9.1,-9.2,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_rush_attempts,6.5,under,-130,0.55,0.55,1.44,-2.7,-2.6,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_rush_yds,23.5,over,-115,,0.492,1.38,,-7.9,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Kyren Williams,player_rush_yds,23.5,under,-109,,0.508,1.59,,-2.7,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ladd McConkey,player_reception_yds,61.5,over,-114,0.5,0.502,1.46,-6.1,-5.7,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Ladd McConkey,player_reception_yds,61.5,under,-110,0.5,0.498,1.51,-4.5,-5.0,4,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malachi Fields,player_reception_yds,31.5,over,-110,,0.499,1.52,,-4.6,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malachi Fields,player_reception_yds,31.5,under,-114,,0.501,1.45,,-6.0,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malachi Fields,player_receptions,2.5,over,111,0.455,0.455,1.71,-4.0,-4.0,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malachi Fields,player_receptions,2.5,under,-142,0.545,0.545,1.24,-7.1,-7.2,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malik Nabers,player_reception_yds,60.5,over,-113,,0.502,1.47,,-5.5,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malik Nabers,player_reception_yds,60.5,under,-111,,0.498,1.49,,-5.2,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malik Nabers,player_receptions,5.5,over,-101,0.441,0.45,1.4,-12.3,-10.5,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Malik Nabers,player_receptions,5.5,under,-126,0.559,0.55,1.51,0.3,-1.3,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Matthew Golden,player_reception_yds,73.5,over,-114,,0.502,1.45,,-5.8,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Matthew Golden,player_reception_yds,73.5,under,-110,,0.498,1.51,,-4.8,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Matthew Golden,player_receptions,5.5,over,113,0.446,0.446,1.69,-4.9,-5.0,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Matthew Golden,player_receptions,5.5,under,-144,0.554,0.554,1.25,-6.2,-6.2,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Matthew Stafford,player_rush_yds,0.5,over,-101,0.478,0.484,1.62,-4.8,-3.7,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Matthew Stafford,player_rush_yds,0.5,under,-124,0.522,0.516,1.35,-5.7,-6.8,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Max Klare,player_receptions,1.5,over,125,0.406,0.418,1.74,-8.6,-6.0,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Max Klare,player_receptions,1.5,under,-160,0.594,0.582,1.19,-3.5,-5.4,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Michael Mayer,player_reception_yds,23.5,over,-114,0.499,0.499,1.44,-6.3,-6.3,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Michael Mayer,player_reception_yds,23.5,under,-110,0.501,0.501,1.53,-4.4,-4.4,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Michael Mayer,player_receptions,2.5,over,-129,0.532,0.527,1.33,-5.6,-6.4,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Michael Mayer,player_receptions,2.5,under,101,0.468,0.473,1.6,-5.9,-4.9,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Mike Evans,player_reception_yds,54.5,over,-113,,0.505,1.49,,-4.8,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Mike Evans,player_reception_yds,54.5,under,-111,,0.495,1.47,,-5.9,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Mike Evans,player_receptions,3.5,over,-136,0.548,0.544,1.31,-4.9,-5.6,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Mike Evans,player_receptions,3.5,under,106,0.452,0.456,1.6,-6.8,-6.0,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Mike Washington Jr.,player_rush_attempts,8.5,over,103,0.475,0.468,1.61,-3.5,-5.0,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Mike Washington Jr.,player_rush_attempts,8.5,under,-131,0.525,0.532,1.33,-7.5,-6.2,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Mike Washington Jr.,player_rush_yds,28.5,over,-116,,0.503,1.42,,-6.3,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Mike Washington Jr.,player_rush_yds,28.5,under,-108,,0.497,1.55,,-4.3,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Omarion Hampton,player_receptions,1.5,over,113,0.425,0.427,1.55,-9.6,-9.1,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Omarion Hampton,player_receptions,1.5,under,-144,0.575,0.573,1.35,-2.5,-2.9,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Omarion Hampton,player_rush_attempts,17.5,over,-115,,0.495,1.4,,-7.4,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Omarion Hampton,player_rush_attempts,17.5,under,-111,,0.505,1.53,,-4.0,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Omarion Hampton,player_rush_yds,72.5,over,-112,0.5,0.503,1.5,-5.4,-4.8,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Omarion Hampton,player_rush_yds,72.5,under,-112,0.5,0.497,1.46,-5.4,-5.9,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Quentin Johnston,player_reception_yds,28.5,over,-112,0.5,0.498,1.47,-5.4,-5.7,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Quentin Johnston,player_reception_yds,28.5,under,-112,0.5,0.502,1.49,-5.4,-5.0,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Quentin Johnston,player_receptions,2.5,over,118,0.441,0.429,1.67,-3.8,-6.5,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Quentin Johnston,player_receptions,2.5,under,-150,0.559,0.571,1.26,-6.9,-4.8,5,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Rashid Shaheed,player_reception_yds,19.5,over,-109,,0.496,1.52,,-4.9,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Rashid Shaheed,player_reception_yds,19.5,under,-115,,0.504,1.45,,-5.8,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Rashid Shaheed,player_receptions,1.5,over,-150,0.575,0.574,1.27,-4.1,-4.4,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Rashid Shaheed,player_receptions,1.5,under,118,0.425,0.426,1.65,-7.5,-7.1,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ray Davis,player_rush_yds,4.5,over,-104,0.5,0.5,1.65,-1.9,-2.0,7,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ray Davis,player_rush_yds,4.5,under,-121,0.5,0.5,1.32,-8.7,-8.6,7,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Sam Darnold,player_rush_yds,8.5,over,-108,0.471,0.474,1.4,-9.3,-8.7,3,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Sam Darnold,player_rush_yds,8.5,under,-116,0.529,0.526,1.56,-1.5,-2.0,3,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Savion Williams,player_receptions,1.5,over,-116,0.524,0.519,1.51,-2.4,-3.4,7,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Savion Williams,player_receptions,1.5,under,-110,0.476,0.481,1.41,-9.2,-8.1,7,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Savion Williams,player_rush_yds,3.5,over,-111,,0.506,1.54,,-3.9,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Savion Williams,player_rush_yds,3.5,under,-113,,0.494,1.43,,-6.8,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Tory Horton,player_reception_yds,5.5,over,-109,,0.504,1.56,,-3.5,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Tory Horton,player_reception_yds,5.5,under,-115,,0.496,1.4,,-7.2,2,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Tory Horton,player_receptions,0.5,over,-149,0.546,0.552,1.18,-8.8,-7.7,4,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Tory Horton,player_receptions,0.5,under,116,0.454,0.448,1.77,-1.9,-3.3,4,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Tre Tucker,player_reception_yds,30.5,over,-112,,0.509,1.54,,-3.6,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Tre Tucker,player_reception_yds,30.5,under,-112,,0.491,1.43,,-7.1,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Tre Tucker,player_receptions,2.5,over,-102,0.48,0.483,1.59,-4.9,-4.4,7,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Chargers@Las Vegas Raiders,2026-12-13T16:05-05:00,Tre Tucker,player_receptions,2.5,under,-125,0.52,0.517,1.35,-6.4,-6.9,7,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Tucker Kraft,player_receptions,3.5,over,109,0.462,0.461,1.7,-3.5,-3.7,6,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Tucker Kraft,player_receptions,3.5,under,-139,0.538,0.539,1.25,-7.5,-7.3,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tutu Atwell,player_reception_yds,5.5,over,-111,0.501,0.502,1.52,-4.8,-4.5,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tutu Atwell,player_reception_yds,5.5,under,-113,0.499,0.498,1.45,-5.9,-6.2,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tutu Atwell,player_receptions,0.5,over,-143,0.562,0.566,1.33,-4.5,-3.9,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tutu Atwell,player_receptions,0.5,under,112,0.438,0.434,1.58,-7.2,-7.9,5,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ty Johnson,player_reception_yds,15.5,over,-111,0.5,0.5,1.5,-5.0,-5.0,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ty Johnson,player_reception_yds,15.5,under,-113,0.5,0.5,1.46,-5.8,-5.7,4,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ty Johnson,player_receptions,1.5,over,-179,,0.611,1.12,,-4.7,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ty Johnson,player_receptions,1.5,under,140,,0.389,1.8,,-6.7,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ty Johnson,player_rush_yds,2.5,over,-104,0.476,0.488,1.58,-6.6,-4.3,2,2026-12-13T14:53:53-05:00
+NFL,Buffalo Bills@Green Bay Packers,2026-12-13T20:20-05:00,Ty Johnson,player_rush_yds,2.5,under,-121,0.524,0.512,1.38,-4.3,-6.5,2,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tyler Higbee,player_reception_yds,28.5,over,-115,,0.5,1.42,,-6.6,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tyler Higbee,player_reception_yds,28.5,under,-109,,0.5,1.55,,-4.1,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tyler Higbee,player_receptions,2.5,over,-147,0.572,0.569,1.29,-3.8,-4.4,6,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Tyler Higbee,player_receptions,2.5,under,115,0.428,0.431,1.62,-8.1,-7.4,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Tyrone Tracy Jr.,player_rush_yds,14.5,over,-111,0.5,0.497,1.49,-5.0,-5.5,3,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Tyrone Tracy Jr.,player_rush_yds,14.5,under,-114,0.5,0.503,1.46,-6.1,-5.6,3,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Xavier Smith,player_reception_yds,4.5,over,-114,0.5,0.5,1.44,-6.1,-6.1,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Xavier Smith,player_reception_yds,4.5,under,-110,0.5,0.5,1.52,-4.5,-4.6,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Xavier Smith,player_receptions,0.5,over,-162,0.604,0.602,1.26,-2.3,-2.7,5,2026-12-13T14:53:53-05:00
+NFL,Los Angeles Rams@San Francisco 49ers,2026-12-13T16:25-05:00,Xavier Smith,player_receptions,0.5,under,127,0.396,0.398,1.63,-10.2,-9.6,5,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Zach Charbonnet,player_reception_yds,13.5,over,-111,,0.499,1.5,,-5.1,3,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Zach Charbonnet,player_reception_yds,13.5,under,-113,,0.501,1.47,,-5.6,3,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Zach Charbonnet,player_receptions,2.5,over,120,0.433,0.429,1.72,-4.7,-5.7,7,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Zach Charbonnet,player_receptions,2.5,under,-153,0.567,0.571,1.22,-6.3,-5.5,7,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Zach Charbonnet,player_rush_attempts,17.5,over,-132,0.523,0.533,1.32,-8.1,-6.3,6,2026-12-13T14:53:53-05:00
+NFL,New York Giants@Seattle Seahawks,2026-12-13T16:25-05:00,Zach Charbonnet,player_rush_attempts,17.5,under,103,0.477,0.467,1.61,-3.1,-5.2,6,2026-12-13T14:53:53-05:00
