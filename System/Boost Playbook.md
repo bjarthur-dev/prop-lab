@@ -20,7 +20,7 @@
 6. Boost math: EV = p * (1 + (1+b)(D-1)) - 1. For a 30% boost to pay +100, the base price must be -130 or longer (so "favored + plus money" caps out ~53-55% hit).
 
 ## Dec 12 review (added Dec 13)
-- Night: 11 bets, $14.77 staked, **+$5.37** (balance $12.63 -> ~$18). Without the all-in Oliveira ML (-$3.77, -EV, no boost) it was +$9.14.
+- Night: 11 bets, $14.77 staked, **+$6.37** (balance $12.63 -> $19.00 confirmed in app). Without the all-in Oliveira ML (-$3.77, -EV, no boost) it was +$10.14. Entry #731 was refunded (Tyson void), not lost.
 - Pick6 Brunson-gimme entries: 3/9 hit (expected ~2.4), $10 in -> $18 back (+80%; pre-game EV +62%). Real legs went 10-7 (59%) vs ~52.5% expected; Tyson DNP voided one leg.
 - Texas ML 30% boost: W (+$1.14) after trailing late.
 - Structure check: nine independent $1 3-pick entries beat the alternatives. One big entry = same EV but 72% bust risk; 4-pick 10x with gimme = +47% EV vs +64%.
