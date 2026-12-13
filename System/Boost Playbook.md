@@ -33,3 +33,4 @@
 4. Sizing: 1-3% of bankroll on ordinary +EV, up to half-Kelly on big promo edges, never the whole balance, night cap 50% unless the bets are independent +EV promo entries.
 5. Count books at the exact line (>= 5) before quoting a fair %.
 6. Score the process with CLV and leg hit-rate, not single-night results.
+7. **Penny sizing (from Dec 13):** stake = half-Kelly to the cent via `python engine/stake.py --bank B --p P --odds DK_PRICE --boost X` (Pick6: `--mult 6`). Half-Kelly because our fair % carries ~1-2 pt error per leg; over-betting costs more growth than under-betting. Longshot boosts (~11-15% hit) need hundreds of repeats to be reliably ahead; Pick6 gimmes need ~25-45.
