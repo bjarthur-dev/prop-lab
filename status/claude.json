@@ -1,11 +1,11 @@
 {
  "morning_settlement": {
-  "last_ok": "2026-12-13T08:34:00-05:00",
-  "date": "2026-12-12",
-  "settled": 19,
+  "last_ok": "2026-12-14T08:33:24-05:00",
+  "date": "2026-12-13",
+  "settled": 12,
   "flags": 7,
-  "shadow_graded_total": 15703,
-  "nba_logs_through": "2026-12-12",
+  "shadow_graded_total": 16413,
+  "nba_logs_through": "2026-12-13",
   "nba_logs_incomplete": [
    "MIL 2026-11-06",
    "CLE 2026-11-07",
@@ -14,7 +14,11 @@
    "NOP 2026-11-16",
    "DEN 2026-11-24"
   ],
-  "tracker_settled": 4,
+  "tracker_settled": 76,
+  "tracker_void": [
+   "Darren Waller",
+   "Tre' Harris"
+  ],
   "unsettled_single_source": [
    "#717 Mobley 3PM",
    "#710 Castle 3PM",
@@ -27,10 +31,10 @@
   "tracker_unsettled": [
    "Courtland Sutton",
    "Rachaad White",
-   "Tee Higgins"
+   "Tee Higgins (12-06)"
   ],
-  "needs_user": "confirm real DK balance (ledger $53.59 vs ~$18.00 implied by #738 whole-balance stake); <$20 kill switch may be tripped; API-NBA key 1 suspended",
-  "note": "PHI 12-12 gap filled (Tacko Fall 2 pts, digestsports + VAVEL); no close_ snapshots since 12-08, CLV vs last pre-tip board"
+  "needs_user": "DK $18.58 < $20 kill switch: still paper; decide whether boost-only micro SGPs are allowed while on paper",
+  "note": "TOR 12-13 gap filled (Nate Bittle 2 pts, ESPN final; totals reconcile); no close_ snapshots since 12-08, CLV vs last pre-tip board"
  },
  "afternoon_card": {
   "last_ok": "2026-12-13T15:10:00-05:00",
