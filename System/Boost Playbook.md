@@ -34,3 +34,7 @@
 5. Count books at the exact line (>= 5) before quoting a fair %.
 6. Score the process with CLV and leg hit-rate, not single-night results.
 7. **Penny sizing (from Dec 13):** stake = half-Kelly to the cent via `python engine/stake.py --bank B --p P --odds DK_PRICE --boost X` (Pick6: `--mult 6`). Half-Kelly because our fair % carries ~1-2 pt error per leg; over-betting costs more growth than under-betting. Longshot boosts (~11-15% hit) need hundreds of repeats to be reliably ahead; Pick6 gimmes need ~25-45.
+8. **Pick6 gimme structure (Dec 14 sims, engine/sims/):** one entry per good pick (1x, >=52% after under lean, 5+ books at exact line), each pick in exactly two entries (A+B, B+C ... back to A); 4 picks -> all 6 pairs; if entries x $1 > 60% of bankroll -> disjoint pairs. Stake ~5% of bankroll per entry, whole dollars, min $1, max promo cap. Growth 10-24%/night vs ~4% for a single entry.
+9. **Discounts:** 3-pick; 2-pick only if discounted pick >= 65%. **Multipliers:** 1.3x only if fair >= 48%, 1.2x only if >= 50%, 1.1x never.
+10. **Under lean (127k NBA lines, 6k NFL):** overs run below price: NBA PRA -3.0, points -1.3 (lines 15-25: -2.8), rebounds -1.1; NFL rush att -7.8, rush yds -4.0, rec -2.5, rec yds -1.8. Subtract before comparing to break-even.
+Full method doc: https://claude.ai/artifact/7rVxCQAw8tNy3LHkLnhXPB
