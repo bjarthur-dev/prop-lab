@@ -492,5 +492,12 @@
   "tier": "paid",
   "nflx": 536,
   "credits_remaining": "15957"
+ },
+ "odds_nflx:player_rush_attempts,player_rush_yds,player_pass_attempts,player_pass_completions,player_receptions,player_reception_yds": {
+  "last_ok": "2026-12-14T14:50:06-05:00",
+  "tag": "nflx:player_rush_attempts,player_rush_yds,player_pass_attempts,player_pass_completions,player_receptions,player_reception_yds",
+  "tier": "paid",
+  "nflx": 624,
+  "credits_remaining": "15890"
  }
 }
