@@ -1,40 +1,11 @@
 {
  "morning_settlement": {
-  "last_ok": "2026-12-14T08:33:24-05:00",
-  "date": "2026-12-13",
-  "settled": 12,
+  "last_ok": "2026-12-15T08:32:13-05:00",
+  "date": "2026-12-14",
+  "settled": 19,
   "flags": 7,
-  "shadow_graded_total": 16413,
-  "nba_logs_through": "2026-12-13",
-  "nba_logs_incomplete": [
-   "MIL 2026-11-06",
-   "CLE 2026-11-07",
-   "MIN 2026-11-12",
-   "CLE 2026-11-16",
-   "NOP 2026-11-16",
-   "DEN 2026-11-24"
-  ],
-  "tracker_settled": 76,
-  "tracker_void": [
-   "Darren Waller",
-   "Tre' Harris"
-  ],
-  "unsettled_single_source": [
-   "#717 Mobley 3PM",
-   "#710 Castle 3PM",
-   "#676 Keldon Johnson reb",
-   "#640 McCain 3PM",
-   "#638 slip",
-   "#645 Bailey 3PM",
-   "#647 A. Mitchell 3PM"
-  ],
-  "tracker_unsettled": [
-   "Courtland Sutton",
-   "Rachaad White",
-   "Tee Higgins (12-06)"
-  ],
-  "needs_user": "DK $18.58 < $20 kill switch: still paper; decide whether boost-only micro SGPs are allowed while on paper",
-  "note": "TOR 12-13 gap filled (Nate Bittle 2 pts, ESPN final; totals reconcile); no close_ snapshots since 12-08, CLV vs last pre-tip board"
+  "shadow_graded_total": 13445,
+  "nba_logs_through": "2026-12-14"
  },
  "afternoon_card": {
   "last_ok": "2026-12-14T15:30:00-05:00",

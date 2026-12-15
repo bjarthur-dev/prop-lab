@@ -7,39 +7,39 @@ tags: [record, shadow]
 Written by `engine/shadow.py` (morning settlement runs it). Rules §9 uses this to decide when the model-health gate relaxes and when NFL/MLB go live.
 
 ## NBA
-Graded props: **12990** over 48 day(s). Over hit rate 0.486 vs market's average 0.493 vs model's 0.459.
-Brier: model 0.2531 · market 0.2463 · blend 0.2458 → **model skill vs market -2.7%**, blend skill +0.2% (positive = better than the market).
+Graded props: **13445** over 49 day(s). Over hit rate 0.486 vs market's average 0.493 vs model's 0.459.
+Brier: model 0.2532 · market 0.2464 · blend 0.2460 → **model skill vs market -2.8%**, blend skill +0.2% (positive = better than the market).
 
 | market | n | over hit | market p | model p | model skill vs mkt |
 |---|---:|---:|---:|---:|---:|
-| ast | 2916 | 0.498 | 0.496 | 0.460 | -2.2% |
-| fg3m | 2510 | 0.487 | 0.485 | 0.455 | -1.8% |
-| pts | 3843 | 0.481 | 0.498 | 0.455 | -4.3% |
-| reb | 3721 | 0.482 | 0.490 | 0.464 | -2.2% |
+| ast | 3013 | 0.498 | 0.495 | 0.459 | -2.3% |
+| fg3m | 2616 | 0.488 | 0.485 | 0.455 | -1.7% |
+| pts | 3971 | 0.481 | 0.498 | 0.455 | -4.3% |
+| reb | 3845 | 0.480 | 0.490 | 0.464 | -2.2% |
 
 Model calibration (P(over)):
 
 | model p bin | n | predicted | actual | market p |
 |---|---:|---:|---:|---:|
-| (0.0, 0.3] | 768 | 0.251 | 0.448 | 0.464 |
-| (0.3, 0.4] | 2876 | 0.359 | 0.450 | 0.462 |
-| (0.4, 0.5] | 4929 | 0.451 | 0.465 | 0.485 |
-| (0.5, 0.6] | 3369 | 0.543 | 0.531 | 0.520 |
-| (0.6, 0.7] | 906 | 0.638 | 0.567 | 0.547 |
-| (0.7, 1.0] | 142 | 0.733 | 0.577 | 0.560 |
+| (0.0, 0.3] | 792 | 0.251 | 0.452 | 0.463 |
+| (0.3, 0.4] | 2970 | 0.359 | 0.453 | 0.462 |
+| (0.4, 0.5] | 5120 | 0.451 | 0.463 | 0.485 |
+| (0.5, 0.6] | 3471 | 0.543 | 0.530 | 0.520 |
+| (0.6, 0.7] | 945 | 0.638 | 0.564 | 0.547 |
+| (0.7, 1.0] | 147 | 0.733 | 0.585 | 0.560 |
 
 Does disagreeing with the market pay? (over hit vs market p, by model−market gap)
 
 | gap bin | n | over hit | market p | hit − market |
 |---|---:|---:|---:|---:|
-| (-1.0, -0.1] | 2678 | 0.475 | 0.496 | -2.1 pts |
-| (-0.1, -0.05] | 2539 | 0.478 | 0.493 | -1.5 pts |
-| (-0.05, 0.0] | 3224 | 0.477 | 0.493 | -1.6 pts |
-| (0.0, 0.05] | 2567 | 0.503 | 0.492 | +1.2 pts |
-| (0.05, 0.1] | 1275 | 0.496 | 0.489 | +0.6 pts |
-| (0.1, 1.0] | 707 | 0.521 | 0.491 | +3.0 pts |
+| (-1.0, -0.1] | 2768 | 0.478 | 0.496 | -1.8 pts |
+| (-0.1, -0.05] | 2621 | 0.477 | 0.492 | -1.5 pts |
+| (-0.05, 0.0] | 3336 | 0.478 | 0.493 | -1.5 pts |
+| (0.0, 0.05] | 2667 | 0.497 | 0.491 | +0.5 pts |
+| (0.05, 0.1] | 1321 | 0.497 | 0.489 | +0.8 pts |
+| (0.1, 1.0] | 732 | 0.525 | 0.491 | +3.3 pts |
 
-Noise check: with 12990 props one standard error on a hit rate is about ±0.4 pts (game clustering makes it larger). Need ~1,500+ graded props before trusting a 2-pt difference.
+Noise check: with 13445 props one standard error on a hit rate is about ±0.4 pts (game clustering makes it larger). Need ~1,500+ graded props before trusting a 2-pt difference.
 
 ## NFL
 Graded props: **3423** over 14 day(s). Over hit rate 0.508 vs market's average 0.495 vs model's 0.485.
@@ -77,39 +77,39 @@ Does disagreeing with the market pay? (over hit vs market p, by model−market g
 Noise check: with 3423 props one standard error on a hit rate is about ±0.9 pts (game clustering makes it larger). Need ~1,500+ graded props before trusting a 2-pt difference.
 
 ## NBA matchup engine v1 (context vs market)
-Graded props: **15474** over 44 day(s). Over hit rate 0.483 vs market's average 0.491 vs model's 0.481.
+Graded props: **16046** over 45 day(s). Over hit rate 0.483 vs market's average 0.491 vs model's 0.480.
 Brier: model 0.2540 · market 0.2454 · blend 0.2457 → **model skill vs market -3.5%**, blend skill -0.1% (positive = better than the market).
 
 | market | n | over hit | market p | model p | model skill vs mkt |
 |---|---:|---:|---:|---:|---:|
-| assists | 3574 | 0.495 | 0.494 | 0.485 | -2.1% |
-| points | 4460 | 0.482 | 0.500 | 0.487 | -5.5% |
-| rebounds | 4112 | 0.481 | 0.489 | 0.488 | -3.8% |
-| threes | 3328 | 0.475 | 0.479 | 0.459 | -1.9% |
+| assists | 3709 | 0.496 | 0.494 | 0.483 | -2.3% |
+| points | 4620 | 0.482 | 0.500 | 0.487 | -5.5% |
+| rebounds | 4261 | 0.480 | 0.489 | 0.487 | -3.6% |
+| threes | 3456 | 0.476 | 0.479 | 0.459 | -1.9% |
 
 Model calibration (P(over)):
 
 | model p bin | n | predicted | actual | market p |
 |---|---:|---:|---:|---:|
-| (0.0, 0.3] | 954 | 0.233 | 0.404 | 0.432 |
-| (0.3, 0.4] | 2698 | 0.358 | 0.431 | 0.450 |
-| (0.4, 0.5] | 4958 | 0.452 | 0.471 | 0.482 |
-| (0.5, 0.6] | 4547 | 0.547 | 0.516 | 0.512 |
-| (0.6, 0.7] | 1900 | 0.638 | 0.533 | 0.540 |
-| (0.7, 1.0] | 416 | 0.748 | 0.558 | 0.542 |
+| (0.0, 0.3] | 1020 | 0.233 | 0.409 | 0.432 |
+| (0.3, 0.4] | 2811 | 0.358 | 0.430 | 0.451 |
+| (0.4, 0.5] | 5132 | 0.452 | 0.471 | 0.482 |
+| (0.5, 0.6] | 4690 | 0.547 | 0.515 | 0.513 |
+| (0.6, 0.7] | 1965 | 0.638 | 0.537 | 0.540 |
+| (0.7, 1.0] | 427 | 0.747 | 0.557 | 0.542 |
 
 Does disagreeing with the market pay? (over hit vs market p, by model−market gap)
 
 | gap bin | n | over hit | market p | hit − market |
 |---|---:|---:|---:|---:|
-| (-1.0, -0.1] | 2463 | 0.473 | 0.489 | -1.6 pts |
-| (-0.1, -0.05] | 2426 | 0.471 | 0.489 | -1.8 pts |
-| (-0.05, 0.0] | 3438 | 0.485 | 0.489 | -0.4 pts |
-| (0.0, 0.05] | 3184 | 0.483 | 0.494 | -1.1 pts |
-| (0.05, 0.1] | 2180 | 0.490 | 0.495 | -0.5 pts |
-| (0.1, 1.0] | 1783 | 0.503 | 0.492 | +1.0 pts |
+| (-1.0, -0.1] | 2600 | 0.474 | 0.489 | -1.5 pts |
+| (-0.1, -0.05] | 2521 | 0.471 | 0.489 | -1.8 pts |
+| (-0.05, 0.0] | 3552 | 0.483 | 0.489 | -0.5 pts |
+| (0.0, 0.05] | 3292 | 0.485 | 0.494 | -0.9 pts |
+| (0.05, 0.1] | 2244 | 0.489 | 0.496 | -0.7 pts |
+| (0.1, 1.0] | 1837 | 0.505 | 0.493 | +1.2 pts |
 
-Noise check: with 15474 props one standard error on a hit rate is about ±0.4 pts (game clustering makes it larger). Need ~1,500+ graded props before trusting a 2-pt difference.
+Noise check: with 16046 props one standard error on a hit rate is about ±0.4 pts (game clustering makes it larger). Need ~1,500+ graded props before trusting a 2-pt difference.
 
 (price-edge grading failed: 'DataFrame' object has no attribute 'over')
 
