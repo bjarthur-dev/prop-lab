@@ -1,81 +1,85 @@
 sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_rebounds,4.5,LESS,0.575,4.5,0.425,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_points,14.5,MORE,0.568,15.5,0.507,2,fit from 15.5 (sd 6.4),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_points,25.5,LESS,0.562,24.5,0.488,1,fit from 24.5 (sd 7.9),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_points,17.5,LESS,0.539,16.5,0.517,1,fit from 16.5 (sd 7.1),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Victor Wembanyama,player_points,32.5,LESS,0.537,31.5,0.501,2,fit from 31.5 (sd 10.4),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_rebounds,4.5,MORE,0.533,4.5,0.533,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_points,25.5,LESS,0.532,24.5,0.518,2,fit from 24.5 (sd 7.9),-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Deni Avdija,player_points,25.5,LESS,0.528,24.5,0.538,1,fit from 24.5 (sd 6.1),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_rebounds,7.5,MORE,0.527,7.5,0.527,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Sam Merrill,player_threes,1.5,MORE,0.565,1.5,0.565,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_rebounds,7.5,MORE,0.562,7.5,0.562,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Jamal Murray,player_points,24.5,MORE,0.546,24.5,0.546,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Ja Morant,player_points,20.5,LESS,0.542,19.5,0.513,2,fit from 19.5 (sd 7.2),-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_rebounds,2.5,MORE,0.538,2.5,0.538,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_points,10.5,MORE,0.537,10.5,0.537,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points,13.5,LESS,0.535,12.5,0.535,2,fit from 12.5 (sd 5.7),-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_rebounds,4.5,LESS,0.534,4.5,0.466,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_rebounds,11.5,LESS,0.534,11.5,0.466,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_threes,1.5,MORE,0.533,1.5,0.533,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Sidy Cissoko,player_rebounds,3.5,LESS,0.532,3.5,0.468,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Deni Avdija,player_points,25.5,LESS,0.527,24.5,0.539,2,fit from 24.5 (sd 6.1),-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_points,15.5,MORE,0.526,15.5,0.526,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_points_rebounds_assists,19.5,MORE,0.524,19.5,0.524,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points,12.5,MORE,0.523,12.5,0.523,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_threes,1.5,MORE,0.522,1.5,0.522,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_points,10.5,LESS,0.519,10.5,0.481,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points,9.5,LESS,0.519,9.5,0.481,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_points,14.5,MORE,0.519,14.5,0.519,1,same line,-137.0,1.0
 nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_points_rebounds_assists,33.5,MORE,0.519,33.5,0.519,1,same line,-137.0,1.0
 nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_points_rebounds_assists,26.5,MORE,0.519,26.5,0.519,1,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_rebounds,5.5,MORE,0.518,5.5,0.518,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_rebounds,11.5,LESS,0.517,11.5,0.483,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_points,14.5,MORE,0.517,14.5,0.517,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_rebounds,7.5,MORE,0.516,7.5,0.516,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Jamal Murray,player_points,24.5,MORE,0.516,24.5,0.516,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points_rebounds_assists,16.5,MORE,0.514,16.5,0.514,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Christian Braun,player_points_rebounds_assists,18.5,MORE,0.514,18.5,0.514,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Christian Braun,player_points,11.5,MORE,0.514,11.5,0.514,2,same line,-137.0,1.0
 nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_points_rebounds_assists,28.5,LESS,0.514,28.5,0.486,1,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_assists,1.5,LESS,0.513,1.5,0.487,3,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Ja Morant,player_points,19.5,MORE,0.513,19.5,0.513,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Devin Vassell,player_points,12.5,LESS,0.513,11.5,0.561,1,fit from 11.5 (sd 5.4),-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_points_rebounds_assists,45.5,LESS,0.512,45.5,0.488,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Christian Braun,player_points_rebounds_assists,18.5,MORE,0.514,18.5,0.514,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Julian Strawther,player_assists,1.5,LESS,0.514,1.5,0.486,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_points,25.5,MORE,0.514,24.5,0.563,1,fit from 24.5 (sd 7.9),-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Christian Braun,player_points,11.5,MORE,0.514,11.5,0.514,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points_rebounds_assists,16.5,MORE,0.514,16.5,0.514,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_rebounds,7.5,MORE,0.513,7.5,0.513,2,same line,-137.0,1.0
 nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Victor Wembanyama,player_points_rebounds_assists,48.5,LESS,0.512,48.5,0.488,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_points_rebounds_assists,31.5,LESS,0.512,31.5,0.488,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_assists,1.5,LESS,0.512,1.5,0.488,3,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Ja Morant,player_points_rebounds_assists,29.5,MORE,0.512,29.5,0.512,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_rebounds,2.5,MORE,0.51,2.5,0.51,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_points_rebounds_assists,45.5,LESS,0.512,45.5,0.488,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_points_rebounds_assists,31.5,LESS,0.512,31.5,0.488,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Cameron Johnson,player_points_rebounds_assists,16.5,MORE,0.51,16.5,0.51,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Devin Vassell,player_points,12.5,MORE,0.51,11.5,0.583,1,fit from 11.5 (sd 5.4),-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_rebounds,4.5,LESS,0.507,4.5,0.493,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Jamal Murray,player_points_rebounds_assists,34.5,LESS,0.506,34.5,0.494,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_rebounds,4.5,MORE,0.503,4.5,0.503,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Sam Merrill,player_threes,1.5,LESS,0.502,1.5,0.498,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points,9.5,MORE,0.501,9.5,0.501,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_points,17.5,LESS,0.5,17.5,0.5,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points_rebounds_assists,27.5,LESS,0.5,27.5,0.5,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points_rebounds_assists,27.5,MORE,0.5,27.5,0.5,1,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Tobias Harris,player_rebounds,3.5,LESS,0.5,3.5,0.5,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_points,17.5,MORE,0.505,17.5,0.505,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_points,25.5,LESS,0.502,25.5,0.498,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Victor Wembanyama,player_points,32.5,MORE,0.501,31.5,0.539,1,fit from 31.5 (sd 10.4),-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_rebounds,5.5,LESS,0.5,5.5,0.5,2,same line,-137.0,1.0
 nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Tobias Harris,player_rebounds,3.5,MORE,0.5,3.5,0.5,1,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_points,17.5,MORE,0.5,17.5,0.5,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points,9.5,LESS,0.499,9.5,0.501,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Sam Merrill,player_threes,1.5,MORE,0.498,1.5,0.498,1,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_rebounds,4.5,LESS,0.497,4.5,0.503,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_rebounds,5.5,MORE,0.5,5.5,0.5,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_points,17.5,MORE,0.5,17.5,0.5,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_points,17.5,LESS,0.5,17.5,0.5,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_rebounds,4.5,LESS,0.5,4.5,0.5,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_rebounds,4.5,MORE,0.5,4.5,0.5,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points_rebounds_assists,27.5,MORE,0.5,27.5,0.5,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points_rebounds_assists,27.5,LESS,0.5,27.5,0.5,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Tobias Harris,player_rebounds,3.5,LESS,0.5,3.5,0.5,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Victor Wembanyama,player_points,32.5,LESS,0.499,31.5,0.539,1,fit from 31.5 (sd 10.4),-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_points,25.5,MORE,0.498,25.5,0.498,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_points,17.5,LESS,0.495,17.5,0.505,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Jamal Murray,player_points_rebounds_assists,34.5,MORE,0.494,34.5,0.494,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_rebounds,2.5,LESS,0.49,2.5,0.51,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_rebounds,4.5,MORE,0.493,4.5,0.493,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Cameron Johnson,player_points_rebounds_assists,16.5,LESS,0.49,16.5,0.51,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Devin Vassell,player_points,12.5,LESS,0.49,11.5,0.583,1,fit from 11.5 (sd 5.4),-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Victor Wembanyama,player_points_rebounds_assists,48.5,MORE,0.488,48.5,0.488,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Ja Morant,player_points_rebounds_assists,29.5,LESS,0.488,29.5,0.512,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_assists,1.5,MORE,0.488,1.5,0.488,3,same line,-137.0,1.0
 nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_points_rebounds_assists,31.5,MORE,0.488,31.5,0.488,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_points_rebounds_assists,45.5,MORE,0.488,45.5,0.488,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Victor Wembanyama,player_points_rebounds_assists,48.5,MORE,0.488,48.5,0.488,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Ja Morant,player_points,19.5,LESS,0.487,19.5,0.513,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Devin Vassell,player_points,12.5,MORE,0.487,11.5,0.561,1,fit from 11.5 (sd 5.4),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_assists,1.5,MORE,0.487,1.5,0.487,3,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_points_rebounds_assists,28.5,MORE,0.486,28.5,0.486,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points_rebounds_assists,16.5,LESS,0.486,16.5,0.514,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_rebounds,7.5,LESS,0.487,7.5,0.513,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_points,25.5,LESS,0.486,24.5,0.563,1,fit from 24.5 (sd 7.9),-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Julian Strawther,player_assists,1.5,MORE,0.486,1.5,0.486,1,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Christian Braun,player_points,11.5,LESS,0.486,11.5,0.514,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Christian Braun,player_points_rebounds_assists,18.5,LESS,0.486,18.5,0.514,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Jamal Murray,player_points,24.5,LESS,0.484,24.5,0.516,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_rebounds,7.5,LESS,0.484,7.5,0.516,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_points,14.5,LESS,0.483,14.5,0.517,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_rebounds,11.5,MORE,0.483,11.5,0.483,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Stephon Castle,player_rebounds,5.5,LESS,0.482,5.5,0.518,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_points,10.5,MORE,0.481,10.5,0.481,1,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_points_rebounds_assists,33.5,LESS,0.481,33.5,0.519,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_points_rebounds_assists,28.5,MORE,0.486,28.5,0.486,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points_rebounds_assists,16.5,LESS,0.486,16.5,0.514,1,same line,-137.0,1.0
 nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_points_rebounds_assists,26.5,LESS,0.481,26.5,0.519,1,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_threes,1.5,LESS,0.478,1.5,0.522,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points,12.5,LESS,0.477,12.5,0.523,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_points_rebounds_assists,33.5,LESS,0.481,33.5,0.519,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_points,14.5,LESS,0.481,14.5,0.519,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Aaron Gordon,player_points,9.5,MORE,0.481,9.5,0.481,2,same line,-137.0,1.0
 nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_points_rebounds_assists,19.5,LESS,0.476,19.5,0.524,1,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_rebounds,7.5,LESS,0.473,7.5,0.527,2,same line,-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Deni Avdija,player_points,25.5,MORE,0.472,24.5,0.538,1,fit from 24.5 (sd 6.1),-137.0,1.0
-nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_points,25.5,MORE,0.468,24.5,0.518,2,fit from 24.5 (sd 7.9),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_rebounds,4.5,LESS,0.467,4.5,0.533,2,same line,-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Victor Wembanyama,player_points,32.5,MORE,0.463,31.5,0.501,2,fit from 31.5 (sd 10.4),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,James Harden,player_points,17.5,MORE,0.461,16.5,0.517,1,fit from 16.5 (sd 7.1),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Donovan Mitchell,player_points,25.5,MORE,0.438,24.5,0.488,1,fit from 24.5 (sd 7.9),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Evan Mobley,player_points,14.5,LESS,0.432,15.5,0.507,2,fit from 15.5 (sd 6.4),-137.0,1.0
-nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_rebounds,4.5,MORE,0.425,4.5,0.425,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_points,15.5,LESS,0.474,15.5,0.526,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Deni Avdija,player_points,25.5,MORE,0.473,24.5,0.539,2,fit from 24.5 (sd 6.1),-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Sidy Cissoko,player_rebounds,3.5,MORE,0.468,3.5,0.468,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_threes,1.5,LESS,0.467,1.5,0.533,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_rebounds,4.5,MORE,0.466,4.5,0.466,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Nikola Jokic,player_rebounds,11.5,MORE,0.466,11.5,0.466,2,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Donovan Clingan,player_points,13.5,MORE,0.465,12.5,0.535,2,fit from 12.5 (sd 5.7),-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Peyton Watson,player_points,10.5,LESS,0.463,10.5,0.537,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Scoot Henderson,player_rebounds,2.5,LESS,0.462,2.5,0.538,1,same line,-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Ja Morant,player_points,20.5,MORE,0.458,19.5,0.513,2,fit from 19.5 (sd 7.2),-137.0,1.0
+nba,Denver Nuggets@Portland Trail Blazers,2026-12-15T23:10-05:00,Jamal Murray,player_points,24.5,LESS,0.454,24.5,0.546,1,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Jarrett Allen,player_rebounds,7.5,LESS,0.438,7.5,0.562,2,same line,-137.0,1.0
+nba,San Antonio Spurs@Cleveland Cavaliers,2026-12-15T20:11-05:00,Sam Merrill,player_threes,1.5,LESS,0.435,1.5,0.565,1,same line,-137.0,1.0
