@@ -2,7 +2,7 @@
 p      = fair hit chance (no-vig consensus)
 odds   = DK American price BEFORE the boost (or Pick6 payout multiple with --mult)
 boost  = profit boost (0.30 = 30%)
-Prints EV, full/half/quarter Kelly to the penny, and how many repeats it takes to be ahead."""
+Prints EV, full/3-4/half/quarter Kelly to the penny, and how many repeats it takes to be ahead."""
 import argparse, math
 from statistics import NormalDist
 a = argparse.ArgumentParser()
@@ -17,7 +17,8 @@ ev = p*b - q
 kelly = max(0.0, ev / b)
 sd = math.sqrt(p*b*b + q - ev*ev)
 print(f"net odds after boost: +{b*100:.0f}   EV per $1: {ev*100:+.1f}%   per-bet SD: {sd:.2f}")
-for name, f in (('full Kelly', 1), ('half Kelly (default)', .5), ('quarter Kelly', .25)):
+# default raised to 3/4 Kelly on 2026-12-16 at the user's request (~94% of max growth vs 75% at half); never above full
+for name, f in (('full Kelly (cap)', 1), ('3/4 Kelly (default)', .75), ('half Kelly', .5), ('quarter Kelly', .25)):
     s = kelly*f*x.bank
     if x.max: s = min(s, x.max)
     print(f"{name:22s} {kelly*f*100:5.2f}% of bank = ${math.floor(s*100)/100:.2f}")
