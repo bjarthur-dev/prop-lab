@@ -9,7 +9,7 @@ a = argparse.ArgumentParser()
 a.add_argument('--bank', type=float, required=True); a.add_argument('--p', type=float, required=True)
 a.add_argument('--odds', type=float); a.add_argument('--mult', type=float, help='total payout multiple (Pick6 6x = 6)')
 a.add_argument('--boost', type=float, default=0.0); a.add_argument('--max', type=float, default=None)
-a.add_argument('--tier', default='B', choices=['A','B','C'], help='A=1.0 Kelly (promo-structural edge), B=0.75 (default), C=0.5 (thin/uncertain edge); see System/Boost Playbook.md rule 12')
+a.add_argument('--tier', default='B', choices=['A','B','C'], help='A=1.0, B=0.75 (default), C=0.5 Kelly; conditions in System/Boost Playbook.md v2 rule 12')
 x = a.parse_args()
 if x.mult: b = x.mult - 1
 else: b = (x.odds/100 if x.odds > 0 else 100/-x.odds) * (1 + x.boost)   # net profit per $1 after boost
