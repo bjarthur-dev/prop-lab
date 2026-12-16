@@ -39,3 +39,25 @@
 10. **Under lean (127k NBA lines, 6k NFL):** overs run below price: NBA PRA -3.0, points -1.3 (lines 15-25: -2.8), rebounds -1.1; NFL rush att -7.8, rush yds -4.0, rec -2.5, rec yds -1.8. Subtract before comparing to break-even.
 Full method doc: https://claude.ai/artifact/7rVxCQAw8tNy3LHkLnhXPB
 11. **Pick6 Extra Winnings (Dec 14):** Pick6 is peer-to-peer; base multiplier is the floor, pool share above it is paid as Extra Winnings. Our 11 real-money Pick6 wins: 2 paid extra, both Nov 5 TNF single-game LESS-heavy entries (#136 3-pick 5.4x base -> 9.28x paid; #137 2-pick 2.8x -> 6.45x), +$37.67 extra total; 0 extra on NBA multi-game and gimme nights. Log base_mult AND total paid on every Pick6 win. Target: NFL single-game slates with LESS picks on rush attempts / rush yards (under lean survives Pick6 voids: rush att -7.5, rush yds -2.7 matched-only).
+
+## Rule 12 — Stake sizing policy (set 2026-12-16, user request: grow a bit faster, every stake to the penny)
+
+Kelly fraction is applied to the full Kelly stake computed by `engine/stake.py` from the no-vig fair p. Use `--tier`.
+
+| Tier | Kelly | When (ALL conditions must hold) |
+|---|---|---|
+| **A** | 1.0 (hard cap) | Edge comes from the promo itself, not our p estimate: Pick6 gimme entries; profit boost ≥ 50% where every leg has ≥ 6 books at the exact line and book SD ≤ 0.02 |
+| **B** | 0.75 (default) | Normal boosted bet: 25–40% boost, or 50% boost not meeting tier A; every leg ≥ 5 books at the exact line, SD ≤ 0.035, line not moving against us since the last pull |
+| **C** | 0.5 | Any leg with only 4–5 books, line moved against us since last pull, edge relies on the under-lean only (no price edge), sports/markets with < 50 settled bets in our log (currently NHL, MMA, CBB props) |
+
+Hard rules:
+- Never above 1.0 Kelly. No "feel" overrides.
+- Night cap: total cash out ≤ 50% of cash balance (≤ 60% on a gimme night). Bonus bets and DK Dollars do not count toward the cap and are not sized by Kelly (use them in full on plus-money / near-even lines respectively).
+- Round DOWN to the cent. If the stake is below DK's minimum, skip. Pick6 is whole dollars: enter only if 1.0 Kelly ≥ $1, except gimme entries.
+- Same-night correlated bets (same player/game across slips) share one Kelly budget: size the group, then split.
+
+Review trigger (decides moving the default up or down):
+- After 100 settled cash bets logged from 2026-12-16 on, compute realized ROI ÷ predicted EV (from `ev_pct`) and average CLV.
+- Ratio ≥ 1.0 and CLV ≥ 0 → default B becomes 0.875; ≥ 1.0 again over the next 100 → 1.0.
+- Ratio 0.5–1.0 → stay at 0.75.
+- Ratio < 0.5 or CLV < 0 → default drops to 0.5 until the next review.

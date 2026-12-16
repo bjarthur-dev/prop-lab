@@ -9,6 +9,7 @@ a = argparse.ArgumentParser()
 a.add_argument('--bank', type=float, required=True); a.add_argument('--p', type=float, required=True)
 a.add_argument('--odds', type=float); a.add_argument('--mult', type=float, help='total payout multiple (Pick6 6x = 6)')
 a.add_argument('--boost', type=float, default=0.0); a.add_argument('--max', type=float, default=None)
+a.add_argument('--tier', default='B', choices=['A','B','C'], help='A=1.0 Kelly (promo-structural edge), B=0.75 (default), C=0.5 (thin/uncertain edge); see System/Boost Playbook.md rule 12')
 x = a.parse_args()
 if x.mult: b = x.mult - 1
 else: b = (x.odds/100 if x.odds > 0 else 100/-x.odds) * (1 + x.boost)   # net profit per $1 after boost
@@ -22,6 +23,10 @@ for name, f in (('full Kelly (cap)', 1), ('3/4 Kelly (default)', .75), ('half Ke
     s = kelly*f*x.bank
     if x.max: s = min(s, x.max)
     print(f"{name:22s} {kelly*f*100:5.2f}% of bank = ${math.floor(s*100)/100:.2f}")
+F = {'A': 1.0, 'B': .75, 'C': .5}[x.tier]
+st = kelly*F*x.bank
+if x.max: st = min(st, x.max)
+print(f"==> STAKE (tier {x.tier}, {F:g} Kelly): ${math.floor(st*100)/100:.2f}")
 if ev > 0:
     z = ev/sd
     for conf in (.75, .90, .95):
