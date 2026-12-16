@@ -1,27 +1,27 @@
 # Line Calibration
 
 Do the books' prices match what happens? Favourite's no-vig win chance (consensus of all books, Pinnacle 2x, FanDuel 1.5x) from the last saved snapshot before kickoff, vs. how often the favourite actually won.
-Games: 1560 (ncaab 1347, ncaaf 163, nfl 50). Data window: 2026-10-31 to 2026-12-13.
+Games: 1572 (ncaab 1358, ncaaf 163, nfl 51). Data window: 2026-10-31 to 2026-12-14.
 
 ## All sports
 | favourite priced | games | books said | actually won | gap (pts) | noise ± |
 |---|---|---|---|---|---|
-| (0.5, 0.6] | 352 | 54.7% | 47.4% | -7.3 | 2.7 |
-| (0.6, 0.7] | 287 | 64.6% | 67.6% | +3.0 | 2.8 |
-| (0.7, 0.8] | 241 | 74.7% | 73.9% | -0.9 | 2.8 |
+| (0.5, 0.6] | 358 | 54.7% | 47.5% | -7.2 | 2.6 |
+| (0.6, 0.7] | 289 | 64.7% | 67.8% | +3.2 | 2.8 |
+| (0.7, 0.8] | 242 | 74.7% | 73.6% | -1.2 | 2.8 |
 | (0.8, 0.9] | 247 | 85.2% | 85.0% | -0.2 | 2.3 |
-| (0.9, 1.0] | 433 | 95.4% | 98.8% | +3.4 | 1.0 |
-| **all** | 1560 | 75.8% | 75.4% | -0.3 | 1.0 |
+| (0.9, 1.0] | 436 | 95.5% | 98.9% | +3.4 | 1.0 |
+| **all** | 1572 | 75.7% | 75.4% | -0.3 | 1.0 |
 
 ## NCAAB
 | favourite priced | games | books said | actually won | gap (pts) | noise ± |
 |---|---|---|---|---|---|
-| (0.5, 0.6] | 301 | 54.6% | 46.2% | -8.4 | 2.9 |
-| (0.6, 0.7] | 227 | 64.7% | 67.0% | +2.2 | 3.2 |
-| (0.7, 0.8] | 189 | 74.9% | 70.9% | -4.0 | 3.2 |
+| (0.5, 0.6] | 307 | 54.6% | 46.3% | -8.3 | 2.8 |
+| (0.6, 0.7] | 228 | 64.7% | 67.1% | +2.4 | 3.2 |
+| (0.7, 0.8] | 190 | 75.0% | 70.5% | -4.4 | 3.1 |
 | (0.8, 0.9] | 206 | 85.3% | 85.9% | +0.6 | 2.5 |
-| (0.9, 1.0] | 424 | 95.5% | 98.8% | +3.3 | 1.0 |
-| **all** | 1347 | 76.7% | 75.8% | -0.9 | 1.1 |
+| (0.9, 1.0] | 427 | 95.5% | 98.8% | +3.3 | 1.0 |
+| **all** | 1358 | 76.7% | 75.7% | -1.0 | 1.1 |
 
 ## NCAAF
 | favourite priced | games | books said | actually won | gap (pts) | noise ± |
@@ -37,10 +37,10 @@ Games: 1560 (ncaab 1347, ncaaf 163, nfl 50). Data window: 2026-10-31 to 2026-12-
 | favourite priced | games | books said | actually won | gap (pts) | noise ± |
 |---|---|---|---|---|---|
 | (0.5, 0.6] | 12 | 56.0% | 33.3% | -22.7 | 14.3 |
-| (0.6, 0.7] | 18 | 65.2% | 66.7% | +1.5 | 11.2 |
+| (0.6, 0.7] | 19 | 65.4% | 68.4% | +3.0 | 10.9 |
 | (0.7, 0.8] | 15 | 73.7% | 80.0% | +6.3 | 11.4 |
 | (0.8, 0.9] | 3 | 84.3% | 100.0% | +15.7 | 21.0 |
 | (0.9, 1.0] | 2 | 91.5% | 100.0% | +8.5 | 19.7 |
-| **all** | 50 | 67.7% | 66.0% | -1.7 | 6.5 |
+| **all** | 51 | 67.8% | 66.7% | -1.1 | 6.4 |
 
 Gap within about 2x the noise column = the prices were right. Small samples: re-run as data grows (results.yml).
