@@ -24,7 +24,7 @@ Opening = first saved snapshot, closing = last saved snapshot before start (no-v
 
 Read: if 'that side won' beats 'open said' by more than ~2x noise, line moves carry information -> bet early with the move / avoid betting against it. If close is more accurate than open, our prices should always come from the latest snapshot.
 ## NBA props by implied mean (line changes included)
-17210 player-stat-days with an open and a close snapshot (median gap 6.5 h).
+17220 player-stat-days with an open and a close snapshot (median gap 6.5 h).
 Average miss: open mean 3.08, close mean 3.07 (close more accurate).
 
 ### Found on (Oct 24 - Nov 14)
@@ -44,21 +44,21 @@ Average miss: open mean 3.08, close mean 3.07 (close more accurate).
 | ALL | 0.75-1.5 | 251 | 1.02 | +1.36 ± 0.44 | 133% |
 | ALL | 1.5-99 | 111 | 2.32 | +1.47 ± 0.73 | 63% |
 
-### Forward test (from Nov 15, 10737 so far)
+### Forward test (from Nov 15, 10747 so far)
 | stat | mean moved by | n | avg move | result vs open, in move direction | share of move realised |
 |---|---|---|---|---|---|
 | 3pm | 0.25-0.75 | 38 | 0.33 | +0.61 ± 0.30 | 184% |
 | ast | 0.25-0.75 | 229 | 0.38 | +0.53 ± 0.15 | 140% |
 | ast | 0.75-1.5 | 25 | 0.92 | +0.71 ± 0.64 | 77% |
-| pra | 0.25-0.75 | 472 | 0.46 | +0.26 ± 0.37 | 56% |
+| pra | 0.25-0.75 | 473 | 0.46 | +0.23 ± 0.37 | 49% |
 | pra | 0.75-1.5 | 176 | 0.99 | +1.17 ± 0.57 | 118% |
 | pra | 1.5-99 | 56 | 2.34 | +3.35 ± 1.07 | 143% |
-| pts | 0.25-0.75 | 606 | 0.46 | +0.11 ± 0.26 | 23% |
+| pts | 0.25-0.75 | 608 | 0.46 | +0.10 ± 0.26 | 21% |
 | pts | 0.75-1.5 | 301 | 1.00 | +0.99 ± 0.40 | 99% |
 | pts | 1.5-99 | 72 | 2.11 | +2.35 ± 0.76 | 111% |
 | reb | 0.25-0.75 | 320 | 0.38 | +0.30 ± 0.16 | 79% |
 | reb | 0.75-1.5 | 27 | 0.95 | +0.49 ± 0.65 | 51% |
-| ALL | 0.25-0.75 | 1665 | 0.43 | +0.26 ± 0.15 | 59% |
+| ALL | 0.25-0.75 | 1668 | 0.43 | +0.24 ± 0.15 | 57% |
 | ALL | 0.75-1.5 | 529 | 0.99 | +1.01 ± 0.30 | 102% |
 | ALL | 1.5-99 | 132 | 2.20 | +2.77 ± 0.62 | 126% |
 
