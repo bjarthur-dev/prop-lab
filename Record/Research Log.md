@@ -29,3 +29,19 @@
 - Clean base gaps confirm: pass yds over +4.5 (+4.6/+4.3), rush att under −7.0 (−6.1/−7.7), rush yds under −2.9, receptions/rec yds ≈ 0.
 - Clean context (30 cells, ≈0.4 pass by chance; offense_pct excluded as look-ahead): underdog RB rush yds −6.1 extra (z −2.7) ✅; **WR/TE target share down ≥5 pts → rec yds over +11.5 extra (z 5.2, both halves)** ✅ = market overreacts to a 2-game dip; RB carry share up → rush yds over +6.5 (z 2.7, H2 only +0.9) ⚠️.
 - Adopted in rule 4 at half size. Scripts: engine/nfl/calib_v2.py, engine/nfl/context2.py. Opponent-defense (rolling yards allowed) showed nothing (0 survivors).
+
+
+## 2026-12-17 (round 4) NBA regular teammate (≥28 min) missing today
+| market                         |   teammate_out |    n |   extra |     z |   H1 |   H2 |
+|:-------------------------------|---------------:|-----:|--------:|------:|-----:|-----:|
+| player_assists                 |              0 | 2181 |    -0.7 | -0.63 | -2.7 |  1.9 |
+| player_assists                 |              1 |  552 |     2.7 |  1.26 |  5.6 |  0.5 |
+| player_points                  |              0 | 3091 |    -1.1 | -1.23 | -2.7 |  0.9 |
+| player_points                  |              1 |  832 |     4.1 |  2.38 |  5.1 |  3.4 |
+| player_points_rebounds_assists |              0 | 1622 |    -1.7 | -1.36 | -4   | -0.3 |
+| player_points_rebounds_assists |              1 |  523 |     5.2 |  2.39 |  7   |  4   |
+| player_rebounds                |              0 | 2728 |    -0.3 | -0.31 | -1.3 |  1.1 |
+| player_rebounds                |              1 |  729 |     1.1 |  0.61 |  2.8 | -0.3 |
+| player_threes                  |              0 | 2120 |    -0.8 | -0.7  | -0.9 | -0.6 |
+| player_threes                  |              1 |  569 |     2.8 |  1.35 |  6.7 | -0.2 |
+Adopted: points/PRA over +0.02 when a >=28-min teammate is out; under lean skipped. Just under the z 2.5 bar, so small and tiebreaker-only.
