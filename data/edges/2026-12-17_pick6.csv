@@ -1,161 +1,177 @@
 sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Oronde Gadsden II,player_reception_yds,8.5,LESS,0.586,7.5,0.499,2,fit from 7.5 (sd 4.7),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_reception_yds,8.5,LESS,0.572,7.5,0.513,1,fit from 7.5 (sd 4.7),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Kaelon Black,player_rush_yds,32.5,LESS,0.563,29.5,0.511,1,fit from 29.5 (sd 16.2),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,David Njoku,player_reception_yds,24.5,LESS,0.562,21.5,0.528,1,fit from 21.5 (sd 13.3),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Quentin Johnston,player_reception_yds,48.5,LESS,0.551,44.5,0.506,1,fit from 44.5 (sd 27.6),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_rebounds,8.5,LESS,0.542,8.5,0.458,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Corey Kispert,player_points,10.5,LESS,0.582,8.5,0.529,1,fit from 8.5 (sd 7.2),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_rush_yds,8.5,LESS,0.578,7.5,0.518,1,fit from 7.5 (sd 4.1),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_reception_yds,8.5,LESS,0.563,7.5,0.523,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_threes,2.5,MORE,0.557,2.5,0.557,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_points,11.5,LESS,0.546,10.5,0.524,2,fit from 10.5 (sd 5.7),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Andrew Nembhard,player_rebounds,2.5,LESS,0.543,2.5,0.457,1,same line,-137.0,1.0
 nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Brock Purdy,player_rush_yds,18.5,LESS,0.541,17.5,0.5,1,fit from 17.5 (sd 9.6),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_points,16.5,LESS,0.54,15.5,0.533,2,fit from 15.5 (sd 5.5),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keenan Allen,player_reception_yds,37.5,LESS,0.54,34.5,0.516,1,fit from 34.5 (sd 21.4),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_rebounds,11.5,MORE,0.539,11.5,0.539,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_assists,2.5,LESS,0.538,2.5,0.462,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Andrew Nembhard,player_rebounds,2.5,LESS,0.538,2.5,0.462,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_points,13.5,MORE,0.536,14.5,0.469,2,fit from 14.5 (sd 6.0),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_points,12.5,LESS,0.535,12.5,0.465,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_rush_yds,64.5,LESS,0.535,61.5,0.5,2,fit from 61.5 (sd 33.8),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ivica Zubac,player_rebounds,10.5,MORE,0.534,11.5,0.432,2,fit from 11.5 (sd 3.9),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_points,10.5,MORE,0.534,10.5,0.534,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Toumani Camara,player_points,14.5,LESS,0.531,13.5,0.527,2,fit from 13.5 (sd 6.9),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_points,11.5,MORE,0.53,11.5,0.53,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Justin Herbert,player_rush_yds,25.5,LESS,0.53,24.5,0.5,1,fit from 24.5 (sd 13.5),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Pascal Siakam,player_points,21.5,MORE,0.529,22.5,0.467,2,fit from 22.5 (sd 6.4),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_points,9.5,MORE,0.528,9.5,0.528,1,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nickeil Alexander-Walker,player_points,21.5,MORE,0.528,21.5,0.528,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_assists,2.5,LESS,0.528,2.5,0.472,1,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_points,10.5,MORE,0.526,10.5,0.526,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,George Kittle,player_reception_yds,56.5,LESS,0.524,54.5,0.5,1,fit from 54.5 (sd 33.8),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_assists,6.5,LESS,0.536,6.5,0.464,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nickeil Alexander-Walker,player_points,22.5,LESS,0.535,21.5,0.529,1,fit from 21.5 (sd 6.3),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Quentin Johnston,player_reception_yds,39.5,LESS,0.534,37.5,0.5,1,fit from 37.5 (sd 23.2),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Tyrese Maxey,player_points,22.5,MORE,0.533,22.5,0.533,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_points,10.5,MORE,0.532,10.5,0.532,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Justin Herbert,player_rush_yds,25.5,LESS,0.532,24.5,0.498,2,fit from 24.5 (sd 13.5),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_points,12.5,LESS,0.531,12.5,0.469,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Toumani Camara,player_points,13.5,MORE,0.531,13.5,0.531,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,David Njoku,player_reception_yds,22.5,LESS,0.531,21.5,0.499,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_rebounds,11.5,MORE,0.529,11.5,0.529,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Luguentz Dort,player_rebounds,3.5,LESS,0.529,3.5,0.471,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ivica Zubac,player_rebounds,10.5,MORE,0.527,11.5,0.425,2,fit from 11.5 (sd 3.9),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_points,16.5,LESS,0.525,16.5,0.475,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_points_rebounds_assists,17.5,LESS,0.524,17.5,0.476,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Mike Evans,player_reception_yds,55.5,LESS,0.524,53.5,0.5,1,fit from 53.5 (sd 33.2),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_threes,2.5,MORE,0.524,2.5,0.524,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_rush_yds,63.5,LESS,0.524,61.5,0.5,2,fit from 61.5 (sd 33.8),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Justin Herbert,player_pass_yds,225.5,LESS,0.524,218.5,0.529,1,fit from 218.5 (sd 52.4),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_threes,2.5,MORE,0.523,2.5,0.523,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Kaelon Black,player_rush_yds,33.5,LESS,0.522,32.5,0.5,1,fit from 32.5 (sd 17.9),-137.0,1.0
 nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Toumani Camara,player_rebounds,4.5,MORE,0.521,4.5,0.521,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_threes,2.5,MORE,0.521,2.5,0.521,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_points,14.5,LESS,0.52,14.5,0.48,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_points,9.5,MORE,0.519,9.5,0.519,1,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Anfernee Simons,player_threes,1.5,MORE,0.519,1.5,0.519,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_reception_yds,34.5,LESS,0.519,33.5,0.5,1,fit from 33.5 (sd 20.8),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_rebounds,6.5,MORE,0.519,6.5,0.519,2,same line,-137.0,1.0
 nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ivica Zubac,player_points_rebounds_assists,27.5,LESS,0.519,27.5,0.481,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Naji Marshall,player_points,12.5,LESS,0.518,11.5,0.534,2,fit from 11.5 (sd 7.7),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_points,16.5,LESS,0.518,16.5,0.482,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,George Kittle,player_reception_yds,55.5,LESS,0.518,53.5,0.506,1,fit from 53.5 (sd 33.2),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_points,11.5,MORE,0.518,11.5,0.518,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_reception_yds,39.5,LESS,0.517,38.5,0.5,1,fit from 38.5 (sd 23.9),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Obi Toppin,player_points,9.5,MORE,0.517,9.5,0.517,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Cameron Johnson,player_points,12.5,MORE,0.516,12.5,0.516,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Kingston Flemings,player_points,12.5,LESS,0.516,12.5,0.484,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keaton Mitchell,player_rush_yds,5.5,LESS,0.515,5.5,0.485,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_threes,1.5,LESS,0.515,1.5,0.485,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_reception_yds,40.5,LESS,0.514,39.5,0.502,2,fit from 39.5 (sd 24.5),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_points,23.5,MORE,0.514,23.5,0.514,1,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Luguentz Dort,player_rebounds,3.5,LESS,0.514,3.5,0.486,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_points_rebounds_assists,26.5,LESS,0.514,26.5,0.486,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keenan Allen,player_reception_yds,36.5,LESS,0.515,34.5,0.523,1,fit from 34.5 (sd 21.4),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keaton Mitchell,player_rush_yds,4.5,LESS,0.515,4.5,0.485,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Naji Marshall,player_points,12.5,LESS,0.515,11.5,0.536,2,fit from 11.5 (sd 7.7),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_assists,2.5,MORE,0.515,2.5,0.515,1,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_assists,2.5,LESS,0.515,2.5,0.485,1,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_points,12.5,MORE,0.515,12.5,0.515,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,DeMar DeRozan,player_points,11.5,LESS,0.515,11.5,0.485,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_threes,1.5,LESS,0.514,1.5,0.486,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Tyrese Maxey,player_points_rebounds_assists,31.5,MORE,0.514,31.5,0.514,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_points,13.5,LESS,0.514,12.5,0.546,1,fit from 12.5 (sd 6.6),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_points_rebounds_assists,26.5,LESS,0.514,26.5,0.486,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_rebounds,7.5,LESS,0.514,7.5,0.486,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_rush_yds,55.5,LESS,0.513,54.5,0.5,1,fit from 54.5 (sd 30.0),-137.0,1.0
 nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Kaelon Black,player_rush_attempts,7.5,MORE,0.513,7.5,0.513,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_rush_yds,53.5,MORE,0.513,54.5,0.5,1,fit from 54.5 (sd 30.0),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_rebounds,7.5,LESS,0.512,7.5,0.488,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_points_rebounds_assists,33.5,MORE,0.512,33.5,0.512,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Obi Toppin,player_points,10.5,LESS,0.512,10.5,0.488,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_reception_yds,32.5,LESS,0.512,31.5,0.509,1,fit from 31.5 (sd 19.5),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Aaron Nesmith,player_points,13.5,LESS,0.512,13.5,0.488,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_points,20.5,LESS,0.511,19.5,0.537,1,fit from 19.5 (sd 8.4),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_points,27.5,MORE,0.511,27.5,0.511,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Ladd McConkey,player_reception_yds,65.5,LESS,0.51,64.5,0.5,1,fit from 64.5 (sd 40.0),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_rebounds,6.5,MORE,0.51,6.5,0.51,1,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_rebounds,8.5,LESS,0.51,8.5,0.49,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_points,16.5,LESS,0.51,16.5,0.49,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_points_rebounds_assists,22.5,MORE,0.51,22.5,0.51,1,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_points,12.5,MORE,0.51,12.5,0.51,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_points,27.5,LESS,0.509,27.5,0.491,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Tyrese Maxey,player_points,23.5,LESS,0.509,22.5,0.55,2,fit from 22.5 (sd 6.7),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_threes,1.5,MORE,0.508,1.5,0.508,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Sidy Cissoko,player_rebounds,3.5,LESS,0.508,3.5,0.492,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_points,20.5,LESS,0.507,20.5,0.493,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_points_rebounds_assists,18.5,MORE,0.506,18.5,0.506,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_points,20.5,LESS,0.509,20.5,0.491,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Luguentz Dort,player_assists,1.5,LESS,0.508,1.5,0.492,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points,12.5,LESS,0.507,12.5,0.493,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Pascal Siakam,player_points,21.5,MORE,0.507,21.5,0.507,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_threes,1.5,LESS,0.507,1.5,0.493,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_rebounds,4.5,LESS,0.507,4.5,0.493,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Naji Marshall,player_points_rebounds_assists,18.5,MORE,0.506,18.5,0.506,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_points_rebounds_assists,18.5,MORE,0.506,18.5,0.506,1,same line,-137.0,1.0
 nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_points_rebounds_assists,19.5,MORE,0.506,19.5,0.506,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_rebounds,4.5,LESS,0.505,4.5,0.495,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,DeMar DeRozan,player_points,11.5,LESS,0.505,11.5,0.495,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Aaron Nesmith,player_points,13.5,MORE,0.504,13.5,0.504,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_points,23.5,MORE,0.505,23.5,0.505,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nikola Jokic,player_points,25.5,MORE,0.505,25.5,0.505,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_threes,1.5,MORE,0.505,1.5,0.505,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nickeil Alexander-Walker,player_points_rebounds_assists,28.5,MORE,0.504,28.5,0.504,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_rebounds,8.5,LESS,0.504,8.5,0.496,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points,12.5,LESS,0.504,12.5,0.496,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Deni Avdija,player_points,25.5,LESS,0.503,25.5,0.497,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_points_rebounds_assists,30.5,MORE,0.503,30.5,0.503,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Sidy Cissoko,player_rebounds,3.5,LESS,0.504,3.5,0.496,1,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nikola Jokic,player_points_rebounds_assists,46.5,MORE,0.503,46.5,0.503,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_threes,1.5,LESS,0.503,1.5,0.497,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_rebounds,8.5,LESS,0.503,8.5,0.497,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_points_rebounds_assists,30.5,MORE,0.503,30.5,0.503,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_points_rebounds_assists,33.5,LESS,0.503,33.5,0.497,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Ladd McConkey,player_reception_yds,66.5,LESS,0.502,66.5,0.498,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nikola Jokic,player_points,25.5,LESS,0.502,24.5,0.548,1,fit from 24.5 (sd 8.0),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Charlie Kolar,player_reception_yds,8.5,LESS,0.501,8.5,0.499,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Deni Avdija,player_points,25.5,LESS,0.502,25.5,0.498,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_points,13.5,LESS,0.501,13.5,0.499,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Mike Evans,player_reception_yds,53.5,LESS,0.501,53.5,0.499,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Brock Purdy,player_pass_yds,259.5,MORE,0.501,256.5,0.521,1,fit from 256.5 (sd 61.6),-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_points_rebounds_assists,42.5,LESS,0.501,42.5,0.499,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points_rebounds_assists,22.5,LESS,0.5,22.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_rush_yds,7.5,LESS,0.5,7.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Oronde Gadsden II,player_reception_yds,7.5,LESS,0.501,7.5,0.499,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Charlie Kolar,player_reception_yds,6.5,LESS,0.5,6.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Charlie Kolar,player_reception_yds,6.5,MORE,0.5,6.5,0.5,1,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Cameron Johnson,player_points_rebounds_assists,18.5,LESS,0.5,18.5,0.5,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points_rebounds_assists,22.5,MORE,0.5,22.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_rush_yds,7.5,MORE,0.5,7.5,0.5,1,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Cameron Johnson,player_points_rebounds_assists,18.5,MORE,0.5,18.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Charlie Kolar,player_reception_yds,8.5,MORE,0.499,8.5,0.499,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points_rebounds_assists,22.5,LESS,0.5,22.5,0.5,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points_rebounds_assists,22.5,MORE,0.5,22.5,0.5,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_threes,1.5,MORE,0.5,1.5,0.5,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_threes,1.5,LESS,0.5,1.5,0.5,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Brock Purdy,player_pass_yds,259.5,LESS,0.499,256.5,0.521,1,fit from 256.5 (sd 61.6),-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_points_rebounds_assists,42.5,MORE,0.499,42.5,0.499,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Ladd McConkey,player_reception_yds,66.5,MORE,0.498,66.5,0.498,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nikola Jokic,player_points,25.5,MORE,0.498,24.5,0.548,1,fit from 24.5 (sd 8.0),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nikola Jokic,player_points_rebounds_assists,46.5,LESS,0.497,46.5,0.503,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Mike Evans,player_reception_yds,53.5,MORE,0.499,53.5,0.499,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Oronde Gadsden II,player_reception_yds,7.5,MORE,0.499,7.5,0.499,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_points,13.5,MORE,0.499,13.5,0.499,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Deni Avdija,player_points,25.5,MORE,0.498,25.5,0.498,2,same line,-137.0,1.0
 nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_points_rebounds_assists,30.5,LESS,0.497,30.5,0.503,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_points_rebounds_assists,33.5,MORE,0.497,33.5,0.497,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_threes,1.5,MORE,0.497,1.5,0.497,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Deni Avdija,player_points,25.5,MORE,0.497,25.5,0.497,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Aaron Nesmith,player_points,13.5,LESS,0.496,13.5,0.504,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nikola Jokic,player_points_rebounds_assists,46.5,LESS,0.497,46.5,0.503,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_rebounds,8.5,MORE,0.497,8.5,0.497,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Sidy Cissoko,player_rebounds,3.5,MORE,0.496,3.5,0.496,1,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nickeil Alexander-Walker,player_points_rebounds_assists,28.5,LESS,0.496,28.5,0.504,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_rebounds,8.5,MORE,0.496,8.5,0.496,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points,12.5,MORE,0.496,12.5,0.496,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,DeMar DeRozan,player_points,11.5,MORE,0.495,11.5,0.495,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_rebounds,4.5,MORE,0.495,4.5,0.495,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Naji Marshall,player_points_rebounds_assists,18.5,LESS,0.494,18.5,0.506,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_points_rebounds_assists,19.5,LESS,0.494,19.5,0.506,1,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nikola Jokic,player_points,25.5,LESS,0.495,25.5,0.505,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_points,23.5,LESS,0.495,23.5,0.505,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_threes,1.5,LESS,0.495,1.5,0.505,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_points_rebounds_assists,18.5,LESS,0.494,18.5,0.506,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_points,20.5,MORE,0.493,20.5,0.493,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_threes,1.5,LESS,0.492,1.5,0.508,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Sidy Cissoko,player_rebounds,3.5,MORE,0.492,3.5,0.492,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Tyrese Maxey,player_points,23.5,MORE,0.491,22.5,0.55,2,fit from 22.5 (sd 6.7),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_points,27.5,MORE,0.491,27.5,0.491,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_points,12.5,LESS,0.49,12.5,0.51,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_points_rebounds_assists,19.5,LESS,0.494,19.5,0.506,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Naji Marshall,player_points_rebounds_assists,18.5,LESS,0.494,18.5,0.506,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Pascal Siakam,player_points,21.5,LESS,0.493,21.5,0.507,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_threes,1.5,MORE,0.493,1.5,0.493,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_points,12.5,MORE,0.493,12.5,0.493,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_rebounds,4.5,MORE,0.493,4.5,0.493,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Luguentz Dort,player_assists,1.5,MORE,0.492,1.5,0.492,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_points,20.5,MORE,0.491,20.5,0.491,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_points_rebounds_assists,22.5,LESS,0.49,22.5,0.51,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Ladd McConkey,player_reception_yds,65.5,MORE,0.49,64.5,0.5,1,fit from 64.5 (sd 40.0),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_points,16.5,MORE,0.49,16.5,0.49,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_rebounds,8.5,MORE,0.49,8.5,0.49,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_rebounds,6.5,LESS,0.49,6.5,0.51,1,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Joel Embiid,player_points,20.5,MORE,0.489,19.5,0.537,1,fit from 19.5 (sd 8.4),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_points,27.5,LESS,0.489,27.5,0.511,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_reception_yds,32.5,MORE,0.488,31.5,0.509,1,fit from 31.5 (sd 19.5),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Aaron Nesmith,player_points,13.5,MORE,0.488,13.5,0.488,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_points_rebounds_assists,33.5,LESS,0.488,33.5,0.512,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Obi Toppin,player_points,10.5,MORE,0.488,10.5,0.488,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_rebounds,7.5,MORE,0.488,7.5,0.488,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_rush_yds,53.5,LESS,0.487,54.5,0.5,1,fit from 54.5 (sd 30.0),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_rush_yds,55.5,MORE,0.487,54.5,0.5,1,fit from 54.5 (sd 30.0),-137.0,1.0
 nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Kaelon Black,player_rush_attempts,7.5,LESS,0.487,7.5,0.513,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Tyrese Maxey,player_points_rebounds_assists,31.5,LESS,0.486,31.5,0.514,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Kelly Oubre Jr.,player_points,13.5,MORE,0.486,12.5,0.546,1,fit from 12.5 (sd 6.6),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Luguentz Dort,player_rebounds,3.5,MORE,0.486,3.5,0.486,1,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_points,23.5,LESS,0.486,23.5,0.514,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_threes,1.5,MORE,0.486,1.5,0.486,2,same line,-137.0,1.0
 nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_points_rebounds_assists,26.5,MORE,0.486,26.5,0.486,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_reception_yds,40.5,MORE,0.486,39.5,0.502,2,fit from 39.5 (sd 24.5),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_threes,1.5,MORE,0.485,1.5,0.485,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keaton Mitchell,player_rush_yds,5.5,MORE,0.485,5.5,0.485,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Kingston Flemings,player_points,12.5,MORE,0.484,12.5,0.484,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Tyrese Maxey,player_points_rebounds_assists,31.5,LESS,0.486,31.5,0.514,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Daniel Gafford,player_rebounds,7.5,MORE,0.486,7.5,0.486,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_assists,2.5,LESS,0.485,2.5,0.515,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keenan Allen,player_reception_yds,36.5,MORE,0.485,34.5,0.523,1,fit from 34.5 (sd 21.4),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keaton Mitchell,player_rush_yds,4.5,MORE,0.485,4.5,0.485,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Naji Marshall,player_points,12.5,MORE,0.485,11.5,0.536,2,fit from 11.5 (sd 7.7),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,DeMar DeRozan,player_points,11.5,MORE,0.485,11.5,0.485,2,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_assists,2.5,MORE,0.485,2.5,0.485,1,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_points,12.5,LESS,0.485,12.5,0.515,2,same line,-137.0,1.0
 nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Cameron Johnson,player_points,12.5,LESS,0.484,12.5,0.516,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Naji Marshall,player_points,12.5,MORE,0.482,11.5,0.534,2,fit from 11.5 (sd 7.7),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_points,16.5,MORE,0.482,16.5,0.482,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_reception_yds,34.5,MORE,0.481,33.5,0.5,1,fit from 33.5 (sd 20.8),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ivica Zubac,player_points_rebounds_assists,27.5,MORE,0.481,27.5,0.481,1,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Kingston Flemings,player_points,12.5,MORE,0.484,12.5,0.484,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_reception_yds,39.5,MORE,0.483,38.5,0.5,1,fit from 38.5 (sd 23.9),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Obi Toppin,player_points,9.5,LESS,0.483,9.5,0.517,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,George Kittle,player_reception_yds,55.5,MORE,0.482,53.5,0.506,1,fit from 53.5 (sd 33.2),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_points,11.5,LESS,0.482,11.5,0.518,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_points,9.5,LESS,0.481,9.5,0.519,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Cooper Flagg,player_rebounds,6.5,LESS,0.481,6.5,0.519,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Anfernee Simons,player_threes,1.5,LESS,0.481,1.5,0.519,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ivica Zubac,player_points_rebounds_assists,27.5,MORE,0.481,27.5,0.481,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_points,14.5,MORE,0.48,14.5,0.48,2,same line,-137.0,1.0
 nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Toumani Camara,player_rebounds,4.5,LESS,0.479,4.5,0.521,2,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_threes,2.5,LESS,0.479,2.5,0.521,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Kaelon Black,player_rush_yds,33.5,MORE,0.478,32.5,0.5,1,fit from 32.5 (sd 17.9),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Jamal Murray,player_threes,2.5,LESS,0.477,2.5,0.523,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_points_rebounds_assists,17.5,MORE,0.476,17.5,0.476,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,George Kittle,player_reception_yds,56.5,MORE,0.476,54.5,0.5,1,fit from 54.5 (sd 33.8),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_threes,2.5,LESS,0.476,2.5,0.524,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Mike Evans,player_reception_yds,55.5,MORE,0.476,53.5,0.5,1,fit from 53.5 (sd 33.2),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_points,10.5,LESS,0.474,10.5,0.526,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Morez Johnson Jr.,player_points,9.5,LESS,0.472,9.5,0.528,1,same line,-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nickeil Alexander-Walker,player_points,21.5,LESS,0.472,21.5,0.528,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_assists,2.5,MORE,0.472,2.5,0.472,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Pascal Siakam,player_points,21.5,LESS,0.471,22.5,0.467,2,fit from 22.5 (sd 6.4),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Justin Herbert,player_rush_yds,25.5,MORE,0.47,24.5,0.5,1,fit from 24.5 (sd 13.5),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_points,11.5,LESS,0.47,11.5,0.53,2,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Toumani Camara,player_points,14.5,MORE,0.469,13.5,0.527,2,fit from 13.5 (sd 6.9),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ivica Zubac,player_rebounds,10.5,LESS,0.466,11.5,0.432,2,fit from 11.5 (sd 3.9),-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_points,10.5,LESS,0.466,10.5,0.534,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_points,12.5,MORE,0.465,12.5,0.465,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_rush_yds,64.5,MORE,0.465,61.5,0.5,2,fit from 61.5 (sd 33.8),-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Scoot Henderson,player_points,13.5,LESS,0.464,14.5,0.469,2,fit from 14.5 (sd 6.0),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Christian Braun,player_assists,2.5,MORE,0.462,2.5,0.462,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Andrew Nembhard,player_rebounds,2.5,MORE,0.462,2.5,0.462,1,same line,-137.0,1.0
-nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_rebounds,11.5,LESS,0.461,11.5,0.539,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,LeBron James,player_points,16.5,MORE,0.46,15.5,0.533,2,fit from 15.5 (sd 5.5),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Keenan Allen,player_reception_yds,37.5,MORE,0.46,34.5,0.516,1,fit from 34.5 (sd 21.4),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Justin Herbert,player_pass_yds,225.5,MORE,0.476,218.5,0.529,1,fit from 218.5 (sd 52.4),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Christian McCaffrey,player_rush_yds,63.5,MORE,0.476,61.5,0.5,2,fit from 61.5 (sd 33.8),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_points,16.5,MORE,0.475,16.5,0.475,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ivica Zubac,player_rebounds,10.5,LESS,0.473,11.5,0.425,2,fit from 11.5 (sd 3.9),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Luguentz Dort,player_rebounds,3.5,MORE,0.471,3.5,0.471,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Donovan Clingan,player_rebounds,11.5,LESS,0.471,11.5,0.529,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Toumani Camara,player_points,13.5,LESS,0.469,13.5,0.531,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,David Njoku,player_reception_yds,22.5,MORE,0.469,21.5,0.499,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,VJ Edgecombe,player_points,12.5,MORE,0.469,12.5,0.469,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Zaccharie Risacher,player_points,10.5,LESS,0.468,10.5,0.532,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Justin Herbert,player_rush_yds,25.5,MORE,0.468,24.5,0.498,2,fit from 24.5 (sd 13.5),-137.0,1.0
+nba,Dallas Mavericks@Philadelphia 76ers,2026-12-17T19:10-05:00,Tyrese Maxey,player_points,22.5,LESS,0.467,22.5,0.533,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Quentin Johnston,player_reception_yds,39.5,MORE,0.466,37.5,0.5,1,fit from 37.5 (sd 23.2),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Nickeil Alexander-Walker,player_points,22.5,MORE,0.465,21.5,0.529,1,fit from 21.5 (sd 6.3),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Ja Morant,player_assists,6.5,MORE,0.464,6.5,0.464,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Brock Purdy,player_rush_yds,18.5,MORE,0.459,17.5,0.5,1,fit from 17.5 (sd 9.6),-137.0,1.0
-nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_rebounds,8.5,MORE,0.458,8.5,0.458,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Quentin Johnston,player_reception_yds,48.5,MORE,0.449,44.5,0.506,1,fit from 44.5 (sd 27.6),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,David Njoku,player_reception_yds,24.5,MORE,0.438,21.5,0.528,1,fit from 21.5 (sd 13.3),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Kaelon Black,player_rush_yds,32.5,MORE,0.437,29.5,0.511,1,fit from 29.5 (sd 16.2),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_reception_yds,8.5,MORE,0.428,7.5,0.513,1,fit from 7.5 (sd 4.7),-137.0,1.0
-nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Oronde Gadsden II,player_reception_yds,8.5,MORE,0.414,7.5,0.499,2,fit from 7.5 (sd 4.7),-137.0,1.0
+nba,Portland Trail Blazers@Indiana Pacers,2026-12-17T19:10-05:00,Andrew Nembhard,player_rebounds,2.5,MORE,0.457,2.5,0.457,1,same line,-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Dyson Daniels,player_points,11.5,MORE,0.454,10.5,0.524,2,fit from 10.5 (sd 5.7),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Aaron Wiggins,player_threes,2.5,LESS,0.443,2.5,0.557,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Omarion Hampton,player_reception_yds,8.5,MORE,0.437,7.5,0.523,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,San Francisco 49ers@Los Angeles Chargers,2026-12-17T20:15-05:00,Deebo Samuel,player_rush_yds,8.5,MORE,0.422,7.5,0.518,1,fit from 7.5 (sd 4.1),-137.0,1.0
+nba,Atlanta Hawks@Denver Nuggets,2026-12-17T21:10-05:00,Corey Kispert,player_points,10.5,MORE,0.418,8.5,0.529,1,fit from 8.5 (sd 7.2),-137.0,1.0
