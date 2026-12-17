@@ -23,3 +23,9 @@
 - NBA: teammate-out usage bumps (injury report) vs prop line.
 - Pick6: log base vs paid multiplier on every win to model Extra Winnings by slate size and pick mix.
 - Forward tracking: every logged bet stores spread, total, form gap, line move at placement (context columns) so our own results become test data.
+
+## 2026-12-17 (round 3)
+- Downloaded nflverse snap counts (GitHub) → exact void handling: a prop counts only if the player had ≥1 offensive snap. 6,898 of 6,976 lines kept; the zero-touch bias was small (78 lines).
+- Clean base gaps confirm: pass yds over +4.5 (+4.6/+4.3), rush att under −7.0 (−6.1/−7.7), rush yds under −2.9, receptions/rec yds ≈ 0.
+- Clean context (30 cells, ≈0.4 pass by chance; offense_pct excluded as look-ahead): underdog RB rush yds −6.1 extra (z −2.7) ✅; **WR/TE target share down ≥5 pts → rec yds over +11.5 extra (z 5.2, both halves)** ✅ = market overreacts to a 2-game dip; RB carry share up → rush yds over +6.5 (z 2.7, H2 only +0.9) ⚠️.
+- Adopted in rule 4 at half size. Scripts: engine/nfl/calib_v2.py, engine/nfl/context2.py. Opponent-defense (rolling yards allowed) showed nothing (0 survivors).

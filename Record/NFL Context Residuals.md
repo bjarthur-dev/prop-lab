@@ -93,3 +93,34 @@
 ## Adopted
 - Underdog RB (team +3.5 or more): rush yards under +0.04, rush attempts under +0.04 on top of rule 4 (both halves −8/−8 and −10/−4).
 - Underdog QB (team +3.5 or more): pass yards over lean removed (both halves −9.8/−3.1, n=97 — small).
+
+## Round 2 (2026-12-17): opponent defense, usage-share trend, wind — extra beyond base miss
+25 cells; expected |z|≥2.5 by chance ≈ 0.3.
+
+| stat     | feat        | bucket        |    n |   extra |     z |    H1 |    H2 | pass   |
+|:---------|:------------|:--------------|-----:|--------:|------:|------:|------:|:-------|
+| pass_yds | opp_def     | (-0.15, 0.15] |  178 |     3.6 |  0.95 |   3.2 |   4.2 | False  |
+| rec      | opp_def     | (-1.0, -0.15] |  227 |    -3.1 | -0.96 |  -2.6 |  -3.7 | False  |
+| rec      | opp_def     | (-0.15, 0.15] |  899 |     0.9 |  0.55 |  -0.5 |   2.3 | False  |
+| rec      | opp_def     | (0.15, 3.0]   |  268 |    -0.4 | -0.12 |  -0.4 |  -0.2 | False  |
+| rec      | share_trend | (-1.0, -0.05] |  228 |     3.2 |  0.98 |   0.7 |   5.9 | False  |
+| rec      | share_trend | (-0.05, 0.05] |  800 |     1.5 |  0.83 |   1.1 |   1.9 | False  |
+| rec      | share_trend | (0.05, 1.0]   |  243 |    -4.5 | -1.43 |  -6.1 |  -2.6 | False  |
+| rec_yds  | opp_def     | (-1.0, -0.15] |  575 |    -1.4 | -0.66 |  -3.3 |   2.8 | False  |
+| rec_yds  | opp_def     | (-0.15, 0.15] | 2065 |     2.1 |  1.87 |   0.7 |   3.6 | False  |
+| rec_yds  | opp_def     | (0.15, 3.0]   |  558 |    -6.2 | -2.93 | -11.4 |   5.4 | False  |
+| rec_yds  | share_trend | (-1.0, -0.05] |  558 |     8.9 |  4.22 |   5.6 |  13.3 | True   |
+| rec_yds  | share_trend | (-0.05, 0.05] | 1807 |    -0.4 | -0.32 |  -2.8 |   3   | False  |
+| rec_yds  | share_trend | (0.05, 1.0]   |  560 |    -5.3 | -2.5  |  -9.6 |   0.5 | False  |
+| rush_att | opp_def     | (-1.0, -0.15] |   70 |     7   |  1.17 |  -9   |  18.2 | False  |
+| rush_att | opp_def     | (-0.15, 0.15] |  249 |    -0.3 | -0.09 |   3   |  -3.6 | False  |
+| rush_att | opp_def     | (0.15, 3.0]   |   77 |    -5.4 | -0.96 |  -0.4 |  -9.3 | False  |
+| rush_att | share_trend | (-1.0, -0.05] |  124 |    -0.6 | -0.13 |   4.5 |  -6.6 | False  |
+| rush_att | share_trend | (-0.05, 0.05] |  113 |     2   |  0.43 |  -3.5 |   6.9 | False  |
+| rush_att | share_trend | (0.05, 1.0]   |  124 |     0.5 |  0.11 |   2.8 |  -1.1 | False  |
+| rush_yds | opp_def     | (-1.0, -0.15] |  406 |     1.7 |  0.68 |  -4.6 |  10.9 | False  |
+| rush_yds | opp_def     | (-0.15, 0.15] |  717 |     1.2 |  0.64 |  -1.2 |   4.3 | False  |
+| rush_yds | opp_def     | (0.15, 3.0]   |  406 |    -3.8 | -1.53 |   3.3 | -17.4 | False  |
+| rush_yds | share_trend | (-1.0, -0.05] |  404 |    -3.3 | -1.34 |  -1.7 |  -5.8 | False  |
+| rush_yds | share_trend | (-0.05, 0.05] |  463 |    -0.9 | -0.39 |  -7.3 |   7.7 | False  |
+| rush_yds | share_trend | (0.05, 1.0]   |  441 |     7   |  2.93 |  10   |   2.6 | True   |
