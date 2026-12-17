@@ -6,7 +6,7 @@
 - with --pick6: only lines Pick6 offers on BOTH sides, at the exact Pick6 line (rule 9b)"""
 import sys,argparse,glob,re,pandas as pd,numpy as np
 sys.path.insert(0,'engine'); from leans import adjust
-a=argparse.ArgumentParser(); a.add_argument('odds'); a.add_argument('--pick6'); a.add_argument('--out',default=''); a.add_argument('--after',default='00:00'); x=a.parse_args()
+a=argparse.ArgumentParser(); a.add_argument('odds'); a.add_argument('--pick6'); a.add_argument('--out',default=''); a.add_argument('--after',default='00:00'); a.add_argument('--csv'); x=a.parse_args()
 ST={'player_points':'points','player_rebounds':'rebounds','player_assists':'assists','player_threes':'threes','player_points_rebounds_assists':'pra'}
 def ip(o):
     o=np.asarray(o,dtype=float); return np.where(o>0,100/(np.abs(o)+100),np.abs(o)/(np.abs(o)+100))
@@ -31,11 +31,12 @@ for (mk,pl,ln),g in d.groupby(['market','player','line']):
         raw=p if side=='MORE' else 1-p
         val=pp*dec(price) if pd.notna(price) else np.nan
         tier='C' if b.book.nunique()==5 or (pd.notna(val) and raw*dec(price)<1 and val>=1) else ('A?' if b.book.nunique()>=7 else 'B')
-        rows.append((pl,tm,ST[mk],ln,side,b.book.nunique(),round(raw,3),round(pp,3),price,None if np.isnan(val) else round(val,3),tier,tm in out_teams))
-R=pd.DataFrame(rows,columns=['player','team','stat','line','side','books','raw_p','adj_p','dk','dk_value','tier','teammate_out'])
+        rows.append((g.game.iloc[0],pl,tm,ST[mk],ln,side,b.book.nunique(),round(raw,3),round(pp,3),price,None if np.isnan(val) else round(val,3),tier,tm in out_teams))
+R=pd.DataFrame(rows,columns=['game','player','team','stat','line','side','books','raw_p','adj_p','dk','dk_value','tier','teammate_out'])
 if x.pick6:
     p6=pd.read_csv(x.pick6); p6=p6[(p6.book=='pick6')&p6.market.isin(ST)]
     two=set((r.player,ST[r.market],r.line) for r in p6.itertuples() if pd.notna(r.over) and pd.notna(r.under))
     R=R[[ (r.player,r.stat,r.line) in two for r in R.itertuples()]]
     print(f"Pick6 two-sided lines matched: {R[['player','stat','line']].drop_duplicates().shape[0]}")
-print(R.sort_values(['dk_value','adj_p'],ascending=False).head(40).to_string(index=False))
+if x.csv: R.to_csv(x.csv,index=False)
+print(R.drop(columns='game').sort_values(['dk_value','adj_p'],ascending=False).head(40).to_string(index=False))
