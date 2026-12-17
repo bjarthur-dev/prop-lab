@@ -1,0 +1,25 @@
+# Research Log — what we tested, how, and what survived
+
+## Method (applies to every test)
+1. Target = market miss: outcome − books' no-vig consensus. (The line already prices matchup/injuries/plan; we look only for where it is systematically wrong.)
+2. Split by date into halves. A pattern survives only if both halves have the same sign.
+3. Multiple-testing guard: measure the context effect BEYOND the base lean and require |z| ≥ 2.5 for NBA-size samples, or both halves within ~2 pts of each other and z ≥ 2.5 combined for NFL. Count how many cells were tested and how many would pass by luck.
+4. Survivors enter Playbook rule 4 at HALF the measured size. Re-test monthly; drop if the sign flips.
+
+## 2026-12-17
+| test | cells | survivors | adopted |
+|---|---|---|---|
+| NFL base leans by stat (6,976 props) | 6 | rush att under, pass yds over, rush yds under (small lines), receptions under (lines ≥3.5) | yes (rule 4) |
+| NBA base leans by market (18,740) | 5 | points under, small reb under; PRA faded | yes (rule 4) |
+| DK-better-than-consensus singles (NBA) | 5 buckets | ≥2% edge: +15–27% ROI both halves, n=107 | tier C only |
+| NFL context extra (spread/total/home/dome/form) | 63 | underdog RB rush yds −5.7 extra (z −2.6, halves −5.8/−5.5); underdog QB pass yds −12 (z −2.4, −14/−7.5); pick'em QB pass yds +10.8 (z 2.2, +7.8/+15.6) | underdog RB unders +0.04, underdog QB no over lean; pick'em QB not yet (n=106) |
+| NBA context extra (spread/total/home/b2b/form/minutes) | 65 | none (0.8 expected by chance) | no |
+| Own bet calibration (151) | 1 | predicted 31.0%, hit 28.5% | keep 3/4 Kelly |
+
+## Queue (next experiments)
+- NFL: opponent defense vs position (rolling allowed), carry/target share trend, wind ≥ 15 mph for pass yds, backup-RB promotion when starter out.
+- NFL: zero-touch handling — rebuild calibration with team rosters so inactive (void) vs 0-touch (counts) is exact.
+- NBA: line movement open→close as a predictor of the miss (Record/Line Movement.md had +0.67 continuation).
+- NBA: teammate-out usage bumps (injury report) vs prop line.
+- Pick6: log base vs paid multiplier on every win to model Extra Winnings by slate size and pick mix.
+- Forward tracking: every logged bet stores spread, total, form gap, line move at placement (context columns) so our own results become test data.
