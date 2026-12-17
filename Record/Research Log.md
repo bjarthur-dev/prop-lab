@@ -45,3 +45,19 @@
 | player_threes                  |              0 | 2120 |    -0.8 | -0.7  | -0.9 | -0.6 |
 | player_threes                  |              1 |  569 |     2.8 |  1.35 |  6.7 | -0.2 |
 Adopted: points/PRA over +0.02 when a >=28-min teammate is out; under lean skipped. Just under the z 2.5 bar, so small and tiebreaker-only.
+
+
+## 2026-12-17 (round 5) NBA intraday move → miss at latest quote (13387 lines, same line early vs late, 4+ books, DK excluded)
+| move (over prob, early→late)   |     n |   miss vs late |     z |   H1 |   H2 |
+|:-------------------------------|------:|---------------:|------:|-----:|-----:|
+| (-1.0, -0.04]                  |   331 |            0.1 |  0.03 | -0.9 |  1.5 |
+| (-0.04, -0.015]                |  1388 |           -1.1 | -0.81 | -4.8 |  2.9 |
+| (-0.015, 0.015]                | 10406 |           -1   | -2.13 | -0.9 | -1.3 |
+| (0.015, 0.04]                  |   978 |            0.6 |  0.37 |  0.9 |  0.3 |
+| (0.04, 1.0]                    |   284 |            2.5 |  0.86 |  4.7 | -0.5 |
+Slope of miss on move: 0.289 (positive = moves keep going after our latest pull).
+
+## 2026-12-17 (round 6) Pick6 lines vs books (NBA, 1,839 lines with outcomes)
+- One-sided lines lose for the side offered: MORE-only → MORE 44.9% (both halves); LESS-only → LESS 44.1% (both halves). Pick6 appears to remove the side that would favor players. Adopted as rule 9b: skip one-sided regular picks.
+- Pick6 line above the books' line by 0.5–1.5 → LESS 59.6% (halves 66.7/50.6). Already handled by pricing the exact line; rule 9b makes it explicit.
+- Round 5 (intraday line moves): no continuation after the latest pre-tip quote (13,387 lines, z < 1 in every bucket). The late consensus is efficient; movement matters only for timing (bet before a move, not after).
