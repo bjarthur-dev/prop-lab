@@ -1,7 +1,7 @@
 """Price an NBA slate with Playbook v2 rules. Usage:
   python engine/nba/price_slate.py ODDS_CSV [--pick6 PICK6_CSV] [--out "Name1,Name2"] [--after HH:MM]
 - fair = no-vig consensus at the exact line, DK excluded, Pinnacle x2 / FanDuel x1.5, >=5 books, SD <= .035
-- leans via engine/leans.py; --out = players ruled OUT (a >=28-min regular -> teammate_out for his team)
+- leans via engine/leans.py; --out = players ruled OUT (a >=28-min regular who played in one of his team's last 3 games -> teammate_out; long-term outs are already priced in)
 - DK value = adj p x DK decimal; tier hint from book count / lean-only
 - with --pick6: only lines Pick6 offers on BOTH sides, at the exact Pick6 line (rule 9b)"""
 import sys,argparse,glob,re,pandas as pd,numpy as np
@@ -17,7 +17,11 @@ d=pd.read_csv(x.odds); d=d[d.market.isin(ST)&(d.start_et.str[11:16]>=x.after)]
 bx=pd.concat([pd.read_csv(f) for f in glob.glob('data/box/nba/*.csv') if re.search(r'\d{4}-\d{2}-\d{2}\.csv$',f)]).drop_duplicates(['date','player']).sort_values('date')
 bx['min']=pd.to_numeric(bx['min'],errors='coerce'); last=bx.groupby('player').tail(5).groupby('player').agg(team=('team','last'),m5=('min','mean'))
 outs=[s.strip() for s in x.out.split(',') if s.strip()]
-out_teams={last.team.get(p) for p in outs if p in last.index and last.m5.get(p,0)>=28}
+# only a NEW absence counts: player must have played in one of his team's last 3 games
+# (long-term outs are already priced in by the market; e.g. Edwards out for weeks)
+tg=bx.groupby('team').date.apply(lambda s:sorted(s.unique())[-3:]); lastd=bx.groupby('player').date.max()
+out_teams={last.team.get(p) for p in outs if p in last.index and last.m5.get(p,0)>=28 and lastd.get(p,'') in tg.get(last.team.get(p),[])}
+print('teammate_out teams (recent absences only):',sorted(t for t in out_teams if t))
 rows=[]
 for (mk,pl,ln),g in d.groupby(['market','player','line']):
     if pl in outs: continue

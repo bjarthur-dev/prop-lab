@@ -61,3 +61,5 @@ Slope of miss on move: 0.289 (positive = moves keep going after our latest pull)
 - One-sided lines lose for the side offered: MORE-only → MORE 44.9% (both halves); LESS-only → LESS 44.1% (both halves). Pick6 appears to remove the side that would favor players. Adopted as rule 9b: skip one-sided regular picks.
 - Pick6 line above the books' line by 0.5–1.5 → LESS 59.6% (halves 66.7/50.6). Already handled by pricing the exact line; rule 9b makes it explicit.
 - Round 5 (intraday line moves): no continuation after the latest pre-tip quote (13,387 lines, z < 1 in every bucket). The late consensus is efficient; movement matters only for timing (bet before a move, not after).
+
+- 2026-12-18: teammate-out lean now applies only to NEW absences (player appeared in one of his team's last 3 box scores). Long-term outs (e.g. Edwards, ~4 GP; Fox) are already in the market line. Caught by user.
