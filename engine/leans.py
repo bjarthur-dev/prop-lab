@@ -3,7 +3,7 @@ ctx keys (optional): team_fav (+ = player's team favored by X pts), share_trend 
 teammate_out (bool, NBA: a >=28-min teammate out). Keep in sync with System/Boost Playbook.md rule 4."""
 def adjust(p_over,sport,stat,line,ctx=None):
     c=ctx or {}; u=0.0   # u = amount added to the UNDER (negative = toward over)
-    dog=c.get('team_fav') is not None and c['team_fav']<=-3.5
+    dog=c.get('team_fav') is not None and c['team_fav']<=-3.5 and c.get('pos')!='QB'  # underdog effect was measured on RBs only; trailing QBs scramble MORE
     if sport=='NFL':
         if stat=='rush_att': u+=.04+(.04 if dog else 0)
         elif stat=='rush_yds': u+=(.03 if line<50 else 0)+(.04 if dog else 0)

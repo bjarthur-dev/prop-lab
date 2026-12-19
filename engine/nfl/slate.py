@@ -24,6 +24,7 @@ for kind,col,flt in [('tgt','receiver_player_name',None),('car','rusher_player_n
         s=z.sh.values
         if len(s)>=4: share[(kind,nm.lower())]=(s[-2:].mean()-s[-6:-2].mean(),z.posteam.iloc[-1])
 d=pd.read_csv(f); d['market']=d.market.str.replace('_alternate','')
+QBS=set(d[d.market=='player_pass_yds'].player)
 out=[]
 for game,dg in d.groupby('game'):
     away,home=game.split('@'); hf=home_fav(home)
@@ -40,7 +41,7 @@ for game,dg in d.groupby('game'):
         tr,tm=share.get((kind,key_full(pl)),(None,None))
         fav=None
         if tm: fav=hf if tm==AB.get(home) else (-hf if tm==AB.get(away) else None)
-        pa=adjust(po,'NFL',st,ln,{'team_fav':fav,'share_trend':tr}) if st in('rush_att','rush_yds','rec','rec_yds','pass_yds') else po
+        pa=adjust(po,'NFL',st,ln,{'team_fav':fav,'share_trend':tr,'pos':'QB' if pl in QBS else None}) if st in('rush_att','rush_yds','rec','rec_yds','pass_yds') else po
         for side,p_raw,p_adj in [('MORE',po,pa),('LESS',1-po,1-pa)]:
             o=dk.get('Over' if side=='MORE' else 'Under')
             out.append(dict(game=f"{AB.get(away,away)}@{AB.get(home,home)}",player=pl,team=tm,stat=st,line=ln,side=side,books=len(pv),sd=round(sd,3),raw_p=round(p_raw,3),adj_p=round(p_adj,3),dk=o,dk_value=None if o is None or pd.isna(o) else round(p_adj*dec(o),3),team_fav=fav))
