@@ -111,3 +111,4 @@ Review trigger (decides moving the default up or down):
 - **Boost-only market edge → tier B (0.75) in any sport**: when no lean/model is used (fair = 6+-book no-vig consensus, SD ≤ 0.02, spread/ML consistent), the <50-settled-bets tier C rule does not apply — that rule is about model calibration, and there is no model here.
 - **Stake to the exact displayed price**: compute Kelly at the price DK shows (not the minimum price); use the per-price ladder posted with each slip; round down to the cent.
 - **1.3x LESS promo picks on stars (Pick6)**: under review after 0-for-4 on 12/18 (Sengun/Harper/Brunson/Ball all went over). Until the history check is done, max 2 entries per such promo.
+- **DK SGP eligibility**: NFL player rush ATTEMPTS cannot go in an SGP/SGPx (seen 2026-12-19). Build NFL SGPs from rush/rec yards, receptions, pass yards, TDs, sides/totals only.
