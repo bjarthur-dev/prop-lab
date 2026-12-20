@@ -1,0 +1,577 @@
+sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Andy Dalton,player_rush_yds,1.5,LESS,0.88,0.5,0.529,1,fit from 0.5 (sd 0.8),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jared Goff,player_rush_yds,1.5,MORE,0.763,2.5,0.496,2,fit from 2.5 (sd 1.4),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jacob Saylors,player_rush_yds,3.5,LESS,0.758,2.5,0.511,1,fit from 2.5 (sd 1.4),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,John Metchie III,player_reception_yds,6.5,LESS,0.757,4.5,0.508,1,fit from 4.5 (sd 2.8),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Mason,player_reception_yds,1.5,MORE,0.741,2.5,0.5,2,fit from 2.5 (sd 1.6),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jaylen Wright,player_reception_yds,4.5,LESS,0.698,3.5,0.476,2,fit from 3.5 (sd 2.2),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Isaac TeSlaa,player_reception_yds,13.5,LESS,0.678,10.5,0.5,1,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_rush_attempts,7.5,LESS,0.66,6.5,0.54,1,fit from 6.5 (sd 1.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Bryce Young,player_rush_yds,4.5,LESS,0.66,3.5,0.543,2,fit from 3.5 (sd 1.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Samaje Perine,player_reception_yds,5.5,LESS,0.64,4.5,0.5,1,fit from 4.5 (sd 2.8),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Aaron Jones,player_reception_yds,16.5,LESS,0.638,13.5,0.502,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Mason Rudolph,player_rush_yds,5.5,MORE,0.625,6.5,0.515,2,fit from 6.5 (sd 3.6),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Bhayshul Tuten,player_reception_yds,12.5,LESS,0.621,10.5,0.5,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Adam Trautman,player_reception_yds,7.5,LESS,0.619,6.5,0.478,2,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Sean Tucker,player_reception_yds,7.5,LESS,0.598,6.5,0.5,2,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Josh Cuevas,player_reception_yds,10.5,MORE,0.596,12.5,0.493,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jonathon Brooks,player_reception_yds,7.5,LESS,0.594,6.5,0.504,2,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Kayshon Boutte,player_reception_yds,11.5,MORE,0.594,13.5,0.5,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Noah Fant,player_reception_yds,6.5,LESS,0.59,5.5,0.526,2,fit from 5.5 (sd 3.4),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Elijah Higgins,player_reception_yds,8.5,LESS,0.585,7.5,0.5,2,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Max Klare,player_reception_yds,6.5,MORE,0.585,7.5,0.5,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Ben Yurosek,player_reception_yds,6.5,MORE,0.585,7.5,0.5,2,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Laquon Treadwell,player_reception_yds,26.5,MORE,0.584,30.5,0.5,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Shedeur Sanders,player_rush_yds,29.5,LESS,0.584,26.5,0.498,1,fit from 26.5 (sd 14.6),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Zachariah Branch,player_reception_yds,20.5,LESS,0.58,17.5,0.529,1,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Tyrone Tracy Jr.,player_reception_yds,7.5,MORE,0.575,8.5,0.5,2,fit from 8.5 (sd 5.3),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Braelon Allen,player_reception_yds,9.5,LESS,0.575,8.5,0.5,2,fit from 8.5 (sd 5.3),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_reception_yds,9.5,LESS,0.575,8.5,0.5,2,fit from 8.5 (sd 5.3),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Joe Burrow,player_rush_yds,10.5,LESS,0.569,9.5,0.507,2,fit from 9.5 (sd 5.2),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jahan Dotson,player_reception_yds,27.5,LESS,0.569,24.5,0.509,2,fit from 24.5 (sd 15.2),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Matthew Hibner,player_reception_yds,10.5,LESS,0.567,9.5,0.5,1,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Travis Etienne Jr.,player_reception_yds,10.5,LESS,0.567,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Daniel Bellinger,player_reception_yds,10.5,LESS,0.567,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Andrei Iosivas,player_reception_yds,10.5,LESS,0.567,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Josh Cameron,player_reception_yds,11.5,MORE,0.566,12.5,0.515,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jacory Croskey-Merritt,player_rush_attempts,15.5,LESS,0.564,14.5,0.527,1,fit from 14.5 (sd 4.3),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Jonathan Taylor,player_reception_yds,22.5,LESS,0.563,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Ted Hurst III,player_reception_yds,44.5,LESS,0.563,40.5,0.5,1,fit from 40.5 (sd 25.1),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Dylan Sampson,player_rush_yds,25.5,LESS,0.561,23.5,0.5,1,fit from 23.5 (sd 12.9),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Austin Ekeler,player_reception_yds,11.5,LESS,0.561,10.5,0.5,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Kedon Slovis,player_pass_yds,203.5,LESS,0.559,196.5,0.5,1,fit from 196.5 (sd 47.2),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Bam Knight,player_rush_yds,27.5,LESS,0.557,25.5,0.5,2,fit from 25.5 (sd 14.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Mike Washington Jr.,player_rush_yds,27.5,LESS,0.557,25.5,0.5,2,fit from 25.5 (sd 14.0),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Blake Corum,player_reception_yds,12.5,LESS,0.556,11.5,0.5,2,fit from 11.5 (sd 7.1),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jack Endries,player_reception_yds,10.5,MORE,0.556,11.5,0.5,2,fit from 11.5 (sd 7.1),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Chris Godwin,player_reception_yds,25.5,LESS,0.555,23.5,0.5,2,fit from 23.5 (sd 14.6),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,J.J. McCarthy,player_rush_yds,13.5,LESS,0.555,12.5,0.503,2,fit from 12.5 (sd 6.9),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Malik Willis,player_pass_yds,185.5,LESS,0.555,179.5,0.5,1,fit from 179.5 (sd 43.1),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Evan Engram,player_reception_yds,17.5,MORE,0.554,19.5,0.489,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Colby Parkinson,player_reception_yds,27.5,LESS,0.551,25.5,0.499,2,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,RJ Harvey,player_rush_yds,16.5,LESS,0.55,15.5,0.497,2,fit from 15.5 (sd 8.5),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_rush_yds,46.5,LESS,0.55,43.5,0.5,2,fit from 43.5 (sd 23.9),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jahmyr Gibbs,player_reception_yds,27.5,LESS,0.55,25.5,0.5,1,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Derrick Henry,player_rush_yds,61.5,LESS,0.55,57.5,0.5,1,fit from 57.5 (sd 31.6),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Harrison Wallace III,player_reception_yds,43.5,LESS,0.548,40.5,0.5,1,fit from 40.5 (sd 25.1),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Richardson,player_rush_yds,48.5,LESS,0.548,45.5,0.5,1,fit from 45.5 (sd 25.0),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Ashton Dulin,player_reception_yds,14.5,LESS,0.548,13.5,0.5,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Tommy Tremble,player_reception_yds,44.5,LESS,0.547,39.5,0.534,1,fit from 39.5 (sd 24.5),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Aaron Jones,player_rush_yds,33.5,LESS,0.546,31.5,0.5,1,fit from 31.5 (sd 17.3),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Deion Burks,player_reception_yds,12.5,MORE,0.546,13.5,0.499,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,CJ Daniels,player_reception_yds,11.5,MORE,0.545,12.5,0.493,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Woody Marks,player_reception_yds,15.5,LESS,0.544,14.5,0.5,2,fit from 14.5 (sd 9.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Pat Bryant,player_reception_yds,46.5,LESS,0.544,43.5,0.5,1,fit from 43.5 (sd 27.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,RJ Harvey,player_reception_yds,28.5,LESS,0.543,26.5,0.505,2,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chase Brown,player_rush_yds,52.5,LESS,0.543,50.5,0.486,2,fit from 50.5 (sd 27.8),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Shedeur Sanders,player_pass_yds,221.5,LESS,0.543,217.5,0.487,1,fit from 217.5 (sd 52.2),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jaylen Waddle,player_reception_yds,42.5,MORE,0.542,45.5,0.5,2,fit from 45.5 (sd 28.2),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Antonio Williams,player_reception_yds,32.5,LESS,0.542,30.5,0.5,1,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Denzel Boston,player_reception_yds,32.5,LESS,0.542,30.5,0.5,1,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Ja'Kobi Lane,player_reception_yds,18.5,MORE,0.542,19.5,0.509,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Sean Tucker,player_rush_yds,69.5,LESS,0.542,65.5,0.502,2,fit from 65.5 (sd 36.0),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Brian Robinson Jr.,player_rush_yds,16.5,LESS,0.541,15.5,0.505,2,fit from 15.5 (sd 8.5),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jayden Daniels,player_pass_yds,219.5,LESS,0.541,215.5,0.49,2,fit from 215.5 (sd 51.7),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Drake London,player_reception_yds,82.5,LESS,0.541,77.5,0.5,1,fit from 77.5 (sd 48.0),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Stefon Diggs,player_reception_yds,50.5,LESS,0.541,47.5,0.5,1,fit from 47.5 (sd 29.4),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Justice Hill,player_rush_yds,16.5,MORE,0.541,17.5,0.5,2,fit from 17.5 (sd 9.6),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jahmyr Gibbs,player_rush_attempts,20.5,LESS,0.54,19.5,0.528,1,fit from 19.5 (sd 5.8),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Kyren Williams,player_reception_yds,17.5,LESS,0.539,16.5,0.5,2,fit from 16.5 (sd 10.2),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Bhayshul Tuten,player_receptions,1.5,MORE,0.539,1.5,0.539,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Braelon Allen,player_rush_yds,59.5,LESS,0.538,56.5,0.5,2,fit from 56.5 (sd 31.1),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jacoby Brissett,player_pass_yds,229.5,MORE,0.538,233.5,0.509,2,fit from 233.5 (sd 56.0),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Samaje Perine,player_rush_yds,18.5,MORE,0.537,19.5,0.5,1,fit from 19.5 (sd 10.7),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Justin Jefferson,player_reception_yds,93.5,LESS,0.537,88.5,0.499,2,fit from 88.5 (sd 54.9),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Bijan Robinson,player_reception_yds,27.5,LESS,0.536,25.5,0.515,2,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Fernando Mendoza,player_pass_yds,191.5,LESS,0.536,186.5,0.509,1,fit from 186.5 (sd 44.8),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Chig Okonkwo,player_reception_yds,37.5,LESS,0.536,35.5,0.5,2,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Bo Nix,player_pass_yds,228.5,MORE,0.536,233.5,0.5,2,fit from 233.5 (sd 56.0),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Justice Hill,player_reception_yds,18.5,LESS,0.536,17.5,0.501,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Reggie Virgil,player_reception_yds,21.5,LESS,0.536,20.5,0.496,1,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chuba Hubbard,player_reception_yds,19.5,MORE,0.536,20.5,0.504,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Josh Williams,player_rush_yds,22.5,LESS,0.535,21.5,0.499,2,fit from 21.5 (sd 11.8),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Travis Etienne Jr.,player_rush_yds,44.5,MORE,0.533,46.5,0.502,2,fit from 46.5 (sd 25.6),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Gould,player_receptions,2.5,LESS,0.532,2.5,0.468,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Mitchell Evans,player_reception_yds,18.5,LESS,0.532,17.5,0.504,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Blake Corum,player_rush_attempts,19.5,LESS,0.532,19.5,0.468,1,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Greg Dulcich,player_reception_yds,21.5,LESS,0.531,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rashod Bateman,player_reception_yds,21.5,MORE,0.531,22.5,0.502,2,fit from 22.5 (sd 13.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Mike Gesicki,player_reception_yds,21.5,LESS,0.531,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Raheim Sanders,player_rush_yds,45.5,MORE,0.531,47.5,0.5,2,fit from 47.5 (sd 26.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Mason Taylor,player_reception_yds,22.5,LESS,0.53,21.5,0.5,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Simi Fehoko,player_reception_yds,18.5,MORE,0.529,19.5,0.496,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Geno Smith,player_rush_yds,4.5,LESS,0.529,4.5,0.471,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Tony Pollard,player_rush_yds,80.5,LESS,0.529,76.5,0.509,2,fit from 76.5 (sd 42.1),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_receptions,3.5,MORE,0.529,3.5,0.529,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Mark Andrews,player_reception_yds,18.5,LESS,0.529,17.5,0.508,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Caleb Douglas,player_reception_yds,46.5,LESS,0.529,44.5,0.5,2,fit from 44.5 (sd 27.6),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Tank Dell,player_reception_yds,32.5,LESS,0.528,31.5,0.492,2,fit from 31.5 (sd 19.5),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Quinn Ewers,player_pass_yds,182.5,LESS,0.528,179.5,0.5,1,fit from 179.5 (sd 43.1),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jared Goff,player_pass_yds,242.5,LESS,0.528,238.5,0.5,1,fit from 238.5 (sd 57.2),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Derrick Henry,player_receptions,1.5,MORE,0.528,1.5,0.528,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Dak Prescott,player_pass_yds,259.5,LESS,0.528,256.5,0.491,1,fit from 256.5 (sd 61.6),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Tutu Atwell,player_reception_yds,18.5,LESS,0.528,17.5,0.509,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Addison,player_reception_yds,43.5,LESS,0.528,41.5,0.503,2,fit from 41.5 (sd 25.7),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Addison,player_receptions,3.5,LESS,0.528,3.5,0.472,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Malik Willis,player_rush_yds,27.5,LESS,0.527,26.5,0.5,2,fit from 26.5 (sd 14.6),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Aaron Jones,player_rush_attempts,9.5,LESS,0.527,9.5,0.473,1,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,KC Concepcion,player_reception_yds,50.5,LESS,0.527,48.5,0.5,1,fit from 48.5 (sd 30.1),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_rush_yds,28.5,LESS,0.526,27.5,0.5,2,fit from 27.5 (sd 15.1),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Marvin Harrison Jr.,player_receptions,2.5,MORE,0.525,2.5,0.525,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Jawhar Jordan,player_rush_yds,30.5,LESS,0.525,29.5,0.5,2,fit from 29.5 (sd 16.2),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Carnell Tate,player_reception_yds,79.5,LESS,0.525,77.5,0.491,2,fit from 77.5 (sd 48.0),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jaylen Warren,player_rush_yds,60.5,LESS,0.525,58.5,0.5,2,fit from 58.5 (sd 32.2),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Konata Mumpfield,player_reception_yds,49.5,MORE,0.525,51.5,0.5,2,fit from 51.5 (sd 31.9),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Chris Bell,player_reception_yds,26.5,LESS,0.525,25.5,0.5,2,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Xavier Gipson,player_reception_yds,4.5,LESS,0.524,4.5,0.476,1,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Juwan Johnson,player_reception_yds,25.5,MORE,0.524,26.5,0.5,2,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Xavier Restrepo,player_reception_yds,27.5,LESS,0.524,26.5,0.5,2,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Andy Dalton,player_pass_yds,210.5,LESS,0.524,207.5,0.5,1,fit from 207.5 (sd 49.8),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Mason Taylor,player_receptions,2.5,MORE,0.523,2.5,0.523,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Tyrone Tracy Jr.,player_rush_yds,19.5,MORE,0.523,19.5,0.523,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Tre Tucker,player_reception_yds,27.5,MORE,0.523,28.5,0.5,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Gould,player_reception_yds,28.5,MORE,0.523,29.5,0.501,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Devaughn Vele,player_reception_yds,27.5,MORE,0.523,28.5,0.5,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jacory Croskey-Merritt,player_rush_yds,61.5,MORE,0.523,63.5,0.5,2,fit from 63.5 (sd 34.9),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Baker Mayfield,player_pass_yds,232.5,LESS,0.522,229.5,0.5,1,fit from 229.5 (sd 55.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_rush_attempts,14.5,LESS,0.521,14.5,0.479,1,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Ryan Flournoy,player_reception_yds,29.5,MORE,0.521,30.5,0.5,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_reception_yds,29.5,LESS,0.521,28.5,0.501,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Malik Nabers,player_reception_yds,63.5,LESS,0.521,61.5,0.5,2,fit from 61.5 (sd 38.1),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Greg Dulcich,player_receptions,2.5,MORE,0.52,2.5,0.52,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Derrick Henry,player_reception_yds,6.5,MORE,0.52,6.5,0.52,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Kyle Pitts,player_reception_yds,35.5,LESS,0.52,33.5,0.518,1,fit from 33.5 (sd 20.8),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Germie Bernard,player_reception_yds,19.5,LESS,0.52,18.5,0.515,2,fit from 18.5 (sd 11.5),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Bryce Young,player_pass_yds,259.5,LESS,0.52,255.5,0.506,1,fit from 255.5 (sd 61.3),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Garrett Wilson,player_receptions,4.5,MORE,0.52,4.5,0.52,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chase Brown,player_reception_yds,29.5,LESS,0.519,28.5,0.503,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Chris Olave,player_reception_yds,71.5,LESS,0.519,69.5,0.5,1,fit from 69.5 (sd 43.1),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Caleb Douglas,player_receptions,3.5,MORE,0.519,3.5,0.519,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Blake Corum,player_rush_yds,95.5,LESS,0.519,92.5,0.504,1,fit from 92.5 (sd 50.9),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Jakobi Meyers,player_reception_yds,30.5,LESS,0.519,29.5,0.503,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Sam LaPorta,player_reception_yds,37.5,LESS,0.518,36.5,0.5,2,fit from 36.5 (sd 22.6),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chuba Hubbard,player_rush_yds,82.5,LESS,0.518,80.5,0.5,2,fit from 80.5 (sd 44.3),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Jordyn Tyson,player_reception_yds,34.5,MORE,0.518,35.5,0.5,2,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Michael Mayer,player_receptions,2.5,MORE,0.517,2.5,0.517,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Brock Bowers,player_reception_yds,63.5,LESS,0.517,61.5,0.504,1,fit from 61.5 (sd 38.1),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Cade Otton,player_reception_yds,31.5,LESS,0.517,30.5,0.504,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Denzel Boston,player_receptions,2.5,LESS,0.517,2.5,0.483,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jahmyr Gibbs,player_rush_yds,85.5,LESS,0.517,83.5,0.5,1,fit from 83.5 (sd 45.9),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jacory Croskey-Merritt,player_reception_yds,2.5,LESS,0.517,2.5,0.483,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Adonai Mitchell,player_reception_yds,38.5,MORE,0.516,39.5,0.5,2,fit from 39.5 (sd 24.5),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Mason Rudolph,player_pass_yds,204.5,LESS,0.516,202.5,0.5,1,fit from 202.5 (sd 48.6),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Mason,player_rush_yds,43.5,LESS,0.516,43.5,0.484,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Spencer Rattler,player_pass_yds,207.5,LESS,0.516,205.5,0.5,1,fit from 205.5 (sd 49.3),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jonah Coleman,player_rush_attempts,17.5,LESS,0.515,17.5,0.485,1,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Matthew Stafford,player_pass_yds,230.5,LESS,0.515,228.5,0.5,1,fit from 228.5 (sd 54.8),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Woody Marks,player_rush_attempts,11.5,MORE,0.515,11.5,0.515,1,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Breece Hall,player_rush_yds,47.5,MORE,0.515,48.5,0.5,2,fit from 48.5 (sd 26.7),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Stefon Diggs,player_receptions,4.5,MORE,0.515,4.5,0.515,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jalen Coker,player_reception_yds,60.5,LESS,0.515,58.5,0.506,1,fit from 58.5 (sd 36.3),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Emeka Egbuka,player_reception_yds,44.5,LESS,0.515,43.5,0.5,2,fit from 43.5 (sd 27.0),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Nicholas Singleton,player_rush_yds,3.5,LESS,0.515,3.5,0.485,1,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Jonathan Taylor,player_rush_yds,70.5,LESS,0.515,68.5,0.506,1,fit from 68.5 (sd 37.7),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Brian Thomas Jr,player_reception_yds,7.5,MORE,0.515,7.5,0.515,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Breece Hall,player_receptions,2.5,MORE,0.514,2.5,0.514,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jaylen Wright,player_rush_yds,21.5,LESS,0.514,20.5,0.522,2,fit from 20.5 (sd 11.3),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Bijan Robinson,player_receptions,3.5,LESS,0.514,3.5,0.486,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Konata Mumpfield,player_receptions,3.5,MORE,0.514,3.5,0.514,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jonah Coleman,player_reception_yds,8.5,MORE,0.514,8.5,0.514,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Carnell Tate,player_receptions,5.5,MORE,0.514,6.5,0.371,2,fit from 6.5 (sd 2.7),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Sam LaPorta,player_receptions,3.5,LESS,0.514,3.5,0.486,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Braelon Allen,player_rush_attempts,13.5,MORE,0.514,13.5,0.514,1,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jameson Williams,player_reception_yds,47.5,MORE,0.513,48.5,0.5,2,fit from 48.5 (sd 30.1),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Kirk Cousins,player_rush_yds,0.5,MORE,0.513,0.5,0.513,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jacoby Brissett,player_rush_yds,3.5,LESS,0.513,3.5,0.487,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Harold Fannin Jr.,player_reception_yds,50.5,LESS,0.513,49.5,0.5,2,fit from 49.5 (sd 30.7),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Bhayshul Tuten,player_rush_yds,61.5,MORE,0.512,62.5,0.5,2,fit from 62.5 (sd 34.4),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jonah Coleman,player_rush_yds,72.5,LESS,0.512,71.5,0.498,2,fit from 71.5 (sd 39.3),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Parker Washington,player_reception_yds,52.5,LESS,0.512,51.5,0.5,2,fit from 51.5 (sd 31.9),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Matthew Golden,player_receptions,5.5,LESS,0.512,5.5,0.488,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Tee Higgins,player_reception_yds,71.5,MORE,0.512,72.5,0.503,2,fit from 72.5 (sd 45.0),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Tetairoa McMillan,player_reception_yds,64.5,MORE,0.512,65.5,0.502,2,fit from 65.5 (sd 40.6),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Trey McBride,player_reception_yds,61.5,LESS,0.511,60.5,0.5,1,fit from 60.5 (sd 37.5),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Nico Collins,player_reception_yds,65.5,MORE,0.511,66.5,0.501,2,fit from 66.5 (sd 41.2),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chuba Hubbard,player_rush_attempts,18.5,LESS,0.511,18.5,0.489,1,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Joe Burrow,player_pass_yds,306.5,LESS,0.511,304.5,0.5,1,fit from 304.5 (sd 73.1),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,George Pickens,player_reception_yds,59.5,MORE,0.511,60.5,0.5,2,fit from 60.5 (sd 37.5),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Sean Tucker,player_rush_attempts,16.5,LESS,0.511,15.5,0.574,1,fit from 15.5 (sd 4.6),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Amon-Ra St. Brown,player_reception_yds,76.5,LESS,0.51,75.5,0.499,2,fit from 75.5 (sd 46.8),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Omar Cooper Jr.,player_reception_yds,34.5,MORE,0.509,34.5,0.509,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jonathon Brooks,player_rush_yds,12.5,MORE,0.509,12.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Dylan Sampson,player_receptions,3.5,MORE,0.509,3.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Isaiah Likely,player_reception_yds,51.5,LESS,0.509,49.5,0.517,2,fit from 49.5 (sd 30.7),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Savion Williams,player_rush_yds,8.5,MORE,0.509,8.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,J.J. McCarthy,player_pass_yds,213.5,MORE,0.508,214.5,0.5,1,fit from 214.5 (sd 51.5),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Kedon Slovis,player_rush_yds,9.5,LESS,0.508,9.5,0.492,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Geno Smith,player_pass_yds,226.5,LESS,0.507,225.5,0.5,1,fit from 225.5 (sd 54.1),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,C.J. Stroud,player_pass_yds,253.5,LESS,0.507,252.5,0.5,1,fit from 252.5 (sd 60.6),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Austin Ekeler,player_rush_yds,17.5,LESS,0.507,17.5,0.493,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Elic Ayomanor,player_receptions,2.5,LESS,0.507,2.5,0.493,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Rachaad White,player_rush_yds,9.5,LESS,0.507,9.5,0.493,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Kirk Cousins,player_pass_yds,249.5,LESS,0.507,248.5,0.5,1,fit from 248.5 (sd 59.6),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Tyler Warren,player_reception_yds,37.5,MORE,0.507,37.5,0.507,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Ja'Marr Chase,player_reception_yds,95.5,LESS,0.507,94.5,0.5,1,fit from 94.5 (sd 58.6),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Cam Ward,player_pass_yds,234.5,MORE,0.507,235.5,0.5,1,fit from 235.5 (sd 56.5),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Richardson,player_pass_yds,195.5,MORE,0.506,196.5,0.498,2,fit from 196.5 (sd 47.2),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Matthew Golden,player_reception_yds,82.5,MORE,0.506,83.5,0.498,2,fit from 83.5 (sd 51.8),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Kyren Williams,player_receptions,2.5,LESS,0.506,2.5,0.494,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Tyler Higbee,player_reception_yds,36.5,MORE,0.506,37.5,0.489,2,fit from 37.5 (sd 23.2),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Tyler Higbee,player_receptions,3.5,LESS,0.506,3.5,0.494,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Reggie Virgil,player_receptions,1.5,MORE,0.506,1.5,0.506,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_receptions,1.5,MORE,0.505,1.5,0.505,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Savion Williams,player_reception_yds,23.5,MORE,0.505,23.5,0.505,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Josh Jacobs,player_rush_yds,67.5,LESS,0.504,65.5,0.518,2,fit from 65.5 (sd 36.0),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Malachi Fields,player_reception_yds,29.5,MORE,0.504,29.5,0.504,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Cam Skattebo,player_rush_attempts,13.5,MORE,0.504,13.5,0.504,1,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Garrett Wilson,player_reception_yds,58.5,MORE,0.504,58.5,0.504,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jaylen Warren,player_rush_attempts,14.5,LESS,0.504,14.5,0.496,1,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Zay Flowers,player_reception_yds,80.5,LESS,0.503,80.5,0.497,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Travis Hunter,player_reception_yds,4.5,LESS,0.503,4.5,0.497,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Pat Bryant,player_receptions,3.5,MORE,0.503,3.5,0.503,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Baker Mayfield,player_rush_yds,14.5,MORE,0.503,14.5,0.503,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Cam Skattebo,player_rush_yds,51.5,LESS,0.502,51.5,0.498,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_rush_attempts,12.5,MORE,0.502,12.5,0.502,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Woody Marks,player_rush_yds,37.5,LESS,0.502,37.5,0.498,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jordan Love,player_rush_yds,1.5,LESS,0.502,1.5,0.498,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Bijan Robinson,player_rush_yds,74.5,MORE,0.502,74.5,0.502,1,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Justin Jefferson,player_receptions,7.5,LESS,0.501,7.5,0.499,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Tony Pollard,player_reception_yds,19.5,MORE,0.501,19.5,0.501,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,J.K. Dobbins,player_rush_yds,21.5,LESS,0.501,21.5,0.499,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Kyle Pitts,player_receptions,3.5,LESS,0.501,3.5,0.499,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Dak Prescott,player_rush_yds,10.5,MORE,0.501,10.5,0.501,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Ja'Kobi Lane,player_receptions,1.5,MORE,0.501,1.5,0.501,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,T.J. Hockenson,player_reception_yds,43.5,MORE,0.501,43.5,0.501,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Spencer Rattler,player_rush_yds,18.5,LESS,0.501,18.5,0.499,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,DK Metcalf,player_receptions,3.5,MORE,0.501,3.5,0.501,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jameson Williams,player_receptions,3.5,LESS,0.501,3.5,0.499,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_receptions,1.5,MORE,0.501,1.5,0.501,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Fernando Mendoza,player_rush_yds,17.5,MORE,0.5,17.5,0.5,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Fernando Mendoza,player_rush_yds,17.5,LESS,0.5,17.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Cam Skattebo,player_reception_yds,6.5,LESS,0.5,6.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Cam Skattebo,player_reception_yds,6.5,MORE,0.5,6.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Dylan Sampson,player_reception_yds,26.5,MORE,0.5,26.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Dylan Sampson,player_reception_yds,26.5,LESS,0.5,26.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jordan Love,player_pass_yds,280.5,MORE,0.5,280.5,0.5,1,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jordan Love,player_pass_yds,280.5,LESS,0.5,280.5,0.5,1,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_rush_yds,54.5,LESS,0.5,54.5,0.5,1,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_rush_yds,54.5,MORE,0.5,54.5,0.5,1,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,CeeDee Lamb,player_reception_yds,91.5,MORE,0.5,91.5,0.5,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Bo Nix,player_rush_yds,8.5,LESS,0.5,8.5,0.5,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,CeeDee Lamb,player_reception_yds,91.5,LESS,0.5,91.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Pat Freiermuth,player_reception_yds,29.5,MORE,0.5,29.5,0.5,1,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Kenyon Sadiq,player_reception_yds,15.5,MORE,0.5,15.5,0.5,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Kenyon Sadiq,player_reception_yds,15.5,LESS,0.5,15.5,0.5,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Breece Hall,player_reception_yds,20.5,LESS,0.5,20.5,0.5,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Breece Hall,player_reception_yds,20.5,MORE,0.5,20.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Seth McGowan,player_rush_yds,22.5,LESS,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Seth McGowan,player_rush_yds,22.5,MORE,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Josh Williams,player_reception_yds,14.5,LESS,0.5,14.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Christian Watson,player_reception_yds,80.5,LESS,0.5,80.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Christian Watson,player_reception_yds,80.5,MORE,0.5,80.5,0.5,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Jalen McMillan,player_reception_yds,13.5,MORE,0.5,13.5,0.5,1,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Jalen McMillan,player_reception_yds,13.5,LESS,0.5,13.5,0.5,1,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Josh Williams,player_reception_yds,14.5,MORE,0.5,14.5,0.5,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Javonte Williams,player_reception_yds,10.5,MORE,0.5,10.5,0.5,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Javonte Williams,player_reception_yds,10.5,LESS,0.5,10.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jonnu Smith,player_reception_yds,15.5,LESS,0.5,15.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jonnu Smith,player_reception_yds,15.5,MORE,0.5,15.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jalen Tolbert,player_reception_yds,6.5,MORE,0.5,6.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jalen Tolbert,player_reception_yds,6.5,LESS,0.5,6.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Josh Jacobs,player_reception_yds,18.5,MORE,0.5,18.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Josh Jacobs,player_reception_yds,18.5,LESS,0.5,18.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,DK Metcalf,player_reception_yds,49.5,LESS,0.5,49.5,0.5,1,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,DK Metcalf,player_reception_yds,49.5,MORE,0.5,49.5,0.5,1,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Javonte Williams,player_rush_yds,61.5,LESS,0.5,61.5,0.5,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Javonte Williams,player_rush_yds,61.5,MORE,0.5,61.5,0.5,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Audric Estime,player_rush_yds,22.5,MORE,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Audric Estime,player_rush_yds,22.5,LESS,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jaylen Warren,player_reception_yds,16.5,MORE,0.5,16.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jaylen Warren,player_reception_yds,16.5,LESS,0.5,16.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Michael Pittman Jr.,player_reception_yds,10.5,LESS,0.5,10.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Michael Pittman Jr.,player_reception_yds,10.5,MORE,0.5,10.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Darnell Washington,player_reception_yds,14.5,LESS,0.5,14.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Darnell Washington,player_reception_yds,14.5,MORE,0.5,14.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_reception_yds,8.5,LESS,0.5,8.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_reception_yds,8.5,MORE,0.5,8.5,0.5,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Pat Freiermuth,player_reception_yds,29.5,LESS,0.5,29.5,0.5,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Brenton Strange,player_reception_yds,23.5,LESS,0.5,23.5,0.5,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Michael Mayer,player_reception_yds,22.5,LESS,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Michael Mayer,player_reception_yds,22.5,MORE,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Courtland Sutton,player_reception_yds,21.5,LESS,0.5,21.5,0.5,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Courtland Sutton,player_reception_yds,21.5,MORE,0.5,21.5,0.5,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jayden Daniels,player_rush_yds,27.5,MORE,0.5,27.5,0.5,1,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jayden Daniels,player_rush_yds,27.5,LESS,0.5,27.5,0.5,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Brenton Strange,player_reception_yds,23.5,MORE,0.5,23.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Marvin Harrison Jr.,player_reception_yds,27.5,LESS,0.5,27.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Dalton Schultz,player_reception_yds,22.5,MORE,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Xavier Hutchinson,player_reception_yds,34.5,LESS,0.5,34.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Xavier Hutchinson,player_reception_yds,34.5,MORE,0.5,34.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Dalton Schultz,player_reception_yds,22.5,LESS,0.5,22.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Chris Brooks,player_rush_yds,3.5,MORE,0.5,3.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Chris Brooks,player_rush_yds,3.5,LESS,0.5,3.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Kaytron Allen,player_rush_yds,43.5,MORE,0.5,43.5,0.5,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Kaytron Allen,player_rush_yds,43.5,LESS,0.5,43.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Marvin Harrison Jr.,player_reception_yds,27.5,MORE,0.5,27.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,C.J. Stroud,player_rush_yds,11.5,MORE,0.5,11.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Quinn Ewers,player_rush_yds,6.5,LESS,0.5,6.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Quinn Ewers,player_rush_yds,6.5,MORE,0.5,6.5,0.5,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Kyren Williams,player_rush_yds,36.5,MORE,0.5,36.5,0.5,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Kyren Williams,player_rush_yds,36.5,LESS,0.5,36.5,0.5,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Jashaun Corbin,player_rush_yds,10.5,MORE,0.5,10.5,0.5,1,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Jashaun Corbin,player_rush_yds,10.5,LESS,0.5,10.5,0.5,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,C.J. Stroud,player_rush_yds,11.5,LESS,0.5,11.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Cam Ward,player_rush_yds,16.5,LESS,0.5,16.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Cam Ward,player_rush_yds,16.5,MORE,0.5,16.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Elic Ayomanor,player_reception_yds,29.5,MORE,0.5,29.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Gunnar Helm,player_reception_yds,24.5,MORE,0.5,24.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Elic Ayomanor,player_reception_yds,29.5,LESS,0.5,29.5,0.5,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Gunnar Helm,player_reception_yds,24.5,LESS,0.5,24.5,0.5,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Bo Nix,player_rush_yds,8.5,MORE,0.5,8.5,0.5,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jameson Williams,player_receptions,3.5,MORE,0.499,3.5,0.499,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Tony Pollard,player_reception_yds,19.5,LESS,0.499,19.5,0.501,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Justin Jefferson,player_receptions,7.5,MORE,0.499,7.5,0.499,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,J.K. Dobbins,player_rush_yds,21.5,MORE,0.499,21.5,0.499,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Spencer Rattler,player_rush_yds,18.5,MORE,0.499,18.5,0.499,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,DK Metcalf,player_receptions,3.5,LESS,0.499,3.5,0.501,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_receptions,1.5,LESS,0.499,1.5,0.501,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Ja'Kobi Lane,player_receptions,1.5,LESS,0.499,1.5,0.501,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Dak Prescott,player_rush_yds,10.5,LESS,0.499,10.5,0.501,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Kyle Pitts,player_receptions,3.5,MORE,0.499,3.5,0.499,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,T.J. Hockenson,player_reception_yds,43.5,LESS,0.499,43.5,0.501,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jordan Love,player_rush_yds,1.5,MORE,0.498,1.5,0.498,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Cam Skattebo,player_rush_yds,51.5,MORE,0.498,51.5,0.498,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_rush_attempts,12.5,LESS,0.498,12.5,0.502,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Woody Marks,player_rush_yds,37.5,MORE,0.498,37.5,0.498,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Bijan Robinson,player_rush_yds,74.5,LESS,0.498,74.5,0.502,1,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Zay Flowers,player_reception_yds,80.5,MORE,0.497,80.5,0.497,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Baker Mayfield,player_rush_yds,14.5,LESS,0.497,14.5,0.503,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Travis Hunter,player_reception_yds,4.5,MORE,0.497,4.5,0.497,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Pat Bryant,player_receptions,3.5,LESS,0.497,3.5,0.503,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Cam Skattebo,player_rush_attempts,13.5,LESS,0.496,13.5,0.504,1,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Garrett Wilson,player_reception_yds,58.5,LESS,0.496,58.5,0.504,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jaylen Warren,player_rush_attempts,14.5,MORE,0.496,14.5,0.496,1,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Malachi Fields,player_reception_yds,29.5,LESS,0.496,29.5,0.504,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Josh Jacobs,player_rush_yds,67.5,MORE,0.496,65.5,0.518,2,fit from 65.5 (sd 36.0),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Savion Williams,player_reception_yds,23.5,LESS,0.495,23.5,0.505,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_receptions,1.5,LESS,0.495,1.5,0.505,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Reggie Virgil,player_receptions,1.5,LESS,0.494,1.5,0.506,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Kyren Williams,player_receptions,2.5,MORE,0.494,2.5,0.494,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Tyler Higbee,player_receptions,3.5,MORE,0.494,3.5,0.494,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Tyler Higbee,player_reception_yds,36.5,LESS,0.494,37.5,0.489,2,fit from 37.5 (sd 23.2),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Richardson,player_pass_yds,195.5,LESS,0.494,196.5,0.498,2,fit from 196.5 (sd 47.2),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Matthew Golden,player_reception_yds,82.5,LESS,0.494,83.5,0.498,2,fit from 83.5 (sd 51.8),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Ja'Marr Chase,player_reception_yds,95.5,MORE,0.493,94.5,0.5,1,fit from 94.5 (sd 58.6),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Elic Ayomanor,player_receptions,2.5,MORE,0.493,2.5,0.493,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Cam Ward,player_pass_yds,234.5,LESS,0.493,235.5,0.5,1,fit from 235.5 (sd 56.5),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Rachaad White,player_rush_yds,9.5,MORE,0.493,9.5,0.493,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Austin Ekeler,player_rush_yds,17.5,MORE,0.493,17.5,0.493,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Kirk Cousins,player_pass_yds,249.5,MORE,0.493,248.5,0.5,1,fit from 248.5 (sd 59.6),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,C.J. Stroud,player_pass_yds,253.5,MORE,0.493,252.5,0.5,1,fit from 252.5 (sd 60.6),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Geno Smith,player_pass_yds,226.5,MORE,0.493,225.5,0.5,1,fit from 225.5 (sd 54.1),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Tyler Warren,player_reception_yds,37.5,LESS,0.493,37.5,0.507,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,J.J. McCarthy,player_pass_yds,213.5,LESS,0.492,214.5,0.5,1,fit from 214.5 (sd 51.5),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Kedon Slovis,player_rush_yds,9.5,MORE,0.492,9.5,0.492,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Savion Williams,player_rush_yds,8.5,LESS,0.491,8.5,0.509,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Omar Cooper Jr.,player_reception_yds,34.5,LESS,0.491,34.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Dylan Sampson,player_receptions,3.5,LESS,0.491,3.5,0.509,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jonathon Brooks,player_rush_yds,12.5,LESS,0.491,12.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Isaiah Likely,player_reception_yds,51.5,MORE,0.491,49.5,0.517,2,fit from 49.5 (sd 30.7),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Amon-Ra St. Brown,player_reception_yds,76.5,MORE,0.49,75.5,0.499,2,fit from 75.5 (sd 46.8),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Nico Collins,player_reception_yds,65.5,LESS,0.489,66.5,0.501,2,fit from 66.5 (sd 41.2),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chuba Hubbard,player_rush_attempts,18.5,MORE,0.489,18.5,0.489,1,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Sean Tucker,player_rush_attempts,16.5,MORE,0.489,15.5,0.574,1,fit from 15.5 (sd 4.6),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Trey McBride,player_reception_yds,61.5,MORE,0.489,60.5,0.5,1,fit from 60.5 (sd 37.5),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Joe Burrow,player_pass_yds,306.5,MORE,0.489,304.5,0.5,1,fit from 304.5 (sd 73.1),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,George Pickens,player_reception_yds,59.5,LESS,0.489,60.5,0.5,2,fit from 60.5 (sd 37.5),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Matthew Golden,player_receptions,5.5,MORE,0.488,5.5,0.488,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Tetairoa McMillan,player_reception_yds,64.5,LESS,0.488,65.5,0.502,2,fit from 65.5 (sd 40.6),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jonah Coleman,player_rush_yds,72.5,MORE,0.488,71.5,0.498,2,fit from 71.5 (sd 39.3),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Tee Higgins,player_reception_yds,71.5,LESS,0.488,72.5,0.503,2,fit from 72.5 (sd 45.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Bhayshul Tuten,player_rush_yds,61.5,LESS,0.488,62.5,0.5,2,fit from 62.5 (sd 34.4),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Parker Washington,player_reception_yds,52.5,MORE,0.488,51.5,0.5,2,fit from 51.5 (sd 31.9),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jacoby Brissett,player_rush_yds,3.5,MORE,0.487,3.5,0.487,2,same line,-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Harold Fannin Jr.,player_reception_yds,50.5,MORE,0.487,49.5,0.5,2,fit from 49.5 (sd 30.7),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jameson Williams,player_reception_yds,47.5,LESS,0.487,48.5,0.5,2,fit from 48.5 (sd 30.1),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Kirk Cousins,player_rush_yds,0.5,LESS,0.487,0.5,0.513,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Breece Hall,player_receptions,2.5,LESS,0.486,2.5,0.514,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Carnell Tate,player_receptions,5.5,LESS,0.486,6.5,0.371,2,fit from 6.5 (sd 2.7),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jaylen Wright,player_rush_yds,21.5,MORE,0.486,20.5,0.522,2,fit from 20.5 (sd 11.3),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Sam LaPorta,player_receptions,3.5,MORE,0.486,3.5,0.486,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Braelon Allen,player_rush_attempts,13.5,LESS,0.486,13.5,0.514,1,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jonah Coleman,player_reception_yds,8.5,LESS,0.486,8.5,0.514,2,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Bijan Robinson,player_receptions,3.5,MORE,0.486,3.5,0.486,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Konata Mumpfield,player_receptions,3.5,LESS,0.486,3.5,0.514,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Jonathan Taylor,player_rush_yds,70.5,MORE,0.485,68.5,0.506,1,fit from 68.5 (sd 37.7),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Emeka Egbuka,player_reception_yds,44.5,MORE,0.485,43.5,0.5,2,fit from 43.5 (sd 27.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Brian Thomas Jr,player_reception_yds,7.5,LESS,0.485,7.5,0.515,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jonah Coleman,player_rush_attempts,17.5,MORE,0.485,17.5,0.485,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Woody Marks,player_rush_attempts,11.5,LESS,0.485,11.5,0.515,1,same line,-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Stefon Diggs,player_receptions,4.5,LESS,0.485,4.5,0.515,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Matthew Stafford,player_pass_yds,230.5,MORE,0.485,228.5,0.5,1,fit from 228.5 (sd 54.8),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jalen Coker,player_reception_yds,60.5,MORE,0.485,58.5,0.506,1,fit from 58.5 (sd 36.3),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Breece Hall,player_rush_yds,47.5,LESS,0.485,48.5,0.5,2,fit from 48.5 (sd 26.7),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Nicholas Singleton,player_rush_yds,3.5,MORE,0.485,3.5,0.485,1,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Mason Rudolph,player_pass_yds,204.5,MORE,0.484,202.5,0.5,1,fit from 202.5 (sd 48.6),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Mason,player_rush_yds,43.5,MORE,0.484,43.5,0.484,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Spencer Rattler,player_pass_yds,207.5,MORE,0.484,205.5,0.5,1,fit from 205.5 (sd 49.3),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Adonai Mitchell,player_reception_yds,38.5,LESS,0.484,39.5,0.5,2,fit from 39.5 (sd 24.5),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Denzel Boston,player_receptions,2.5,MORE,0.483,2.5,0.483,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Cade Otton,player_reception_yds,31.5,MORE,0.483,30.5,0.504,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jahmyr Gibbs,player_rush_yds,85.5,MORE,0.483,83.5,0.5,1,fit from 83.5 (sd 45.9),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jacory Croskey-Merritt,player_reception_yds,2.5,MORE,0.483,2.5,0.483,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Brock Bowers,player_reception_yds,63.5,MORE,0.483,61.5,0.504,1,fit from 61.5 (sd 38.1),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Michael Mayer,player_receptions,2.5,LESS,0.483,2.5,0.517,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chuba Hubbard,player_rush_yds,82.5,MORE,0.482,80.5,0.5,2,fit from 80.5 (sd 44.3),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Sam LaPorta,player_reception_yds,37.5,MORE,0.482,36.5,0.5,2,fit from 36.5 (sd 22.6),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Jordyn Tyson,player_reception_yds,34.5,LESS,0.482,35.5,0.5,2,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Blake Corum,player_rush_yds,95.5,MORE,0.481,92.5,0.504,1,fit from 92.5 (sd 50.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chase Brown,player_reception_yds,29.5,MORE,0.481,28.5,0.503,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Caleb Douglas,player_receptions,3.5,LESS,0.481,3.5,0.519,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Jakobi Meyers,player_reception_yds,30.5,MORE,0.481,29.5,0.503,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Chris Olave,player_reception_yds,71.5,MORE,0.481,69.5,0.5,1,fit from 69.5 (sd 43.1),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Greg Dulcich,player_receptions,2.5,LESS,0.48,2.5,0.52,2,same line,-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Garrett Wilson,player_receptions,4.5,LESS,0.48,4.5,0.52,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Germie Bernard,player_reception_yds,19.5,MORE,0.48,18.5,0.515,2,fit from 18.5 (sd 11.5),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Kyle Pitts,player_reception_yds,35.5,MORE,0.48,33.5,0.518,1,fit from 33.5 (sd 20.8),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Derrick Henry,player_reception_yds,6.5,LESS,0.48,6.5,0.52,2,same line,-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Bryce Young,player_pass_yds,259.5,MORE,0.48,255.5,0.506,1,fit from 255.5 (sd 61.3),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_reception_yds,29.5,MORE,0.479,28.5,0.501,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Malik Nabers,player_reception_yds,63.5,MORE,0.479,61.5,0.5,2,fit from 61.5 (sd 38.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_rush_attempts,14.5,MORE,0.479,14.5,0.479,1,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Ryan Flournoy,player_reception_yds,29.5,LESS,0.479,30.5,0.5,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Baker Mayfield,player_pass_yds,232.5,MORE,0.478,229.5,0.5,1,fit from 229.5 (sd 55.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Mason Taylor,player_receptions,2.5,LESS,0.477,2.5,0.523,2,same line,-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Tre Tucker,player_reception_yds,27.5,LESS,0.477,28.5,0.5,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jacory Croskey-Merritt,player_rush_yds,61.5,LESS,0.477,63.5,0.5,2,fit from 63.5 (sd 34.9),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Gould,player_reception_yds,28.5,LESS,0.477,29.5,0.501,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Tyrone Tracy Jr.,player_rush_yds,19.5,LESS,0.477,19.5,0.523,2,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Devaughn Vele,player_reception_yds,27.5,LESS,0.477,28.5,0.5,2,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Andy Dalton,player_pass_yds,210.5,MORE,0.476,207.5,0.5,1,fit from 207.5 (sd 49.8),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Xavier Restrepo,player_reception_yds,27.5,MORE,0.476,26.5,0.5,2,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Juwan Johnson,player_reception_yds,25.5,LESS,0.476,26.5,0.5,2,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Xavier Gipson,player_reception_yds,4.5,MORE,0.476,4.5,0.476,1,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Chris Bell,player_reception_yds,26.5,MORE,0.475,25.5,0.5,2,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Jawhar Jordan,player_rush_yds,30.5,MORE,0.475,29.5,0.5,2,fit from 29.5 (sd 16.2),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Carnell Tate,player_reception_yds,79.5,MORE,0.475,77.5,0.491,2,fit from 77.5 (sd 48.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Marvin Harrison Jr.,player_receptions,2.5,LESS,0.475,2.5,0.525,2,same line,-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jaylen Warren,player_rush_yds,60.5,MORE,0.475,58.5,0.5,2,fit from 58.5 (sd 32.2),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Konata Mumpfield,player_reception_yds,49.5,LESS,0.475,51.5,0.5,2,fit from 51.5 (sd 31.9),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_rush_yds,28.5,MORE,0.474,27.5,0.5,2,fit from 27.5 (sd 15.1),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,KC Concepcion,player_reception_yds,50.5,MORE,0.473,48.5,0.5,1,fit from 48.5 (sd 30.1),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Aaron Jones,player_rush_attempts,9.5,MORE,0.473,9.5,0.473,1,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Malik Willis,player_rush_yds,27.5,MORE,0.473,26.5,0.5,2,fit from 26.5 (sd 14.6),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Tank Dell,player_reception_yds,32.5,MORE,0.472,31.5,0.492,2,fit from 31.5 (sd 19.5),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Addison,player_reception_yds,43.5,MORE,0.472,41.5,0.503,2,fit from 41.5 (sd 25.7),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jared Goff,player_pass_yds,242.5,MORE,0.472,238.5,0.5,1,fit from 238.5 (sd 57.2),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Dak Prescott,player_pass_yds,259.5,MORE,0.472,256.5,0.491,1,fit from 256.5 (sd 61.6),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Derrick Henry,player_receptions,1.5,LESS,0.472,1.5,0.528,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Quinn Ewers,player_pass_yds,182.5,MORE,0.472,179.5,0.5,1,fit from 179.5 (sd 43.1),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Addison,player_receptions,3.5,MORE,0.472,3.5,0.472,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Tutu Atwell,player_reception_yds,18.5,MORE,0.472,17.5,0.509,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_receptions,3.5,LESS,0.471,3.5,0.529,2,same line,-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Tony Pollard,player_rush_yds,80.5,MORE,0.471,76.5,0.509,2,fit from 76.5 (sd 42.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Simi Fehoko,player_reception_yds,18.5,LESS,0.471,19.5,0.496,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Geno Smith,player_rush_yds,4.5,MORE,0.471,4.5,0.471,2,same line,-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Caleb Douglas,player_reception_yds,46.5,MORE,0.471,44.5,0.5,2,fit from 44.5 (sd 27.6),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Mark Andrews,player_reception_yds,18.5,MORE,0.471,17.5,0.508,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Mason Taylor,player_reception_yds,22.5,MORE,0.47,21.5,0.5,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Raheim Sanders,player_rush_yds,45.5,LESS,0.469,47.5,0.5,2,fit from 47.5 (sd 26.1),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rashod Bateman,player_reception_yds,21.5,LESS,0.469,22.5,0.502,2,fit from 22.5 (sd 13.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Mike Gesicki,player_reception_yds,21.5,MORE,0.469,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Greg Dulcich,player_reception_yds,21.5,MORE,0.469,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Mitchell Evans,player_reception_yds,18.5,MORE,0.468,17.5,0.504,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Gould,player_receptions,2.5,MORE,0.468,2.5,0.468,2,same line,-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Blake Corum,player_rush_attempts,19.5,MORE,0.468,19.5,0.468,1,same line,-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Travis Etienne Jr.,player_rush_yds,44.5,LESS,0.467,46.5,0.502,2,fit from 46.5 (sd 25.6),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Josh Williams,player_rush_yds,22.5,MORE,0.465,21.5,0.499,2,fit from 21.5 (sd 11.8),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Fernando Mendoza,player_pass_yds,191.5,MORE,0.464,186.5,0.509,1,fit from 186.5 (sd 44.8),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Justice Hill,player_reception_yds,18.5,MORE,0.464,17.5,0.501,2,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Reggie Virgil,player_reception_yds,21.5,MORE,0.464,20.5,0.496,1,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chuba Hubbard,player_reception_yds,19.5,LESS,0.464,20.5,0.504,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Chig Okonkwo,player_reception_yds,37.5,MORE,0.464,35.5,0.5,2,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Bo Nix,player_pass_yds,228.5,LESS,0.464,233.5,0.5,2,fit from 233.5 (sd 56.0),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Bijan Robinson,player_reception_yds,27.5,MORE,0.464,25.5,0.515,2,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Justin Jefferson,player_reception_yds,93.5,MORE,0.463,88.5,0.499,2,fit from 88.5 (sd 54.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Samaje Perine,player_rush_yds,18.5,LESS,0.463,19.5,0.5,1,fit from 19.5 (sd 10.7),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Jacoby Brissett,player_pass_yds,229.5,LESS,0.462,233.5,0.509,2,fit from 233.5 (sd 56.0),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Braelon Allen,player_rush_yds,59.5,MORE,0.462,56.5,0.5,2,fit from 56.5 (sd 31.1),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Kyren Williams,player_reception_yds,17.5,MORE,0.461,16.5,0.5,2,fit from 16.5 (sd 10.2),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Bhayshul Tuten,player_receptions,1.5,LESS,0.461,1.5,0.539,2,same line,-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jahmyr Gibbs,player_rush_attempts,20.5,MORE,0.46,19.5,0.528,1,fit from 19.5 (sd 5.8),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Drake London,player_reception_yds,82.5,MORE,0.459,77.5,0.5,1,fit from 77.5 (sd 48.0),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Brian Robinson Jr.,player_rush_yds,16.5,MORE,0.459,15.5,0.505,2,fit from 15.5 (sd 8.5),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Stefon Diggs,player_reception_yds,50.5,MORE,0.459,47.5,0.5,1,fit from 47.5 (sd 29.4),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Justice Hill,player_rush_yds,16.5,LESS,0.459,17.5,0.5,2,fit from 17.5 (sd 9.6),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jayden Daniels,player_pass_yds,219.5,MORE,0.459,215.5,0.49,2,fit from 215.5 (sd 51.7),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Denzel Boston,player_reception_yds,32.5,MORE,0.458,30.5,0.5,1,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Ja'Kobi Lane,player_reception_yds,18.5,LESS,0.458,19.5,0.509,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Antonio Williams,player_reception_yds,32.5,MORE,0.458,30.5,0.5,1,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Jaylen Waddle,player_reception_yds,42.5,LESS,0.458,45.5,0.5,2,fit from 45.5 (sd 28.2),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Sean Tucker,player_rush_yds,69.5,MORE,0.458,65.5,0.502,2,fit from 65.5 (sd 36.0),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Chase Brown,player_rush_yds,52.5,MORE,0.457,50.5,0.486,2,fit from 50.5 (sd 27.8),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Shedeur Sanders,player_pass_yds,221.5,MORE,0.457,217.5,0.487,1,fit from 217.5 (sd 52.2),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,RJ Harvey,player_reception_yds,28.5,MORE,0.457,26.5,0.505,2,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Pat Bryant,player_reception_yds,46.5,MORE,0.456,43.5,0.5,1,fit from 43.5 (sd 27.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Woody Marks,player_reception_yds,15.5,MORE,0.456,14.5,0.5,2,fit from 14.5 (sd 9.0),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,CJ Daniels,player_reception_yds,11.5,LESS,0.455,12.5,0.493,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Deion Burks,player_reception_yds,12.5,LESS,0.454,13.5,0.499,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Aaron Jones,player_rush_yds,33.5,MORE,0.454,31.5,0.5,1,fit from 31.5 (sd 17.3),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Tommy Tremble,player_reception_yds,44.5,MORE,0.453,39.5,0.534,1,fit from 39.5 (sd 24.5),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Harrison Wallace III,player_reception_yds,43.5,MORE,0.452,40.5,0.5,1,fit from 40.5 (sd 25.1),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Anthony Richardson,player_rush_yds,48.5,MORE,0.452,45.5,0.5,1,fit from 45.5 (sd 25.0),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Ashton Dulin,player_reception_yds,14.5,MORE,0.452,13.5,0.5,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Derrick Henry,player_rush_yds,61.5,MORE,0.45,57.5,0.5,1,fit from 57.5 (sd 31.6),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,RJ Harvey,player_rush_yds,16.5,MORE,0.45,15.5,0.497,2,fit from 15.5 (sd 8.5),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jahmyr Gibbs,player_reception_yds,27.5,MORE,0.45,25.5,0.5,1,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Ashton Jeanty,player_rush_yds,46.5,MORE,0.45,43.5,0.5,2,fit from 43.5 (sd 23.9),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Colby Parkinson,player_reception_yds,27.5,MORE,0.449,25.5,0.499,2,fit from 25.5 (sd 15.8),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Evan Engram,player_reception_yds,17.5,LESS,0.446,19.5,0.489,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,J.J. McCarthy,player_rush_yds,13.5,MORE,0.445,12.5,0.503,2,fit from 12.5 (sd 6.9),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Malik Willis,player_pass_yds,185.5,MORE,0.445,179.5,0.5,1,fit from 179.5 (sd 43.1),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Chris Godwin,player_reception_yds,25.5,MORE,0.445,23.5,0.5,2,fit from 23.5 (sd 14.6),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jack Endries,player_reception_yds,10.5,LESS,0.444,11.5,0.5,2,fit from 11.5 (sd 7.1),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Blake Corum,player_reception_yds,12.5,MORE,0.444,11.5,0.5,2,fit from 11.5 (sd 7.1),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Bam Knight,player_rush_yds,27.5,MORE,0.443,25.5,0.5,2,fit from 25.5 (sd 14.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Mike Washington Jr.,player_rush_yds,27.5,MORE,0.443,25.5,0.5,2,fit from 25.5 (sd 14.0),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Kedon Slovis,player_pass_yds,203.5,MORE,0.441,196.5,0.5,1,fit from 196.5 (sd 47.2),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Austin Ekeler,player_reception_yds,11.5,MORE,0.439,10.5,0.5,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Dylan Sampson,player_rush_yds,25.5,MORE,0.439,23.5,0.5,1,fit from 23.5 (sd 12.9),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Jonathan Taylor,player_reception_yds,22.5,MORE,0.437,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Ted Hurst III,player_reception_yds,44.5,MORE,0.437,40.5,0.5,1,fit from 40.5 (sd 25.1),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jacory Croskey-Merritt,player_rush_attempts,15.5,MORE,0.436,14.5,0.527,1,fit from 14.5 (sd 4.3),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Josh Cameron,player_reception_yds,11.5,LESS,0.434,12.5,0.515,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Daniel Bellinger,player_reception_yds,10.5,MORE,0.433,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Travis Etienne Jr.,player_reception_yds,10.5,MORE,0.433,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Matthew Hibner,player_reception_yds,10.5,MORE,0.433,9.5,0.5,1,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Andrei Iosivas,player_reception_yds,10.5,MORE,0.433,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Joe Burrow,player_rush_yds,10.5,MORE,0.431,9.5,0.507,2,fit from 9.5 (sd 5.2),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Jahan Dotson,player_reception_yds,27.5,MORE,0.431,24.5,0.509,2,fit from 24.5 (sd 15.2),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Braelon Allen,player_reception_yds,9.5,MORE,0.425,8.5,0.5,2,fit from 8.5 (sd 5.3),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Tyler Allgeier,player_reception_yds,9.5,MORE,0.425,8.5,0.5,2,fit from 8.5 (sd 5.3),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Tyrone Tracy Jr.,player_reception_yds,7.5,LESS,0.425,8.5,0.5,2,fit from 8.5 (sd 5.3),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Zachariah Branch,player_reception_yds,20.5,MORE,0.42,17.5,0.529,1,fit from 17.5 (sd 10.8),-137.0,1.0
+nfl,Cleveland Browns@New York Giants,2026-12-20T13:00-05:00,Shedeur Sanders,player_rush_yds,29.5,MORE,0.416,26.5,0.498,1,fit from 26.5 (sd 14.6),-137.0,1.0
+nfl,Indianapolis Colts@Tennessee Titans,2026-12-20T13:00-05:00,Laquon Treadwell,player_reception_yds,26.5,LESS,0.416,30.5,0.5,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Ben Yurosek,player_reception_yds,6.5,LESS,0.415,7.5,0.5,2,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,New York Jets@Arizona Cardinals,2026-12-20T16:05-05:00,Elijah Higgins,player_reception_yds,8.5,MORE,0.415,7.5,0.5,2,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,Dallas Cowboys@Los Angeles Rams,2026-12-20T16:25-05:00,Max Klare,player_reception_yds,6.5,LESS,0.415,7.5,0.5,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Noah Fant,player_reception_yds,6.5,MORE,0.41,5.5,0.526,2,fit from 5.5 (sd 3.4),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Jonathon Brooks,player_reception_yds,7.5,MORE,0.406,6.5,0.504,2,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Kayshon Boutte,player_reception_yds,11.5,LESS,0.406,13.5,0.5,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Josh Cuevas,player_reception_yds,10.5,LESS,0.404,12.5,0.493,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,New Orleans Saints@Tampa Bay Buccaneers,2026-12-20T13:00-05:00,Sean Tucker,player_reception_yds,7.5,MORE,0.402,6.5,0.5,2,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Denver Broncos@Las Vegas Raiders,2026-12-20T16:25-05:00,Adam Trautman,player_reception_yds,7.5,MORE,0.381,6.5,0.478,2,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Houston Texans,2026-12-20T13:00-05:00,Bhayshul Tuten,player_reception_yds,12.5,MORE,0.379,10.5,0.5,2,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Mason Rudolph,player_rush_yds,5.5,LESS,0.375,6.5,0.515,2,fit from 6.5 (sd 3.6),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Aaron Jones,player_reception_yds,16.5,MORE,0.362,13.5,0.502,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Samaje Perine,player_reception_yds,5.5,MORE,0.36,4.5,0.5,1,fit from 4.5 (sd 2.8),-137.0,1.0
+nfl,Baltimore Ravens@Pittsburgh Steelers,2026-12-20T13:00-05:00,Rico Dowdle,player_rush_attempts,7.5,MORE,0.34,6.5,0.54,1,fit from 6.5 (sd 1.9),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,Bryce Young,player_rush_yds,4.5,MORE,0.34,3.5,0.543,2,fit from 3.5 (sd 1.9),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Isaac TeSlaa,player_reception_yds,13.5,MORE,0.322,10.5,0.5,1,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,Miami Dolphins@Green Bay Packers,2026-12-20T13:00-05:00,Jaylen Wright,player_reception_yds,4.5,MORE,0.302,3.5,0.476,2,fit from 3.5 (sd 2.2),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jordan Mason,player_reception_yds,1.5,LESS,0.259,2.5,0.5,2,fit from 2.5 (sd 1.6),-137.0,1.0
+nfl,Cincinnati Bengals@Carolina Panthers,2026-12-20T13:00-05:00,John Metchie III,player_reception_yds,6.5,MORE,0.243,4.5,0.508,1,fit from 4.5 (sd 2.8),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jacob Saylors,player_rush_yds,3.5,MORE,0.242,2.5,0.511,1,fit from 2.5 (sd 1.4),-137.0,1.0
+nfl,Detroit Lions@Minnesota Vikings,2026-12-20T20:20-05:00,Jared Goff,player_rush_yds,1.5,LESS,0.237,2.5,0.496,2,fit from 2.5 (sd 1.4),-137.0,1.0
+nfl,Atlanta Falcons@Washington Commanders,2026-12-20T13:00-05:00,Andy Dalton,player_rush_yds,1.5,MORE,0.12,0.5,0.529,1,fit from 0.5 (sd 0.8),-137.0,1.0
