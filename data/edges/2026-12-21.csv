@@ -1,0 +1,937 @@
+sport,game,start,player,market,line,side,dk_price,fair_sharp,fair_all,token_ev_5,ev_sharp,ev_all,n_books,snap
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_assists,2.5,over,124,0.445,0.44,1.89,-0.3,-1.3,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_assists,2.5,under,-163,0.555,0.56,1.06,-10.5,-9.7,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_points,11.5,over,-124,,0.527,1.42,,-4.7,2,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_points,11.5,under,-102,,0.473,1.53,,-6.4,2,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_points_rebounds_assists,19.5,over,-112,0.528,0.514,1.57,-0.0,-2.7,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_points_rebounds_assists,19.5,under,-118,0.472,0.486,1.29,-12.8,-10.2,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_threes,1.5,over,161,,0.361,1.95,,-5.8,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Aaron Gordon,player_threes,1.5,under,-215,,0.639,0.94,,-6.4,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_assists,2.5,over,128,0.421,0.422,1.84,-3.9,-3.7,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_assists,2.5,under,-169,0.579,0.578,1.07,-7.9,-8.1,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_points,14.5,over,-109,0.515,0.504,1.57,-1.2,-3.4,5,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_points,14.5,under,-117,0.485,0.496,1.36,-10.1,-8.0,5,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_points_rebounds_assists,20.5,over,-121,,0.496,1.29,,-9.4,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_points_rebounds_assists,20.5,under,-108,,0.504,1.59,,-2.9,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_rebounds,3.5,over,-138,0.528,0.53,1.21,-8.9,-8.7,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_rebounds,3.5,under,105,0.472,0.47,1.68,-3.3,-3.6,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_threes,2.5,over,126,0.412,0.413,1.72,-7.0,-6.6,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Aaron Nesmith,player_threes,2.5,under,-166,0.588,0.587,1.15,-5.7,-6.0,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_assists,7.5,over,-140,0.552,0.547,1.28,-5.4,-6.1,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_assists,7.5,under,106,0.448,0.453,1.58,-7.6,-6.8,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_points,14.5,over,-103,0.461,0.473,1.51,-9.0,-6.8,5,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_points,14.5,under,-124,0.539,0.527,1.42,-2.7,-4.8,5,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_points_rebounds_assists,24.5,over,-125,,0.505,1.28,,-9.1,2,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_points_rebounds_assists,24.5,under,-105,,0.495,1.6,,-3.4,2,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_rebounds,2.5,over,-108,0.506,0.507,1.61,-2.5,-2.4,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_rebounds,2.5,under,-122,0.494,0.493,1.26,-10.1,-10.2,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_threes,1.5,over,-138,0.546,0.542,1.27,-5.9,-6.6,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Andrew Nembhard,player_threes,1.5,under,105,0.454,0.458,1.59,-6.9,-6.0,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_assists,4.5,over,101,0.476,0.478,1.63,-4.3,-3.8,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_assists,4.5,under,-132,0.524,0.522,1.26,-8.0,-8.3,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_points,13.5,over,-117,0.508,0.509,1.44,-5.8,-5.6,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_points,13.5,under,-109,0.492,0.491,1.49,-5.7,-5.9,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_points_rebounds_assists,23.5,over,-107,0.481,0.476,1.44,-7.0,-7.9,4,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_points_rebounds_assists,23.5,under,-123,0.519,0.524,1.42,-5.9,-5.0,4,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_rebounds,4.5,over,-124,0.497,0.494,1.23,-10.2,-10.7,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_rebounds,4.5,under,-106,0.503,0.506,1.64,-2.2,-1.7,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_threes,1.5,over,128,0.427,0.418,1.8,-2.7,-4.7,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Anthony Black,player_threes,1.5,under,-169,0.573,0.582,1.09,-8.7,-7.4,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_assists,5.5,over,109,0.433,0.442,1.57,-9.5,-7.7,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_assists,5.5,under,-143,0.567,0.558,1.29,-3.6,-5.1,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_points,23.5,over,-114,0.473,0.484,1.35,-11.2,-9.1,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_points,23.5,under,-112,0.527,0.516,1.58,-0.3,-2.4,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_rebounds,4.5,over,121,0.433,0.431,1.75,-4.3,-4.8,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_rebounds,4.5,under,-160,0.567,0.569,1.13,-7.9,-7.5,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_threes,2.5,over,-114,0.531,0.517,1.54,-0.4,-2.9,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Austin Reaves,player_threes,2.5,under,-116,0.469,0.483,1.31,-12.6,-10.1,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_assists,3.5,over,-152,0.58,0.572,1.24,-3.8,-5.1,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_assists,3.5,under,115,0.42,0.428,1.6,-9.8,-8.0,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_points,18.5,over,-125,0.546,0.53,1.42,-1.6,-4.5,6,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_points,18.5,under,-102,0.454,0.47,1.51,-10.2,-7.0,6,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_points_rebounds_assists,27.5,over,-114,0.509,0.504,1.47,-4.5,-5.3,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_points_rebounds_assists,27.5,under,-115,0.491,0.496,1.4,-8.1,-7.3,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_rebounds,4.5,over,119,0.454,0.437,1.76,-0.6,-4.2,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_rebounds,4.5,under,-157,0.546,0.563,1.14,-10.6,-7.9,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_threes,2.5,over,138,0.398,0.402,1.87,-5.3,-4.4,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Ayo Dosunmu,player_threes,2.5,under,-182,0.602,0.598,1.04,-6.7,-7.3,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_assists,3.5,over,108,0.458,0.453,1.63,-4.7,-5.7,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_assists,3.5,under,-142,0.542,0.547,1.24,-7.7,-6.9,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_points,20.5,over,-102,,0.483,1.6,,-4.3,4,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_points,20.5,under,-125,,0.517,1.34,,-7.0,4,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_points_rebounds_assists,32.5,over,-124,0.519,0.51,1.32,-6.2,-7.9,2,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_points_rebounds_assists,32.5,under,-106,0.481,0.49,1.55,-6.6,-4.7,2,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_rebounds,9.5,over,105,0.443,0.454,1.57,-9.2,-6.8,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_rebounds,9.5,under,-139,0.557,0.546,1.28,-4.2,-6.2,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_threes,1.5,over,139,0.409,0.398,1.86,-2.3,-5.0,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Bam Adebayo,player_threes,1.5,under,-185,0.591,0.602,1.03,-8.9,-7.2,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_assists,3.5,over,-123,0.55,0.544,1.53,-0.2,-1.3,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_assists,3.5,under,-107,0.45,0.456,1.31,-13.0,-11.9,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_points,18.5,over,-111,0.502,0.502,1.52,-4.6,-4.5,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_points,18.5,under,-115,0.498,0.498,1.41,-6.9,-6.9,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_points_rebounds_assists,27.5,over,-121,,0.505,1.34,,-7.8,2,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_points_rebounds_assists,27.5,under,-109,,0.495,1.51,,-5.1,2,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_rebounds,5.5,over,119,0.434,0.437,1.76,-5.0,-4.3,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_rebounds,5.5,under,-157,0.566,0.563,1.14,-7.3,-7.9,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_threes,1.5,over,110,0.458,0.455,1.68,-3.8,-4.5,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brandon Ingram,player_threes,1.5,under,-145,0.542,0.545,1.2,-8.4,-7.9,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_assists,3.5,over,-103,0.458,0.455,1.39,-9.7,-10.4,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_assists,3.5,under,-128,0.542,0.545,1.45,-3.5,-2.9,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_points,19.5,over,-114,0.486,0.49,1.38,-8.8,-8.1,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_points,19.5,under,-112,0.514,0.51,1.54,-2.7,-3.4,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_rebounds,4.5,over,-112,0.509,0.513,1.56,-3.7,-3.0,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_rebounds,4.5,under,-118,0.491,0.487,1.3,-9.2,-10.0,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_threes,2.5,over,-138,0.544,0.541,1.27,-6.2,-6.6,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Brandon Miller,player_threes,2.5,under,105,0.456,0.459,1.6,-6.5,-6.0,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_assists,3.5,over,-162,0.565,0.56,1.07,-8.6,-9.4,7,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_assists,3.5,under,123,0.435,0.44,1.86,-3.1,-1.9,7,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_points,15.5,over,-117,0.51,0.506,1.42,-5.4,-6.2,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_points,15.5,under,-109,0.49,0.494,1.51,-6.1,-5.2,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_points_rebounds_assists,26.5,over,-112,0.506,0.494,1.44,-4.2,-6.6,4,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_points_rebounds_assists,26.5,under,-117,0.494,0.506,1.42,-8.4,-6.1,4,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_rebounds,6.5,over,103,0.428,0.437,1.4,-13.1,-11.4,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_rebounds,6.5,under,-135,0.572,0.563,1.43,-0.5,-1.9,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_threes,1.5,over,116,0.458,0.449,1.78,-1.0,-2.9,7,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Brayden Burries,player_threes,1.5,under,-153,0.542,0.551,1.13,-10.4,-9.0,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brook Lopez,player_points,11.5,over,-101,0.472,0.483,1.61,-6.1,-3.9,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brook Lopez,player_points,11.5,under,-126,0.528,0.517,1.33,-5.3,-7.2,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brook Lopez,player_rebounds,4.5,over,-115,0.521,0.503,1.44,-2.7,-5.9,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brook Lopez,player_rebounds,4.5,under,-115,0.479,0.497,1.4,-10.4,-7.2,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brook Lopez,player_threes,1.5,over,100,,0.496,1.72,,-0.9,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Brook Lopez,player_threes,1.5,under,-132,,0.504,1.17,,-11.3,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cam Spencer,player_points,17.5,over,-104,0.461,0.478,1.52,-9.5,-6.2,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cam Spencer,player_points,17.5,under,-123,0.539,0.522,1.4,-2.4,-5.4,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cam Spencer,player_rebounds,3.5,over,-109,0.498,0.493,1.5,-4.5,-5.5,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cam Spencer,player_rebounds,3.5,under,-121,0.502,0.507,1.36,-8.3,-7.4,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cam Spencer,player_threes,2.5,over,-119,0.472,0.483,1.26,-13.2,-11.1,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cam Spencer,player_threes,2.5,under,-111,0.528,0.517,1.6,0.4,-1.8,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_assists,2.5,over,110,0.433,0.431,1.52,-9.1,-9.4,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_assists,2.5,under,-145,0.567,0.569,1.31,-4.2,-3.9,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_points,12.5,over,-104,0.478,0.486,1.57,-6.2,-4.6,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_points,12.5,under,-122,0.522,0.514,1.38,-5.1,-6.5,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_points_rebounds_assists,18.5,over,-105,0.481,0.489,1.56,-6.1,-4.5,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_points_rebounds_assists,18.5,under,-125,0.519,0.511,1.31,-6.6,-8.1,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_rebounds,3.5,over,104,0.445,0.45,1.51,-9.2,-8.3,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_rebounds,3.5,under,-137,0.555,0.55,1.33,-4.0,-4.8,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_threes,1.5,over,-181,0.614,0.61,1.1,-4.7,-5.2,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Cameron Johnson,player_threes,1.5,under,136,0.386,0.39,1.73,-8.9,-8.1,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_assists,3.5,over,-144,0.557,0.556,1.27,-5.6,-5.8,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_assists,3.5,under,109,0.443,0.444,1.59,-7.5,-7.2,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_points,19.5,over,-114,0.514,0.51,1.5,-3.5,-4.3,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_points,19.5,under,-111,0.486,0.49,1.44,-7.7,-6.8,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_points_rebounds_assists,31.5,over,-116,0.51,0.503,1.43,-5.0,-6.3,5,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_points_rebounds_assists,31.5,under,-113,0.49,0.497,1.44,-7.7,-6.4,5,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_rebounds,7.5,over,-113,0.497,0.501,1.47,-6.3,-5.6,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_rebounds,7.5,under,-116,0.503,0.499,1.4,-6.3,-7.0,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_threes,2.5,over,-119,0.486,0.491,1.3,-10.6,-9.7,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Cedric Coward,player_threes,2.5,under,-111,0.514,0.509,1.56,-2.3,-3.2,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_assists,2.5,over,-117,0.5,0.511,1.45,-7.3,-5.3,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_assists,2.5,under,-112,0.5,0.489,1.42,-5.4,-7.4,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_points,11.5,over,-116,0.476,0.488,1.33,-11.3,-9.2,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_points,11.5,under,-110,0.524,0.512,1.6,-0.0,-2.2,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_points_rebounds_assists,19.5,over,-103,,0.48,1.55,,-5.4,2,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_points_rebounds_assists,19.5,under,-128,,0.52,1.31,,-7.3,2,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_rebounds,4.5,over,-110,0.5,0.496,1.5,-4.5,-5.3,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_rebounds,4.5,under,-120,0.5,0.504,1.36,-8.3,-7.6,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_threes,1.5,over,146,0.369,0.37,1.76,-9.1,-8.9,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Christian Braun,player_threes,1.5,under,-193,0.631,0.63,1.08,-4.3,-4.4,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_assists,4.5,over,-129,0.536,0.528,1.34,-4.9,-6.3,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_assists,4.5,under,-102,0.464,0.472,1.52,-8.0,-6.5,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_points,20.5,over,-119,0.514,0.511,1.41,-5.4,-6.0,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_points,20.5,under,-107,0.486,0.489,1.52,-6.0,-5.3,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_points_rebounds_assists,28.5,over,-125,,0.51,1.31,,-8.2,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_points_rebounds_assists,28.5,under,-105,,0.49,1.57,,-4.4,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_rebounds,3.5,over,111,0.455,0.462,1.75,-4.0,-2.6,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_rebounds,3.5,under,-147,0.545,0.538,1.14,-8.4,-9.5,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_threes,2.5,over,-136,0.53,0.53,1.24,-8.0,-8.0,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Coby White,player_threes,2.5,under,103,0.47,0.47,1.62,-4.6,-4.6,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_points,9.5,over,-106,,0.475,1.45,,-7.7,2,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_points,9.5,under,-120,,0.525,1.48,,-3.7,2,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_points_rebounds_assists,18.5,over,-112,,0.486,1.4,,-8.1,2,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_points_rebounds_assists,18.5,under,-117,,0.514,1.47,,-4.6,2,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_rebounds,5.5,over,-138,0.517,0.519,1.16,-10.8,-10.4,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_rebounds,5.5,under,105,0.483,0.481,1.74,-1.0,-1.5,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_threes,1.5,over,-131,0.486,0.492,1.12,-14.3,-13.3,7,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Danny Wolf,player_threes,1.5,under,100,0.514,0.508,1.8,2.8,1.6,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_assists,6.5,over,101,0.512,0.495,1.74,2.9,-0.6,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_assists,6.5,under,-132,0.488,0.505,1.17,-14.3,-11.2,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_points,22.5,over,-108,0.519,0.531,1.76,-0.0,2.3,4,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_points,22.5,under,-118,0.481,0.469,1.19,-11.2,-13.4,4,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_points_rebounds_assists,32.5,over,-111,,0.502,1.52,,-4.5,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_points_rebounds_assists,32.5,under,-119,,0.498,1.34,,-8.4,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_rebounds,3.5,over,113,0.428,0.427,1.56,-8.8,-9.0,6,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_rebounds,3.5,under,-149,0.572,0.573,1.28,-4.5,-4.3,6,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_threes,2.5,over,-113,0.494,0.493,1.42,-6.9,-7.1,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Darius Acuff Jr.,player_threes,2.5,under,-116,0.506,0.507,1.45,-5.8,-5.6,9,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_assists,6.5,over,-135,0.559,0.557,1.4,-2.7,-3.0,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_assists,6.5,under,103,0.441,0.443,1.44,-10.5,-10.1,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_points,18.5,over,-108,0.483,0.487,1.48,-7.0,-6.3,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_points,18.5,under,-118,0.517,0.513,1.45,-4.5,-5.1,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_points_rebounds_assists,27.5,over,-116,0.514,0.509,1.46,-4.3,-5.3,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_points_rebounds_assists,27.5,under,-114,0.486,0.491,1.39,-8.8,-7.8,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_rebounds,2.5,over,138,0.43,0.428,2.1,2.4,1.9,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_rebounds,2.5,under,-183,0.57,0.572,0.92,-11.9,-11.6,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_threes,2.5,over,118,0.437,0.44,1.76,-4.8,-4.1,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Darius Garland,player_threes,2.5,under,-155,0.563,0.56,1.15,-7.3,-7.9,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_assists,8.5,over,-125,0.497,0.501,1.25,-10.5,-9.9,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_assists,8.5,under,-106,0.503,0.499,1.6,-2.2,-3.0,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_points,13.5,over,-115,0.517,0.514,1.51,-3.3,-3.9,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_points,13.5,under,-111,0.483,0.486,1.42,-8.2,-7.6,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_points_rebounds_assists,25.5,over,-116,0.505,0.496,1.38,-6.0,-7.6,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_points_rebounds_assists,25.5,under,-114,0.495,0.504,1.47,-7.1,-5.4,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_rebounds,2.5,over,-132,0.538,0.534,1.32,-5.5,-6.2,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_rebounds,2.5,under,100,0.462,0.466,1.53,-7.6,-6.8,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_threes,1.5,over,-143,0.548,0.539,1.19,-6.8,-8.5,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Davion Mitchell,player_threes,1.5,under,108,0.452,0.461,1.68,-6.1,-4.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,De'Andre Hunter,player_points,13.5,over,-103,0.506,0.499,1.67,-0.3,-1.6,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,De'Andre Hunter,player_points,13.5,under,-124,0.494,0.501,1.27,-10.8,-9.5,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,De'Andre Hunter,player_threes,1.5,over,-152,0.557,0.557,1.17,-7.7,-7.6,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,De'Andre Hunter,player_threes,1.5,under,116,0.443,0.443,1.73,-4.2,-4.4,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dean Wade,player_points,3.5,over,-122,,0.512,1.37,,-6.9,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dean Wade,player_points,3.5,under,-104,,0.488,1.58,,-4.2,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dean Wade,player_rebounds,3.5,over,-124,0.567,0.531,1.44,2.4,-4.2,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dean Wade,player_rebounds,3.5,under,-106,0.433,0.469,1.42,-15.9,-8.8,6,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_assists,4.5,over,106,0.463,0.459,1.62,-4.5,-5.5,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_assists,4.5,under,-139,0.537,0.541,1.26,-7.7,-6.9,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_points,14.5,over,-110,0.461,0.474,1.37,-11.9,-9.5,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_points,14.5,under,-116,0.539,0.526,1.56,0.3,-2.0,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_points_rebounds_assists,23.5,over,-110,,0.487,1.44,,-7.0,3,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_points_rebounds_assists,23.5,under,-119,,0.513,1.43,,-5.6,3,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_rebounds,4.5,over,121,0.443,0.442,1.84,-2.0,-2.3,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_rebounds,4.5,under,-160,0.557,0.558,1.08,-9.5,-9.3,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_threes,1.5,over,176,0.325,0.333,1.93,-10.4,-8.1,4,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Dejounte Murray,player_threes,1.5,under,-235,0.675,0.667,0.92,-3.7,-4.9,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_assists,5.5,over,-152,0.563,0.562,1.19,-6.6,-6.9,7,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_assists,5.5,under,115,0.437,0.438,1.68,-6.1,-5.8,7,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_points,24.5,over,-110,0.499,0.5,1.52,-4.7,-4.6,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_points,24.5,under,-116,0.501,0.5,1.41,-6.7,-6.8,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_points_rebounds_assists,38.5,over,-114,0.491,0.496,1.42,-7.9,-7.0,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_points_rebounds_assists,38.5,under,-116,0.509,0.504,1.43,-5.2,-6.1,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_rebounds,7.5,over,-112,0.463,0.481,1.37,-12.3,-8.9,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_rebounds,7.5,under,-118,0.537,0.519,1.48,-0.9,-4.2,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_threes,1.5,over,-188,0.609,0.606,1.02,-6.7,-7.1,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Deni Avdija,player_threes,1.5,under,141,0.391,0.394,1.87,-5.8,-5.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_assists,3.5,over,-136,0.543,0.541,1.3,-5.7,-6.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_assists,3.5,under,103,0.457,0.459,1.55,-7.3,-6.8,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_points,19.5,over,-124,0.528,0.515,1.35,-4.7,-7.0,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_points,19.5,under,-103,0.472,0.485,1.58,-6.9,-4.4,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_points_rebounds_assists,27.5,over,-122,0.509,0.499,1.29,-7.5,-9.3,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_points_rebounds_assists,27.5,under,-108,0.491,0.501,1.57,-5.4,-3.5,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_rebounds,3.5,over,-131,0.499,0.498,1.15,-12.0,-12.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_rebounds,3.5,under,-101,0.501,0.502,1.74,-0.3,-0.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_threes,3.5,over,-146,0.53,0.54,1.16,-10.8,-9.0,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Desmond Bane,player_threes,3.5,under,110,0.47,0.46,1.72,-1.2,-3.5,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_assists,4.5,over,-134,0.544,0.547,1.36,-5.0,-4.5,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_assists,4.5,under,102,0.456,0.453,1.49,-7.9,-8.5,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_points,28.5,over,-107,0.506,0.503,1.6,-2.1,-2.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_points,28.5,under,-119,0.494,0.497,1.33,-9.1,-8.5,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_points_rebounds_assists,36.5,over,-115,0.525,0.511,1.49,-1.8,-4.5,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_points_rebounds_assists,36.5,under,-115,0.475,0.489,1.36,-11.2,-8.5,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_rebounds,3.5,over,125,0.435,0.428,1.82,-2.2,-3.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_rebounds,3.5,under,-166,0.565,0.572,1.08,-9.4,-8.3,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_threes,2.5,over,116,0.441,0.45,1.79,-4.8,-2.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Devin Booker,player_threes,2.5,under,-153,0.559,0.55,1.12,-7.6,-9.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_assists,3.5,over,-129,0.539,0.535,1.37,-4.3,-5.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_assists,3.5,under,-102,0.461,0.465,1.48,-8.7,-7.9,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_points,12.5,over,101,0.47,0.479,1.64,-5.6,-3.6,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_points,12.5,under,-129,0.53,0.521,1.3,-5.9,-7.6,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_points_rebounds_assists,27.5,over,-111,0.519,0.514,1.59,-1.3,-2.2,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_points_rebounds_assists,27.5,under,-118,0.481,0.486,1.29,-11.2,-10.3,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_rebounds,11.5,over,100,0.509,0.5,1.75,1.8,-0.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Domantas Sabonis,player_rebounds,11.5,under,-132,0.491,0.5,1.15,-13.7,-12.1,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dominick Barlow,player_points,6.5,over,-116,0.49,0.504,1.43,-8.8,-6.1,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dominick Barlow,player_points,6.5,under,-110,0.51,0.496,1.5,-2.6,-5.4,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dominick Barlow,player_rebounds,4.5,over,118,0.417,0.433,1.7,-9.1,-5.7,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Dominick Barlow,player_rebounds,4.5,under,-155,0.583,0.567,1.18,-4.1,-6.7,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_assists,2.5,over,143,0.362,0.379,1.78,-12.0,-7.8,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_assists,2.5,under,-190,0.638,0.621,1.06,-2.7,-5.3,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_points,10.5,over,-110,0.5,0.495,1.49,-4.5,-5.6,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_points,10.5,under,-116,0.5,0.505,1.44,-6.9,-5.9,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_points_rebounds_assists,23.5,over,-125,0.514,0.516,1.34,-7.4,-7.1,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_points_rebounds_assists,23.5,under,-105,0.486,0.484,1.53,-5.2,-5.6,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_rebounds,10.5,over,-135,0.533,0.524,1.22,-7.2,-8.8,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_rebounds,10.5,under,103,0.467,0.476,1.67,-5.2,-3.3,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_threes,0.5,over,-138,0.524,0.519,1.16,-9.6,-10.5,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Donovan Clingan,player_threes,0.5,under,105,0.476,0.481,1.75,-2.4,-1.3,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_assists,4.5,over,-113,0.49,0.497,1.44,-7.7,-6.3,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_assists,4.5,under,-117,0.51,0.503,1.4,-5.4,-6.7,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_points,24.5,over,-116,0.523,0.514,1.49,-2.7,-4.3,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_points,24.5,under,-110,0.477,0.486,1.44,-8.9,-7.2,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_points_rebounds_assists,33.5,over,-119,,0.51,1.41,,-6.1,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_points_rebounds_assists,33.5,under,-110,,0.49,1.46,,-6.5,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_rebounds,4.5,over,109,0.433,0.438,1.54,-9.5,-8.5,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_rebounds,4.5,under,-144,0.567,0.562,1.29,-3.9,-4.8,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_threes,2.5,over,-118,0.5,0.501,1.37,-7.6,-7.5,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Donovan Mitchell,player_threes,2.5,under,-111,0.5,0.499,1.5,-5.0,-5.1,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_assists,5.5,over,103,0.468,0.466,1.6,-5.0,-5.3,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_assists,5.5,under,-135,0.532,0.534,1.28,-7.3,-7.1,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_points,23.5,over,-122,0.477,0.492,1.26,-13.1,-10.4,9,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_points,23.5,under,-104,0.523,0.508,1.7,2.5,-0.4,9,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_rebounds,5.5,over,-114,0.46,0.476,1.3,-13.6,-10.6,9,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_rebounds,5.5,under,-116,0.54,0.524,1.54,0.5,-2.4,9,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_threes,1.5,over,-108,0.467,0.477,1.42,-10.1,-8.2,9,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Dylan Harper,player_threes,1.5,under,-121,0.533,0.523,1.45,-2.6,-4.5,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_assists,3.5,over,-137,,0.539,1.28,,-6.7,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_assists,3.5,under,104,,0.461,1.59,,-6.0,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_points,14.5,over,-120,,0.51,1.39,,-6.5,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_points,14.5,under,-106,,0.49,1.55,,-4.7,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_points_rebounds_assists,21.5,over,-125,,0.505,1.28,,-9.2,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_points_rebounds_assists,21.5,under,-105,,0.495,1.6,,-3.3,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_rebounds,2.5,over,-167,,0.579,1.1,,-7.5,3,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_rebounds,2.5,under,126,,0.421,1.79,,-4.8,3,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_threes,2.5,over,110,,0.455,1.68,,-4.5,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Egor Demin,player_threes,2.5,under,-144,,0.545,1.21,,-7.6,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Evan Mobley,player_assists,2.5,over,-176,0.579,0.581,1.02,-9.3,-9.0,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Evan Mobley,player_assists,2.5,under,133,0.421,0.419,1.92,-1.8,-2.3,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Evan Mobley,player_points,15.5,over,-119,0.486,0.489,1.29,-10.6,-9.9,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Evan Mobley,player_points,15.5,under,-107,0.514,0.511,1.65,-0.5,-1.2,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Evan Mobley,player_threes,1.5,over,135,0.401,0.391,1.73,-5.7,-8.1,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Evan Mobley,player_threes,1.5,under,-179,0.599,0.609,1.11,-6.7,-5.1,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_assists,5.5,over,-104,0.497,0.501,1.66,-2.5,-1.7,9,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_assists,5.5,under,-126,0.503,0.499,1.23,-9.8,-10.5,9,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_points,28.5,over,-117,0.5,0.503,1.4,-7.3,-6.7,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_points,28.5,under,-109,0.5,0.497,1.53,-4.1,-4.7,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_points_rebounds_assists,47.5,over,-112,0.48,0.489,1.41,-9.1,-7.5,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_points_rebounds_assists,47.5,under,-117,0.52,0.511,1.45,-3.6,-5.2,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_rebounds,12.5,over,-114,0.498,0.499,1.44,-6.5,-6.3,9,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Giannis Antetokounmpo,player_rebounds,12.5,under,-115,0.502,0.501,1.43,-6.1,-6.4,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grant Williams,player_points,6.5,over,103,0.481,0.475,1.66,-2.4,-3.6,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grant Williams,player_points,6.5,under,-131,0.519,0.525,1.29,-8.5,-7.4,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grant Williams,player_rebounds,2.5,over,-162,,0.564,1.09,,-8.7,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grant Williams,player_rebounds,2.5,under,123,,0.436,1.83,,-2.9,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grant Williams,player_threes,1.5,over,137,0.428,0.404,1.88,1.5,-4.2,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grant Williams,player_threes,1.5,under,-182,0.572,0.596,1.03,-11.4,-7.7,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_assists,3.5,over,130,,0.414,1.81,,-4.7,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_assists,3.5,under,-173,,0.586,1.07,,-7.6,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_points,12.5,over,-123,,0.51,1.34,,-7.5,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_points,12.5,under,-104,,0.49,1.59,,-3.9,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_points_rebounds_assists,19.5,over,-116,0.524,0.512,1.48,-2.4,-4.6,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_points_rebounds_assists,19.5,under,-113,0.476,0.488,1.39,-10.3,-8.1,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_rebounds,3.5,over,113,0.462,0.451,1.73,-1.6,-3.9,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_rebounds,3.5,under,-150,0.538,0.549,1.15,-10.3,-8.5,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_threes,2.5,over,-115,0.497,0.502,1.44,-7.1,-6.1,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Grayson Allen,player_threes,2.5,under,-115,0.503,0.498,1.41,-6.0,-7.0,9,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_assists,1.5,over,-127,,0.529,1.38,,-5.5,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_assists,1.5,under,-104,,0.471,1.47,,-7.6,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_points,9.5,over,-107,0.476,0.481,1.47,-7.8,-7.0,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_points,9.5,under,-119,0.524,0.519,1.46,-3.6,-4.4,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_points_rebounds_assists,14.5,over,-112,0.494,0.49,1.42,-6.5,-7.3,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_points_rebounds_assists,14.5,under,-117,0.506,0.51,1.44,-6.1,-5.4,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_rebounds,3.5,over,127,0.39,0.4,1.64,-11.6,-9.2,3,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_rebounds,3.5,under,-168,0.61,0.6,1.19,-2.6,-4.3,3,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_threes,1.5,over,118,0.41,0.413,1.55,-10.7,-10.0,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Isaac Okoro,player_threes,1.5,under,-156,0.59,0.587,1.26,-3.1,-3.6,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ivica Zubac,player_points,13.5,over,-117,0.488,0.499,1.38,-9.5,-7.4,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ivica Zubac,player_points,13.5,under,-109,0.512,0.501,1.55,-1.8,-4.0,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ivica Zubac,player_points_rebounds_assists,27.5,over,-105,,0.488,1.55,,-4.8,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ivica Zubac,player_points_rebounds_assists,27.5,under,-125,,0.512,1.32,,-7.8,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ivica Zubac,player_rebounds,11.5,over,102,0.446,0.456,1.51,-9.9,-7.9,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ivica Zubac,player_rebounds,11.5,under,-134,0.554,0.544,1.34,-3.3,-5.0,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_assists,6.5,over,100,0.476,0.478,1.61,-4.8,-4.4,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_assists,6.5,under,-132,0.524,0.522,1.26,-7.9,-8.2,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_points,19.5,over,-107,0.497,0.497,1.57,-3.9,-3.8,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_points,19.5,under,-119,0.503,0.503,1.37,-7.4,-7.4,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_points_rebounds_assists,29.5,over,-113,0.497,0.497,1.45,-6.3,-6.2,7,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_points_rebounds_assists,29.5,under,-117,0.503,0.503,1.4,-6.7,-6.8,7,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_rebounds,3.5,over,-102,0.432,0.446,1.36,-14.4,-11.6,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_rebounds,3.5,under,-129,0.568,0.554,1.48,0.8,-1.7,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_threes,1.5,over,-115,0.494,0.494,1.39,-7.7,-7.6,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Ja Morant,player_threes,1.5,under,-114,0.506,0.506,1.48,-5.0,-5.0,9,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_assists,3.5,over,-146,0.562,0.558,1.25,-5.3,-6.0,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_assists,3.5,under,111,0.438,0.442,1.62,-7.6,-6.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_points,16.5,over,-123,0.514,0.514,1.36,-6.8,-6.8,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_points,16.5,under,-104,0.486,0.486,1.56,-4.7,-4.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_points_rebounds_assists,26.5,over,-126,0.514,0.509,1.28,-7.8,-8.7,3,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_points_rebounds_assists,26.5,under,-104,0.486,0.491,1.6,-4.7,-3.7,3,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_rebounds,5.5,over,-132,0.535,0.533,1.32,-5.9,-6.3,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_rebounds,5.5,under,100,0.465,0.467,1.53,-7.1,-6.6,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_threes,1.5,over,119,0.449,0.445,1.81,-1.6,-2.6,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jaden McDaniels,player_threes,1.5,under,-157,0.551,0.555,1.1,-9.9,-9.1,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_assists,1.5,over,-116,,0.502,1.41,,-6.6,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_assists,1.5,under,-113,,0.498,1.45,,-6.1,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_points,6.5,over,-114,0.494,0.503,1.46,-7.3,-5.5,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_points,6.5,under,-112,0.506,0.497,1.46,-4.2,-6.0,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_points_rebounds_assists,12.5,over,-117,0.506,0.509,1.44,-6.1,-5.6,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_points_rebounds_assists,12.5,under,-113,0.494,0.491,1.41,-6.9,-7.5,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_rebounds,4.5,over,118,0.437,0.437,1.73,-4.8,-4.8,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_rebounds,4.5,under,-155,0.563,0.563,1.16,-7.3,-7.3,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_threes,1.5,over,176,0.332,0.335,1.95,-8.4,-7.5,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Jake LaRavia,player_threes,1.5,under,-236,0.668,0.665,0.91,-4.9,-5.3,3,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_assists,3.5,over,108,0.451,0.453,1.63,-6.2,-5.7,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_assists,3.5,under,-143,0.549,0.547,1.23,-6.7,-7.1,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_points,16.5,over,-105,0.483,0.489,1.56,-5.6,-4.6,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_points,16.5,under,-121,0.517,0.511,1.38,-5.6,-6.6,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_points_rebounds_assists,23.5,over,-121,0.514,0.508,1.36,-6.1,-7.2,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_points_rebounds_assists,23.5,under,-109,0.486,0.492,1.49,-6.8,-5.7,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_rebounds,3.5,over,-147,0.554,0.554,1.21,-6.9,-6.9,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_rebounds,3.5,under,112,0.446,0.446,1.67,-5.4,-5.4,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_threes,1.5,over,-126,0.495,0.499,1.23,-11.2,-10.4,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jalen Green,player_threes,1.5,under,-105,0.505,0.501,1.63,-1.4,-2.3,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_assists,5.5,over,-107,0.493,0.493,1.55,-4.6,-4.5,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_assists,5.5,under,-123,0.507,0.507,1.32,-8.1,-8.2,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_points,17.5,over,-109,0.5,0.495,1.52,-4.1,-5.0,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_points,17.5,under,-117,0.5,0.505,1.41,-7.3,-6.4,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_points_rebounds_assists,28.5,over,-120,0.514,0.508,1.38,-5.7,-6.8,6,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_points_rebounds_assists,28.5,under,-109,0.486,0.492,1.49,-6.8,-5.8,6,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_rebounds,5.5,over,-106,0.468,0.464,1.38,-9.1,-9.8,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_rebounds,5.5,under,-125,0.532,0.536,1.45,-4.2,-3.5,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_threes,2.5,over,122,0.429,0.427,1.75,-4.9,-5.1,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Jalen Suggs,player_threes,2.5,under,-161,0.571,0.573,1.14,-7.4,-7.2,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_assists,5.5,over,-130,0.519,0.533,1.35,-8.1,-5.8,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_assists,5.5,under,-101,0.481,0.467,1.52,-4.3,-7.0,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_points,24.5,over,-118,0.503,0.503,1.39,-7.1,-7.0,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_points,24.5,under,-108,0.497,0.497,1.55,-4.3,-4.3,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_points_rebounds_assists,35.5,over,-111,,0.497,1.48,,-5.6,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_points_rebounds_assists,35.5,under,-119,,0.503,1.37,,-7.4,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_rebounds,4.5,over,106,0.433,0.439,1.48,-10.8,-9.6,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_rebounds,4.5,under,-139,0.567,0.561,1.36,-2.5,-3.5,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_threes,2.5,over,-123,0.514,0.513,1.35,-6.8,-7.1,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Jamal Murray,player_threes,2.5,under,-107,0.486,0.487,1.51,-6.0,-5.7,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_assists,6.5,over,-113,0.494,0.497,1.45,-6.9,-6.2,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_assists,6.5,under,-117,0.506,0.503,1.4,-6.1,-6.8,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_points,17.5,over,-116,0.528,0.514,1.49,-1.7,-4.2,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_points,17.5,under,-110,0.472,0.486,1.44,-9.9,-7.3,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_rebounds,4.5,over,101,0.46,0.465,1.54,-7.5,-6.6,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_rebounds,4.5,under,-133,0.54,0.535,1.32,-5.4,-6.2,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_threes,2.5,over,-133,0.527,0.526,1.27,-7.7,-7.9,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,James Harden,player_threes,2.5,under,101,0.473,0.474,1.61,-4.9,-4.7,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jarrett Allen,player_assists,1.5,over,127,0.433,0.432,1.89,-1.7,-1.9,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jarrett Allen,player_assists,1.5,under,-168,0.567,0.568,1.04,-9.5,-9.4,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jarrett Allen,player_points,12.5,over,-116,0.494,0.501,1.41,-7.9,-6.6,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jarrett Allen,player_points,12.5,under,-110,0.506,0.499,1.51,-3.5,-4.8,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jarrett Allen,player_points_rebounds_assists,22.5,over,-116,0.481,0.479,1.28,-10.5,-10.8,3,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jarrett Allen,player_points_rebounds_assists,22.5,under,-114,0.519,0.521,1.56,-2.5,-2.3,3,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Jaylen Brown,player_assists,2.5,over,-155,0.545,0.539,1.05,-10.4,-11.3,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Jaylen Brown,player_assists,2.5,under,117,0.455,0.461,1.89,-1.2,0.1,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Jaylen Brown,player_points_rebounds_assists,27.5,over,-117,,0.49,1.33,,-9.1,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Jaylen Brown,player_points_rebounds_assists,27.5,under,-112,,0.51,1.54,,-3.4,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Jaylen Brown,player_rebounds,4.5,over,-156,0.567,0.551,1.09,-6.9,-9.5,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Jaylen Brown,player_rebounds,4.5,under,118,0.433,0.449,1.82,-5.7,-2.2,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jaylen Wells,player_points,9.5,over,-106,0.46,0.471,1.43,-10.6,-8.4,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jaylen Wells,player_points,9.5,under,-120,0.54,0.529,1.5,-1.0,-3.1,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jaylen Wells,player_rebounds,2.5,over,-124,0.572,0.544,1.51,3.3,-1.7,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jaylen Wells,player_rebounds,2.5,under,-106,0.428,0.456,1.33,-16.8,-11.4,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jaylen Wells,player_threes,1.5,over,-131,0.495,0.498,1.15,-12.7,-12.1,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jaylen Wells,player_threes,1.5,under,100,0.505,0.502,1.76,1.0,0.3,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_assists,4.5,over,-130,0.535,0.537,1.37,-5.3,-5.0,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_assists,4.5,under,-101,0.465,0.463,1.49,-7.5,-7.9,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_points,14.5,over,-112,0.482,0.489,1.42,-8.7,-7.5,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_points,14.5,under,-114,0.518,0.511,1.51,-2.8,-4.0,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_rebounds,4.5,over,103,0.419,0.43,1.36,-15.0,-12.6,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_rebounds,4.5,under,-136,0.581,0.57,1.45,0.8,-1.1,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_threes,1.5,over,134,0.391,0.392,1.71,-8.5,-8.3,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Jeremiah Fears,player_threes,1.5,under,-178,0.609,0.608,1.12,-4.9,-5.0,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jonathan Kuminga,player_assists,2.5,over,136,,0.427,2.04,,0.7,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jonathan Kuminga,player_assists,2.5,under,-180,,0.573,0.95,,-10.8,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jonathan Kuminga,player_rebounds,5.5,over,-103,0.486,0.481,1.55,-4.3,-5.3,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jonathan Kuminga,player_rebounds,5.5,under,-128,0.514,0.519,1.31,-8.4,-7.5,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jonathan Kuminga,player_threes,1.5,over,103,0.455,0.462,1.57,-7.6,-6.3,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Jonathan Kuminga,player_threes,1.5,under,-135,0.545,0.538,1.3,-5.2,-6.3,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jose Alvarado,player_points,8.5,over,-105,0.49,0.491,1.58,-4.4,-4.0,2,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jose Alvarado,player_points,8.5,under,-121,0.51,0.509,1.36,-6.8,-7.1,2,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jose Alvarado,player_threes,1.5,over,-122,,0.487,1.23,,-11.4,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Jose Alvarado,player_threes,1.5,under,-108,,0.513,1.64,,-1.2,4,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_assists,7.5,over,-137,0.556,0.55,1.33,-3.7,-4.9,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_assists,7.5,under,104,0.444,0.45,1.52,-9.5,-8.1,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_points,11.5,over,-111,0.469,0.484,1.4,-10.8,-8.1,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_points,11.5,under,-115,0.531,0.516,1.52,-0.8,-3.5,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_points_rebounds_assists,26.5,over,-108,0.494,0.489,1.5,-4.9,-5.8,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_points_rebounds_assists,26.5,under,-122,0.506,0.511,1.36,-7.9,-7.1,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_rebounds,6.5,over,-111,0.536,0.517,1.6,2.0,-1.8,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_rebounds,6.5,under,-118,0.464,0.483,1.27,-14.3,-10.7,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_threes,1.5,over,129,0.428,0.414,1.79,-1.9,-5.2,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Josh Giddey,player_threes,1.5,under,-170,0.572,0.586,1.1,-9.2,-6.9,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_assists,5.5,over,-142,0.531,0.539,1.21,-9.5,-8.1,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_assists,5.5,under,108,0.469,0.461,1.68,-2.5,-4.2,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_points,10.5,over,-114,0.516,0.507,1.49,-3.1,-4.7,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_points,10.5,under,-112,0.484,0.493,1.44,-8.4,-6.8,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_points_rebounds_assists,24.5,over,-107,0.472,0.479,1.46,-8.7,-7.3,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_points_rebounds_assists,24.5,under,-123,0.528,0.521,1.4,-4.2,-5.5,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_rebounds,7.5,over,112,0.44,0.438,1.61,-6.7,-7.2,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_rebounds,7.5,under,-147,0.56,0.562,1.26,-5.9,-5.5,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_threes,1.5,over,104,0.474,0.465,1.62,-3.2,-5.1,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Josh Hart,player_threes,1.5,under,-137,0.526,0.535,1.25,-9.1,-7.5,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_assists,3.5,over,-159,0.575,0.566,1.13,-6.3,-7.7,2,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_assists,3.5,under,121,0.425,0.434,1.77,-6.1,-4.2,2,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_points,13.5,over,-101,0.462,0.467,1.51,-8.0,-7.1,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_points,13.5,under,-127,0.538,0.533,1.4,-3.9,-4.7,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_points_rebounds_assists,21.5,over,-122,0.494,0.494,1.26,-10.1,-10.2,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_points_rebounds_assists,21.5,under,-108,0.506,0.506,1.6,-2.5,-2.5,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_rebounds,4.5,over,116,,0.429,1.63,,-7.3,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_rebounds,4.5,under,-153,,0.571,1.22,,-5.6,4,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_threes,1.5,over,-186,0.62,0.614,1.07,-4.7,-5.6,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Jrue Holiday,player_threes,1.5,under,140,0.38,0.386,1.78,-8.8,-7.3,6,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_assists,1.5,over,-154,,0.566,1.18,,-6.7,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_assists,1.5,under,117,,0.434,1.69,,-5.7,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_points,13.5,over,-126,0.513,0.515,1.32,-8.1,-7.6,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_points,13.5,under,-101,0.487,0.485,1.63,-3.0,-3.5,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_points_rebounds_assists,21.5,over,-122,0.514,0.506,1.33,-6.4,-8.0,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_points_rebounds_assists,21.5,under,-108,0.486,0.494,1.53,-6.4,-4.8,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_rebounds,5.5,over,-128,0.526,0.524,1.33,-6.4,-6.6,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_rebounds,5.5,under,-102,0.474,0.476,1.55,-6.1,-5.8,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_threes,3.5,over,131,0.383,0.396,1.68,-11.6,-8.6,6,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Julian Champagnie,player_threes,3.5,under,-173,0.617,0.604,1.15,-2.6,-4.6,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_assists,4.5,over,-106,0.496,0.502,1.62,-3.6,-2.4,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_assists,4.5,under,-124,0.504,0.498,1.25,-8.9,-10.1,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_points,25.5,over,-105,0.468,0.481,1.51,-8.6,-6.0,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_points,25.5,under,-121,0.532,0.519,1.42,-2.9,-5.3,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_points_rebounds_assists,37.5,over,-111,0.494,0.498,1.49,-6.1,-5.4,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_points_rebounds_assists,37.5,under,-119,0.506,0.502,1.36,-6.9,-7.6,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_rebounds,7.5,over,106,0.429,0.435,1.46,-11.7,-10.3,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_rebounds,7.5,under,-140,0.571,0.565,1.36,-2.1,-3.2,6,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_threes,1.5,over,-158,0.564,0.559,1.11,-7.8,-8.8,7,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Julius Randle,player_threes,1.5,under,120,0.436,0.441,1.81,-4.2,-2.9,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_assists,3.5,over,-119,0.512,0.514,1.43,-5.7,-5.4,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_assists,3.5,under,-111,0.488,0.486,1.42,-7.3,-7.7,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_points,23.5,over,-106,0.492,0.492,1.56,-4.4,-4.4,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_points,23.5,under,-121,0.508,0.508,1.36,-7.2,-7.2,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_points_rebounds_assists,40.5,over,-109,0.491,0.493,1.5,-5.9,-5.5,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_points_rebounds_assists,40.5,under,-121,0.509,0.507,1.36,-7.0,-7.4,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_rebounds,12.5,over,-127,0.538,0.515,1.3,-3.9,-8.0,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_rebounds,12.5,under,-104,0.462,0.485,1.56,-9.4,-4.8,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_threes,1.5,over,-131,0.524,0.525,1.29,-7.6,-7.3,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Karl-Anthony Towns,player_threes,1.5,under,-101,0.476,0.475,1.56,-5.3,-5.6,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_assists,2.5,over,-149,0.551,0.556,1.2,-7.9,-7.1,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_assists,2.5,under,113,0.449,0.444,1.68,-4.4,-5.4,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_points,13.5,over,-106,0.468,0.479,1.48,-9.1,-6.8,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_points,13.5,under,-120,0.532,0.521,1.45,-2.4,-4.6,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_points_rebounds_assists,20.5,over,-109,0.481,0.491,1.49,-7.8,-5.9,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_points_rebounds_assists,20.5,under,-121,0.519,0.509,1.37,-5.2,-7.0,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_rebounds,3.5,over,-149,,0.554,1.19,,-7.4,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_rebounds,3.5,under,113,,0.446,1.69,,-5.0,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_threes,1.5,over,100,0.458,0.466,1.53,-8.4,-6.7,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Keaton Wagler,player_threes,1.5,under,-131,0.542,0.534,1.34,-4.4,-5.9,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_points,15.5,over,-120,,0.495,1.3,,-9.3,3,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_points,15.5,under,-106,,0.505,1.64,,-1.9,3,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_points_rebounds_assists,27.5,over,-106,,0.487,1.53,,-5.3,3,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_points_rebounds_assists,27.5,under,-124,,0.513,1.34,,-7.3,3,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_rebounds,9.5,over,-106,0.519,0.501,1.61,0.9,-2.6,6,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_rebounds,9.5,under,-124,0.481,0.499,1.26,-13.1,-9.9,6,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_threes,1.5,over,129,0.396,0.402,1.7,-9.2,-7.8,6,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Kel'el Ware,player_threes,1.5,under,-171,0.604,0.598,1.14,-4.3,-5.3,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Kelly Oubre Jr.,player_points,13.5,over,-104,,0.488,1.58,,-4.3,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Kelly Oubre Jr.,player_points,13.5,under,-122,,0.512,1.37,,-6.8,3,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Kentavious Caldwell-Pope,player_points,4.5,over,-109,,0.493,1.5,,-5.5,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Kentavious Caldwell-Pope,player_points,4.5,under,-116,,0.507,1.45,,-5.6,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Kentavious Caldwell-Pope,player_threes,0.5,over,-181,,0.612,1.11,,-5.0,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Kentavious Caldwell-Pope,player_threes,0.5,under,137,,0.388,1.74,,-8.0,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Kevin Porter Jr.,player_assists,3.5,over,-127,0.551,0.552,1.5,-1.5,-1.3,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Kevin Porter Jr.,player_assists,3.5,under,-104,0.449,0.448,1.33,-11.9,-12.1,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Kevin Porter Jr.,player_points,12.5,over,-118,0.51,0.507,1.41,-5.8,-6.4,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Kevin Porter Jr.,player_points,12.5,under,-108,0.49,0.493,1.52,-5.7,-5.0,9,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Kevin Porter Jr.,player_points_rebounds_assists,20.5,over,-125,,0.508,1.3,,-8.5,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Kevin Porter Jr.,player_points_rebounds_assists,20.5,under,-106,,0.492,1.56,,-4.4,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Khaman Maluach,player_points,8.5,over,-117,0.497,0.503,1.4,-7.8,-6.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Khaman Maluach,player_points,8.5,under,-109,0.503,0.497,1.53,-3.5,-4.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Khaman Maluach,player_points_rebounds_assists,16.5,over,-128,,0.51,1.26,,-9.2,3,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Khaman Maluach,player_points_rebounds_assists,16.5,under,-103,,0.49,1.61,,-3.4,3,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Khaman Maluach,player_rebounds,7.5,over,106,0.438,0.443,1.51,-9.8,-8.8,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Khaman Maluach,player_rebounds,7.5,under,-140,0.562,0.557,1.33,-3.6,-4.5,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_points,13.5,over,-116,0.514,0.506,1.44,-4.4,-5.8,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_points,13.5,under,-110,0.486,0.494,1.49,-7.1,-5.7,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_points_rebounds_assists,18.5,over,-107,0.481,0.473,1.42,-7.0,-8.6,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_points_rebounds_assists,18.5,under,-123,0.519,0.527,1.43,-5.9,-4.4,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_rebounds,2.5,over,136,,0.393,1.76,,-7.3,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_rebounds,2.5,under,-180,,0.607,1.1,,-5.5,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_threes,3.5,over,106,0.437,0.445,1.53,-10.0,-8.3,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Klay Thompson,player_threes,3.5,under,-140,0.563,0.555,1.31,-3.5,-4.9,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kobe Sanders,player_points,8.5,over,-107,0.496,0.491,1.53,-4.1,-5.0,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kobe Sanders,player_points,8.5,under,-119,0.504,0.509,1.4,-7.2,-6.3,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kobe Sanders,player_rebounds,2.5,over,-155,,0.569,1.19,,-6.4,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kobe Sanders,player_rebounds,2.5,under,118,,0.431,1.69,,-6.0,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kobe Sanders,player_threes,1.5,over,-113,,0.499,1.46,,-5.9,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kobe Sanders,player_threes,1.5,under,-116,,0.501,1.41,,-6.8,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_assists,2.5,over,-124,0.5,0.503,1.28,-9.7,-9.2,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_assists,2.5,under,-106,0.5,0.497,1.59,-2.8,-3.4,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_points,3.5,over,-126,0.519,0.517,1.33,-6.9,-7.2,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_points,3.5,under,-101,0.481,0.483,1.61,-4.3,-3.9,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_points_rebounds_assists,9.5,over,-101,,0.473,1.55,,-5.9,4,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_points_rebounds_assists,9.5,under,-130,,0.527,1.32,,-6.7,4,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_rebounds,2.5,over,122,0.425,0.417,1.67,-5.7,-7.3,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Kris Dunn,player_rebounds,2.5,under,-162,0.575,0.583,1.17,-7.0,-5.8,5,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Kris Murray,player_points,6.5,over,-101,,0.469,1.53,,-6.6,3,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Kris Murray,player_points,6.5,under,-126,,0.531,1.4,,-4.8,3,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Kris Murray,player_rebounds,3.5,over,-128,,0.523,1.33,,-6.8,4,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Kris Murray,player_rebounds,3.5,under,-103,,0.477,1.53,,-6.0,4,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_points,22.5,over,-106,,0.484,1.51,,-5.9,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_points,22.5,under,-120,,0.516,1.42,,-5.4,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_points_rebounds_assists,34.5,over,-114,0.485,0.489,1.38,-8.9,-8.1,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_points_rebounds_assists,34.5,under,-115,0.515,0.511,1.49,-3.8,-4.5,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_rebounds,4.5,over,-126,0.519,0.513,1.3,-6.9,-8.0,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_rebounds,4.5,under,-104,0.481,0.487,1.57,-5.7,-4.5,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_threes,3.5,over,-136,0.524,0.526,1.22,-9.1,-8.8,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,LaMelo Ball,player_threes,3.5,under,103,0.476,0.474,1.65,-3.3,-3.7,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_assists,6.5,over,106,0.443,0.456,1.6,-8.7,-6.0,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_assists,6.5,under,-139,0.557,0.544,1.27,-4.2,-6.5,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_points,17.5,over,-115,0.476,0.484,1.33,-11.0,-9.5,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_points,17.5,under,-111,0.524,0.516,1.6,-0.4,-1.9,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_points_rebounds_assists,30.5,over,-110,,0.481,1.41,,-8.1,3,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_points_rebounds_assists,30.5,under,-120,,0.519,1.44,,-4.9,3,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_rebounds,5.5,over,-147,,0.556,1.23,,-6.5,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_rebounds,5.5,under,111,,0.444,1.63,,-6.4,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_threes,1.5,over,-120,0.508,0.498,1.32,-6.8,-8.6,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,LeBron James,player_threes,1.5,under,-110,0.492,0.502,1.53,-6.1,-4.3,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_assists,7.5,over,105,0.447,0.454,1.56,-8.4,-7.0,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_assists,7.5,under,-139,0.553,0.546,1.28,-4.9,-6.1,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_points,33.5,over,-111,0.481,0.488,1.43,-8.6,-7.2,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_points,33.5,under,-115,0.519,0.512,1.49,-2.9,-4.3,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_points_rebounds_assists,47.5,over,-118,0.503,0.504,1.39,-7.1,-6.9,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_points_rebounds_assists,47.5,under,-111,0.497,0.496,1.48,-5.5,-5.7,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_rebounds,6.5,over,-122,0.527,0.524,1.44,-4.1,-4.6,9,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_rebounds,6.5,under,-108,0.473,0.476,1.42,-8.9,-8.4,9,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_threes,4.5,over,-113,0.487,0.494,1.43,-8.2,-6.8,9,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Luka Doncic,player_threes,4.5,under,-117,0.513,0.506,1.42,-4.8,-6.2,9,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_assists,1.5,over,-126,,0.533,1.41,,-4.4,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_assists,1.5,under,-105,,0.467,1.43,,-8.8,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_points,15.5,over,-109,0.497,0.495,1.51,-4.7,-5.1,9,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_points,15.5,under,-117,0.503,0.505,1.42,-6.7,-6.4,9,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_points_rebounds_assists,22.5,over,-114,0.5,0.501,1.45,-6.1,-5.9,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_points_rebounds_assists,22.5,under,-115,0.5,0.499,1.42,-6.5,-6.7,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_rebounds,5.5,over,118,,0.431,1.69,,-6.0,2,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_rebounds,5.5,under,-155,,0.569,1.19,,-6.4,2,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_threes,2.5,over,135,0.393,0.393,1.74,-7.7,-7.7,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Matas Buzelis,player_threes,2.5,under,-179,0.607,0.607,1.11,-5.3,-5.3,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Matisse Thybulle,player_points,5.5,over,101,0.487,0.482,1.66,-2.0,-3.1,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Matisse Thybulle,player_points,5.5,under,-128,0.513,0.518,1.3,-8.7,-7.7,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Matisse Thybulle,player_threes,1.5,over,128,0.417,0.4,1.66,-4.9,-8.8,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Matisse Thybulle,player_threes,1.5,under,-170,0.583,0.6,1.16,-7.4,-4.7,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_assists,2.5,over,-107,0.494,0.499,1.58,-4.4,-3.5,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_assists,2.5,under,-123,0.506,0.501,1.29,-8.2,-9.2,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_points,9.5,over,-127,0.518,0.511,1.28,-7.4,-8.7,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_points,9.5,under,100,0.482,0.489,1.68,-3.6,-2.1,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_points_rebounds_assists,17.5,over,-109,0.49,0.482,1.44,-6.1,-7.5,4,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_points_rebounds_assists,17.5,under,-121,0.51,0.518,1.42,-6.8,-5.4,4,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_rebounds,4.5,over,-101,0.472,0.466,1.51,-6.1,-7.2,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_rebounds,4.5,under,-131,0.528,0.534,1.34,-6.9,-5.9,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_threes,2.5,over,135,0.408,0.416,1.93,-4.0,-2.2,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Max Strus,player_threes,2.5,under,-178,0.592,0.584,1.01,-7.6,-8.8,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Meleek Thomas,player_points,9.5,over,-105,0.462,0.478,1.49,-9.8,-6.7,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Meleek Thomas,player_points,9.5,under,-122,0.538,0.522,1.42,-2.1,-5.0,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Meleek Thomas,player_threes,1.5,over,-121,,0.5,1.32,,-8.7,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Meleek Thomas,player_threes,1.5,under,-108,,0.5,1.56,,-3.7,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_assists,1.5,over,-150,,0.564,1.23,,-6.0,4,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_assists,1.5,under,114,,0.436,1.64,,-6.7,4,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_points,17.5,over,-123,0.522,0.52,1.39,-5.3,-5.7,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_points,17.5,under,-104,0.478,0.48,1.53,-6.3,-5.9,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_points_rebounds_assists,26.5,over,-108,0.486,0.486,1.48,-6.4,-6.4,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_points_rebounds_assists,26.5,under,-122,0.514,0.514,1.38,-6.4,-6.5,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_rebounds,6.5,over,112,0.431,0.435,1.59,-8.6,-7.8,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_rebounds,6.5,under,-148,0.569,0.565,1.26,-4.6,-5.3,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_threes,2.5,over,-149,0.559,0.562,1.23,-6.6,-6.1,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Michael Porter Jr.,player_threes,2.5,under,113,0.441,0.438,1.63,-6.1,-6.7,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_assists,3.5,over,110,0.449,0.445,1.61,-5.7,-6.6,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_assists,3.5,under,-144,0.551,0.555,1.26,-6.6,-5.9,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_points,14.5,over,-116,0.527,0.517,1.5,-1.8,-3.8,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_points,14.5,under,-110,0.473,0.483,1.42,-9.7,-7.7,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_points_rebounds_assists,21.5,over,-123,,0.512,1.35,,-7.2,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_points_rebounds_assists,21.5,under,-107,,0.488,1.51,,-5.6,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_rebounds,3.5,over,-113,0.486,0.482,1.36,-8.4,-9.1,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_rebounds,3.5,under,-116,0.514,0.518,1.51,-4.3,-3.6,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_threes,1.5,over,-164,0.601,0.595,1.21,-3.3,-4.2,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Mikal Bridges,player_threes,1.5,under,124,0.399,0.405,1.62,-10.6,-9.3,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_assists,2.5,over,-114,,0.487,1.37,,-8.5,6,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_assists,2.5,under,-116,,0.513,1.48,,-4.5,6,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_points,15.5,over,-105,0.496,0.498,1.62,-3.1,-2.7,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_points,15.5,under,-121,0.504,0.502,1.33,-8.0,-8.4,7,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_points_rebounds_assists,24.5,over,-109,,0.497,1.53,,-4.6,4,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_points_rebounds_assists,24.5,under,-121,,0.503,1.33,,-8.2,4,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_rebounds,6.5,over,113,0.458,0.455,1.75,-2.4,-3.1,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_rebounds,6.5,under,-150,0.542,0.545,1.14,-9.7,-9.1,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_threes,1.5,over,-106,0.51,0.51,1.67,-0.9,-1.0,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Miles Bridges,player_threes,1.5,under,-124,0.49,0.49,1.21,-11.5,-11.4,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_assists,2.5,over,125,0.396,0.394,1.55,-10.8,-11.4,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_assists,2.5,under,-166,0.604,0.606,1.24,-3.3,-2.8,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_points,9.5,over,-106,0.479,0.491,1.55,-6.9,-4.6,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_points,9.5,under,-120,0.521,0.509,1.38,-4.5,-6.7,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_points_rebounds_assists,21.5,over,-125,,0.505,1.28,,-9.1,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_points_rebounds_assists,21.5,under,-105,,0.495,1.6,,-3.4,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_rebounds,9.5,over,-138,,0.54,1.26,,-6.9,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Moussa Diabate,player_rebounds,9.5,under,105,,0.46,1.61,,-5.6,2,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_assists,2.5,over,120,0.437,0.446,1.84,-4.0,-2.0,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_assists,2.5,under,-158,0.563,0.554,1.09,-8.0,-9.5,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_points,16.5,over,-111,0.476,0.485,1.41,-9.5,-7.7,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_points,16.5,under,-115,0.524,0.515,1.51,-2.0,-3.8,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_points_rebounds_assists,27.5,over,-114,0.493,0.498,1.43,-7.5,-6.6,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_points_rebounds_assists,27.5,under,-115,0.507,0.502,1.44,-5.2,-6.1,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_rebounds,8.5,over,-109,0.464,0.479,1.41,-11.0,-8.2,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_rebounds,8.5,under,-121,0.536,0.521,1.44,-2.1,-4.8,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_threes,2.5,over,145,0.369,0.379,1.82,-9.5,-7.1,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Naz Reid,player_threes,2.5,under,-192,0.631,0.621,1.05,-4.1,-5.6,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_assists,1.5,over,-159,,0.545,1.03,,-11.1,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_assists,1.5,under,121,,0.455,1.93,,0.5,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_points,9.5,over,-123,0.497,0.496,1.26,-9.9,-10.1,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_points,9.5,under,-104,0.503,0.504,1.68,-1.3,-1.1,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_points_rebounds_assists,17.5,over,-127,0.506,0.492,1.18,-9.5,-12.0,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_points_rebounds_assists,17.5,under,-104,0.494,0.508,1.7,-3.1,-0.4,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_rebounds,6.5,over,111,0.401,0.419,1.46,-15.4,-11.5,4,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Nic Claxton,player_rebounds,6.5,under,-146,0.599,0.581,1.36,1.0,-2.2,4,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_assists,9.5,over,-106,,0.48,1.49,,-6.7,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_assists,9.5,under,-124,,0.52,1.38,,-6.1,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_points,25.5,over,-105,,0.485,1.54,,-5.2,4,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_points,25.5,under,-122,,0.515,1.38,,-6.4,4,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_points_rebounds_assists,45.5,over,-123,0.48,0.493,1.24,-13.0,-10.6,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_points_rebounds_assists,45.5,under,-107,0.52,0.507,1.63,0.6,-2.0,7,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_rebounds,10.5,over,-125,,0.529,1.41,,-4.7,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_rebounds,10.5,under,-105,,0.471,1.45,,-8.1,5,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_threes,1.5,over,126,0.428,0.427,1.83,-3.2,-3.6,8,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Nikola Jokic,player_threes,1.5,under,-167,0.572,0.573,1.08,-8.6,-8.3,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Nikola Vucevic,player_points,11.5,over,-107,,0.479,1.46,,-7.4,2,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Nikola Vucevic,player_points,11.5,under,-120,,0.521,1.45,,-4.5,2,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Nikola Vucevic,player_rebounds,8.5,over,-101,0.449,0.455,1.43,-10.6,-9.5,6,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Nikola Vucevic,player_rebounds,8.5,under,-131,0.551,0.545,1.4,-2.9,-3.8,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_points,22.5,over,-103,0.456,0.474,1.51,-10.2,-6.5,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_points,22.5,under,-124,0.544,0.526,1.41,-1.6,-5.1,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_points_rebounds_assists,27.5,over,-108,0.492,0.491,1.51,-5.3,-5.5,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_points_rebounds_assists,27.5,under,-122,0.508,0.509,1.35,-7.5,-7.4,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_rebounds,2.5,over,-146,0.559,0.552,1.22,-5.9,-6.9,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_rebounds,2.5,under,111,0.441,0.448,1.66,-6.8,-5.6,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_threes,2.5,over,-134,0.537,0.532,1.28,-6.2,-7.2,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Norman Powell,player_threes,2.5,under,101,0.463,0.468,1.57,-6.9,-5.8,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_assists,2.5,over,118,0.444,0.435,1.72,-3.2,-5.3,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_assists,2.5,under,-156,0.556,0.565,1.16,-8.7,-7.2,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_points,20.5,over,-102,,0.487,1.61,,-3.6,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_points,20.5,under,-125,,0.513,1.32,,-7.6,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_points_rebounds_assists,28.5,over,-106,0.476,0.486,1.52,-7.5,-5.6,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_points_rebounds_assists,28.5,under,-124,0.524,0.514,1.34,-5.3,-7.1,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_rebounds,5.5,over,-103,0.472,0.469,1.48,-7.0,-7.5,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_rebounds,5.5,under,-128,0.528,0.531,1.37,-5.9,-5.5,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_threes,2.5,over,117,0.425,0.431,1.67,-7.8,-6.4,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,OG Anunoby,player_threes,2.5,under,-154,0.575,0.569,1.2,-5.1,-6.2,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Obi Toppin,player_points,11.5,over,-114,,0.501,1.45,,-5.9,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Obi Toppin,player_points,11.5,under,-111,,0.499,1.49,,-5.2,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_assists,3.5,over,104,0.46,0.466,1.62,-6.1,-4.9,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_assists,3.5,under,-137,0.54,0.534,1.25,-6.6,-7.7,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_points,21.5,over,-124,0.49,0.497,1.25,-11.5,-10.2,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_points,21.5,under,-103,0.51,0.503,1.7,0.5,-0.9,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_points_rebounds_assists,31.5,over,-107,0.498,0.493,1.54,-3.7,-4.7,2,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_points_rebounds_assists,31.5,under,-123,0.502,0.507,1.32,-9.0,-8.0,2,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_rebounds,5.5,over,-102,0.477,0.47,1.51,-5.5,-7.0,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_rebounds,5.5,under,-129,0.523,0.53,1.35,-7.2,-5.8,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_threes,1.5,over,-157,0.541,0.546,1.06,-11.5,-10.6,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Pascal Siakam,player_threes,1.5,under,119,0.459,0.454,1.88,0.5,-0.7,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Patrick Williams,player_points,6.5,over,-111,0.51,0.502,1.51,-3.0,-4.6,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Patrick Williams,player_points,6.5,under,-115,0.49,0.498,1.41,-8.4,-6.9,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Patrick Williams,player_rebounds,2.5,over,-169,,0.578,1.08,,-8.0,2,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Patrick Williams,player_rebounds,2.5,under,128,,0.422,1.83,,-3.8,2,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Patrick Williams,player_threes,1.5,over,169,0.357,0.352,2.0,-4.0,-5.3,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Patrick Williams,player_threes,1.5,under,-226,0.643,0.648,0.91,-7.2,-6.5,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_assists,2.5,over,-169,0.586,0.583,1.1,-6.7,-7.3,4,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_assists,2.5,under,128,0.414,0.417,1.8,-5.7,-4.9,4,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_points,11.5,over,-114,0.465,0.477,1.31,-12.7,-10.4,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_points,11.5,under,-111,0.535,0.523,1.64,1.7,-0.6,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_rebounds,3.5,over,122,0.404,0.41,1.62,-10.2,-9.0,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_rebounds,3.5,under,-161,0.596,0.59,1.22,-3.4,-4.4,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_threes,0.5,over,-241,,0.645,0.8,,-8.8,4,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Pelle Larsson,player_threes,0.5,under,179,,0.355,2.21,,-0.9,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Peyton Watson,player_points,10.5,over,-101,0.472,0.471,1.54,-6.1,-6.3,3,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Peyton Watson,player_points,10.5,under,-126,0.528,0.529,1.39,-5.3,-5.1,3,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Peyton Watson,player_rebounds,3.5,over,-135,0.486,0.502,1.11,-15.4,-12.7,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Peyton Watson,player_rebounds,3.5,under,103,0.514,0.498,1.81,4.4,1.2,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Peyton Watson,player_threes,1.5,over,134,0.401,0.398,1.77,-6.1,-6.8,7,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Peyton Watson,player_threes,1.5,under,-178,0.599,0.602,1.09,-6.5,-6.1,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Precious Achiuwa,player_rebounds,7.5,over,101,0.445,0.455,1.48,-10.5,-8.6,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Precious Achiuwa,player_rebounds,7.5,under,-133,0.555,0.545,1.37,-2.8,-4.4,5,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_assists,2.5,over,-119,0.546,0.529,1.51,0.4,-2.7,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_assists,2.5,under,-111,0.454,0.471,1.33,-13.7,-10.4,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_points,10.5,over,-126,0.523,0.523,1.36,-6.2,-6.2,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_points,10.5,under,-101,0.477,0.477,1.58,-5.1,-5.1,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_points_rebounds_assists,16.5,over,-122,,0.51,1.36,,-7.2,2,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_points_rebounds_assists,16.5,under,-108,,0.49,1.5,,-5.7,2,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_rebounds,2.5,over,-145,0.594,0.579,1.37,0.3,-2.2,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_rebounds,2.5,under,110,0.406,0.421,1.45,-14.7,-11.6,6,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_threes,1.5,over,-135,0.546,0.543,1.33,-5.0,-5.5,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Quentin Grimes,player_threes,1.5,under,102,0.454,0.457,1.52,-8.3,-7.7,8,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Rudy Gobert,player_assists,1.5,over,-176,,0.592,1.07,,-7.1,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Rudy Gobert,player_assists,1.5,under,133,,0.408,1.82,,-5.0,5,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Rudy Gobert,player_points_rebounds_assists,23.5,over,-107,,0.501,1.59,,-3.0,6,2026-12-21T14:53:26-05:00
+NBA,Phoenix Suns@Minnesota Timberwolves,2026-12-21T20:10-05:00,Rudy Gobert,player_points_rebounds_assists,23.5,under,-123,,0.499,1.27,,-9.6,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Rui Hachimura,player_points,13.5,over,100,0.46,0.469,1.55,-8.0,-6.1,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Rui Hachimura,player_points,13.5,under,-128,0.54,0.531,1.37,-3.8,-5.5,6,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Rui Hachimura,player_rebounds,4.5,over,-151,,0.559,1.19,,-7.1,3,2026-12-21T14:53:26-05:00
+NBA,Denver Nuggets@Los Angeles Clippers,2026-12-21T22:40-05:00,Rui Hachimura,player_rebounds,4.5,under,114,,0.441,1.67,,-5.6,3,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Ryan Conwell,player_points,9.5,over,-103,,0.48,1.55,,-5.4,3,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Ryan Conwell,player_points,9.5,under,-124,,0.52,1.38,,-6.1,3,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Ryan Conwell,player_threes,1.5,over,-141,0.575,0.567,1.36,-1.7,-3.1,6,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Ryan Conwell,player_threes,1.5,under,107,0.425,0.433,1.47,-12.1,-10.4,6,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_assists,5.5,over,114,,0.432,1.61,,-7.4,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_assists,5.5,under,-150,,0.568,1.24,,-5.4,5,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_points_rebounds_assists,26.5,over,-115,,0.49,1.36,,-8.4,2,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_points_rebounds_assists,26.5,under,-114,,0.51,1.5,,-4.2,2,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_rebounds,4.5,over,-119,0.478,0.481,1.24,-12.0,-11.4,9,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_rebounds,4.5,under,-111,0.522,0.519,1.61,-0.8,-1.4,9,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_threes,1.5,over,-182,0.618,0.609,1.09,-4.3,-5.6,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Ryan Rollins,player_threes,1.5,under,137,0.382,0.391,1.76,-9.4,-7.3,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_assists,2.5,over,133,0.371,0.39,1.68,-13.5,-9.1,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_assists,2.5,under,-176,0.629,0.61,1.15,-1.4,-4.4,6,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_points,9.5,over,-105,0.474,0.485,1.54,-7.5,-5.3,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_points,9.5,under,-121,0.526,0.515,1.4,-3.9,-5.9,9,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_points_rebounds_assists,14.5,over,-124,0.5,0.512,1.33,-9.7,-7.5,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_points_rebounds_assists,14.5,under,-106,0.5,0.488,1.54,-2.8,-5.1,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_rebounds,2.5,over,-155,0.563,0.551,1.11,-7.3,-9.3,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_rebounds,2.5,under,118,0.437,0.449,1.82,-4.8,-2.2,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_threes,2.5,over,122,0.399,0.403,1.57,-11.5,-10.5,8,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Sam Merrill,player_threes,2.5,under,-162,0.601,0.597,1.24,-2.8,-3.5,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_assists,7.5,over,-104,0.481,0.485,1.56,-5.6,-4.8,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_assists,7.5,under,-126,0.519,0.515,1.32,-7.0,-7.6,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_points,21.5,over,-110,0.5,0.504,1.55,-4.5,-3.8,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_points,21.5,under,-116,0.5,0.496,1.38,-6.9,-7.6,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_points_rebounds_assists,35.5,over,-109,0.5,0.502,1.55,-4.1,-3.8,4,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_points_rebounds_assists,35.5,under,-121,0.5,0.498,1.31,-8.7,-9.0,4,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_rebounds,5.5,over,-139,0.544,0.542,1.26,-6.5,-6.8,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_rebounds,5.5,under,105,0.456,0.458,1.59,-6.4,-6.1,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_threes,2.5,over,100,0.41,0.42,1.23,-18.0,-16.0,8,2026-12-21T14:53:26-05:00
+NBA,Milwaukee Bucks@San Antonio Spurs,2026-12-21T20:10-05:00,Stephon Castle,player_threes,2.5,under,-132,0.59,0.58,1.57,3.7,2.0,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_points,13.5,over,-121,0.521,0.518,1.42,-4.8,-5.4,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_points,13.5,under,-106,0.479,0.482,1.5,-6.9,-6.3,9,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_points_rebounds_assists,20.5,over,-115,0.481,0.49,1.37,-10.1,-8.3,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_points_rebounds_assists,20.5,under,-114,0.519,0.51,1.5,-2.5,-4.4,5,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_rebounds,4.5,over,-132,0.51,0.518,1.24,-10.4,-9.0,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_rebounds,4.5,under,100,0.49,0.482,1.63,-1.9,-3.6,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_threes,2.5,over,-147,0.573,0.561,1.25,-3.6,-5.8,8,2026-12-21T14:53:26-05:00
+NBA,Portland Trail Blazers@Brooklyn Nets,2026-12-21T19:40-05:00,Toumani Camara,player_threes,2.5,under,111,0.427,0.439,1.6,-10.0,-7.3,8,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Tre Jones,player_assists,4.5,over,102,0.483,0.481,1.67,-2.5,-2.8,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Tre Jones,player_assists,4.5,under,-134,0.517,0.519,1.22,-9.7,-9.4,7,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Tre Jones,player_rebounds,2.5,over,121,0.417,0.422,1.68,-7.8,-6.8,5,2026-12-21T14:53:26-05:00
+NBA,Chicago Bulls@Miami Heat,2026-12-21T19:40-05:00,Tre Jones,player_rebounds,2.5,under,-160,0.583,0.578,1.18,-5.3,-6.0,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_assists,1.5,over,-129,,0.523,1.31,,-7.1,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_assists,1.5,under,-102,,0.477,1.55,,-5.6,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_points,14.5,over,-103,0.509,0.496,1.65,0.3,-2.3,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_points,14.5,under,-124,0.491,0.504,1.29,-11.3,-8.9,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_points_rebounds_assists,20.5,over,-108,0.5,0.49,1.5,-3.7,-5.6,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_points_rebounds_assists,20.5,under,-122,0.5,0.51,1.36,-9.0,-7.2,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_rebounds,3.5,over,-163,,0.573,1.12,,-7.5,4,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_rebounds,3.5,under,124,,0.427,1.79,,-4.4,4,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_threes,3.5,over,133,,0.402,1.78,,-6.4,4,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Tristan da Silva,player_threes,3.5,under,-176,,0.598,1.1,,-6.2,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_assists,7.5,over,-101,0.462,0.463,1.48,-8.0,-7.9,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_assists,7.5,under,-130,0.538,0.537,1.37,-4.8,-4.9,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_points,9.5,over,-112,0.474,0.485,1.39,-10.2,-8.2,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_points,9.5,under,-114,0.526,0.515,1.53,-1.3,-3.3,5,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_points_rebounds_assists,20.5,over,-110,0.51,0.496,1.5,-2.6,-5.4,3,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_points_rebounds_assists,20.5,under,-120,0.49,0.504,1.36,-10.2,-7.5,3,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_rebounds,3.5,over,131,0.41,0.416,1.85,-5.4,-4.0,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_rebounds,3.5,under,-173,0.59,0.584,1.06,-6.8,-7.8,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_threes,1.5,over,152,0.371,0.37,1.86,-6.5,-6.9,4,2026-12-21T14:53:26-05:00
+NBA,New York Knicks@Cleveland Cavaliers,2026-12-21T19:10-05:00,Tyler Kolek,player_threes,1.5,under,-202,0.629,0.63,1.01,-6.0,-5.8,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_assists,4.5,over,-120,0.503,0.513,1.41,-7.8,-5.9,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_assists,4.5,under,-109,0.497,0.487,1.46,-4.7,-6.6,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_points,25.5,over,-106,0.489,0.491,1.55,-5.0,-4.6,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_points,25.5,under,-120,0.511,0.509,1.38,-6.3,-6.7,7,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_points_rebounds_assists,33.5,over,-112,0.496,0.494,1.45,-6.1,-6.4,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_points_rebounds_assists,33.5,under,-118,0.504,0.506,1.4,-6.9,-6.6,5,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_rebounds,3.5,over,111,0.435,0.441,1.61,-8.3,-7.0,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_rebounds,3.5,under,-146,0.565,0.559,1.25,-4.8,-5.8,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_threes,2.5,over,-110,0.483,0.48,1.4,-7.7,-8.3,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,Tyrese Maxey,player_threes,2.5,under,-119,0.517,0.52,1.46,-4.9,-4.3,9,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_assists,3.5,over,-137,0.525,0.541,1.28,-9.2,-6.5,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_assists,3.5,under,104,0.475,0.459,1.58,-3.0,-6.3,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_points,12.5,over,-127,,0.518,1.31,,-7.5,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_points,12.5,under,100,,0.482,1.64,,-3.5,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_points_rebounds_assists,22.5,over,-113,0.474,0.481,1.35,-10.7,-9.3,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_points_rebounds_assists,22.5,under,-116,0.526,0.519,1.51,-2.0,-3.4,4,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_rebounds,5.5,over,113,0.428,0.429,1.57,-8.9,-8.6,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_rebounds,5.5,under,-148,0.572,0.571,1.28,-4.1,-4.4,6,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_threes,1.5,over,102,0.46,0.466,1.57,-7.1,-5.9,8,2026-12-21T14:53:26-05:00
+NBA,Philadelphia 76ers@Charlotte Hornets,2026-12-21T19:10-05:00,VJ Edgecombe,player_threes,1.5,under,-134,0.54,0.534,1.3,-5.7,-6.7,8,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_assists,1.5,over,-176,,0.596,1.09,,-6.5,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_assists,1.5,under,133,,0.404,1.79,,-5.9,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_points,11.5,over,-103,,0.487,1.59,,-4.1,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_points,11.5,under,-124,,0.513,1.34,,-7.3,4,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_points_rebounds_assists,24.5,over,-114,,0.49,1.39,,-7.9,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_points_rebounds_assists,24.5,under,-115,,0.51,1.48,,-4.7,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_rebounds,10.5,over,-129,0.55,0.535,1.38,-2.3,-5.0,7,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Walker Kessler,player_rebounds,10.5,under,-102,0.45,0.465,1.48,-10.9,-7.9,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_assists,1.5,over,107,,0.474,1.74,,-2.0,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_assists,1.5,under,-141,,0.526,1.16,,-10.0,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_points,11.5,over,-110,0.513,0.497,1.5,-2.0,-5.2,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_points,11.5,under,-116,0.487,0.503,1.42,-9.4,-6.3,8,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_points_rebounds_assists,22.5,over,-106,0.486,0.486,1.52,-5.6,-5.5,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_points_rebounds_assists,22.5,under,-124,0.514,0.514,1.34,-7.1,-7.2,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_rebounds,8.5,over,-128,0.509,0.504,1.22,-9.4,-10.3,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Wendell Carter Jr,player_rebounds,8.5,under,-103,0.491,0.496,1.65,-3.1,-2.2,7,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Yves Missi,player_points,5.5,over,-103,0.506,0.495,1.65,-0.3,-2.4,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Yves Missi,player_points,5.5,under,-124,0.494,0.505,1.29,-10.8,-8.8,6,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Yves Missi,player_rebounds,6.5,over,105,0.417,0.439,1.47,-14.5,-9.9,5,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Yves Missi,player_rebounds,6.5,under,-139,0.583,0.561,1.36,0.2,-3.6,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Zach LaVine,player_points,17.5,over,-106,,0.487,1.53,,-5.3,6,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Zach LaVine,player_points,17.5,under,-120,,0.513,1.41,,-6.0,6,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Zach LaVine,player_points_rebounds_assists,22.5,over,-120,0.5,0.504,1.35,-8.3,-7.6,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Zach LaVine,player_points_rebounds_assists,22.5,under,-109,0.5,0.496,1.52,-4.1,-4.9,7,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Zach LaVine,player_rebounds,3.5,over,126,0.406,0.416,1.74,-8.2,-6.1,5,2026-12-21T14:53:26-05:00
+NBA,Sacramento Kings@Orlando Magic,2026-12-21T19:10-05:00,Zach LaVine,player_rebounds,3.5,under,-166,0.594,0.584,1.14,-4.9,-6.4,5,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ziaire Williams,player_points,6.5,over,-126,,0.521,1.35,,-6.6,3,2026-12-21T14:53:26-05:00
+NBA,Indiana Pacers@Los Angeles Lakers,2026-12-21T22:10-05:00,Ziaire Williams,player_points,6.5,under,-101,,0.479,1.59,,-4.6,3,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_assists,3.5,over,129,0.388,0.393,1.62,-11.2,-10.0,4,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_assists,3.5,under,-171,0.612,0.607,1.19,-3.0,-3.8,4,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_points,21.5,over,-102,0.505,0.499,1.69,0.0,-1.2,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_points,21.5,under,-125,0.495,0.501,1.26,-10.9,-9.8,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_points_rebounds_assists,30.5,over,-105,0.495,0.489,1.56,-3.4,-4.5,5,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_points_rebounds_assists,30.5,under,-125,0.505,0.511,1.31,-9.1,-8.1,5,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_rebounds,5.5,over,-107,0.465,0.472,1.41,-10.0,-8.6,8,2026-12-21T14:53:26-05:00
+NBA,Memphis Grizzlies@New Orleans Pelicans,2026-12-21T20:10-05:00,Zion Williamson,player_rebounds,5.5,under,-123,0.535,0.528,1.44,-3.0,-4.3,8,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Cyrus Allen,player_reception_yds,19.5,over,-110,0.499,0.498,1.51,-4.8,-4.9,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Cyrus Allen,player_reception_yds,19.5,under,-115,0.501,0.502,1.43,-6.3,-6.2,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Cyrus Allen,player_receptions,1.5,over,111,0.44,0.437,1.58,-7.1,-7.8,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Cyrus Allen,player_receptions,1.5,under,-142,0.56,0.563,1.33,-4.6,-4.0,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,DeMario Douglas,player_reception_yds,23.5,over,-108,0.461,0.471,1.39,-11.2,-9.3,2,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,DeMario Douglas,player_reception_yds,23.5,under,-116,0.539,0.529,1.57,0.4,-1.5,2,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,DeMario Douglas,player_receptions,2.5,over,105,0.441,0.445,1.5,-9.6,-8.7,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,DeMario Douglas,player_receptions,2.5,under,-134,0.559,0.555,1.4,-2.4,-3.1,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Eli Raridon,player_reception_yds,17.5,over,-115,,0.51,1.48,,-4.7,2,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Eli Raridon,player_reception_yds,17.5,under,-109,,0.49,1.48,,-6.0,2,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Eli Raridon,player_receptions,1.5,over,-182,0.605,0.596,1.03,-6.3,-7.7,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Eli Raridon,player_receptions,1.5,under,142,0.395,0.404,1.98,-4.3,-2.2,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Emmett Johnson,player_reception_yds,14.5,over,-117,0.471,0.496,1.37,-12.7,-8.0,4,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Emmett Johnson,player_reception_yds,14.5,under,-107,0.529,0.504,1.61,2.4,-2.5,4,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Emmett Johnson,player_receptions,1.5,over,-145,0.542,0.547,1.21,-8.3,-7.5,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Emmett Johnson,player_receptions,1.5,under,113,0.458,0.453,1.74,-2.5,-3.6,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Emmett Johnson,player_rush_yds,15.5,over,-107,,0.495,1.56,,-4.2,3,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Emmett Johnson,player_rush_yds,15.5,under,-117,,0.505,1.41,,-6.4,3,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Hunter Henry,player_reception_yds,26.5,over,-110,0.504,0.502,1.53,-3.7,-4.2,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Hunter Henry,player_reception_yds,26.5,under,-114,0.496,0.498,1.43,-7.0,-6.5,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Hunter Henry,player_receptions,2.5,over,-139,0.537,0.547,1.29,-7.7,-6.0,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Hunter Henry,player_receptions,2.5,under,109,0.463,0.453,1.65,-3.2,-5.2,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Josh Downs,player_reception_yds,41.5,over,-109,0.5,0.501,1.55,-4.1,-3.9,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Josh Downs,player_reception_yds,41.5,under,-115,0.5,0.499,1.42,-6.5,-6.7,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Josh Downs,player_receptions,3.5,over,-159,,0.569,1.14,,-7.3,2,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Josh Downs,player_receptions,3.5,under,124,,0.431,1.82,,-3.5,2,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_reception_yds,16.5,over,-110,0.502,0.501,1.53,-4.1,-4.3,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_reception_yds,16.5,under,-114,0.498,0.499,1.44,-6.5,-6.3,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_receptions,2.5,over,-118,0.524,0.515,1.46,-3.2,-4.8,8,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_receptions,2.5,under,-108,0.476,0.485,1.47,-8.4,-6.6,8,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_rush_attempts,19.5,over,-103,0.496,0.494,1.64,-2.3,-2.7,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_rush_attempts,19.5,under,-123,0.504,0.506,1.32,-8.6,-8.2,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_rush_yds,87.5,over,-110,0.499,0.5,1.52,-4.8,-4.6,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Kenneth Walker III,player_rush_yds,87.5,under,-114,0.501,0.5,1.45,-5.9,-6.1,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Mack Hollins,player_reception_yds,28.5,over,-115,,0.504,1.44,,-5.9,4,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Mack Hollins,player_reception_yds,28.5,under,-110,,0.496,1.5,,-5.2,4,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Mack Hollins,player_receptions,2.5,over,-152,0.553,0.548,1.13,-8.4,-9.1,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Mack Hollins,player_receptions,2.5,under,119,0.447,0.452,1.87,-2.1,-1.1,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Noah Gray,player_receptions,1.5,over,116,0.427,0.428,1.63,-7.9,-7.5,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Noah Gray,player_receptions,1.5,under,-148,0.573,0.572,1.29,-3.9,-4.2,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Patrick Mahomes,player_rush_yds,6.5,over,-120,0.487,0.482,1.23,-10.7,-11.6,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Patrick Mahomes,player_rush_yds,6.5,under,-105,0.513,0.518,1.74,0.2,1.1,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rashee Rice,player_reception_yds,34.5,over,-114,0.505,0.504,1.47,-5.1,-5.4,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rashee Rice,player_reception_yds,34.5,under,-110,0.495,0.496,1.5,-5.6,-5.3,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rashee Rice,player_receptions,3.5,over,124,0.425,0.426,1.78,-4.9,-4.7,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rashee Rice,player_receptions,3.5,under,-159,0.575,0.574,1.17,-6.3,-6.4,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_reception_yds,18.5,over,-109,0.5,0.505,1.58,-4.1,-3.1,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_reception_yds,18.5,under,-115,0.5,0.495,1.39,-6.5,-7.5,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_receptions,3.5,over,114,0.43,0.438,1.65,-7.9,-6.4,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_receptions,3.5,under,-145,0.57,0.562,1.28,-3.7,-5.0,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_rush_attempts,14.5,over,101,0.454,0.462,1.53,-8.7,-7.0,3,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_rush_attempts,14.5,under,-128,0.546,0.538,1.41,-2.8,-4.3,3,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_rush_yds,52.5,over,-109,0.5,0.5,1.54,-4.1,-4.1,3,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Rhamondre Stevenson,player_rush_yds,52.5,under,-115,0.5,0.5,1.42,-6.5,-6.5,3,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Romeo Doubs,player_receptions,2.5,over,-109,0.489,0.486,1.46,-6.3,-6.8,7,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Romeo Doubs,player_receptions,2.5,under,-117,0.511,0.514,1.47,-5.2,-4.7,7,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Tommy DeVito,player_rush_yds,15.5,over,-117,0.495,0.496,1.37,-8.2,-7.9,7,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Tommy DeVito,player_rush_yds,15.5,under,-107,0.505,0.504,1.61,-2.3,-2.6,7,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Travis Kelce,player_reception_yds,42.5,over,-113,,0.499,1.46,,-5.9,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Travis Kelce,player_reception_yds,42.5,under,-111,,0.501,1.51,,-4.8,5,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Travis Kelce,player_receptions,3.5,over,-137,0.534,0.544,1.3,-7.7,-5.9,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Travis Kelce,player_receptions,3.5,under,107,0.466,0.456,1.62,-3.5,-5.7,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Xavier Worthy,player_reception_yds,14.5,over,-111,0.5,0.497,1.49,-5.0,-5.5,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Xavier Worthy,player_reception_yds,14.5,under,-113,0.5,0.503,1.48,-5.8,-5.2,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Xavier Worthy,player_receptions,1.5,over,145,0.379,0.383,1.85,-7.2,-6.3,6,2026-12-21T14:53:26-05:00
+NFL,New England Patriots@Kansas City Chiefs,2026-12-21T20:15-05:00,Xavier Worthy,player_receptions,1.5,under,-186,0.621,0.617,1.09,-4.5,-5.1,6,2026-12-21T14:53:26-05:00
