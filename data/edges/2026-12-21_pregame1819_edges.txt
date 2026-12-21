@@ -1,0 +1,15 @@
+
+NO-SWEAT TOKEN candidates (+150..+450, fair or better vs all books; EV of a $5 token, refund valued at 70%):
+sport                     game       player        market  line side  dk_price  fair_all  ev_all  token_ev_5  n_books
+  NBA Chicago Bulls@Miami Heat Bobby Portis player_threes   1.5 over       169     0.379     2.0        2.27        6
+896 DK sides scanned; 7 qualify (EV vs sharp >= 2.0% and vs all books >= 0)
+sport                                    game                  start             player            market  line  side  dk_price  fair_sharp  fair_all  token_ev_5  ev_sharp  ev_all  n_books                      snap
+  NBA          Sacramento Kings@Orlando Magic 2026-12-21T19:10-05:00   Kevin Porter Jr.   player_rebounds   3.5 under       124       0.467     0.455        2.01       4.6     2.0        7 2026-12-21T18:19:03-05:00
+  NBA     New York Knicks@Cleveland Cavaliers 2026-12-21T19:10-05:00          Josh Hart    player_assists   5.5  over      -104       0.527     0.511        1.72       3.4     0.2        9 2026-12-21T18:19:03-05:00
+  NBA  Memphis Grizzlies@New Orleans Pelicans 2026-12-21T20:10-05:00       Jaylen Wells     player_points   9.5 under      -108       0.533     0.521        1.69       2.6     0.3        7 2026-12-21T18:19:03-05:00
+  NBA       Milwaukee Bucks@San Antonio Spurs 2026-12-21T20:10-05:00        Luke Kornet     player_points   7.5 under       105       0.500     0.493        1.83       2.5     1.2        5 2026-12-21T18:19:03-05:00
+  NBA       Milwaukee Bucks@San Antonio Spurs 2026-12-21T20:10-05:00         A.J. Green     player_points   8.5  over      -101       0.515     0.504        1.75       2.4     0.4        6 2026-12-21T18:19:03-05:00
+  NBA     Phoenix Suns@Minnesota Timberwolves 2026-12-21T20:10-05:00     Jordan Goodwin    player_assists   2.5  over       115       0.476     0.471        1.91       2.4     1.2        5 2026-12-21T18:19:03-05:00
+  NFL New England Patriots@Kansas City Chiefs 2026-12-21T20:15-05:00 Kenneth Walker III player_receptions   2.5 under       115       0.476     0.473        1.93       2.3     1.6        7 2026-12-21T18:19:03-05:00
+
+Best 2-leg slip (different games): Kevin Porter Jr. player_rebounds under 3.5 (124) + Josh Hart player_assists over 5.5 (-104) -> EV vs sharp +8.1%
