@@ -1,101 +1,119 @@
 sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_rebounds,4.5,MORE,0.577,5.5,0.41,2,fit from 5.5 (sd 2.4),-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_points,11.5,LESS,0.563,10.5,0.5,2,fit from 10.5 (sd 6.3),-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points,11.5,LESS,0.554,10.5,0.525,1,fit from 10.5 (sd 5.0),-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Anthony Davis,player_points,22.5,MORE,0.546,23.5,0.498,2,fit from 23.5 (sd 8.3),-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Kyshawn George,player_points,15.5,LESS,0.535,15.5,0.465,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points,18.5,MORE,0.535,18.5,0.535,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Collin Murray-Boyles,player_rebounds,6.5,LESS,0.533,6.5,0.467,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_points,19.5,LESS,0.532,18.5,0.515,2,fit from 18.5 (sd 8.5),-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_rebounds,8.5,LESS,0.532,8.5,0.468,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_rebounds,6.5,MORE,0.583,7.5,0.435,2,fit from 7.5 (sd 2.7),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_rebounds,4.5,MORE,0.578,5.5,0.411,2,fit from 5.5 (sd 2.4),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points,18.5,MORE,0.565,19.5,0.503,2,fit from 19.5 (sd 6.4),-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Shai Gilgeous-Alexander,player_points,32.5,LESS,0.563,31.5,0.49,1,fit from 31.5 (sd 7.6),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_assists,4.5,MORE,0.562,4.5,0.562,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Collin Murray-Boyles,player_rebounds,6.5,MORE,0.559,6.5,0.559,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,John Collins,player_points,11.5,MORE,0.547,12.5,0.485,1,fit from 12.5 (sd 6.5),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Anthony Davis,player_points,22.5,MORE,0.547,23.5,0.499,2,fit from 23.5 (sd 8.3),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_points,28.5,LESS,0.542,27.5,0.498,1,fit from 27.5 (sd 10.0),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_points,16.5,MORE,0.54,16.5,0.54,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_assists,3.5,MORE,0.54,3.5,0.54,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_points,11.5,LESS,0.539,10.5,0.524,2,fit from 10.5 (sd 6.3),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_points,19.5,MORE,0.532,19.5,0.532,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points,11.5,LESS,0.532,10.5,0.547,1,fit from 10.5 (sd 5.0),-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_rebounds,8.5,LESS,0.531,8.5,0.469,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Daniss Jenkins,player_assists,4.5,MORE,0.531,4.5,0.531,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_rebounds,6.5,MORE,0.531,6.5,0.531,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Kyshawn George,player_points,14.5,MORE,0.53,15.5,0.471,2,fit from 15.5 (sd 6.9),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_threes,2.5,MORE,0.529,2.5,0.529,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Stephen Curry,player_points,25.5,LESS,0.529,25.5,0.471,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_rebounds,6.5,MORE,0.528,6.5,0.528,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,John Collins,player_points,12.5,MORE,0.528,12.5,0.528,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ron Holland,player_threes,0.5,LESS,0.528,0.5,0.472,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_rebounds,6.5,MORE,0.528,6.5,0.528,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_points_rebounds_assists,16.5,LESS,0.524,16.5,0.476,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_points_rebounds_assists,23.5,MORE,0.524,23.5,0.524,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_points,28.5,LESS,0.523,27.5,0.517,2,fit from 27.5 (sd 10.0),-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamison Battle,player_rebounds,3.5,LESS,0.523,3.5,0.477,1,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_assists,6.5,LESS,0.523,6.5,0.477,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_points,10.5,LESS,0.523,10.5,0.477,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_points_rebounds_assists,24.5,MORE,0.521,24.5,0.521,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandon Williams,player_points,13.5,LESS,0.528,13.5,0.472,1,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_points,23.5,LESS,0.528,23.5,0.472,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_points,9.5,MORE,0.527,9.5,0.527,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Bennett Stirtz,player_rebounds,2.5,LESS,0.526,2.5,0.474,4,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points_rebounds_assists,17.5,LESS,0.524,17.5,0.476,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_assists,5.5,LESS,0.523,5.5,0.477,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_rebounds,11.5,MORE,0.523,11.5,0.523,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_points,9.5,MORE,0.523,9.5,0.523,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Aday Mara,player_points_rebounds_assists,22.5,LESS,0.522,22.5,0.478,2,same line,-137.0,1.0
 nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_threes,1.5,MORE,0.521,1.5,0.521,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_assists,5.5,LESS,0.521,5.5,0.479,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_points_rebounds_assists,18.5,LESS,0.519,18.5,0.481,1,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Trae Young,player_points,16.5,MORE,0.518,17.5,0.463,2,fit from 17.5 (sd 7.3),-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Aday Mara,player_points_rebounds_assists,22.5,LESS,0.517,22.5,0.483,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_points,15.5,LESS,0.517,15.5,0.483,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points,17.5,LESS,0.516,17.5,0.484,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Daniss Jenkins,player_assists,4.5,MORE,0.515,4.5,0.515,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Duncan Robinson,player_points,13.5,MORE,0.514,13.5,0.514,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Jared McCain,player_points_rebounds_assists,20.5,MORE,0.514,20.5,0.514,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points_rebounds_assists,17.5,LESS,0.514,17.5,0.486,1,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Trae Young,player_points_rebounds_assists,27.5,MORE,0.513,27.5,0.513,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Morez Johnson Jr.,player_rebounds,6.5,LESS,0.519,6.5,0.481,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Jared McCain,player_points_rebounds_assists,20.5,MORE,0.519,20.5,0.519,1,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Trae Young,player_points,16.5,MORE,0.518,17.5,0.464,2,fit from 17.5 (sd 7.3),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_rebounds,6.5,MORE,0.517,6.5,0.517,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Duncan Robinson,player_points,13.5,MORE,0.516,13.5,0.516,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_points_rebounds_assists,18.5,LESS,0.515,18.5,0.485,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ron Holland,player_threes,0.5,LESS,0.515,0.5,0.485,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_rebounds,4.5,LESS,0.514,4.5,0.486,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamison Battle,player_rebounds,3.5,MORE,0.514,3.5,0.514,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_points,10.5,MORE,0.513,10.5,0.513,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_assists,8.5,LESS,0.511,8.5,0.489,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Stephen Curry,player_rebounds,3.5,MORE,0.511,3.5,0.511,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Shai Gilgeous-Alexander,player_points,31.5,MORE,0.51,31.5,0.51,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_points_rebounds_assists,16.5,LESS,0.51,16.5,0.49,1,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_points_rebounds_assists,17.5,LESS,0.51,17.5,0.49,1,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_points_rebounds_assists,30.5,LESS,0.51,30.5,0.49,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_points_rebounds_assists,18.5,MORE,0.51,18.5,0.51,1,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_points,11.5,MORE,0.509,10.5,0.565,1,fit from 10.5 (sd 7.2),-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_points,9.5,MORE,0.508,9.5,0.508,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_threes,1.5,MORE,0.506,1.5,0.506,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Morez Johnson Jr.,player_points_rebounds_assists,18.5,MORE,0.506,18.5,0.506,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,LESS,0.504,25.5,0.496,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points_rebounds_assists,27.5,MORE,0.503,27.5,0.503,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points_rebounds_assists,27.5,MORE,0.508,27.5,0.508,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_rebounds,4.5,LESS,0.506,4.5,0.494,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,LESS,0.506,25.5,0.494,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_threes,1.5,MORE,0.505,1.5,0.505,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_assists,6.5,LESS,0.505,6.5,0.495,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_points_rebounds_assists,44.5,LESS,0.503,44.5,0.497,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_rebounds,11.5,MORE,0.502,11.5,0.502,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_points,22.5,MORE,0.501,22.5,0.501,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points_rebounds_assists,30.5,LESS,0.501,30.5,0.499,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_assists,8.5,MORE,0.5,8.5,0.5,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_assists,8.5,LESS,0.5,8.5,0.5,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points_rebounds_assists,30.5,LESS,0.503,30.5,0.497,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_threes,2.5,MORE,0.502,2.5,0.502,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points,17.5,MORE,0.502,17.5,0.502,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Shai Gilgeous-Alexander,player_points_rebounds_assists,41.5,LESS,0.501,41.5,0.499,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Morez Johnson Jr.,player_points_rebounds_assists,18.5,LESS,0.5,18.5,0.5,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Morez Johnson Jr.,player_points_rebounds_assists,18.5,MORE,0.5,18.5,0.5,1,same line,-137.0,1.0
 nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Duncan Robinson,player_points_rebounds_assists,18.5,LESS,0.5,18.5,0.5,1,same line,-137.0,1.0
 nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Duncan Robinson,player_points_rebounds_assists,18.5,MORE,0.5,18.5,0.5,1,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points_rebounds_assists,30.5,MORE,0.499,30.5,0.499,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_points,22.5,LESS,0.499,22.5,0.501,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_rebounds,11.5,LESS,0.498,11.5,0.502,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Shai Gilgeous-Alexander,player_points_rebounds_assists,41.5,MORE,0.499,41.5,0.499,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points,17.5,LESS,0.498,17.5,0.502,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_threes,2.5,LESS,0.498,2.5,0.502,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points_rebounds_assists,30.5,MORE,0.497,30.5,0.497,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_points_rebounds_assists,44.5,MORE,0.497,44.5,0.497,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points_rebounds_assists,27.5,LESS,0.497,27.5,0.503,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,MORE,0.496,25.5,0.496,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_threes,1.5,LESS,0.494,1.5,0.506,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Morez Johnson Jr.,player_points_rebounds_assists,18.5,LESS,0.494,18.5,0.506,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_points,9.5,LESS,0.492,9.5,0.508,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_threes,1.5,LESS,0.495,1.5,0.505,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_assists,6.5,MORE,0.495,6.5,0.495,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_rebounds,4.5,MORE,0.494,4.5,0.494,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,MORE,0.494,25.5,0.494,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points_rebounds_assists,27.5,LESS,0.492,27.5,0.508,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_points,11.5,LESS,0.491,10.5,0.565,1,fit from 10.5 (sd 7.2),-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_points_rebounds_assists,17.5,MORE,0.49,17.5,0.49,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_points_rebounds_assists,16.5,MORE,0.49,16.5,0.49,1,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_points_rebounds_assists,18.5,LESS,0.49,18.5,0.51,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Shai Gilgeous-Alexander,player_points,31.5,LESS,0.49,31.5,0.51,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_points_rebounds_assists,30.5,MORE,0.49,30.5,0.49,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_points_rebounds_assists,17.5,MORE,0.49,17.5,0.49,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_assists,8.5,MORE,0.489,8.5,0.489,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Stephen Curry,player_rebounds,3.5,LESS,0.489,3.5,0.511,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Trae Young,player_points_rebounds_assists,27.5,LESS,0.487,27.5,0.513,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Duncan Robinson,player_points,13.5,LESS,0.486,13.5,0.514,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Jared McCain,player_points_rebounds_assists,20.5,LESS,0.486,20.5,0.514,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points_rebounds_assists,17.5,MORE,0.486,17.5,0.486,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Daniss Jenkins,player_assists,4.5,LESS,0.485,4.5,0.515,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,AJ Dybantsa,player_points,17.5,MORE,0.484,17.5,0.484,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Aday Mara,player_points_rebounds_assists,22.5,MORE,0.483,22.5,0.483,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_points,15.5,MORE,0.483,15.5,0.483,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Trae Young,player_points,16.5,LESS,0.482,17.5,0.463,2,fit from 17.5 (sd 7.3),-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_points_rebounds_assists,18.5,MORE,0.481,18.5,0.481,1,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_points_rebounds_assists,24.5,LESS,0.479,24.5,0.521,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_points,10.5,LESS,0.487,10.5,0.513,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamison Battle,player_rebounds,3.5,LESS,0.486,3.5,0.514,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_rebounds,4.5,MORE,0.486,4.5,0.486,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_points_rebounds_assists,18.5,MORE,0.485,18.5,0.485,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ron Holland,player_threes,0.5,MORE,0.485,0.5,0.485,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Duncan Robinson,player_points,13.5,LESS,0.484,13.5,0.516,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_rebounds,6.5,LESS,0.483,6.5,0.517,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Trae Young,player_points,16.5,LESS,0.482,17.5,0.464,2,fit from 17.5 (sd 7.3),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Morez Johnson Jr.,player_rebounds,6.5,MORE,0.481,6.5,0.481,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Jared McCain,player_points_rebounds_assists,20.5,LESS,0.481,20.5,0.519,1,same line,-137.0,1.0
 nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_threes,1.5,LESS,0.479,1.5,0.521,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_assists,5.5,MORE,0.479,5.5,0.479,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Gui Santos,player_points,10.5,MORE,0.477,10.5,0.477,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamison Battle,player_rebounds,3.5,MORE,0.477,3.5,0.477,1,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Jamal Shead,player_assists,6.5,MORE,0.477,6.5,0.477,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_points,28.5,MORE,0.477,27.5,0.517,2,fit from 27.5 (sd 10.0),-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_points_rebounds_assists,16.5,MORE,0.476,16.5,0.476,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_points_rebounds_assists,23.5,LESS,0.476,23.5,0.524,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ron Holland,player_threes,0.5,MORE,0.472,0.5,0.472,1,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,John Collins,player_points,12.5,LESS,0.472,12.5,0.528,1,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_rebounds,6.5,LESS,0.472,6.5,0.528,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_rebounds,6.5,LESS,0.472,6.5,0.528,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Aday Mara,player_points_rebounds_assists,22.5,MORE,0.478,22.5,0.478,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_rebounds,11.5,LESS,0.477,11.5,0.523,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_assists,5.5,MORE,0.477,5.5,0.477,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kevin Huerter,player_points,9.5,LESS,0.477,9.5,0.523,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points_rebounds_assists,17.5,MORE,0.476,17.5,0.476,1,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Bennett Stirtz,player_rebounds,2.5,MORE,0.474,2.5,0.474,4,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Kenrich Williams,player_points,9.5,LESS,0.473,9.5,0.527,2,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,R.J. Barrett,player_points,23.5,MORE,0.472,23.5,0.472,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandon Williams,player_points,13.5,MORE,0.472,13.5,0.472,1,same line,-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_threes,2.5,LESS,0.471,2.5,0.529,2,same line,-137.0,1.0
 nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Stephen Curry,player_points,25.5,MORE,0.471,25.5,0.471,2,same line,-137.0,1.0
-nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_rebounds,8.5,MORE,0.468,8.5,0.468,2,same line,-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_points,19.5,MORE,0.468,18.5,0.515,2,fit from 18.5 (sd 8.5),-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Collin Murray-Boyles,player_rebounds,6.5,MORE,0.467,6.5,0.467,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points,18.5,LESS,0.465,18.5,0.535,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Kyshawn George,player_points,15.5,MORE,0.465,15.5,0.465,2,same line,-137.0,1.0
-nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Anthony Davis,player_points,22.5,LESS,0.454,23.5,0.498,2,fit from 23.5 (sd 8.3),-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points,11.5,MORE,0.446,10.5,0.525,1,fit from 10.5 (sd 5.0),-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_points,11.5,MORE,0.437,10.5,0.5,2,fit from 10.5 (sd 6.3),-137.0,1.0
-nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_rebounds,4.5,LESS,0.423,5.5,0.41,2,fit from 5.5 (sd 2.4),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Kyshawn George,player_points,14.5,LESS,0.47,15.5,0.471,2,fit from 15.5 (sd 6.9),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_rebounds,6.5,LESS,0.469,6.5,0.531,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Ausar Thompson,player_rebounds,8.5,MORE,0.469,8.5,0.469,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Daniss Jenkins,player_assists,4.5,LESS,0.469,4.5,0.531,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Zaccharie Risacher,player_points,11.5,MORE,0.468,10.5,0.547,1,fit from 10.5 (sd 5.0),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_points,19.5,LESS,0.468,19.5,0.532,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Daniel Gafford,player_points,11.5,MORE,0.461,10.5,0.524,2,fit from 10.5 (sd 6.3),-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Isaiah Hartenstein,player_assists,3.5,LESS,0.46,3.5,0.54,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Brandin Podziemski,player_points,16.5,LESS,0.46,16.5,0.54,2,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Cooper Flagg,player_points,28.5,MORE,0.458,27.5,0.498,1,fit from 27.5 (sd 10.0),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Anthony Davis,player_points,22.5,LESS,0.453,23.5,0.499,2,fit from 23.5 (sd 8.3),-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,John Collins,player_points,11.5,LESS,0.453,12.5,0.485,1,fit from 12.5 (sd 6.5),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Collin Murray-Boyles,player_rebounds,6.5,LESS,0.441,6.5,0.559,1,same line,-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_assists,4.5,LESS,0.438,4.5,0.562,2,same line,-137.0,1.0
+nba,Detroit Pistons@Oklahoma City Thunder,2026-12-22T20:10-05:00,Shai Gilgeous-Alexander,player_points,32.5,MORE,0.437,31.5,0.49,1,fit from 31.5 (sd 7.6),-137.0,1.0
+nba,Toronto Raptors@Washington Wizards,2026-12-22T19:10-05:00,Immanuel Quickley,player_points,18.5,LESS,0.435,19.5,0.503,2,fit from 19.5 (sd 6.4),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Santi Aldama,player_rebounds,4.5,LESS,0.422,5.5,0.411,2,fit from 5.5 (sd 2.4),-137.0,1.0
+nba,Dallas Mavericks@Golden State Warriors,2026-12-22T22:40-05:00,Yaxel Lendeborg,player_rebounds,6.5,LESS,0.417,7.5,0.435,2,fit from 7.5 (sd 2.7),-137.0,1.0
