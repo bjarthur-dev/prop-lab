@@ -1,26 +1,26 @@
 {
-  "morning_settlement": {
-    "last_ok": "2026-12-22T08:35:05-05:00",
-    "date": "2026-12-21",
-    "settled": 11,
-    "flags": 8,
-    "shadow_graded_total": 15200,
-    "nba_logs_through": "2026-12-21"
-  },
-  "afternoon_card": {
-    "last_ok": "2026-12-21T15:35:00-05:00",
-    "date": "2026-12-21",
-    "slips": 2,
-    "legs": 4,
-    "shadow_rows": 1084,
-    "matchup_rows": 455,
-    "note": "Ledger $68.08 (+$4.84 already placed: #898, #899). SAFE Castle U2.5 3PM -132 (price edge, $1.00; $1.35 w/30%); LONG SHOT Claxton U6.5 reb / Zion U3.5 ast / Braun U1.5 3PM ~+305, 22.1% (25%+ boost only, $0.50/$0.70/$1.00). Board dispatched 14:53, 12,412 credits. Brunson + Embiid fresh OUT. MNF NE@KC no bet (NE QB unsettled). Official NBA PDF not fetched; Grimes NaN 3PM patched in memory; 6 H1a/H3 tracker rows."
-  },
-  "late_update": {
-    "last_ok": "2026-12-21T18:35:00-05:00",
-    "date": "2026-12-21",
-    "snapshot": "pregame_1819",
-    "place": "SAFE none; LONG SHOT Zion U3.5 ast / Braun U1.5 3PM / Okoro U1.5 3PM ~+288 (22.7%), 25%+ boost only, $0.40/$0.70/$1.00",
-    "note": "Castle dropped (DK -149 past -140; Wemby + Vassell OUT). Claxton dropped (DK line 6.5->5.5). Watson OUT voids Merrill. Gordon (LAC) playing. DeVito starts MNF. #904 -> #906."
-  }
+ "morning_settlement": {
+  "last_ok": "2026-12-22T08:35:05-05:00",
+  "date": "2026-12-21",
+  "settled": 11,
+  "flags": 8,
+  "shadow_graded_total": 15200,
+  "nba_logs_through": "2026-12-21"
+ },
+ "afternoon_card": {
+  "last_ok": "2026-12-22T15:25:00-05:00",
+  "date": "2026-12-22",
+  "slips": 1,
+  "legs": 3,
+  "shadow_rows": 339,
+  "matchup_rows": 153,
+  "note": "Ledger $63.24. 3 NBA games. SAFE: nothing (0 DK price edges). LONG SHOT Trae Young U2.5 3PM / R. Holland II U3.5 reb / C. Martin U1.5 3PM ~+349, 21.0% (25%+ boost only, $0.90/$1.10/$1.25). Board dispatched 14:53, 12,172 credits. No fresh OUTs; GSW Curry/Green questionable. No morning snapshot -> no steam yet; official PDF not fetched; no tracker rows (no hypothesis triggered)."
+ },
+ "late_update": {
+  "last_ok": "2026-12-21T18:35:00-05:00",
+  "date": "2026-12-21",
+  "snapshot": "pregame_1819",
+  "place": "SAFE none; LONG SHOT Zion U3.5 ast / Braun U1.5 3PM / Okoro U1.5 3PM ~+288 (22.7%), 25%+ boost only, $0.40/$0.70/$1.00",
+  "note": "Castle dropped (DK -149 past -140; Wemby + Vassell OUT). Claxton dropped (DK line 6.5->5.5). Watson OUT voids Merrill. Gordon (LAC) playing. DeVito starts MNF. #904 -> #906."
+ }
 }
