@@ -8,13 +8,13 @@
   "nba_logs_through": "2026-12-22"
  },
  "afternoon_card": {
-  "last_ok": "2026-12-22T15:25:00-05:00",
-  "date": "2026-12-22",
+  "last_ok": "2026-12-23T15:40:00-05:00",
+  "date": "2026-12-23",
   "slips": 1,
   "legs": 3,
-  "shadow_rows": 339,
-  "matchup_rows": 153,
-  "note": "Ledger $63.24. 3 NBA games. SAFE: nothing (0 DK price edges). LONG SHOT Trae Young U2.5 3PM / R. Holland II U3.5 reb / C. Martin U1.5 3PM ~+349, 21.0% (25%+ boost only, $0.90/$1.10/$1.25). Board dispatched 14:53, 12,172 credits. No fresh OUTs; GSW Curry/Green questionable. No morning snapshot -> no steam yet; official PDF not fetched; no tracker rows (no hypothesis triggered)."
+  "shadow_rows": 1480,
+  "matchup_rows": 693,
+  "note": "Ledger $57.06 (<$60, $1 floor). 15 NBA games. SAFE: nothing (0 exact-line DK price edges; Santos +0.4% best). LONG SHOT Claxton U2.5 ast / Z. Williams U1.5 3PM / Santos U2.5 ast ~+359, 21.1% (25%+ boost only, $1.00/$1.10); Santos only if Curry+Green active, else Suggs U2.5 3PM. Board dispatched 14:53, 11,724 credits. Fresh OUTs: LeBron (PHI), Morant (POR, doubtful). Official PDF not fetched; run_slate needed fg3a_mu fill wrapper (10 NaN). 8 tracker rows (H1a x2, H3 x2 + controls)."
  },
  "late_update": {
   "last_ok": "2026-12-21T18:35:00-05:00",
