@@ -80,7 +80,10 @@ def main():
     now = dt.datetime.now(ET); today = now.date().isoformat()
     t, url, data = fetch_latest(now)
     if data is None: print("::warning::no NBA injury report found in the last 12 h"); return
-    df = parse(pdf_text(data)); df.insert(0, "report_et", t.isoformat(timespec="minutes"))
+    txt = pdf_text(data)
+    d0 = f"data/injuries/nba/{t.date().isoformat()}"; os.makedirs(d0, exist_ok=True)
+    open(f"{d0}/{t:%H%M}.txt", "w").write(txt)   # raw text kept for parser checks
+    df = parse(txt); df.insert(0, "report_et", t.isoformat(timespec="minutes"))
     d = f"data/injuries/nba/{t.date().isoformat()}"; os.makedirs(d, exist_ok=True)
     path = f"{d}/{t:%H%M}.csv"
     prev = sorted(f for f in os.listdir(d) if f.endswith(".csv") and f != os.path.basename(path))
