@@ -28,3 +28,7 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - 3-pick promo entries capped at $10 total (12/18).
 - **Gimme nights (user rule 12/16):** every entry = gimme + exactly 2 picks, $1 each, entries = min(10, floor(cash)); the two picks from different games; no other prop on the gimme player; picks 1x or 0.9x only (never 0.8x or >= 1.1x) with mult x p >= 0.50; each pick used once across the ring; no other promo (e.g. a 30% winnings boost) on a gimme entry; single sport (corrected 12/23).
 - Winnings-boost entries go on separate non-gimme entries; a 4-pick with +30% breaks even at ~53%/pick.
+
+## Tools
+- `python engine/pick6_ring.py SLATE.csv --gimme "Name" --cash X` builds the gimme ring (value = shrunk p x predicted multiplier, 2/game cap, optimal pairing) and runs promo_check on it.
+- `python engine/pick6_mults.py scan ODDS.csv` predicts every Pick6 multiplier from the books and ranks sides by value; `fit` retrains from data/pick6_mults/*.csv (add every screenshot batch there: player,game,stat,line,more_mult,less_mult).
