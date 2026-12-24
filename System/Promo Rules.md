@@ -21,6 +21,9 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **NBA After Dark 20% (12/23 terms):** singles / parlays / SGP / SGPx on games tipping **after 8 PM ET**, every leg -200 or longer, max $10, prematch or live.
 - Live-boost lesson (12/23 DEN@LAL): halftime base-stat model said Luka most points 64%; the live market said 61% and Luka threes +115 was the better bet. Denver won by 22, Luka played 24 min, Murray swept all four leader markets. Blowout = stars sit; the live lines price that.
 
+## Open tokens
+- **Bells & Boosts 50% profit boost (ID JGX572, claimed 12/24):** one token, any **12/25/2026 NFL or NBA** Single / Parlay / SGP / SGPx. **Total** odds -200 or longer, max $10 wager, boost on profit only, select token in the betslip BEFORE placing, expires after the last 12/25 NFL/NBA game. Price on 12/25 morning (fresh injuries): boost EV = p*(1+1.5*(D-1)) - 1. Candidates: single props/alts at +100..+300 with fair edge (6+ books), or a 2-3 leg SGP(x) of fair legs; half Kelly for SGP(x), cap $10.
+
 ## Bet-and-get
 - The qualifier is a separate bet: usually $10 minimum, **no boost allowed on it**, its own leg/odds rules, sometimes must settle by a deadline. The reward token arrives when the qualifier is placed (12/20).
 - Price the package (forced -EV qualifier + token) jointly; skip it when the package's log-growth is negative.
