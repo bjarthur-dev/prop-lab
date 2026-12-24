@@ -29,6 +29,11 @@ jobs:
       - name: Autosettle tracker rows
         if: always()
         run: python engine/cloud/autosettle.py ${{ inputs.date }} && python engine/tracker.py | tail -25
+      - name: Settle multi-leg tickets (Pick6 / parlays / SGPx) leg by leg (non-fatal)
+        if: always()
+        run: |
+          D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=America/New_York date -d yesterday +%F)
+          python engine/settle_legs.py "$D" --write || echo "settle_legs failed (non-fatal)"
       - name: CLV for yesterday's tickets + calibration (non-fatal)
         if: always()
         run: |

@@ -1,6 +1,6 @@
 # Balance
 
-Anchor: $85.70 at 2026-12-24T02:27 (DK screenshot (Pick6 app). Lopez/Luka 12/23 bets unconfirmed; ring 6/10 hit)
+Anchor: $85.70 at 2026-12-24T02:27 (DK header; ring 5/10)
 
 **Estimated balance: $85.70**
 
