@@ -24,6 +24,9 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 ## Open tokens
 - **Bells & Boosts 50% profit boost (ID JGX572, claimed 12/24):** one token, any **12/25/2026 NFL or NBA** Single / Parlay / SGP / SGPx. **Total** odds -200 or longer, max $10 wager, boost on profit only, select token in the betslip BEFORE placing, expires after the last 12/25 NFL/NBA game. Price on 12/25 morning (fresh injuries): boost EV = p*(1+1.5*(D-1)) - 1. Candidates: single props/alts at +100..+300 with fair edge (6+ books), or a 2-3 leg SGP(x) of fair legs; half Kelly for SGP(x), cap $10.
 
+- **Swishmas NBA 50% parlay boost (ID GNR7P2, seen 12/24):** one token, **12/25/2026 NBA** Parlay / SGP / SGPx only (no singles). Parlays need **3+ legs**; **total odds +300 or longer**; max $10; profit boost; limited claims (15.2k left at 17:26). Best use: a 3-leg cross-game parlay of our +EV legs (no SGP correlation cut), total about +300..+450. Fair 3-leg at +350 with normal vig ~ +20% boosted; with edge legs +30%+.
+- **Paul v Doumbe Method of Victory 30% (ID 0K0205, 12/24 only):** MoV single only, max $10, expires at end of the fight.
+
 ## Bet-and-get
 - The qualifier is a separate bet: usually $10 minimum, **no boost allowed on it**, its own leg/odds rules, sometimes must settle by a deadline. The reward token arrives when the qualifier is placed (12/20).
 - Price the package (forced -EV qualifier + token) jointly; skip it when the package's log-growth is negative.
