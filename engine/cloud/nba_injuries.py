@@ -20,33 +20,48 @@ TEAMS = ["Atlanta Hawks","Boston Celtics","Brooklyn Nets","Charlotte Hornets","C
  "Oklahoma City Thunder","Orlando Magic","Philadelphia 76ers","Phoenix Suns","Portland Trail Blazers","Sacramento Kings","San Antonio Spurs",
  "Toronto Raptors","Utah Jazz","Washington Wizards"]
 STATUS = r"(Out|Questionable|Doubtful|Probable|Available)"
-NAME = r"([A-Z][\w'\.\-]+(?: [A-Z][\w'\.\-]+)*?(?: Jr\.| Sr\.| II| III| IV)?, [A-Z][\w'\.\-]+(?: [A-Z][\w'\.\-]+)*)"
-ROW = re.compile(NAME + r"\s+" + STATUS + r"\b\s*(.*)$")
+NAME = r"([A-Z][A-Za-z'\.\- ]*?,[A-Z][A-Za-z'\.\- ]*?)"           # "Diabate,Moussa", "UdehJr.,Ernest", "Gilgeous-Alexander,Shai"
+ROW = re.compile(r"^" + NAME + r"\s+" + STATUS + r"\b\s*(.*)$")
 MATCHUP = re.compile(r"\b([A-Z]{2,3}@[A-Z]{2,3})\b")
+SQ = {t.replace(" ", ""): t for t in TEAMS}                           # the PDF text drops spaces: "CharlotteHornets"
 
-def flip(n):
-    last, first = [s.strip() for s in n.split(",", 1)]
-    return f"{first} {last}"
+def key(n): return re.sub(r"[^a-z]", "", str(n).lower().replace("jr.", "").replace("iii", "").replace("ii", ""))
+
+def roster():
+    """normalized 'firstlast' -> real name, from our box scores and odds files (resolves 'JonesGarcia' etc.)"""
+    import glob
+    names = set()
+    for f in sorted(glob.glob("data/box/nba/2026-*.csv"))[-40:]:
+        try: names |= set(pd.read_csv(f, usecols=["player"]).player.dropna())
+        except Exception: pass
+    for f in sorted(glob.glob("data/odds/nba/*/pregame_*.csv"))[-6:]:
+        try: names |= set(pd.read_csv(f, usecols=["player"]).player.dropna())
+        except Exception: pass
+    return {key(n): n for n in names}
+
+def flip(n, R={}):
+    last, first = [x.strip() for x in n.split(",", 1)]
+    suf = ""
+    for sfx in ("Jr.", "Sr.", "III", "II", "IV"):
+        if last.endswith(sfx) and len(last) > len(sfx): last, suf = last[: -len(sfx)], " " + sfx
+    guess = f"{first} {last}{suf}"
+    return R.get(key(first + last + suf), guess)
 
 def parse(text):
-    rows, team, matchup, last = [], None, None, None
+    R = roster()
+    rows, team, matchup = [], None, None
     for raw in text.splitlines():
         line = raw.strip()
-        if not line or line.startswith("Injury Report:") or line.startswith("Page "): continue
+        if not line or line.startswith("Injury Report:") or line.startswith("Page") or line.startswith("GameDate"): continue
         mm = MATCHUP.search(line)
         if mm: matchup = mm.group(1); line = line[mm.end():].strip()
-        for t in sorted(TEAMS, key=len, reverse=True):
-            if line.startswith(t):
-                team = t; line = line[len(t):].strip(); break
+        for sq in sorted(SQ, key=len, reverse=True):
+            if line.startswith(sq) or line.startswith(SQ[sq]):
+                team = SQ[sq]; line = line[len(sq) if line.startswith(sq) else len(SQ[sq]):].strip(); break
         m = ROW.match(line)
         if m:
-            name, status, reason = m.group(1), m.group(2), m.group(3).strip()
-            last = dict(matchup=matchup, team=team, player=flip(name), status=status, reason=reason)
-            rows.append(last)
-            continue
-        if last is not None and line and "NOT YET SUBMITTED" not in line and not line.startswith("Game Date"):
-            if len(line) < 60 and not re.search(STATUS, line): last["reason"] = (last["reason"] + " " + line).strip()   # wrapped reason text
-    return pd.DataFrame(rows, columns=["matchup","team","player","status","reason"])
+            rows.append(dict(matchup=matchup, team=team, player=flip(m.group(1), R), status=m.group(2), reason=m.group(3).strip()))
+    return pd.DataFrame(rows, columns=["matchup", "team", "player", "status", "reason"])
 
 def fetch_latest(now):
     t = now.replace(minute=now.minute - now.minute % 15, second=0, microsecond=0)
@@ -72,7 +87,7 @@ def open_bet_text(today):
         return {int(r.id): f"{r.player} | {r.selection}" for r in b.itertuples()}
     except Exception: return {}
 
-def norm(s): return re.sub(r"[^a-z ]", "", s.lower().replace("jr.", "").replace("iii", "").replace("ii", "")).strip()
+def norm(s): return key(s)
 
 def main():
     if len(sys.argv) > 2 and sys.argv[1] == "--parse":
