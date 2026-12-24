@@ -17,6 +17,16 @@ d=pd.read_csv(x.odds); d=d[d.market.isin(ST)&(d.start_et.str[11:16]>=x.after)]
 bx=pd.concat([pd.read_csv(f) for f in glob.glob('data/box/nba/*.csv') if re.search(r'\d{4}-\d{2}-\d{2}\.csv$',f)]).drop_duplicates(['date','player']).sort_values('date')
 bx['min']=pd.to_numeric(bx['min'],errors='coerce'); last=bx.groupby('player').tail(5).groupby('player').agg(team=('team','last'),m5=('min','mean'))
 outs=[s.strip() for s in x.out.split(',') if s.strip()]
+# official NBA injury report (engine/cloud/nba_injuries.py): add today's Out/Doubtful players automatically
+try:
+    import os as _os
+    _inj=pd.read_csv('data/injuries/nba/latest.csv'); _slate=str(d.start_et.iloc[0])[:10] if len(d) else ''
+    if len(_inj) and str(_inj.report_et.iloc[0])[:10]==_slate:
+        _add=sorted(set(_inj[_inj.status.isin(['Out','Doubtful'])].player)-set(outs)); outs+=_add
+        print(f'official injury report {_inj.report_et.iloc[0]}: {len(_add)} Out/Doubtful added')
+        _q=_inj[_inj.status=='Questionable'].player.tolist()
+        if _q: print('questionable (check before placing):',', '.join(_q[:25]))
+except FileNotFoundError: pass
 # only a NEW absence counts: player must have played in one of his team's last 3 games
 # (long-term outs are already priced in by the market; e.g. Edwards out for weeks)
 tg=bx.groupby('team').date.apply(lambda s:sorted(s.unique())[-3:]); lastd=bx.groupby('player').date.max()

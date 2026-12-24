@@ -271,7 +271,7 @@ def main():
             t = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")).astimezone(ET)
             if t.date().isoformat() != today: continue
             mins = (t - now).total_seconds() / 60
-            if tag == "close" and not (0 < mins <= 75): continue
+            if tag == "close" and not (0 < mins <= float(os.environ.get("CLOSE_MAX_MIN", "75"))): continue   # close-catcher loop sets 25
             if tag in ("pregame", "pick6") and not (0 < mins <= float(os.environ.get("WINDOW_MIN", "150" if tag == "pregame" else "720"))): continue
             if tag != "close" and mins < 0: continue
             sel.append((e, t))

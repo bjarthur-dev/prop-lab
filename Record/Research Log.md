@@ -63,3 +63,10 @@ Slope of miss on move: 0.289 (positive = moves keep going after our latest pull)
 - Round 5 (intraday line moves): no continuation after the latest pre-tip quote (13,387 lines, z < 1 in every bucket). The late consensus is efficient; movement matters only for timing (bet before a move, not after).
 
 - 2026-12-18: teammate-out lean now applies only to NEW absences (player appeared in one of his team's last 3 box scores). Long-term outs (e.g. Edwards, ~4 GP; Fox) are already in the market line. Caught by user.
+
+## 2026-12-23: pipeline upgrades
+- **Close snapshots were missing 12/21-12/23** (GitHub skipped the evening cron slots), so most bets had no CLV. New `closes.yml`: one evening job loops every 10 min, snapshotting games 0-25 min before tip, plus the official NBA injury report.
+- **CLV on every ticket**: `engine/clv_tickets.py` grades singles, parlays, SGP/SGPx and Pick6 leg by leg (no-vig consensus at bet time vs last pre-tip snapshot). First pass 12/17-12/23: 51/72 tickets graded; Pick6 bets +3.0% mean CLV (71% beat close); DK multi-leg -4.7% (Curry-out move on #911 = -16%). Runs nightly in results.yml -> Record/CLV.md.
+- **Official injury report**: `engine/cloud/nba_injuries.py` (NBA PDF every 15 min) -> data/injuries/nba/latest.csv; price_slate.py adds Out/Doubtful automatically and lists Questionables; status/injury_alerts.md flags open bet legs.
+- **Promo checker**: `engine/promo_check.py` + `System/Promo Rules.md` encode the rules misread this month (SGPx needs a same-game pair, bet-and-get qualifier unboosted, gimme ring structure, KotC). Self-test runs in tests.yml.
+- **Calibration**: `engine/calibration.py` -> Record/Calibration.md. DK unboosted 2/13 vs 5.0 expected (z -1.9, near flag); Pick6 9/47 vs 10.9 (z -0.7); boosted on target.

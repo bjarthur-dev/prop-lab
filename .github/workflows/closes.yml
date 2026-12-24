@@ -1,0 +1,41 @@
+# Close catcher: one long evening job instead of relying on GitHub's 15-min cron (which skipped every
+# evening slot 12/21-12/23, so no closing lines -> no CLV). Every 10 min from ~5:45 PM to 11:30 PM ET it
+#   1) snapshots props for games starting in the next 25 min (tag=close, CLOSE_MAX_MIN=25)
+#   2) pulls the official NBA injury report and flags open bet legs (status/injury_alerts.md)
+# Public repo: Actions minutes are free. Separate concurrency group so it never blocks the writer jobs.
+name: closes
+on:
+  schedule:
+    - cron: "41 22 * * *"   # 17:41 EST start
+    - cron: "13 1 * * *"    # 20:13 EST backup start if the first was dropped
+  workflow_dispatch:
+    inputs:
+      until_et: { description: "stop at this ET hour (24h)", required: false, default: "23" }
+permissions: { contents: write }
+concurrency: { group: close-catcher, cancel-in-progress: false }
+jobs:
+  catch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY || secrets.ODDS_API_KEY_1 }}
+      ODDS_API_KEY_1: ${{ secrets.ODDS_API_KEY_1 }}
+      ODDS_API_KEY_2: ${{ secrets.ODDS_API_KEY_2 }}
+      ODDS_TIER: ${{ vars.ODDS_TIER || 'free' }}
+      CLOSE_MAX_MIN: "25"
+      UNTIL_ET: ${{ inputs.until_et || '23' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas==2.2.3 pdfplumber==0.11.4
+      - name: Loop until late games have tipped
+        run: |
+          while [ "$(TZ=America/New_York date +%-H)" -lt "$UNTIL_ET" ]; do
+            git pull -q --rebase origin main || true
+            [ -n "$ODDS_API_KEY" ] && (python engine/cloud/odds_snapshot.py close || echo "close snapshot failed (non-fatal)")
+            python engine/cloud/nba_injuries.py || echo "injury report failed (non-fatal)"
+            COMMIT_MSG="bot: close catcher" .github/scripts/commit.sh data status || true
+            sleep 600
+          done
+          echo "done at $(TZ=America/New_York date)"

@@ -1,0 +1,20 @@
+# Daytime NBA injury report pulls (the evening ones run inside closes.yml). No API credits used.
+name: injuries
+on:
+  schedule:
+    - cron: "23 16-21 * * *"   # hourly 11:23 AM - 4:23 PM EST
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: injuries, cancel-in-progress: true }
+jobs:
+  pull:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas==2.2.3 pdfplumber==0.11.4
+      - run: python engine/cloud/nba_injuries.py
+      - env: { COMMIT_MSG: "bot: NBA injury report" }
+        run: .github/scripts/commit.sh data status
