@@ -1,6 +1,6 @@
 # Balance
 
-Anchor: $85.70 at 2026-12-24T02:27 (DK header; ring 5/10)
+Anchor: $85.70 at 2026-12-24T11:04 (user)
 
 **Estimated balance: $85.70**
 

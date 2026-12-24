@@ -12,3 +12,17 @@ Re-pull before entering: `odds.yml` tags `pick6` (window 1200) + `nflx:player_pa
 | DeVonta Smith LESS 54.5 | 1.3x | 48.9% | .636 |
 Regular 1x picks all ~.50-.53 (best: Woody Marks MORE 36.5 rush .529, Tank Dell MORE 2.5 rec .518). Multipliers on regular picks must be read off the board.
 One promo pick per entry, 2+ teams. 3-pick at 6x with one promo (.70) + two .52 regulars ~ +14%; stack Collins MORE with Stroud MORE 215.5 (correlated).
+
+## Update 11:46 ET (fresh pull; supersedes the 02:38 table)
+| Promo pick | Fair | Value |
+|---|---|---|
+| D. Smith MORE 54.5 rec (1.3x) | 51.5% | .67 |
+| McKee LESS / MORE 174.5 (1.3x) | 50.4 / 49.6% | .66 / .64 |
+| Collins MORE 37.5 (discount) | ~64.5% (normal fit says 68.3; alt ladder 29.5/39.5/49.5 de-vigged says 64-65) | .645 |
+| Stroud MORE 197.5 (discount) | ~62% (normal fit, likely high for the same reason) | .62 |
+
+**Pick6 entry:** Smith MORE 54.5 (1.3x) + McKee MORE 171.5 (regular card) + Dell LESS 31.5. Hit ~14% if independent, 16.5% at QB-WR corr .30, 18.2% at .48. EV at 7.8x: +9 / +29 / +42%.
+$2 at 7.8x, $1 at 7.0-7.7x, skip below 7.0x (app may reprice the stack). NOT PLACED YET.
+
+**DK NFL/NBA Christmas 50% boost (JGX572):** one token, single/parlay/SGP/SGPx, total odds -200 or longer, max $10, 12/25 games only, select token before placing.
+Pick: Kyren Williams OVER 2.5 rec (LAR@SEA 12/25 8:15 PM), DK -101, fair 50.7% (6 books, Pinnacle -131), boosted EV +25.9%, 0.75K capped at $10; floor -118 (+15%). Backups: Max Klare O1.5 rec +183 (35.9%, 5 books, $8.04); Higbee O2.5 rec -142 (58.6%). NBA props not posted at pull. NOT PLACED YET.
