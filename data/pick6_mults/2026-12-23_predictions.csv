@@ -1,15 +1,15 @@
-game,player,stat,line,books,p_more,predicted,margin,actual
-Pacers@Suns,Dejounte Murray,threes,1.5,7,0.355,1.2/0.8,0.055,
-Nuggets@Lakers,Rui Hachimura,threes,1.5,6,0.609,0.8/1.1,0.054,
-Nuggets@Lakers,Ziaire Williams,threes,1.5,7,0.365,1.2/0.8,0.045,
-Mavericks@Kings,De'Andre Hunter,threes,1.5,7,0.582,0.8/1.1,0.027,
-Pacers@Suns,Miles Bridges,threes,1.5,7,0.581,0.8/1.1,0.026,
-Nuggets@Lakers,Nikola Jokic,threes,1.5,7,0.387,1.2/0.8,0.023,
-Mavericks@Kings,Daniel Gafford,rebounds,7.5,7,0.464,1.0/0.9,0.021,
-Mavericks@Kings,Cooper Flagg,assists,8.5,7,0.465,1.0/0.9,0.02,
-Pacers@Suns,Dejounte Murray,rebounds,4.5,7,0.501,1.0/1.0,0.016,
-Pacers@Suns,Obi Toppin,threes,1.5,6,0.425,1.1/0.8,0.015,
-Mavericks@Kings,Cooper Flagg,rebounds,6.5,7,0.54,0.9/1.0,0.015,
-Warriors@Clippers,Max Strus,rebounds,4.5,6,0.426,1.1/0.8,0.014,
-Pacers@Suns,Andrew Nembhard,threes,1.5,7,0.568,0.8/1.1,0.013,
-Nuggets@Lakers,Matisse Thybulle,threes,1.5,7,0.399,1.2/0.8,0.011,
+game,player,stat,line,books,p_more,predicted,margin,actual,score
+Pacers@Suns,Dejounte Murray,threes,1.5,7,0.355,1.2/0.8,0.055,1.3/0.7,one step more extreme
+Nuggets@Lakers,Rui Hachimura,threes,1.5,6,0.609,0.8/1.1,0.054,line moved to 2.5 (More-only 1.2),n/a
+Nuggets@Lakers,Ziaire Williams,threes,1.5,7,0.365,1.2/0.8,0.045,1.3/0.7,one step more extreme
+Mavericks@Kings,De'Andre Hunter,threes,1.5,7,0.582,0.8/1.1,0.027,0.8/1.1,exact
+Pacers@Suns,Miles Bridges,threes,1.5,7,0.581,0.8/1.1,0.026,0.8/1.1,exact
+Nuggets@Lakers,Nikola Jokic,threes,1.5,7,0.387,1.2/0.8,0.023,1.3/0.7,one step more extreme
+Mavericks@Kings,Daniel Gafford,rebounds,7.5,7,0.464,1.0/0.9,0.021,More-only 1.1,one-sided card
+Mavericks@Kings,Cooper Flagg,assists,8.5,7,0.465,1.0/0.9,0.02,More-only 1.0,one-sided card
+Pacers@Suns,Dejounte Murray,rebounds,4.5,7,0.501,1.0/1.0,0.016,More-only 0.9,one-sided card
+Pacers@Suns,Obi Toppin,threes,1.5,6,0.425,1.1/0.8,0.015,1.1/0.8,exact
+Mavericks@Kings,Cooper Flagg,rebounds,6.5,7,0.54,0.9/1.0,0.015,0.9/1.0,exact
+Warriors@Clippers,Max Strus,rebounds,4.5,6,0.426,1.1/0.8,0.014,1.1/0.8,exact
+Pacers@Suns,Andrew Nembhard,threes,1.5,7,0.568,0.8/1.1,0.013,0.8/1.2,one step more extreme
+Nuggets@Lakers,Matisse Thybulle,threes,1.5,7,0.399,1.2/0.8,0.011,,one step more extreme

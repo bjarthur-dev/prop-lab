@@ -85,3 +85,6 @@ Working bands: <.41 -> 1.2/0.8; .41-.44 -> 1.1/0.8; .44-.485 -> 1.0/0.9; .485-.5
 - Every boosted side's value (mult x p) lands at .45-.49: the multipliers remove the edge. The best regular Pick6 picks are 1x sides at the top of the 1/1 band (fair .52-.54) before the next step kicks in, and stale lines.
 - Points and PRA lines were almost always 1/1 (set at the median); multipliers show up on rebounds/assists/threes, where half-point lines on low counts leave the two sides uneven.
 - 14 blind predictions logged in data/pick6_mults/2026-12-23_predictions.csv for the user to check against the app.
+- **Blind test (21:03):** 10 two-sided cards scored: 6 exact, 4 one step more extreme, 0 wrong direction. The tails go further than the first bands: fair P(MORE) <= ~.39 can be **1.3/0.7** (D. Murray, Z. Williams, Jokic 3PM; Braun at .380 stayed 1.2/0.8), and ~.57 can be **0.8/1.2** (Nembhard 3PM; C. Johnson .570 was 0.8/1.1). Overlap of +-1-2 pts = Pick6's own model differs slightly from the consensus.
+- **One-sided "More only" cards** are a separate product priced stingier than the two-sided card for the same prop (Strus 4.5 reb: More-only 1x vs two-sided More 1.1x). Only use two-sided cards.
+- Best side seen: **Nembhard LESS 1.5 3PM at 1.2x** (fair .432 x 1.2 = value .52); Jokic MORE 1.5 3PM 1.3x = .50. Still under the ~.55 per pick a 3-pick at 6x needs.
