@@ -27,7 +27,7 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - Entries need 2+ teams, one prop per player, at most one promo pick.
 - 3-pick promo entries capped at $10 total (12/18).
 - **Gimme nights (user rule 12/16):** every entry = gimme + exactly 2 picks, $1 each, entries = min(10, floor(cash)); the two picks from different games; no other prop on the gimme player; picks 1x or 0.9x only (never 0.8x or >= 1.1x) with mult x p >= 0.50; each pick used once across the ring; no other promo (e.g. a 30% winnings boost) on a gimme entry; single sport (corrected 12/23).
-- Winnings-boost entries go on separate non-gimme entries; a 4-pick with +30% breaks even at ~53%/pick.
+- **Pick6 30% winnings boost (ID YWJR81-type, 12/23 terms):** NBA entry, **4- to 8-pick entries only** (no 2/3-pick), max $25 entry, max $150 reward, 1 redemption per token, boost calculated on the **base payout**. Goes on a separate non-gimme entry. Break-even: the 4-pick's all-1x base payout B must satisfy q x 1.3B >= 1 (q = product of fair p x mult); with picks at ~0.53 that needs B >= ~10x. Check the base payout the app shows before entering.
 
 ## Tools
 - `python engine/pick6_ring.py SLATE.csv --gimme "Name" --cash X` builds the gimme ring (value = shrunk p x predicted multiplier, 2/game cap, optimal pairing) and runs promo_check on it.
