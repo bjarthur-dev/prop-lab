@@ -16,6 +16,11 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **NFL rush attempts can't go in an SGP/SGPx** (12/19).
 - A boost on a regular cross-game parlay beats an SGP boost of the same size (no same-game price cut).
 
+## Live and time-window boosts (DK)
+- **NBA Live Game Leader 30% (12/23 terms):** live "Game Leaders" markets only (Most Points / Threes / Rebounds / Assists / PRA), **singles only**, odds **-200 or longer**, max $10 wager, profit boost. Ties settle by **dead heat** (split payout). Price with `engine/live_leaders.py` using **live** lines (`nbalive:` tag), never pregame stats alone. Best timing: halftime.
+- **NBA After Dark 20% (12/23 terms):** singles / parlays / SGP / SGPx on games tipping **after 8 PM ET**, every leg -200 or longer, max $10, prematch or live.
+- Live-boost lesson (12/23 DEN@LAL): halftime base-stat model said Luka most points 64%; the live market said 61% and Luka threes +115 was the better bet. Denver won by 22, Luka played 24 min, Murray swept all four leader markets. Blowout = stars sit; the live lines price that.
+
 ## Bet-and-get
 - The qualifier is a separate bet: usually $10 minimum, **no boost allowed on it**, its own leg/odds rules, sometimes must settle by a deadline. The reward token arrives when the qualifier is placed (12/20).
 - Price the package (forced -EV qualifier + token) jointly; skip it when the package's log-growth is negative.
@@ -24,7 +29,8 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - NBA single player prop or same-player parlay, every leg -200 or longer, $5 minimum. The bet does not need to win; the share pays if that player leads the night in P+R+A. Shares are split by how many bettors picked the winner (popular winners pay ~$30-90, unpopular ones hundreds).
 
 ## Pick6
-- Entries need 2+ teams, one prop per player, at most one promo pick.
+- Entries need 2+ teams, one prop per player, at most one promo pick. **Promo picks = everything on the Promos tab**: tag icon = discounted line (e.g. Stroud 215.5 -> 197.5, MORE only), lightning icon = 1.3x multiplier pick (both sides). One per entry.
+- Contest Fill Rate screen = how much room is left per pick level (Standard vs Promo contests). Does not change payouts or odds; ignore unless a contest nears 100% before kickoff.
 - 3-pick promo entries capped at $10 total (12/18).
 - **Gimme nights (user rule 12/16):** every entry = gimme + exactly 2 picks, $1 each, entries = min(10, floor(cash)); the two picks from different games; no other prop on the gimme player; picks 1x or 0.9x only (never 0.8x or >= 1.1x) with mult x p >= 0.50; each pick used once across the ring; no other promo (e.g. a 30% winnings boost) on a gimme entry; single sport (corrected 12/23).
 - **Pick6 30% winnings boost (ID YWJR81-type, 12/23 terms):** NBA entry, **4- to 8-pick entries only** (no 2/3-pick), max $25 entry, max $150 reward, 1 redemption per token, boost calculated on the **base payout**. Goes on a separate non-gimme entry. Break-even: the 4-pick's all-1x base payout B must satisfy q x 1.3B >= 1 (q = product of fair p x mult); with picks at ~0.53 that needs B >= ~10x. Check the base payout the app shows before entering.

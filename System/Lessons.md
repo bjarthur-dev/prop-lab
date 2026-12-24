@@ -339,3 +339,10 @@ Rules from this (they override earlier notes where they conflict):
 - Discount pricing from alt ladders: shift = median alt-over implied gap between lines x ~0.93, added to devigged main fair. Flagg 21.5 vs 23.5 = +11 pts.
 - Staking: user went 2.5-4x over recommended on two singles (Giannis $10 vs $4, Mara $8.23 vs $2); day risk 35% of bankroll vs ~25% cap. Keep restating stake + reason with each pick.
 - 11-18 results: 4 of 7 single legs lost by 1-2 units (White 12 v 13.5, da Silva 12 v 10.5, Mara 10 v 9.5, Giannis 14 v 12.5). Picks were ~coin flips at +2-10% EV; outcome variance, not model error. Oversized stakes ($10, $8.23) turned a -$3 day into -$21. Missed/declined: Martin U1.5 ast (3 ast, would have lost), Gillespie O3.5 reb (3, would have lost), Mara U7.5 reb (6, would have won). Betr discount slip hit (Flagg 33, Brooks 29).
+
+## 2026-12-23 night (settled 12/24 from official box)
+- Gimme ring 6/10 (Jokic 0.5 gimme hit). Losers: Murray LESS 24.5 (scored 39), Mykhailiuk LESS 1.5 3PM (2), Holiday LESS 14.5 (15), Coward LESS 19.5 (24), Murphy LESS 4.5 reb (7). Unders on high-usage guards in good matchups were the misses.
+- SGPx #934 lost (Strus 18 vs U9.5, A. Black 19 vs U12.5).
+- Lopez O1.5 threes (After Dark 20%): Lopez made 5 (would win if placed). Luka Game Leader: lost (Murray 39 pts, 8 threes, swept all leader markets in a 22-pt blowout).
+- Calibration through 12/23: DK boosted 5 wins vs 4.9 expected (+$11.38); Pick6 15 vs 13.6 (+$49.86); DK unboosted 2 vs 5.0 (-$28.77). Keep: no unboosted DK.
+- Balance $85.70 at 12/24 02:27 (DK header).
