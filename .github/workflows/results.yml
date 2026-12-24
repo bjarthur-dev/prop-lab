@@ -35,6 +35,7 @@ jobs:
           D="${{ inputs.date }}"; [ -z "$D" ] && D=$(TZ=America/New_York date -d yesterday +%F)
           python engine/clv_tickets.py "$D" || echo "clv failed (non-fatal)"
           python engine/calibration.py || echo "calibration failed (non-fatal)"
+          python engine/balance.py || echo "balance failed (non-fatal)"
       - name: Refresh NFL play-by-play (Mon/Tue/Fri)
         run: |
           case "$(TZ=America/New_York date +%u)" in 1|2|5) (python engine/nfl/fetch_nfl.py && python engine/nfl/fetch_context.py 2026) || echo "nflverse refresh failed (non-fatal)";; *) echo "skip";; esac
