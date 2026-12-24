@@ -2,14 +2,14 @@
 
 Ticket CLV = product of closing no-vig leg probabilities / product at bet time - 1. Positive = the market moved toward us. Built by `engine/clv_tickets.py`.
 
-Graded tickets: 51 of 72 with parseable legs.
+Graded tickets: 52 of 83 with parseable legs.
 
 |                           |   n |   mean_clv |   beat_close |   median_mins_before_tip |
 |:--------------------------|----:|-----------:|-------------:|-------------------------:|
-| ('DK multi-leg', 'bet')   |   6 |      -4.66 |         0.17 |                     51   |
-| ('DK multi-leg', 'paper') |   7 |      -1.09 |         0    |                     81   |
+| ('DK multi-leg', 'bet')   |   7 |      -3.25 |         0.29 |                     51   |
+| ('DK multi-leg', 'paper') |   7 |      -0.98 |         0.14 |                     81   |
 | ('DK single', 'bet')      |   4 |      -0.84 |         0.25 |                     93.5 |
-| ('DK single', 'paper')    |  25 |      -0.25 |         0.16 |                    111   |
+| ('DK single', 'paper')    |  25 |      -0.21 |         0.24 |                    107   |
 | ('Pick6', 'bet')          |   7 |       2.98 |         0.71 |                     20   |
 | ('Pick6', 'paper')        |   2 |       0.14 |         0.5  |                    101.5 |
 
@@ -17,7 +17,6 @@ Graded tickets: 51 of 72 with parseable legs.
 
 |   id | date       | type                             |   legs |   p_bet |   p_close |   clv_pct |   min_mins_before_tip |
 |-----:|:-----------|:---------------------------------|-------:|--------:|----------:|----------:|----------------------:|
-|  889 | 2026-12-20 | single (boost only)              |      1 |  0.563  |    0.5514 |     -2.07 |                    59 |
 |  891 | 2026-12-20 | parlay leg                       |      1 |  0.6246 |    0.6246 |      0    |                   196 |
 |  892 | 2026-12-20 | parlay leg                       |      1 |  0.5847 |    0.5847 |      0    |                   196 |
 |  894 | 2026-12-20 | SGPx boosted 25%                 |      3 |  0.1127 |    0.112  |     -0.57 |                    10 |
@@ -34,6 +33,7 @@ Graded tickets: 51 of 72 with parseable legs.
 |  914 | 2026-12-22 | parlay leg                       |      1 |  0.563  |    0.563  |      0    |                   111 |
 |  915 | 2026-12-22 | SGP (boost >= 25% only)          |      2 |  0.3285 |    0.3285 |      0    |                   111 |
 |  920 | 2026-12-23 | parlay leg                       |      1 |  0.615  |    0.615  |      0    |                    51 |
-|  921 | 2026-12-23 | parlay leg                       |      1 |  0.5655 |    0.5655 |      0    |                   171 |
-|  922 | 2026-12-23 | parlay leg                       |      1 |  0.5628 |    0.5628 |      0    |                   231 |
-|  923 | 2026-12-23 | parlay (boost >= 25% only)       |      3 |  0.1957 |    0.1957 |      0    |                    51 |
+|  921 | 2026-12-23 | parlay leg                       |      1 |  0.5655 |    0.5687 |      0.56 |                     2 |
+|  922 | 2026-12-23 | parlay leg                       |      1 |  0.5628 |    0.564  |      0.21 |                     1 |
+|  923 | 2026-12-23 | parlay (boost >= 25% only)       |      3 |  0.1957 |    0.1972 |      0.77 |                     1 |
+|  934 | 2026-12-23 | SGPx boosted 50%                 |      3 |  0.1345 |    0.1415 |      5.25 |                     1 |
