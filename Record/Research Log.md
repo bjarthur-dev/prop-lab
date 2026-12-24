@@ -70,3 +70,18 @@ Slope of miss on move: 0.289 (positive = moves keep going after our latest pull)
 - **Official injury report**: `engine/cloud/nba_injuries.py` (NBA PDF every 15 min) -> data/injuries/nba/latest.csv; price_slate.py adds Out/Doubtful automatically and lists Questionables; status/injury_alerts.md flags open bet legs.
 - **Promo checker**: `engine/promo_check.py` + `System/Promo Rules.md` encode the rules misread this month (SGPx needs a same-game pair, bet-and-get qualifier unboosted, gimme ring structure, KotC). Self-test runs in tests.yml.
 - **Calibration**: `engine/calibration.py` -> Record/Calibration.md. DK unboosted 2/13 vs 5.0 expected (z -1.9, near flag); Pick6 9/47 vs 10.9 (z -0.7); boosted on target.
+
+## 2026-12-23: how Pick6 sets multipliers (67 sides from 20 screenshots, data/pick6_mults/)
+Fair P(MORE) at the exact Pick6 line (7-book no-vig) vs the multiplier pair shown (MORE/LESS):
+| pair | n | fair P(MORE) range |
+|---|---|---|
+| 1.2 / 0.8 | 2 | 0.39 |
+| 1.1 / 0.8 | 7 | 0.415-0.46 |
+| 1.0 / 0.9 | 15 | 0.436-0.487 |
+| 1.0 / 1.0 | 22 | 0.467-0.540 |
+| 0.9 / 1.0 | 5 | 0.507-0.552 |
+| 0.8 / 1.1 | 4 | 0.558-0.570 |
+Working bands: <.41 -> 1.2/0.8; .41-.44 -> 1.1/0.8; .44-.485 -> 1.0/0.9; .485-.52 -> 1/1; .52-.555 -> 0.9/1.0; >.555 -> 0.8/1.1.
+- Every boosted side's value (mult x p) lands at .45-.49: the multipliers remove the edge. The best regular Pick6 picks are 1x sides at the top of the 1/1 band (fair .52-.54) before the next step kicks in, and stale lines.
+- Points and PRA lines were almost always 1/1 (set at the median); multipliers show up on rebounds/assists/threes, where half-point lines on low counts leave the two sides uneven.
+- 14 blind predictions logged in data/pick6_mults/2026-12-23_predictions.csv for the user to check against the app.
