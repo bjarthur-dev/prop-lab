@@ -15,3 +15,9 @@ SGPx: Davion Mitchell U12.5 pts + Jayson Tatum U28.5 pts (MIA@BOS) + Jokic U24.5
 ## $10 Any Sport Bonus Bet (6d)
 2-leg: Stephon Castle U1.5 threes +140 (SAS@NYK) + Pelle Larsson O3.5 reb +121 (MIA@BOS): ~+430, 19% hit, bonus EV ~$8.0. Place before noon.
 ## ESPN Unlimited NBA Bet and Get: need terms (reward) before using.
+
+# UPDATE 15:55 ET (nothing placed earlier; GB@CHI, NYK, BOS started) - supersedes above
+Ring (BUF@DEN + LAR@SEA only, Ty Johnson inactive): 1 Bo Nix MORE 234.5 pass + JSN MORE 95.5 | 2 Engram LESS 16.5 + Mumpfield LESS 43.5 | 3 Trautman MORE 6.5 + AJ Barner LESS 18.5 | 4 RJ Harvey MORE 16.5 rush + Corum LESS 11.5 rec yds | 5 Keon Coleman LESS 20.5 + CJ Daniels MORE 5.5 | 6 DJ Moore LESS 56.5 + Darnold LESS 224.5 | 7 Cook LESS 94.5 rush + Stafford LESS 197.5 | 8 Shakir MORE 53.5 + Emanuel Wilson MORE 11.5 rec yds | 9 Pat Bryant LESS 61.5 + Kyren Williams LESS 15.5 rec yds | 10 Waddle LESS 41.5 + Shaheed MORE 16.5 rec yds
+Parlay 50%: LeBron U6.5 reb -109 + Gobert U10.5 pts -109 + Jamal Murray U2.5 threes +107 (~+661, 12.6%, +38%) $1.80, min +550.
+SGPx 50%: Thybulle O6.5 pts + VJ Edgecombe O12.5 pts (PHI@LAL) + LaMelo U3.5 threes (~+690 est, 11%, +27%) $1, min +600, before 5 PM.
+Bonus bet: hold (6 days). 60% Pick6: skip.
