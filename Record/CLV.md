@@ -2,7 +2,7 @@
 
 Ticket CLV = product of closing no-vig leg probabilities / product at bet time - 1. Positive = the market moved toward us. Built by `engine/clv_tickets.py`.
 
-Graded tickets: 52 of 83 with parseable legs.
+Graded tickets: 52 of 87 with parseable legs.
 
 |                           |   n |   mean_clv |   beat_close |   median_mins_before_tip |
 |:--------------------------|----:|-----------:|-------------:|-------------------------:|
