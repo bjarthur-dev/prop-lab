@@ -1,26 +1,25 @@
 {
- "morning_settlement": {
-  "last_ok": "2026-12-25T08:26:20-05:00",
-  "date": "2026-12-24",
-  "settled": 8,
-  "flags": 6,
-  "shadow_graded_total": 19420,
-  "nba_logs_through": "2026-12-23"
- },
- "afternoon_card": {
-  "last_ok": "2026-12-24T15:08:00-05:00",
-  "date": "2026-12-24",
-  "slips": 1,
-  "legs": 2,
-  "shadow_rows": 0,
-  "matchup_rows": 3,
-  "note": "No NBA games on 12/24 (all 12/25). NFL HOU@PHI TNF: SAFE Pick6 2-pick Smith MORE 54.5 (1.3x) + Stroud LESS 222.5, 28.8%, 3.9x, +12%, $2. McKee MORE dropped (steam veto, Pinnacle 177.5->174.5). LONG SHOT none (no boost tonight; JGX572 is 12/25). DK: 0 edges. steam_scan.py crashes on NFL ('over' column). 11,114 credits."
- },
- "late_update": {
-  "last_ok": "2026-12-21T18:35:00-05:00",
-  "date": "2026-12-21",
-  "snapshot": "pregame_1819",
-  "place": "SAFE none; LONG SHOT Zion U3.5 ast / Braun U1.5 3PM / Okoro U1.5 3PM ~+288 (22.7%), 25%+ boost only, $0.40/$0.70/$1.00",
-  "note": "Castle dropped (DK -149 past -140; Wemby + Vassell OUT). Claxton dropped (DK line 6.5->5.5). Watson OUT voids Merrill. Gordon (LAC) playing. DeVito starts MNF. #904 -> #906."
- }
+  "morning_settlement": {
+    "last_ok": "2026-12-25T08:26:20-05:00",
+    "date": "2026-12-24",
+    "settled": 8,
+    "flags": 6,
+    "shadow_graded_total": 19420,
+    "nba_logs_through": "2026-12-23"
+  },
+  "afternoon_card": {
+    "last_ok": "2026-12-25T15:10:00-05:00",
+    "date": "2026-12-25",
+    "slips": 3,
+    "legs": 27,
+    "shadow_rows": 321,
+    "matchup_rows": 159
+  },
+  "late_update": {
+    "last_ok": "2026-12-21T18:35:00-05:00",
+    "date": "2026-12-21",
+    "snapshot": "pregame_1819",
+    "place": "SAFE none; LONG SHOT Zion U3.5 ast / Braun U1.5 3PM / Okoro U1.5 3PM ~+288 (22.7%), 25%+ boost only, $0.40/$0.70/$1.00",
+    "note": "Castle dropped (DK -149 past -140; Wemby + Vassell OUT). Claxton dropped (DK line 6.5->5.5). Watson OUT voids Merrill. Gordon (LAC) playing. DeVito starts MNF. #904 -> #906."
+  }
 }
