@@ -29,6 +29,8 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **Swishmas NBA 50% parlay boost (ID GNR7P2, seen 12/24):** one token, **12/25/2026 NBA** Parlay / SGP / SGPx only (no singles). Parlays need **3+ legs**; **total odds +300 or longer**; max $10; profit boost; limited claims (15.2k left at 17:26). Best use: a 3-leg cross-game parlay of our +EV legs (no SGP correlation cut), total about +300..+450. Fair 3-leg at +350 with normal vig ~ +20% boosted; with edge legs +30%+.
 - **Paul v Doumbe Method of Victory 30% (ID 0K0205, 12/24 only):** MoV single only, max $10, expires at end of the fight.
 
+- **NBA 25% SGP(X) boost (ID W5WKRZ, 12/26 terms):** one token, 12/26/2026 NBA SGP/SGPx only, 3+ legs, total +100 or longer, max $10, profit only, select token BEFORE placing, expires after the last 12/26 game.
+
 ## Bet-and-get
 - The qualifier is a separate bet: usually $10 minimum, **no boost allowed on it**, its own leg/odds rules, sometimes must settle by a deadline. The reward token arrives when the qualifier is placed (12/20).
 - Price the package (forced -EV qualifier + token) jointly; skip it when the package's log-growth is negative.
