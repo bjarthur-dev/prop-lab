@@ -54,6 +54,8 @@ def main():
     a.add_argument("--max-per-game", type=int, default=MAX_PER_GAME); a.add_argument("--show-q", action="store_true")
     a.add_argument("--show-pool", type=int, default=0)
     a.add_argument("--multi", action="store_true", help="diversified card: several 3-pick slips per promo, tiered by EV (user 12/26)")
+    a.add_argument("--tiers", default="0.12:5,0.04:3,0.02:1", help="EV:slips tiers for --multi; '0:3' = even spread, 3 slips per promo with EV>=0")
+    a.add_argument("--min-slip-ev", type=float, default=0.02); a.add_argument("--shadow", default="", help="write the multi card to this CSV (shadow tracking, not bets)")
     a.add_argument("--promo-partners", action="store_true", help="allow a promo player's REGULAR line as a partner in another promo's slip")
     o = a.parse_args()
     odds = fair.load("nba", o.date)
@@ -160,7 +162,7 @@ def main():
         # Tiers (user 12/26): slips per promo by its best 3-pick EV: >=12% -> 5, >=4% -> 3, >=2% -> 1, else 0.
         # Every slip: promo + 2 partners, 3 different games, EV >= +2%, $1. A partner appears in at most 2 slips;
         # promos processed strongest first; combos ranked by EV minus 0.4 pt per prior use of each partner (spread).
-        TIERS = [(0.12, 5), (0.04, 3), (0.02, 1)]
+        TIERS = [(float(x.split(":")[0]), int(x.split(":")[1])) for x in o.tiers.split(",")]
         PL = list(Pt.itertuples(index=False)); use = {}; card = []
         def combos(pr):
             c = [x for x in PL if x.game != pr["game"] and fair.norm(x.player) != fair.norm(pr["player"])]
@@ -178,11 +180,17 @@ def main():
             n = next((k for th, k in TIERS if cs[0][0] >= th), 0); got = 0
             while got < n:
                 cs.sort(key=lambda t: (-(t[0] - 0.004 * (use.get(t[2].player, 0) + use.get(t[3].player, 0))), t[2].player, t[3].player))
-                pick = next((t for t in cs if use.get(t[2].player, 0) < 2 and use.get(t[3].player, 0) < 2 and t[0] >= 0.02), None)
+                pick = next((t for t in cs if use.get(t[2].player, 0) < 2 and use.get(t[3].player, 0) < 2 and t[0] >= o.min_slip_ev), None)
                 if not pick: break
                 cs.remove(pick); use[pick[2].player] = use.get(pick[2].player, 0) + 1; use[pick[3].player] = use.get(pick[3].player, 0) + 1
                 card.append((pr, pick)); got += 1
         ev_tot = sum(t[0] for _, t in card)
+        if o.shadow:
+            rows = [dict(date=o.date, variant=o.tiers, slip=i, promo=pr["player"], promo_side=pr["side"], promo_line=pr["line"], promo_stat=pr["stat"], mult=pr["mult"], p_promo=pr["p"],
+                         l2=a_.player, l2_side=a_.side, l2_line=a_.line, l2_stat=a_.stat, p2=a_.p, l3=b_.player, l3_side=b_.side, l3_line=b_.line, l3_stat=b_.stat, p3=b_.p,
+                         payout=6 * pr["mult"], hit_prob=q, ev=ev) for i, (pr, (ev, q, a_, b_)) in enumerate(card, 1)]
+            import os as _os; hdr = not _os.path.exists(o.shadow)
+            pd.DataFrame(rows).to_csv(o.shadow, mode="a", header=hdr, index=False)
         print(f"\nMULTI CARD ({len(card)} slips x $1, expected profit ${ev_tot:.2f}):")
         for i, (pr, (ev, q, a_, b_)) in enumerate(card, 1):
             tip = min(odds[odds.game.isin([pr['game'], a_.game, b_.game])].start_et.str[11:16])
