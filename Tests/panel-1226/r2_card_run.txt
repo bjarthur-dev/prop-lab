@@ -1,0 +1,61 @@
+TEAMMATE-Q RULE (direct, thresh 0.02): Q/D 20+ min players [('Grayson Allen', 'CHA'), ('Lauri Markkanen', 'UTA'), ('Jusuf Nurkic', 'UTA'), ('Jamison Battle', 'TOR'), ('Jakob Poeltl', 'TOR'), ('Collin Gillespie', 'PHX')]
+PARTNER POOL top 15 (p after shrink 0.005):
+  0.511 Kevin Huerter LESS 9.5 points | Detroit Pistons@Chicago Bulls | exact line, 8 books
+  0.509 Jerami Grant LESS 11.5 points | Memphis Grizzlies@Los Angeles Clippers | exact line, 9 books
+  0.509 Ivica Zubac LESS 13.5 points | Indiana Pacers@Utah Jazz | exact line, 6 books
+  0.508 Cooper Flagg LESS 30.5 points | Phoenix Suns@Dallas Mavericks | exact line, 5 books
+  0.508 Egor Demin LESS 10.5 points | New Orleans Pelicans@Brooklyn Nets | exact line, 8 books
+  0.508 Santi Aldama LESS 4.5 rebounds | Phoenix Suns@Dallas Mavericks | exact line, 9 books
+  0.506 Zion Williamson MORE 21.5 points | New Orleans Pelicans@Brooklyn Nets | exact line, 4 books
+  0.506 Jeremiah Fears LESS 5.5 assists | New Orleans Pelicans@Brooklyn Nets | exact line, 9 books
+  0.506 Wendell Carter Jr LESS 11.5 points | Toronto Raptors@Orlando Magic | exact line, 8 books
+  0.506 Aaron Gordon LESS 13.5 points | Memphis Grizzlies@Los Angeles Clippers | exact line, 9 books
+  0.503 Dyson Daniels LESS 9.5 points | Charlotte Hornets@Atlanta Hawks | exact line, 9 books
+  0.502 Mikel Brown Jr. MORE 17.5 points | New Orleans Pelicans@Brooklyn Nets | exact line, 4 books
+  0.501 Onyeka Okongwu LESS 2.5 assists | Charlotte Hornets@Atlanta Hawks | exact line, 6 books
+  0.500 Cam Spencer LESS 3.5 rebounds | Memphis Grizzlies@Los Angeles Clippers | exact line, 8 books
+  0.500 Obi Toppin MORE 1.5 threes | Indiana Pacers@Utah Jazz | exact line, 9 books
+ODDS SNAPSHOT: 2026-12-26T13:58:29-05:00 | games after 14:00 ET | excluded (injury/open/manual): ['Darius Garland', 'Grayson Allen', 'Jakob Poeltl', 'Jamison Battle', 'Lauri Markkanen']
+PROMO PICKS (fair, fair.py):
+  Julius Randle MORE 18.5 points x1.0 [discount] fair 0.676 | fitted: mean 23.1, spread 3.28, 9 book lines; alt ladder 0.707 (3 books)
+  Devin Booker MORE 25.5 points x1.0 [discount] fair 0.656 | fitted: mean 30.4, spread 3.28, 9 book lines; alt ladder 0.679 (3 books)
+  Cedric Coward MORE 16.5 points x1.0 [discount] fair 0.637 | fitted: mean 20.3, spread 3.28, 9 book lines; alt ladder 0.656 (2 books)
+  Pascal Siakam MORE 19.5 points x1.0 [discount] fair 0.636 | fitted: mean 23.6, spread 3.28, 9 book lines; alt ladder 0.651 (8 books)
+  Nickeil Alexander-Walker MORE 19.5 points x1.0 [discount] fair 0.613 | fitted: mean 23.1, spread 3.28, 9 book lines; alt ladder 0.628 (8 books)
+  Brandon Miller MORE 19.5 points x1.0 [discount] fair 0.602 | fitted: mean 22.8, spread 3.28, 9 book lines; alt ladder 0.618 (8 books)
+  Norman Powell LESS 22.5 points x1.3 [boost] fair 0.576 | fitted: mean 21.8, spread 3.28, 9 book lines; alt ladder 0.425 (3 books)
+  Daniss Jenkins LESS 15.5 points x1.3 [boost] fair 0.517 | exact line, 8 books
+  Trey Murphy III MORE 16.5 points x1.3 [boost] fair 0.513 | exact line, 3 books
+  R.J. Barrett LESS 19.5 points x1.3 [boost] fair 0.506 | exact line, 9 books
+  Desmond Bane MORE 19.5 points x1.3 [boost] fair 0.503 | exact line, 9 books
+  Daniel Gafford MORE 12.5 points x1.3 [boost] fair 0.501 | exact line, 9 books
+  Brandon Ingram MORE 18.5 points x1.3 [boost] fair 0.500 | exact line, 2 books
+  Keyonte George LESS 19.5 points x1.3 [boost] fair 0.494 | exact line, 9 books
+
+CARD (2 slips, $3 total, cap $9 = 10% of bank):
+1. $2 | 2-pick pays 3.9x | hit 29.3% | EV +14.5% | half Kelly $2.38 | lock 20:10 ET
+     - Norman Powell LESS 22.5 points [PROMO boost x1.3] (0.576)
+     - Jerami Grant LESS 11.5 points (0.509)
+2. $1 | 3-pick pays 6.0x | hit 17.6% | EV +5.6% | half Kelly $0.54 | lock 17:10 ET
+     - Julius Randle MORE 18.5 points [PROMO discount x1.0] (0.676)
+     - Kevin Huerter LESS 9.5 points (0.511)
+     - Ivica Zubac LESS 13.5 points (0.509)
+
+NO SLIP (EV < +5% or no stake): Brandon Ingram, Brandon Miller, Cedric Coward, Daniel Gafford, Daniss Jenkins, Desmond Bane, Devin Booker, Keyonte George, Nickeil Alexander-Walker, Pascal Siakam, R.J. Barrett, Trey Murphy III
+TEAMMATE-Q LOG:
+  Keyonte George assists: Lauri Markkanen out moves mean 7.8->6.2 (n 12/15), dP -0.125 -> BLOCK
+  Keyonte George points: Lauri Markkanen out moves mean 18.6->21.5 (n 12/15), dP +0.106 -> BLOCK
+  Brice Sensabaugh points: Lauri Markkanen out moves mean 11.7->13.6 (n 12/16), dP +0.069 -> BLOCK
+  Jaren Jackson Jr points: Lauri Markkanen split n=6/0 too small -> BLOCK
+  Brandon Miller points: Grayson Allen out moves mean 18.4->25.5 (n 20/4), dP +0.131 -> BLOCK
+  Naz Reid points: Grayson Allen out moves mean 16.5->19.2 (n 22/4), dP +0.070 -> BLOCK
+  Dejounte Murray points: Collin Gillespie out moves mean 10.3->10.4 (n 3/5), dP +0.003 -> ok
+  Devin Booker points: Collin Gillespie out moves mean 24.1->35.0 (n 23/5), dP +0.266 -> BLOCK
+  Jordan Goodwin threes: Collin Gillespie out moves mean 1.7->2.0 (n 19/5), dP +0.042 -> BLOCK
+  R.J. Barrett threes: Jamison Battle out moves mean 1.7->1.3 (n 15/3), dP -0.037 -> BLOCK
+  Collin Murray-Boyles points: Jamison Battle split n=19/2 too small -> BLOCK
+  R.J. Barrett points: Jamison Battle out moves mean 19.1->18.3 (n 15/3), dP -0.020 -> ok
+  R.J. Barrett points: Jakob Poeltl out moves mean 19.2->18.4 (n 13/5), dP -0.028 -> BLOCK
+  Jamal Shead assists: Jamison Battle out moves mean 6.1->6.7 (n 24/3), dP +0.030 -> BLOCK
+  R.J. Barrett assists: Jamison Battle out moves mean 4.5->3.7 (n 15/3), dP -0.080 -> BLOCK
+CHECK BEFORE PLACING: each partner shows 1.0x on the app (if 0.8x/0.9x, tell the driver chat to re-run with --exclude).

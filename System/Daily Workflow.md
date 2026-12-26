@@ -37,3 +37,11 @@ autosettle.py grades singles only. Pick6 entries, parlays and SGP(x) are graded 
 7. Selection, exact: enumerate ALL legal combos; keep those within 3.0 EV points of the best; pick the highest hit probability; then fewest 5-book legs; then fewest legs overlapping open bets. Do not eyeball this: run engine/parlay_builder.py (boosted parlays) and paste its card.
 8. Candidate legs = price_slate.py output (player props). Game lines are not candidates until a game-line pricer exists.
 9. Test results 12/26 consistency-1226: A and C matched the builder exactly; B deviated (skipped the rule-7 band, used 0.75 Kelly on lean-dependent legs, mixed in game lines). Rules 4/7/8 above were tightened because of it.
+
+## Review panel (added 12/26, user: "whatever provides the best and most accurate answers")
+Tools do the math; agents only check it. Never let agents debate prices.
+1. Build: `engine/pick6_promo_nba.py D --promos data/pick6_promos/D.csv --bank X` (Pick6 promo slips; transcribe the Promos tab into the CSV first: player,stat,line,side,mult,kind,regular_line) and `engine/parlay_builder.py SLATE --sgpx --boost B ...` (SGP/SGPx tokens) or the default cross-game mode. Save to `Tests/panel-D/card_v1.md`.
+2. Launch 4 sub-agents IN PARALLEL, each independent, each writing a file: NEWS (injuries/lineups for every card player + every Q/D player in those games, cited), RULES (every slip vs System/Promo Rules.md, arithmetic), QUANT (re-price every leg from raw odds WITHOUT importing fair.py/builders; flag >3 pt gaps), SKEPTIC (correlation, line movement, multiplier-band risk, builder bugs, history).
+3. Objections must cite evidence (file, line, number, URL). Fix the TOOL, not the card, re-pull odds/injuries, rebuild card v2.
+4. Round 2: one agent checks the fixes for overcorrection and returns final constants. Max 2 rounds; then the fixed rules decide.
+5. Before placing: user confirms promo lines and 1.0x partner multipliers on the app (screenshot). Lines that moved since the promo CSV -> update CSV, rebuild.

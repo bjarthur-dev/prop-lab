@@ -24,21 +24,49 @@ def main():
     a.add_argument("--leg-min", type=float, default=-150); a.add_argument("--total-min", type=float, default=400)
     a.add_argument("--max-stake", type=float, default=10); a.add_argument("--bank", type=float, required=True)
     a.add_argument("--exclude", default=""); a.add_argument("--top", type=int, default=5); a.add_argument("--min-books", type=int, default=5)
-    a.add_argument("--sgpx", action="store_true"); a.add_argument("--sgp-cut", type=float, default=0.92)
+    a.add_argument("--sgpx", action="store_true"); a.add_argument("--qrule", default="direct", choices=["team", "direct", "none"]); a.add_argument("--qthresh", type=float, default=0.02); a.add_argument("--sgp-cut", type=float, default=0.92)
     o = a.parse_args()
     R = pd.read_csv(o.slate).dropna(subset=["dk"])
     ex = {x.strip() for x in o.exclude.split(",") if x.strip()}
     try:   # official report: Out / Doubtful / Questionable players are never legs (rule 5)
         I = pd.read_csv("data/injuries/nba/latest.csv"); ex |= set(I[I.status.isin(["Out", "Doubtful", "Questionable"])].player)
         print(f"INJURY REPORT: {I.report_et.iloc[0]} (Out/Doubtful/Questionable excluded)")
-        if o.sgpx:   # same rule as Pick6 partners: no legs on a team whose 20+ min regular is Questionable/Doubtful
-            qn = set(I[I.status.isin(["Questionable", "Doubtful"])].player)
-            qt = set(R[R.player.isin(qn)].team.dropna())
-            mp = {"Grayson Allen": "CHA", "Lauri Markkanen": "UTA", "Jusuf Nurkic": "UTA", "Jakob Poeltl": "TOR", "Jamison Battle": "TOR", "Collin Gillespie": "PHX"}
-            # team from the injury file itself is authoritative
+        if o.sgpx and o.qrule == "team":   # round-1 rule: no legs on a team with ANY Questionable/Doubtful player
             ab = {"Charlotte Hornets": "CHA", "Utah Jazz": "UTA", "Toronto Raptors": "TOR", "Phoenix Suns": "PHX", "Dallas Mavericks": "DAL"}
-            qt |= {ab.get(t, t) for t in I[I.status.isin(["Questionable", "Doubtful"])].team}
+            qt = {ab.get(t, t) for t in I[I.status.isin(["Questionable", "Doubtful"])].team}
             R = R[~R.team.isin(qt)]; print(f"SGPx: no legs on teams with a Questionable/Doubtful player: {sorted(qt)}")
+        elif o.sgpx and o.qrule == "direct":   # round-2 rule: drop only legs whose own stat a 20+ min Q/D teammate moves >= qthresh
+            import glob as _g, re as _re, sys as _s; _s.path.insert(0, "engine"); import fair as _f
+            def ik(n):
+                w = [x for x in str(n).replace(".", " ").split() if x.lower() not in ("jr", "sr", "ii", "iii", "iv")]
+                return (w[0][0] + _f.norm(w[-1])).lower() if len(w) >= 2 else _f.norm(n)
+            bx = pd.concat(pd.read_csv(f) for f in _g.glob("data/box/nba/*.csv") if _re.search(r"\d{4}-\d{2}-\d{2}(_fill)?\.csv$", f))
+            bx["min"] = pd.to_numeric(bx["min"], errors="coerce"); bx["ik"] = bx.player.map(ik)
+            bx = bx.sort_values("date").drop_duplicates(["date", "ik", "team"], keep="first")
+            QY = []
+            for n in I[I.status.isin(["Questionable", "Doubtful"])].player:
+                yb = bx[(bx.ik == ik(n)) & (bx["min"] > 0)]
+                if len(yb) and yb.tail(10)["min"].mean() >= 20: QY.append((n, yb.team.iloc[-1], set(yb.date)))
+            QFULL = set(I[I.player.isin([n for n, _, _ in QY])].team); FULL = {"ATL": "Atlanta Hawks", "BKN": "Brooklyn Nets", "BOS": "Boston Celtics", "CHA": "Charlotte Hornets", "CHI": "Chicago Bulls", "CLE": "Cleveland Cavaliers", "DAL": "Dallas Mavericks", "DEN": "Denver Nuggets", "DET": "Detroit Pistons", "GSW": "Golden State Warriors", "HOU": "Houston Rockets", "IND": "Indiana Pacers", "LAC": "Los Angeles Clippers", "LAL": "Los Angeles Lakers", "MEM": "Memphis Grizzlies", "MIA": "Miami Heat", "MIL": "Milwaukee Bucks", "MIN": "Minnesota Timberwolves", "NOP": "New Orleans Pelicans", "NYK": "New York Knicks", "OKC": "Oklahoma City Thunder", "ORL": "Orlando Magic", "PHI": "Philadelphia 76ers", "PHX": "Phoenix Suns", "POR": "Portland Trail Blazers", "SAC": "Sacramento Kings", "SAS": "San Antonio Spurs", "TOR": "Toronto Raptors", "UTA": "Utah Jazz", "WAS": "Washington Wizards"}
+            tl = bx.groupby(["ik", "team"]).date.max().reset_index().sort_values("date")
+            def xteam_of(player, game):
+                c = tl[(tl.ik == ik(player)) & tl.team.map(lambda t: FULL.get(t, "?") in str(game))]
+                return c.team.iloc[-1] if len(c) else None
+            COL = {"points": "pts", "rebounds": "reb", "assists": "ast", "threes": "fg3m"}
+            def blocked(r):
+                t = xteam_of(r.player, r.game)
+                if t is None: return any(f in str(r.game) for f in QFULL)
+                for n, tm, pl in QY:
+                    if tm != t: continue
+                    if r.stat not in COL: return True
+                    x = bx[(bx.ik == ik(r.player)) & (bx.team == t) & (bx["min"] > 0)]
+                    w = x[x.date.isin(pl)][COL[r.stat]]; wo = x[~x.date.isin(pl)][COL[r.stat]]
+                    if len(w) < 3 or len(wo) < 3: return True
+                    sd = x[COL[r.stat]].std(ddof=1) or 1.0
+                    if abs(0.40 * (wo.mean() - w.mean()) * len(wo) / (len(wo) + 5) / sd) >= o.qthresh: return True
+                return False
+            m = R.apply(blocked, axis=1); print(f"SGPx: direct teammate-Q rule (thresh {o.qthresh}) on {[(n, t) for n, t, _ in QY]}: {int(m.sum())} legs dropped")
+            R = R[~m]
     except Exception: print("INJURY REPORT: not found, check by hand")
     R = R[(R.dk >= o.leg_min) & (R.books >= o.min_books) & ~R.player.isin(ex)].copy()
     if o.sgpx: R["adj_p"] = R.raw_p   # SGPx selects on raw no-lean prices (skeptic panel 12/26: leans double-counted)
