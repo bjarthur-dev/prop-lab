@@ -31,6 +31,14 @@ def main():
     try:   # official report: Out / Doubtful / Questionable players are never legs (rule 5)
         I = pd.read_csv("data/injuries/nba/latest.csv"); ex |= set(I[I.status.isin(["Out", "Doubtful", "Questionable"])].player)
         print(f"INJURY REPORT: {I.report_et.iloc[0]} (Out/Doubtful/Questionable excluded)")
+        if o.sgpx:   # same rule as Pick6 partners: no legs on a team whose 20+ min regular is Questionable/Doubtful
+            qn = set(I[I.status.isin(["Questionable", "Doubtful"])].player)
+            qt = set(R[R.player.isin(qn)].team.dropna())
+            mp = {"Grayson Allen": "CHA", "Lauri Markkanen": "UTA", "Jusuf Nurkic": "UTA", "Jakob Poeltl": "TOR", "Jamison Battle": "TOR", "Collin Gillespie": "PHX"}
+            # team from the injury file itself is authoritative
+            ab = {"Charlotte Hornets": "CHA", "Utah Jazz": "UTA", "Toronto Raptors": "TOR", "Phoenix Suns": "PHX", "Dallas Mavericks": "DAL"}
+            qt |= {ab.get(t, t) for t in I[I.status.isin(["Questionable", "Doubtful"])].team}
+            R = R[~R.team.isin(qt)]; print(f"SGPx: no legs on teams with a Questionable/Doubtful player: {sorted(qt)}")
     except Exception: print("INJURY REPORT: not found, check by hand")
     R = R[(R.dk >= o.leg_min) & (R.books >= o.min_books) & ~R.player.isin(ex)].copy()
     if o.sgpx: R["adj_p"] = R.raw_p   # SGPx selects on raw no-lean prices (skeptic panel 12/26: leans double-counted)

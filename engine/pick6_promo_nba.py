@@ -71,8 +71,11 @@ def main():
         bk = {fair.norm(n): n for n in last.index}
         qt = {last.team[bk[fair.norm(n)]] for n in qs if fair.norm(n) in bk and last.m[bk[fair.norm(n)]] >= 20}
         qteam = {n for n in last.index if last.team[n] in qt}
-        def _q(name):
-            k = fair.norm(name); return k in {fair.norm(n) for n in qteam}
+        def ik(n):   # initial + surname, suffix-safe ("C. Murray-Boyles" == "Collin Murray-Boyles")
+            w = [x for x in str(n).replace(".", " ").split() if x.lower() not in ("jr", "sr", "ii", "iii", "iv")]
+            return (w[0][0] + fair.norm(w[-1])).lower() if len(w) >= 2 else fair.norm(n)
+        qk = {ik(n) for n in qteam}
+        def _q(name): return ik(name) in qk
         qteam = {n for n in odds.player.unique() if _q(n)}
         if qt: print(f"PARTNERS EXCLUDED: teams with a Questionable/Doubtful 20+ min regular: {sorted(qt)}")
     except Exception as e: print("teammate-Q check failed:", e)
