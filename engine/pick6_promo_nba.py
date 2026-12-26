@@ -30,14 +30,18 @@ from pick6_mults import predict, bands
 STAT = {"points": "pts", "rebounds": "reb", "assists": "ast", "threes": "3pm"}
 MK2STAT = {"player_points": "points", "player_rebounds": "rebounds", "player_assists": "assists", "player_threes": "threes"}
 BASE = {2: 3.0, 3: 6.0}
+MARGIN = 0.01    # partner must sit 1 pt inside its predicted 1.0x band
+SHRINK = 0.015   # partner p shrink (Lessons 11-17: ~52% partners drift to 48-49% by tip)
+MAX_PER_GAME = 2 # at most 2 slips touching the same game
 
 def growth(p, D, s, B):
     return p * math.log(1 + s * (D - 1) / B) + (1 - p) * math.log(1 - s / B)
 
 def stake_for(p, D, B, cap):
     b = D - 1; k = (b * p - (1 - p)) / b
-    s = math.floor(k / 2 * B)            # half Kelly, whole dollars
-    return k, max(1, min(cap, s)) if k > 0 else 0
+    h = k / 2 * B                        # half Kelly in dollars
+    if k * B < 1: return k, 0             # rule 4: never stake above full Kelly ($1 minimum slip)
+    return k, max(1, min(cap, math.floor(h + 0.5)))   # whole dollars, $1..cap
 
 def main():
     a = argparse.ArgumentParser()
@@ -57,10 +61,26 @@ def main():
             inj = set(I[I.status.isin(["Out", "Doubtful", "Questionable"])].player)
     except Exception: pass
     bad = {fair.norm(n) for n in excl | inj}
+    qteam = set()
+    try:
+        import re as _re
+        bx = pd.concat(pd.read_csv(f) for f in glob.glob("data/box/nba/*.csv") if _re.search(r"\d{4}-\d{2}-\d{2}\.csv$", f))
+        bx["min"] = pd.to_numeric(bx["min"], errors="coerce"); bx = bx.sort_values("date")
+        last = bx.groupby("player").tail(10).groupby("player").agg(team=("team", "last"), m=("min", "mean"))
+        qs = I[I.status.isin(["Questionable", "Doubtful"])].player if 'I' in dir() else []
+        bk = {fair.norm(n): n for n in last.index}
+        qt = {last.team[bk[fair.norm(n)]] for n in qs if fair.norm(n) in bk and last.m[bk[fair.norm(n)]] >= 20}
+        qteam = {n for n in last.index if last.team[n] in qt}
+        def _q(name):
+            k = fair.norm(name); return k in {fair.norm(n) for n in qteam}
+        qteam = {n for n in odds.player.unique() if _q(n)}
+        if qt: print(f"PARTNERS EXCLUDED: teams with a Questionable/Doubtful 20+ min regular: {sorted(qt)}")
+    except Exception as e: print("teammate-Q check failed:", e)
     snap = odds.snap_et.max()
 
     # ---- regular partners from the newest pick6 snapshot
     P6 = odds[(odds.book == "pick6") & odds.market.isin(MK2STAT)]
+    P6 = P6[P6.snap_et == P6.snap_et.max()]      # lines pulled from Pick6 drop out (skeptic panel 12/26)
     P6 = P6[~P6.k.isin(bad)].drop_duplicates(["player", "market"], keep="last")
     B = bands(); parts = []
     for r in P6.itertuples():
@@ -69,11 +89,16 @@ def main():
         if "p" not in q: continue
         po = q["p"] + fair.OVER_HAIRCUT          # undo haircut to get the two-way fair, then apply per side
         mo, le = map(float, predict(po, B).split("/"))
+        if predict(po - MARGIN, B) != predict(po + MARGIN, B): continue   # too close to a multiplier band edge
         for side, p, m in (("MORE", q["p"], mo), ("LESS", 1 - po, le)):
             if m != 1.0: continue
+            p = p - SHRINK                                                    # best-of-250 selection bias + drift to tip
+            if (r.player in qteam) : continue
             parts.append(dict(player=r.player, stat=st, line=float(r.line), side=side, p=round(p, 4), game=r.game, how=q["how"]))
     Pt = pd.DataFrame(parts).sort_values(["p", "player"], ascending=[False, True])
     Pt = Pt.drop_duplicates("player")            # one prop per player: keep his best side/stat
+    promo_keys = {fair.norm(n) for n in pd.read_csv(o.promos).player}
+    Pt = Pt[~Pt.player.map(fair.norm).isin(promo_keys)]   # promo players never used as regular partners (rules panel 12/26)
 
     # ---- promo picks
     PR = pd.read_csv(o.promos); promos = []
@@ -112,13 +137,16 @@ def main():
     order = []
     for pr in Pm.to_dict("records"):
         e = best_entry(pr, Pt)
-        if e: order.append((e[3], pr))
+        if e: order.append((e[0], pr))
     order.sort(key=lambda t: (-t[0], t[1]["player"]))
-    used = set(); slips = []
+    used = set(); slips = []; gcount = {}
     for _, pr in order:
-        e = best_entry(pr, Pt[~Pt.player.isin(used)])
+        if gcount.get(pr["game"], 0) >= MAX_PER_GAME: continue
+        full = {g for g, c in gcount.items() if c >= MAX_PER_GAME}
+        e = best_entry(pr, Pt[~Pt.player.isin(used) & ~Pt.game.isin(full)])
         if not e: continue
         used |= {c.player for c in e[6]}; slips.append((pr, e))
+        for g in [pr["game"]] + [c.game for c in e[6]]: gcount[g] = gcount.get(g, 0) + 1
     cap = math.floor(o.cap_pct * o.bank)
     slips.sort(key=lambda t: -t[1][0])
     tot = 0; final = []

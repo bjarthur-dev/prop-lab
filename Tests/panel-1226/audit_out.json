@@ -1,0 +1,1057 @@
+{
+ "slips": [
+  {
+   "stake": 2,
+   "payout": 3.9,
+   "card_hit": 0.298,
+   "card_ev": 0.161,
+   "hit": 0.2985040070166659,
+   "ev": 0.16416562736499696,
+   "legs": [
+    {
+     "player": "Norman Powell",
+     "stat": "points",
+     "line": 22.5,
+     "side": "LESS",
+     "method": "model",
+     "n": 8,
+     "sd": 8.529792080770578,
+     "n_games": 17,
+     "mu": 21.040494226353925,
+     "mus": [
+      21.15,
+      21.28,
+      20.89,
+      20.93,
+      21.07,
+      21.35,
+      21.02,
+      20.85
+     ],
+     "p_over_normal": 0.4320698786007253,
+     "p_over_alt": 0.4326756663205261,
+     "n_alt": 3,
+     "alt_books": [
+      "williamhill_us",
+      "fanatics",
+      "betonlineag"
+     ],
+     "p_over": 0.4323727724606257,
+     "p": 0.5676272275393743,
+     "card_p": 0.568,
+     "pick6_lines": [
+      20.5
+     ]
+    },
+    {
+     "player": "Danny Wolf",
+     "stat": "rebounds",
+     "line": 5.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 7,
+     "p_over": 0.4741196466021184,
+     "cross_book_sd": 0.0159425078459431,
+     "se": 0.006301829551035621,
+     "p_over_power": 0.4713465824377479,
+     "books": {
+      "pinnacle": 0.4698,
+      "betonlineag": 0.4723,
+      "williamhill_us": 0.4869,
+      "betmgm": 0.4554,
+      "betrivers": 0.504,
+      "espnbet": 0.4694,
+      "fanatics": 0.4653
+     },
+     "p": 0.5258803533978815,
+     "card_p": 0.524,
+     "pick6_lines": [
+      5.5
+     ]
+    }
+   ],
+   "kelly_full": 0.05660883702241275,
+   "ev_se": 0.05459110646747785
+  },
+  {
+   "stake": 1,
+   "payout": 6.0,
+   "card_hit": 0.185,
+   "card_ev": 0.113,
+   "hit": 0.19916764251832067,
+   "ev": 0.19500585510992408,
+   "legs": [
+    {
+     "player": "Julius Randle",
+     "stat": "points",
+     "line": 18.5,
+     "side": "MORE",
+     "method": "model",
+     "n": 8,
+     "sd": 5.7400973814664455,
+     "n_games": 27,
+     "mu": 22.18938490811927,
+     "mus": [
+      22.17,
+      21.87,
+      22.31,
+      21.79,
+      21.63,
+      22.65,
+      22.21,
+      22.65
+     ],
+     "p_over_normal": 0.7398032906712343,
+     "p_over_alt": 0.7066332345566446,
+     "n_alt": 3,
+     "alt_books": [
+      "williamhill_us",
+      "fanatics",
+      "fanduel"
+     ],
+     "p_over": 0.7232182626139394,
+     "p": 0.7232182626139394,
+     "card_p": 0.676,
+     "pick6_lines": [
+      21.5
+     ]
+    },
+    {
+     "player": "Ausar Thompson",
+     "stat": "points",
+     "line": 12.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 8,
+     "p_over": 0.47341025742159265,
+     "cross_book_sd": 0.00970015861923592,
+     "se": 0.003573742649192181,
+     "p_over_power": 0.4704912057548323,
+     "books": {
+      "fanduel": 0.4718,
+      "espnbet": 0.4797,
+      "williamhill_us": 0.484,
+      "fanatics": 0.4653,
+      "betmgm": 0.4653,
+      "betrivers": 0.4911,
+      "betonlineag": 0.4744,
+      "pinnacle": 0.4649
+     },
+     "p": 0.5265897425784074,
+     "card_p": 0.524,
+     "pick6_lines": [
+      12.5
+     ]
+    },
+    {
+     "player": "Miles Bridges",
+     "stat": "points",
+     "line": 16.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 7,
+     "p_over": 0.47702972692427537,
+     "cross_book_sd": 0.004000177849634909,
+     "se": 0.0015784711048010451,
+     "p_over_power": 0.4745333693204915,
+     "books": {
+      "pinnacle": 0.4759,
+      "betonlineag": 0.4744,
+      "williamhill_us": 0.484,
+      "betmgm": 0.4797,
+      "espnbet": 0.4797,
+      "fanduel": 0.4718,
+      "betrivers": 0.4774
+     },
+     "p": 0.5229702730757246,
+     "card_p": 0.523,
+     "pick6_lines": [
+      16.5
+     ]
+    }
+   ],
+   "kelly_full": 0.03900117102198482,
+   "ev_se": 0.06523341686142314
+  },
+  {
+   "stake": 1,
+   "payout": 7.8,
+   "card_hit": 0.141,
+   "card_ev": 0.096,
+   "hit": 0.14136990251460424,
+   "ev": 0.10268523961391307,
+   "legs": [
+    {
+     "player": "Daniss Jenkins",
+     "stat": "points",
+     "line": 15.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 7,
+     "p_over": 0.4802654676747929,
+     "cross_book_sd": 0.008464608355126907,
+     "se": 0.0033401364149958433,
+     "p_over_power": 0.4781648225176582,
+     "books": {
+      "fanduel": 0.4735,
+      "espnbet": 0.4899,
+      "williamhill_us": 0.482,
+      "fanatics": 0.4797,
+      "betrivers": 0.4911,
+      "betonlineag": 0.4897,
+      "pinnacle": 0.4698
+     },
+     "p": 0.5197345323252072,
+     "card_p": 0.517,
+     "pick6_lines": [
+      15.5
+     ]
+    },
+    {
+     "player": "Day'Ron Sharpe",
+     "stat": "points",
+     "line": 9.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 8,
+     "p_over": 0.47740130561844335,
+     "cross_book_sd": 0.011020652553385515,
+     "se": 0.0040602404144051895,
+     "p_over_power": 0.47503631140740055,
+     "books": {
+      "pinnacle": 0.4718,
+      "betonlineag": 0.4815,
+      "williamhill_us": 0.4869,
+      "betmgm": 0.5,
+      "betrivers": 0.4762,
+      "espnbet": 0.4694,
+      "fanatics": 0.4797,
+      "fanduel": 0.4653
+     },
+     "p": 0.5225986943815566,
+     "card_p": 0.522,
+     "pick6_lines": [
+      9.5
+     ]
+    },
+    {
+     "player": "Brandon Miller",
+     "stat": "assists",
+     "line": 3.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 7,
+     "p_over": 0.47951638196845603,
+     "cross_book_sd": 0.01175830237073004,
+     "se": 0.004503086972373023,
+     "p_over_power": 0.47736395233471474,
+     "books": {
+      "betonlineag": 0.4773,
+      "williamhill_us": 0.492,
+      "betrivers": 0.4559,
+      "betmgm": 0.4797,
+      "espnbet": 0.4797,
+      "fanduel": 0.4812,
+      "fanatics": 0.4899
+     },
+     "p": 0.520483618031544,
+     "card_p": 0.521,
+     "pick6_lines": []
+    }
+   ],
+   "kelly_full": 0.015100770531457804,
+   "ev_se": 0.05691253209336704
+  },
+  {
+   "stake": 1,
+   "payout": 7.8,
+   "card_hit": 0.14,
+   "card_ev": 0.094,
+   "hit": 0.14545029349974176,
+   "ev": 0.13451228929798575,
+   "legs": [
+    {
+     "player": "Trey Murphy III",
+     "stat": "points",
+     "line": 16.5,
+     "side": "MORE",
+     "method": "exact",
+     "n": 3,
+     "p_over": 0.5314847999590702,
+     "cross_book_sd": 0.008987533986697036,
+     "se": 0.005377705747565127,
+     "p_over_power": 0.5348784902197363,
+     "books": {
+      "pinnacle": 0.5323,
+      "fanatics": 0.5203,
+      "fanduel": 0.5379
+     },
+     "p": 0.5314847999590702,
+     "card_p": 0.516,
+     "pick6_lines": [
+      17.5
+     ]
+    },
+    {
+     "player": "Keaton Wagler",
+     "stat": "points",
+     "line": 15.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 6,
+     "p_over": 0.4790103183649441,
+     "cross_book_sd": 0.006120861682348598,
+     "se": 0.0026128425194813535,
+     "p_over_power": 0.47679271138792834,
+     "books": {
+      "betonlineag": 0.4744,
+      "pinnacle": 0.4727,
+      "williamhill_us": 0.482,
+      "espnbet": 0.4899,
+      "fanatics": 0.4797,
+      "fanduel": 0.4808
+     },
+     "p": 0.5209896816350559,
+     "card_p": 0.521,
+     "pick6_lines": [
+      15.5
+     ]
+    },
+    {
+     "player": "Collin Murray-Boyles",
+     "stat": "rebounds",
+     "line": 6.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 5,
+     "p_over": 0.4747154450670249,
+     "cross_book_sd": 0.01989535461047345,
+     "se": 0.008897473069096497,
+     "p_over_power": 0.47184346542751443,
+     "books": {
+      "betonlineag": 0.4815,
+      "williamhill_us": 0.495,
+      "betmgm": 0.4518,
+      "espnbet": 0.4899,
+      "fanatics": 0.4554
+     },
+     "p": 0.5252845549329751,
+     "card_p": 0.521,
+     "pick6_lines": [
+      6.5
+     ]
+    }
+   ],
+   "kelly_full": 0.01978121901440967,
+   "ev_se": 0.060623226812219835
+  },
+  {
+   "stake": 1,
+   "payout": 7.8,
+   "card_hit": 0.137,
+   "card_ev": 0.072,
+   "hit": 0.13824758725120084,
+   "ev": 0.0783311805593665,
+   "legs": [
+    {
+     "player": "R.J. Barrett",
+     "stat": "points",
+     "line": 19.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 8,
+     "p_over": 0.49042475869283636,
+     "cross_book_sd": 0.007020266974107771,
+     "se": 0.0025864141483554945,
+     "p_over_power": 0.4893963120865592,
+     "books": {
+      "betonlineag": 0.4877,
+      "pinnacle": 0.4899,
+      "williamhill_us": 0.4869,
+      "betmgm": 0.4797,
+      "fanduel": 0.5,
+      "betrivers": 0.4851,
+      "espnbet": 0.5,
+      "fanatics": 0.4899
+     },
+     "p": 0.5095752413071637,
+     "card_p": 0.509,
+     "pick6_lines": [
+      19.5
+     ]
+    },
+    {
+     "player": "Zach Edey",
+     "stat": "rebounds",
+     "line": 7.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 8,
+     "p_over": 0.4793973943545729,
+     "cross_book_sd": 0.014854436806004487,
+     "se": 0.0054726872443174425,
+     "p_over_power": 0.47711261400814947,
+     "books": {
+      "betonlineag": 0.4815,
+      "pinnacle": 0.4939,
+      "betmgm": 0.4653,
+      "williamhill_us": 0.4889,
+      "espnbet": 0.4554,
+      "fanatics": 0.4653,
+      "fanduel": 0.4759,
+      "betrivers": 0.496
+     },
+     "p": 0.5206026056454272,
+     "card_p": 0.52,
+     "pick6_lines": [
+      7.5
+     ]
+    },
+    {
+     "player": "Isaiah Joe",
+     "stat": "points",
+     "line": 15.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 6,
+     "p_over": 0.4788738046433823,
+     "cross_book_sd": 0.006162049396646643,
+     "se": 0.0026304245229284385,
+     "p_over_power": 0.4766077026007149,
+     "books": {
+      "fanduel": 0.4759,
+      "espnbet": 0.4797,
+      "williamhill_us": 0.4869,
+      "fanatics": 0.4797,
+      "betonlineag": 0.4877,
+      "pinnacle": 0.4718
+     },
+     "p": 0.5211261953566177,
+     "card_p": 0.519,
+     "pick6_lines": [
+      15.5
+     ]
+    }
+   ],
+   "kelly_full": 0.011519291258730368,
+   "ev_se": 0.0558958949310041
+  },
+  {
+   "stake": 1,
+   "payout": 7.8,
+   "card_hit": 0.135,
+   "card_ev": 0.053,
+   "hit": 0.13981025165061672,
+   "ev": 0.09051996287481034,
+   "legs": [
+    {
+     "player": "Desmond Bane",
+     "stat": "points",
+     "line": 19.5,
+     "side": "MORE",
+     "method": "exact",
+     "n": 8,
+     "p_over": 0.5191819917419475,
+     "cross_book_sd": 0.01582855466683865,
+     "se": 0.005831572771993186,
+     "p_over_power": 0.5212179188853348,
+     "books": {
+      "betonlineag": 0.5185,
+      "pinnacle": 0.5419,
+      "williamhill_us": 0.5122,
+      "betmgm": 0.5071,
+      "fanduel": 0.5282,
+      "betrivers": 0.488,
+      "espnbet": 0.5203,
+      "fanatics": 0.5101
+     },
+     "p": 0.5191819917419475,
+     "card_p": 0.503,
+     "pick6_lines": [
+      19.5
+     ]
+    },
+    {
+     "player": "Zaccharie Risacher",
+     "stat": "points",
+     "line": 12.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 6,
+     "p_over": 0.48108358917048477,
+     "cross_book_sd": 0.0037656509239372554,
+     "se": 0.0016074620467182693,
+     "p_over_power": 0.47901683385498983,
+     "books": {
+      "pinnacle": 0.4858,
+      "betonlineag": 0.4836,
+      "williamhill_us": 0.482,
+      "espnbet": 0.4797,
+      "fanduel": 0.4759,
+      "betrivers": 0.4774
+     },
+     "p": 0.5189164108295152,
+     "card_p": 0.518,
+     "pick6_lines": [
+      12.5
+     ]
+    },
+    {
+     "player": "Kevin Huerter",
+     "stat": "points",
+     "line": 9.5,
+     "side": "LESS",
+     "method": "exact",
+     "n": 8,
+     "p_over": 0.4810542116390757,
+     "cross_book_sd": 0.006167295054298777,
+     "se": 0.002272161335794286,
+     "p_over_power": 0.4790365173783866,
+     "books": {
+      "fanduel": 0.4718,
+      "espnbet": 0.4797,
+      "williamhill_us": 0.4869,
+      "fanatics": 0.4797,
+      "betmgm": 0.4797,
+      "betrivers": 0.4931,
+      "betonlineag": 0.4815,
+      "pinnacle": 0.4808
+     },
+     "p": 0.5189457883609243,
+     "card_p": 0.518,
+     "pick6_lines": [
+      9.5
+     ]
+    }
+   ],
+   "kelly_full": 0.01331175924629564,
+   "ev_se": 0.05625136601327035
+  }
+ ],
+ "promo": [
+  {
+   "player": "Julius Randle",
+   "stat": "points",
+   "line": 18.5,
+   "side": "MORE",
+   "method": "model",
+   "n": 8,
+   "sd": 5.7400973814664455,
+   "n_games": 27,
+   "mu": 22.18938490811927,
+   "mus": [
+    22.17,
+    21.87,
+    22.31,
+    21.79,
+    21.63,
+    22.65,
+    22.21,
+    22.65
+   ],
+   "p_over_normal": 0.7398032906712343,
+   "p_over_alt": 0.7066332345566446,
+   "n_alt": 3,
+   "alt_books": [
+    "williamhill_us",
+    "fanatics",
+    "fanduel"
+   ],
+   "p_over": 0.7232182626139394,
+   "p": 0.7232182626139394,
+   "card_p": 0.676
+  },
+  {
+   "player": "Devin Booker",
+   "stat": "points",
+   "line": 25.5,
+   "side": "MORE",
+   "method": "model",
+   "n": 8,
+   "sd": 8.216884797001583,
+   "n_games": 28,
+   "mu": 29.5,
+   "mus": [
+    29.67,
+    29.39,
+    29.5,
+    29.5,
+    30.08,
+    29.5,
+    30.0,
+    29.19
+   ],
+   "p_over_normal": 0.6868008480892225,
+   "p_over_alt": 0.6713176253784389,
+   "n_alt": 3,
+   "alt_books": [
+    "williamhill_us",
+    "fanatics",
+    "betrivers"
+   ],
+   "p_over": 0.6790592367338306,
+   "p": 0.6790592367338306,
+   "card_p": 0.653
+  },
+  {
+   "player": "Cedric Coward",
+   "stat": "points",
+   "line": 16.5,
+   "side": "MORE",
+   "method": "model",
+   "n": 8,
+   "sd": 7.969152349062075,
+   "n_games": 29,
+   "mu": 19.5,
+   "mus": [
+    19.5,
+    19.3,
+    19.5,
+    19.5,
+    19.3,
+    19.5,
+    19.3,
+    19.95
+   ],
+   "p_over_normal": 0.6467093973385772,
+   "p_over_alt": 0.6576518178759857,
+   "n_alt": 2,
+   "alt_books": [
+    "williamhill_us",
+    "fanatics"
+   ],
+   "p_over": 0.6521806076072815,
+   "p": 0.6521806076072815,
+   "card_p": 0.64
+  },
+  {
+   "player": "Pascal Siakam",
+   "stat": "points",
+   "line": 19.5,
+   "side": "MORE",
+   "method": "model",
+   "n": 8,
+   "sd": 6.006940430313366,
+   "n_games": 25,
+   "mu": 22.599512144637547,
+   "mus": [
+    22.71,
+    22.55,
+    22.67,
+    22.35,
+    22.32,
+    22.65,
+    22.35,
+    22.72
+   ],
+   "p_over_normal": 0.6970687772169517,
+   "p_over_alt": 0.6556005021620868,
+   "n_alt": 7,
+   "alt_books": [
+    "betonlineag",
+    "williamhill_us",
+    "betmgm",
+    "betrivers",
+    "espnbet",
+    "fanatics",
+    "fanduel"
+   ],
+   "p_over": 0.6763346396895192,
+   "p": 0.6763346396895192,
+   "card_p": 0.635
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "stat": "points",
+   "line": 19.5,
+   "side": "MORE",
+   "method": "model",
+   "n": 8,
+   "sd": 5.8447872896743185,
+   "n_games": 26,
+   "mu": 22.26670089347773,
+   "mus": [
+    22.35,
+    22.32,
+    22.31,
+    22.37,
+    21.8,
+    22.2,
+    22.23,
+    22.2
+   ],
+   "p_over_normal": 0.6820225743885694,
+   "p_over_alt": 0.6281599509728818,
+   "n_alt": 7,
+   "alt_books": [
+    "betonlineag",
+    "williamhill_us",
+    "betrivers",
+    "betmgm",
+    "espnbet",
+    "fanduel",
+    "fanatics"
+   ],
+   "p_over": 0.6550912626807256,
+   "p": 0.6550912626807256,
+   "card_p": 0.613
+  },
+  {
+   "player": "Brandon Miller",
+   "stat": "points",
+   "line": 19.5,
+   "side": "MORE",
+   "method": "model",
+   "n": 8,
+   "sd": 9.368363451864674,
+   "n_games": 22,
+   "mu": 21.977018321356482,
+   "mus": [
+    21.86,
+    22.07,
+    22.01,
+    21.18,
+    22.26,
+    21.98,
+    21.82,
+    21.98
+   ],
+   "p_over_normal": 0.604265091040488,
+   "p_over_alt": 0.6281599509728818,
+   "n_alt": 7,
+   "alt_books": [
+    "betonlineag",
+    "williamhill_us",
+    "betrivers",
+    "betmgm",
+    "espnbet",
+    "fanduel",
+    "fanatics"
+   ],
+   "p_over": 0.6162125210066849,
+   "p": 0.6162125210066849,
+   "card_p": 0.604
+  },
+  {
+   "player": "Norman Powell",
+   "stat": "points",
+   "line": 22.5,
+   "side": "LESS",
+   "method": "model",
+   "n": 8,
+   "sd": 8.529792080770578,
+   "n_games": 17,
+   "mu": 21.040494226353925,
+   "mus": [
+    21.15,
+    21.28,
+    20.89,
+    20.93,
+    21.07,
+    21.35,
+    21.02,
+    20.85
+   ],
+   "p_over_normal": 0.4320698786007253,
+   "p_over_alt": 0.4326756663205261,
+   "n_alt": 3,
+   "alt_books": [
+    "williamhill_us",
+    "fanatics",
+    "betonlineag"
+   ],
+   "p_over": 0.4323727724606257,
+   "p": 0.5676272275393743,
+   "card_p": 0.568
+  },
+  {
+   "player": "Daniss Jenkins",
+   "stat": "points",
+   "line": 15.5,
+   "side": "LESS",
+   "method": "exact",
+   "n": 7,
+   "p_over": 0.4802654676747929,
+   "cross_book_sd": 0.008464608355126907,
+   "se": 0.0033401364149958433,
+   "p_over_power": 0.4781648225176582,
+   "books": {
+    "fanduel": 0.4735,
+    "espnbet": 0.4899,
+    "williamhill_us": 0.482,
+    "fanatics": 0.4797,
+    "betrivers": 0.4911,
+    "betonlineag": 0.4897,
+    "pinnacle": 0.4698
+   },
+   "p": 0.5197345323252072,
+   "card_p": 0.517
+  },
+  {
+   "player": "Trey Murphy III",
+   "stat": "points",
+   "line": 16.5,
+   "side": "MORE",
+   "method": "exact",
+   "n": 3,
+   "p_over": 0.5314847999590702,
+   "cross_book_sd": 0.008987533986697036,
+   "se": 0.005377705747565127,
+   "p_over_power": 0.5348784902197363,
+   "books": {
+    "pinnacle": 0.5323,
+    "fanatics": 0.5203,
+    "fanduel": 0.5379
+   },
+   "p": 0.5314847999590702,
+   "card_p": 0.516
+  },
+  {
+   "player": "R.J. Barrett",
+   "stat": "points",
+   "line": 19.5,
+   "side": "LESS",
+   "method": "exact",
+   "n": 8,
+   "p_over": 0.49042475869283636,
+   "cross_book_sd": 0.007020266974107771,
+   "se": 0.0025864141483554945,
+   "p_over_power": 0.4893963120865592,
+   "books": {
+    "betonlineag": 0.4877,
+    "pinnacle": 0.4899,
+    "williamhill_us": 0.4869,
+    "betmgm": 0.4797,
+    "fanduel": 0.5,
+    "betrivers": 0.4851,
+    "espnbet": 0.5,
+    "fanatics": 0.4899
+   },
+   "p": 0.5095752413071637,
+   "card_p": 0.509
+  },
+  {
+   "player": "Desmond Bane",
+   "stat": "points",
+   "line": 19.5,
+   "side": "MORE",
+   "method": "exact",
+   "n": 8,
+   "p_over": 0.5191819917419475,
+   "cross_book_sd": 0.01582855466683865,
+   "se": 0.005831572771993186,
+   "p_over_power": 0.5212179188853348,
+   "books": {
+    "betonlineag": 0.5185,
+    "pinnacle": 0.5419,
+    "williamhill_us": 0.5122,
+    "betmgm": 0.5071,
+    "fanduel": 0.5282,
+    "betrivers": 0.488,
+    "espnbet": 0.5203,
+    "fanatics": 0.5101
+   },
+   "p": 0.5191819917419475,
+   "card_p": 0.503
+  },
+  {
+   "player": "Daniel Gafford",
+   "stat": "points",
+   "line": 12.5,
+   "side": "MORE",
+   "method": "exact",
+   "n": 8,
+   "p_over": 0.5181908157503943,
+   "cross_book_sd": 0.016833827690912174,
+   "se": 0.006201936517704485,
+   "p_over_power": 0.5201191937620395,
+   "books": {
+    "pinnacle": 0.5212,
+    "betonlineag": 0.5123,
+    "williamhill_us": 0.5192,
+    "betmgm": 0.5347,
+    "espnbet": 0.5306,
+    "fanatics": 0.5101,
+    "fanduel": 0.5282,
+    "betrivers": 0.4813
+   },
+   "p": 0.5181908157503943,
+   "card_p": 0.501
+  },
+  {
+   "player": "Brandon Ingram",
+   "stat": "points",
+   "line": 18.5,
+   "side": "MORE",
+   "method": "exact",
+   "n": 2,
+   "p_over": 0.5152130130088988,
+   "cross_book_sd": 0.007200546868573851,
+   "se": 0.00509155551902013,
+   "p_over_power": 0.5168149155679285,
+   "books": {
+    "betmgm": 0.5101,
+    "fanatics": 0.5203
+   },
+   "p": 0.5152130130088988,
+   "card_p": 0.5
+  },
+  {
+   "player": "Keyonte George",
+   "stat": "points",
+   "line": 19.5,
+   "side": "LESS",
+   "method": "exact",
+   "n": 8,
+   "p_over": 0.5056160326458922,
+   "cross_book_sd": 0.011726847374417516,
+   "se": 0.004320417453732769,
+   "p_over_power": 0.506176220068912,
+   "books": {
+    "pinnacle": 0.5101,
+    "betonlineag": 0.5052,
+    "williamhill_us": 0.5111,
+    "betmgm": 0.5203,
+    "betrivers": 0.4802,
+    "espnbet": 0.5,
+    "fanatics": 0.5101,
+    "fanduel": 0.5042
+   },
+   "p": 0.49438396735410783,
+   "card_p": 0.494
+  }
+ ],
+ "sgpx": {
+  "legs": [
+   {
+    "player": "Kelly Oubre Jr.",
+    "stat": "points",
+    "line": 12.5,
+    "side": "LESS",
+    "method": "exact",
+    "n": 7,
+    "p_over": 0.5079599617777191,
+    "cross_book_sd": 0.009127924847797486,
+    "se": 0.003601881256444341,
+    "p_over_power": 0.5088166414089171,
+    "books": {
+     "pinnacle": 0.5061,
+     "betonlineag": 0.5123,
+     "williamhill_us": 0.5209,
+     "betrivers": 0.502,
+     "espnbet": 0.5,
+     "fanatics": 0.5203,
+     "fanduel": 0.5
+    },
+    "p": 0.49204003822228093,
+    "card_fair": 0.502,
+    "dk_1340": [
+     [
+      12.5,
+      -128,
+      101.0
+     ]
+    ],
+    "dk_1343": [
+     [
+      12.5,
+      -128,
+      101.0
+     ]
+    ],
+    "dk_card": 101
+   },
+   {
+    "player": "Keyonte George",
+    "stat": "assists",
+    "line": 7.5,
+    "side": "LESS",
+    "method": "exact",
+    "n": 8,
+    "p_over": 0.49571515872645877,
+    "cross_book_sd": 0.008472849518047918,
+    "se": 0.0031215761382281802,
+    "p_over_power": 0.49527071370846143,
+    "books": {
+     "pinnacle": 0.4849,
+     "betonlineag": 0.5031,
+     "williamhill_us": 0.5,
+     "betmgm": 0.5,
+     "betrivers": 0.502,
+     "espnbet": 0.4899,
+     "fanatics": 0.5101,
+     "fanduel": 0.4896
+    },
+    "p": 0.5042848412735412,
+    "card_fair": 0.504,
+    "dk_1340": [
+     [
+      7.5,
+      -132,
+      100.0
+     ]
+    ],
+    "dk_1343": [
+     [
+      7.5,
+      -132,
+      100.0
+     ]
+    ],
+    "dk_card": 100
+   },
+   {
+    "player": "Nikola Vucevic",
+    "stat": "points",
+    "line": 10.5,
+    "side": "MORE",
+    "method": "exact",
+    "n": 7,
+    "p_over": 0.5085501281805309,
+    "cross_book_sd": 0.0067037998633969345,
+    "se": 0.0026453209768428263,
+    "p_over_power": 0.5094740978984336,
+    "books": {
+     "betonlineag": 0.5,
+     "pinnacle": 0.5192,
+     "williamhill_us": 0.505,
+     "betmgm": 0.5101,
+     "fanduel": 0.5061,
+     "espnbet": 0.5101,
+     "fanatics": 0.5
+    },
+    "p": 0.5085501281805309,
+    "card_fair": 0.528,
+    "dk_1340": [
+     [
+      10.5,
+      -102,
+      -125.0
+     ]
+    ],
+    "dk_1343": [
+     [
+      10.5,
+      -102,
+      -125.0
+     ]
+    ],
+    "dk_card": -102
+   }
+  ],
+  "decs": [
+   2.01,
+   2.0,
+   1.9803921568627452
+  ],
+  "est_dec": 7.324282352941177,
+  "est_amer": 632.4282352941177,
+  "hit": 0.126185695336314,
+  "boosted_dec": 8.90535294117647,
+  "ev_boosted": 0.12372815309764196,
+  "be_dec": 6.53986283364224,
+  "be_amer": 553.986283364224,
+  "ev_unboosted": -0.07578033845462362,
+  "ev_se": 0.0594947876288934
+ }
+}

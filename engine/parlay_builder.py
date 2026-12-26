@@ -33,6 +33,7 @@ def main():
         print(f"INJURY REPORT: {I.report_et.iloc[0]} (Out/Doubtful/Questionable excluded)")
     except Exception: print("INJURY REPORT: not found, check by hand")
     R = R[(R.dk >= o.leg_min) & (R.books >= o.min_books) & ~R.player.isin(ex)].copy()
+    if o.sgpx: R["adj_p"] = R.raw_p   # SGPx selects on raw no-lean prices (skeptic panel 12/26: leans double-counted)
     R["D"] = R.dk.map(dec); R["raw_val"] = R.raw_p * R.D; R["val"] = R.adj_p * R.D
     # per game keep the 12 best legs by DK value so the search stays exact over everything that could matter
     G = R.sort_values(["val", "player"], ascending=[False, True]).groupby("game").head(12)
@@ -66,7 +67,9 @@ def main():
     b = (1 + o.boost) * (D - 1); k = max(0, (b * p - (1 - p)) / b)
     strict = all(l.books >= 6 for l in legs) and all(l.raw_val >= 1.0 for l in legs)
     frac = 0.5 if o.sgpx else (0.75 if strict else 0.5); stake = round(min(o.max_stake, k * frac * o.bank), 2)
-    be = 1 + (1 / p - 1) / (1 + o.boost); take = 1 + (1.05 / p - 1) / (1 + o.boost)
+    pr = np.prod([l.raw_p for l in legs]); pc = min(p, pr)   # take-at uses the more conservative of lean-adjusted / raw (quant panel 12/26)
+    be = 1 + (1 / pc - 1) / (1 + o.boost); take = 1 + (1.05 / pc - 1) / (1 + o.boost)
+    print(f"HIT_PROB_RAW_NO_LEANS: {pr:.3f} (break-even and take-at below use {pc:.3f})")
     if o.sgpx: print("NOTE: same-game pair = opposing teams; hit prob assumes independence")
     print("SLIP:")
     for i, l in enumerate(legs, 1):
