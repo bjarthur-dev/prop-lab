@@ -1,322 +1,322 @@
-player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,decision,why,p_blend,blend_edge_pts,path,stake_pct
-Aday Mara,OKC,MIN,ast,2.5,over,betrivers,112.0,2026-12-25T14:55:04-05:00,28.0,2.66,0.494,0.467,0.027,0.453,4.0,0.472,4.7,0.88,4.1,-1.9,PASS,no edge,,,,0.0
-Aday Mara,OKC,MIN,ast,2.5,under,draftkings,-139.0,2026-12-25T14:55:04-05:00,28.0,2.66,0.506,0.533,0.027,0.551,4.0,0.582,-12.9,-3.01,-4.5,-3.0,PASS,no edge,,,,0.0
-Aday Mara,OKC,MIN,pts,12.5,over,betrivers,-113.0,2026-12-25T14:55:04-05:00,28.0,12.94,0.507,0.48,0.027,0.52,8.0,0.531,-4.4,-0.94,-1.3,-1.1,PASS,no edge,,,,0.0
-Aday Mara,OKC,MIN,pts,12.5,under,pinnacle,105.0,2026-12-25T14:55:04-05:00,28.0,12.94,0.493,0.52,0.027,0.485,8.0,0.488,1.1,0.21,0.8,-0.3,PASS,no edge,,,,0.0
-Aday Mara,OKC,MIN,reb,8.5,over,pinnacle,107.0,2026-12-25T14:55:04-05:00,28.0,8.03,0.432,0.405,0.027,0.48,8.0,0.483,-10.5,-2.03,-4.7,-0.3,PASS,no edge,,,,0.0
-Aday Mara,OKC,MIN,reb,8.5,under,betrivers,-113.0,2026-12-25T14:55:04-05:00,28.0,8.03,0.568,0.595,0.027,0.524,8.0,0.531,7.0,1.48,4.4,-0.7,PASS,no edge,,,,0.0
-Adem Bona,PHI,LAL,ast,0.5,over,betmgm,105.0,2026-12-25T14:55:04-05:00,14.7,0.59,0.407,0.38,0.027,0.51,1.0,0.488,-16.6,-3.24,-10.3,2.2,PASS,no edge,,,,0.0
-Adem Bona,PHI,LAL,ast,0.5,under,espnbet,-110.0,2026-12-25T14:55:04-05:00,14.7,0.59,0.593,0.62,0.027,0.545,1.0,0.524,13.3,2.78,4.9,2.1,WATCH,edge below the Rules §3 bar,0.56,3.67,,0.0
-Adem Bona,PHI,LAL,pts,5.5,over,pinnacle,-104.0,2026-12-25T14:55:04-05:00,14.7,3.78,0.283,0.256,0.027,0.497,8.0,0.51,-44.5,-9.08,-21.5,-1.2,PASS,no edge,,,,0.0
-Adem Bona,PHI,LAL,pts,5.5,under,betrivers,-103.0,2026-12-25T14:55:04-05:00,14.7,3.78,0.717,0.744,0.027,0.507,8.0,0.507,41.3,8.39,21.1,-0.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.574,6.66,,0.0
-Adem Bona,PHI,LAL,reb,5.5,over,fanduel,104.0,2026-12-25T14:55:04-05:00,14.7,3.74,0.275,0.248,0.027,0.493,8.0,0.49,-43.9,-8.6,-21.8,0.3,PASS,no edge,,,,0.0
-Adem Bona,PHI,LAL,reb,5.5,under,betrivers,-110.0,2026-12-25T14:55:04-05:00,14.7,3.74,0.725,0.752,0.027,0.51,8.0,0.524,38.4,8.04,21.5,-1.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.562,3.86,,0.0
-Alex Caruso,OKC,MIN,ast,2.5,over,betmgm,-105.0,2026-12-25T14:55:04-05:00,21.8,2.42,0.436,0.408,0.027,0.484,4.0,0.512,-15.0,-3.07,-4.9,-2.8,PASS,no edge,,,,0.0
-Alex Caruso,OKC,MIN,ast,2.5,under,draftkings,-117.0,2026-12-25T14:55:04-05:00,21.8,2.42,0.564,0.592,0.027,0.518,4.0,0.539,4.7,1.01,4.7,-2.1,PASS,no edge,,,,0.0
-Alex Caruso,OKC,MIN,pts,7.5,over,fanatics,-120.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.51,0.483,0.027,0.535,1.0,0.545,-6.4,-1.41,-2.4,-1.1,PASS,no edge,,,,0.0
-Alex Caruso,OKC,MIN,pts,7.5,under,betmgm,100.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.49,0.517,0.027,0.49,1.0,0.5,-2.1,-0.41,-0.0,-1.0,PASS,no edge,,,,0.0
-Alex Caruso,OKC,MIN,pts,8.5,over,pinnacle,105.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.433,0.406,0.027,0.475,4.0,0.488,-11.2,-2.18,-4.2,-1.3,PASS,no edge,,,,0.0
-Alex Caruso,OKC,MIN,pts,8.5,under,betrivers,-120.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.567,0.594,0.027,0.528,4.0,0.545,3.9,0.85,3.8,-1.7,PASS,no edge,,,,0.0
-Alex Caruso,OKC,MIN,reb,3.5,over,fanduel,102.0,2026-12-25T14:55:04-05:00,21.8,3.51,0.459,0.432,0.027,0.472,5.0,0.495,-7.3,-1.45,-1.4,-2.3,PASS,no edge,,,,0.0
-Alex Caruso,OKC,MIN,reb,3.5,under,betmgm,-115.0,2026-12-25T14:55:04-05:00,21.8,3.51,0.541,0.568,0.027,0.535,5.0,0.535,1.2,0.26,0.7,-0.0,PASS,no edge,,,,0.0
-Anfernee Simons,PHI,LAL,pts,6.5,over,betmgm,-105.0,2026-12-25T14:55:04-05:00,20.6,9.06,0.684,0.657,0.027,0.489,8.0,0.512,33.5,6.87,19.5,-2.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.524,1.23,,0.0
-Anfernee Simons,PHI,LAL,pts,6.5,under,pinnacle,-113.0,2026-12-25T14:55:04-05:00,20.6,9.06,0.316,0.343,0.027,0.513,8.0,0.531,-40.4,-8.58,-19.7,-1.8,PASS,no edge,,,,0.0
-Austin Reaves,LAL,PHI,ast,6.5,over,pinnacle,104.0,2026-12-25T14:55:04-05:00,34.8,5.4,0.343,0.316,0.027,0.5,8.0,0.49,-30.1,-5.9,-15.7,1.0,PASS,no edge,,,,0.0
-Austin Reaves,LAL,PHI,ast,6.5,under,betrivers,-110.0,2026-12-25T14:55:04-05:00,34.8,5.4,0.657,0.684,0.027,0.504,8.0,0.524,25.5,5.34,15.3,-2.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.555,3.16,,0.0
-Austin Reaves,LAL,PHI,pts,27.5,over,betrivers,-124.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.377,0.349,0.027,0.52,1.0,0.554,-32.0,-7.08,-14.4,-3.3,PASS,no edge,,,,0.0
-Austin Reaves,LAL,PHI,pts,27.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.623,0.651,0.027,0.485,1.0,0.512,21.7,4.45,13.8,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.524,1.13,,0.0
-Austin Reaves,LAL,PHI,pts,28.5,over,pinnacle,-105.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.338,0.31,0.027,0.5,6.0,0.512,-34.1,-6.99,-16.2,-1.2,PASS,no edge,,,,0.0
-Austin Reaves,LAL,PHI,pts,28.5,under,draftkings,-112.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.662,0.69,0.027,0.502,6.0,0.528,25.4,5.37,16.1,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.555,2.67,,0.0
-Austin Reaves,LAL,PHI,reb,4.5,over,pinnacle,105.0,2026-12-25T14:55:04-05:00,34.8,4.3,0.444,0.417,0.027,0.486,8.0,0.488,-8.9,-1.73,-4.2,-0.1,PASS,no edge,,,,0.0
-Austin Reaves,LAL,PHI,reb,4.5,under,betmgm,-120.0,2026-12-25T14:55:04-05:00,34.8,4.3,0.556,0.583,0.027,0.516,8.0,0.545,1.8,0.4,3.9,-2.9,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,ast,3.5,over,pinnacle,-116.0,2026-12-25T14:55:04-05:00,32.8,3.99,0.552,0.524,0.027,0.533,8.0,0.537,2.7,0.58,1.9,-0.4,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,ast,3.5,under,fanduel,104.0,2026-12-25T14:55:04-05:00,32.8,3.99,0.448,0.476,0.027,0.472,8.0,0.49,-8.5,-1.67,-2.3,-1.8,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,pts,17.5,over,betrivers,-129.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.523,0.496,0.027,0.523,1.0,0.563,-7.1,-1.6,0.1,-4.1,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,pts,17.5,under,betrivers,-106.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.477,0.504,0.027,0.477,1.0,0.515,-7.4,-1.52,-0.1,-3.7,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,pts,18.5,over,betmgm,-110.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.468,0.441,0.027,0.5,7.0,0.524,-10.6,-2.22,-3.2,-2.4,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,pts,18.5,under,draftkings,-108.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.532,0.559,0.027,0.5,7.0,0.519,2.4,0.5,3.2,-1.9,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,reb,4.5,over,fanatics,115.0,2026-12-25T14:55:04-05:00,32.8,4.24,0.429,0.401,0.027,0.449,8.0,0.465,-7.8,-1.46,-2.0,-1.6,PASS,no edge,,,,0.0
-Ayo Dosunmu,MIN,OKC,reb,4.5,under,betrivers,-137.0,2026-12-25T14:55:04-05:00,32.8,4.24,0.571,0.599,0.027,0.553,8.0,0.578,-1.2,-0.27,1.9,-2.5,PASS,no edge,,,,0.0
-Bennett Stirtz,OKC,MIN,ast,1.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,23.8,2.05,0.575,0.548,0.027,0.569,4.0,0.578,-0.5,-0.12,0.7,-1.0,PASS,no edge,,,,0.0
-Bennett Stirtz,OKC,MIN,ast,1.5,under,betonlineag,120.0,2026-12-25T14:55:04-05:00,23.8,2.05,0.425,0.452,0.027,0.435,4.0,0.455,-6.5,-1.19,-1.0,-1.9,PASS,no edge,,,,0.0
-Bennett Stirtz,OKC,MIN,pts,8.5,over,betmgm,-105.0,2026-12-25T14:55:04-05:00,23.8,9.79,0.574,0.547,0.027,0.491,8.0,0.512,12.2,2.49,8.3,-2.1,WATCH,edge below the Rules §3 bar,0.515,0.26,,0.0
-Bennett Stirtz,OKC,MIN,pts,8.5,under,draftkings,-115.0,2026-12-25T14:55:04-05:00,23.8,9.79,0.426,0.453,0.027,0.511,8.0,0.535,-20.4,-4.37,-8.6,-2.3,PASS,no edge,,,,0.0
-Bennett Stirtz,OKC,MIN,reb,2.5,over,espnbet,130.0,2026-12-25T14:55:04-05:00,23.8,2.61,0.47,0.443,0.027,0.415,5.0,0.435,8.1,1.41,5.5,-2.0,PASS,no edge,,,,0.0
-Bennett Stirtz,OKC,MIN,reb,2.5,under,betrivers,-159.0,2026-12-25T14:55:04-05:00,23.8,2.61,0.53,0.557,0.027,0.59,5.0,0.614,-13.7,-3.36,-6.0,-2.3,PASS,no edge,,,,0.0
-Brandin Podziemski,GSW,DEN,ast,3.5,over,betrivers,-141.0,2026-12-25T14:55:04-05:00,32.6,4.04,0.566,0.539,0.027,0.574,8.0,0.585,-3.2,-0.76,-0.8,-1.1,PASS,no edge,,,,0.0
-Brandin Podziemski,GSW,DEN,ast,3.5,under,fanduel,124.0,2026-12-25T14:55:04-05:00,32.6,4.04,0.434,0.461,0.027,0.431,8.0,0.446,-2.8,-0.5,0.3,-1.6,PASS,no edge,,,,0.0
-Brandin Podziemski,GSW,DEN,pts,15.5,over,pinnacle,-105.0,2026-12-25T14:55:04-05:00,32.6,16.56,0.551,0.524,0.027,0.5,8.0,0.512,7.5,1.54,5.1,-1.2,WATCH,edge below the Rules §3 bar,0.507,-0.47,,0.0
-Brandin Podziemski,GSW,DEN,pts,15.5,under,draftkings,-104.0,2026-12-25T14:55:04-05:00,32.6,16.56,0.449,0.476,0.027,0.5,8.0,0.51,-11.9,-2.42,-5.1,-1.0,PASS,no edge,,,,0.0
-Brandin Podziemski,GSW,DEN,reb,5.5,over,draftkings,110.0,2026-12-25T14:55:04-05:00,32.6,5.34,0.455,0.427,0.027,0.455,8.0,0.476,-4.5,-0.87,-0.1,-2.1,PASS,no edge,,,,0.0
-Brandin Podziemski,GSW,DEN,reb,5.5,under,fanduel,-136.0,2026-12-25T14:55:04-05:00,32.6,5.34,0.545,0.573,0.027,0.545,8.0,0.576,-5.3,-1.23,0.1,-3.1,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,ast,2.5,over,espnbet,135.0,2026-12-25T14:55:04-05:00,23.7,2.13,0.378,0.351,0.027,0.41,5.0,0.426,-11.2,-1.91,-3.2,-1.6,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,ast,2.5,under,betmgm,-145.0,2026-12-25T14:55:04-05:00,23.7,2.13,0.622,0.649,0.027,0.591,5.0,0.592,5.1,1.21,3.1,-0.1,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,pts,11.5,over,pinnacle,-109.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.42,0.393,0.027,0.508,7.0,0.522,-19.4,-4.05,-8.8,-1.4,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,pts,11.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.58,0.607,0.027,0.5,7.0,0.512,13.2,2.7,8.0,-1.2,WATCH,edge below the Rules §3 bar,0.522,0.93,,0.0
-Cameron Johnson,DEN,GSW,pts,12.5,over,draftkings,100.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.356,0.329,0.027,0.472,1.0,0.5,-28.8,-5.75,-11.6,-2.8,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,pts,12.5,under,draftkings,-127.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.644,0.671,0.027,0.528,1.0,0.559,15.1,3.38,11.6,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.558,-0.1,,0.0
-Cameron Johnson,DEN,GSW,reb,2.5,over,betrivers,-157.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.572,0.544,0.027,0.601,1.0,0.611,-6.4,-1.57,-2.9,-1.0,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,reb,2.5,under,fanduel,134.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.428,0.456,0.027,0.431,1.0,0.427,0.3,0.04,-0.3,0.4,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,reb,3.5,over,draftkings,128.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.403,0.375,0.027,0.414,4.0,0.439,-8.2,-1.44,-1.2,-2.4,PASS,no edge,,,,0.0
-Cameron Johnson,DEN,GSW,reb,3.5,under,betmgm,-165.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.597,0.625,0.027,0.588,4.0,0.623,-4.1,-1.01,0.9,-3.5,PASS,no edge,,,,0.0
-Christian Braun,DEN,GSW,ast,2.5,over,fanduel,114.0,2026-12-25T14:55:04-05:00,29.2,2.53,0.469,0.442,0.027,0.45,5.0,0.467,0.4,0.08,1.9,-1.7,PASS,no edge,,,,0.0
-Christian Braun,DEN,GSW,ast,2.5,under,betmgm,-140.0,2026-12-25T14:55:04-05:00,29.2,2.53,0.531,0.558,0.027,0.554,5.0,0.583,-9.0,-2.11,-2.3,-2.9,PASS,no edge,,,,0.0
-Christian Braun,DEN,GSW,pts,10.5,over,draftkings,-102.0,2026-12-25T14:55:04-05:00,29.2,11.93,0.588,0.561,0.027,0.487,8.0,0.505,16.5,3.33,10.1,-1.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.514,0.87,,0.0
-Christian Braun,DEN,GSW,pts,10.5,under,betrivers,-104.0,2026-12-25T14:55:04-05:00,29.2,11.93,0.412,0.439,0.027,0.518,8.0,0.51,-19.2,-3.92,-10.6,0.8,PASS,no edge,,,,0.0
-Christian Braun,DEN,GSW,reb,3.5,over,fanatics,-165.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.6,0.573,0.027,0.578,1.0,0.623,-3.6,-0.9,2.2,-4.5,PASS,no edge,,,,0.0
-Christian Braun,DEN,GSW,reb,3.5,under,fanatics,120.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.4,0.427,0.027,0.422,1.0,0.455,-12.0,-2.19,-2.2,-3.3,PASS,no edge,,,,0.0
-Christian Braun,DEN,GSW,reb,4.5,over,pinnacle,127.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.449,0.422,0.027,0.429,7.0,0.441,2.0,0.36,2.0,-1.1,PASS,no edge,,,,0.0
-Christian Braun,DEN,GSW,reb,4.5,under,betrivers,-141.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.551,0.578,0.027,0.575,7.0,0.585,-5.9,-1.38,-2.5,-1.0,PASS,no edge,,,,0.0
-Collin Sexton,LAL,PHI,ast,2.5,over,draftkings,-127.0,2026-12-25T14:55:04-05:00,17.6,2.28,0.41,0.383,0.027,0.535,5.0,0.559,-26.7,-5.98,-12.5,-2.5,PASS,no edge,,,,0.0
-Collin Sexton,LAL,PHI,ast,2.5,under,fanduel,114.0,2026-12-25T14:55:04-05:00,17.6,2.28,0.59,0.617,0.027,0.465,5.0,0.467,26.2,4.91,12.5,-0.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.502,3.51,,0.0
-Collin Sexton,LAL,PHI,pts,13.5,over,espnbet,-105.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.341,0.314,0.027,0.496,6.0,0.512,-33.4,-6.85,-15.5,-1.6,PASS,no edge,,,,0.0
-Collin Sexton,LAL,PHI,pts,13.5,under,betmgm,-111.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.659,0.686,0.027,0.506,6.0,0.526,25.3,5.32,15.3,-2.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.548,2.16,,0.0
-Collin Sexton,LAL,PHI,pts,14.5,over,pinnacle,122.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.293,0.266,0.027,0.451,1.0,0.45,-34.9,-6.29,-15.8,0.0,PASS,no edge,,,,0.0
-Collin Sexton,LAL,PHI,pts,14.5,under,betrivers,-143.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.707,0.734,0.027,0.574,1.0,0.588,20.1,4.73,13.3,-1.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.616,2.71,,0.0
-Collin Sexton,LAL,PHI,reb,1.5,over,espnbet,-190.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.528,0.501,0.027,0.611,1.0,0.655,-19.4,-5.09,-8.3,-4.4,PASS,no edge,,,,0.0
-Collin Sexton,LAL,PHI,reb,1.5,under,espnbet,140.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.472,0.499,0.027,0.389,1.0,0.417,13.3,2.22,8.3,-2.8,WATCH,edge below the Rules §3 bar,0.418,0.15,,0.0
-Collin Sexton,LAL,PHI,reb,2.5,over,betonlineag,144.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.325,0.298,0.027,0.396,2.0,0.41,-20.7,-3.39,-7.1,-1.4,PASS,no edge,,,,0.0
-Collin Sexton,LAL,PHI,reb,2.5,under,betmgm,-185.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.675,0.702,0.027,0.61,2.0,0.649,4.0,1.04,6.5,-4.0,PASS,no edge,,,,0.0
-Dean Wade,PHI,LAL,pts,3.5,over,betrivers,-112.0,2026-12-25T14:55:04-05:00,22.8,5.25,0.668,0.641,0.027,0.516,7.0,0.528,26.5,5.6,15.2,-1.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.547,1.86,,0.0
-Dean Wade,PHI,LAL,pts,3.5,under,fanduel,106.0,2026-12-25T14:55:04-05:00,22.8,5.25,0.332,0.359,0.027,0.49,7.0,0.485,-31.7,-6.15,-15.8,0.4,PASS,no edge,,,,0.0
-Dean Wade,PHI,LAL,reb,3.5,over,fanduel,-111.0,2026-12-25T14:55:04-05:00,22.8,3.98,0.535,0.508,0.027,0.517,7.0,0.526,1.7,0.36,1.8,-0.9,PASS,no edge,,,,0.0
-Dean Wade,PHI,LAL,reb,3.5,under,draftkings,102.0,2026-12-25T14:55:04-05:00,22.8,3.98,0.465,0.492,0.027,0.484,7.0,0.495,-6.1,-1.21,-1.9,-1.1,PASS,no edge,,,,0.0
-De'Anthony Melton,,,pts,7.5,,,,,,,,,,,,,,,,,PASS,no projection (not in rotation / name mismatch),,,,0.0
-Derrick Jones Jr.,DEN,GSW,pts,7.5,over,betrivers,-136.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.593,0.566,0.027,0.535,1.0,0.576,2.9,0.68,5.8,-4.1,PASS,no edge,,,,0.0
-Derrick Jones Jr.,DEN,GSW,pts,7.5,under,betrivers,100.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.407,0.434,0.027,0.465,1.0,0.5,-18.6,-3.73,-5.8,-3.5,PASS,no edge,,,,0.0
-Derrick Jones Jr.,DEN,GSW,pts,8.5,over,pinnacle,105.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.509,0.482,0.027,0.478,7.0,0.488,4.4,0.85,3.1,-1.0,PASS,no edge,,,,0.0
-Derrick Jones Jr.,DEN,GSW,pts,8.5,under,draftkings,-123.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.491,0.518,0.027,0.528,7.0,0.552,-11.0,-2.43,-3.7,-2.4,PASS,no edge,,,,0.0
-Derrick Jones Jr.,DEN,GSW,reb,3.5,over,espnbet,100.0,2026-12-25T14:55:04-05:00,22.5,3.61,0.478,0.451,0.027,0.48,7.0,0.5,-4.4,-0.89,-0.2,-2.0,PASS,no edge,,,,0.0
-Derrick Jones Jr.,DEN,GSW,reb,3.5,under,betrivers,-112.0,2026-12-25T14:55:04-05:00,22.5,3.61,0.522,0.549,0.027,0.526,7.0,0.528,-1.2,-0.25,-0.3,-0.3,PASS,no edge,,,,0.0
-Dominick Barlow,PHI,LAL,pts,6.5,over,fanatics,-105.0,2026-12-25T14:55:04-05:00,16.0,6.13,0.429,0.402,0.027,0.48,1.0,0.512,-16.2,-3.32,-5.1,-3.2,PASS,no edge,,,,0.0
-Dominick Barlow,PHI,LAL,pts,6.5,under,fanatics,-125.0,2026-12-25T14:55:04-05:00,16.0,6.13,0.571,0.598,0.027,0.52,1.0,0.556,2.7,0.61,5.1,-3.5,PASS,no edge,,,,0.0
-Dominick Barlow,PHI,LAL,reb,3.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,16.0,3.5,0.46,0.433,0.027,0.465,1.0,0.5,-8.0,-1.61,-0.6,-3.5,PASS,no edge,,,,0.0
-Dominick Barlow,PHI,LAL,reb,3.5,under,fanatics,-135.0,2026-12-25T14:55:04-05:00,16.0,3.5,0.54,0.567,0.027,0.535,1.0,0.574,-6.0,-1.37,0.6,-4.0,PASS,no edge,,,,0.0
-Donte DiVincenzo,,,pts,7.5,,,,,,,,,,,,,,,,,PASS,no projection (not in rotation / name mismatch),,,,0.0
-Donte DiVincenzo,,,pts,8.5,,,,,,,,,,,,,,,,,PASS,no projection (not in rotation / name mismatch),,,,0.0
-Draymond Green,GSW,DEN,ast,6.5,over,pinnacle,-101.0,2026-12-25T14:55:04-05:00,28.4,5.74,0.389,0.362,0.027,0.491,8.0,0.502,-22.5,-4.52,-10.1,-1.2,PASS,no edge,,,,0.0
-Draymond Green,GSW,DEN,ast,6.5,under,draftkings,-112.0,2026-12-25T14:55:04-05:00,28.4,5.74,0.611,0.638,0.027,0.51,8.0,0.528,15.6,3.29,10.0,-1.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.537,0.84,,0.0
-Draymond Green,GSW,DEN,pts,4.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.728,0.701,0.027,0.539,1.0,0.578,25.9,6.0,18.9,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.58,0.23,,0.0
-Draymond Green,GSW,DEN,pts,4.5,under,betrivers,102.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.272,0.299,0.027,0.461,1.0,0.495,-45.1,-8.92,-18.9,-3.4,PASS,no edge,,,,0.0
-Draymond Green,GSW,DEN,pts,5.5,over,espnbet,110.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.624,0.597,0.027,0.467,7.0,0.476,31.0,5.91,15.7,-0.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.505,2.91,,0.0
-Draymond Green,GSW,DEN,pts,5.5,under,betonlineag,-114.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.376,0.403,0.027,0.535,7.0,0.533,-29.4,-6.26,-15.8,0.2,PASS,no edge,,,,0.0
-Draymond Green,GSW,DEN,reb,4.5,over,pinnacle,-124.0,2026-12-25T14:55:04-05:00,28.4,5.36,0.592,0.565,0.027,0.531,8.0,0.554,7.0,1.54,6.1,-2.2,WATCH,edge below the Rules §3 bar,0.542,-1.14,,0.0
-Draymond Green,GSW,DEN,reb,4.5,under,betrivers,110.0,2026-12-25T14:55:04-05:00,28.4,5.36,0.408,0.435,0.027,0.469,8.0,0.476,-14.3,-2.73,-6.1,-0.7,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,ast,2.5,over,betmgm,120.0,2026-12-25T14:55:04-05:00,23.3,2.49,0.457,0.429,0.027,0.445,5.0,0.455,0.4,0.08,1.1,-0.9,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,ast,2.5,under,espnbet,-140.0,2026-12-25T14:55:04-05:00,23.3,2.49,0.543,0.571,0.027,0.559,5.0,0.583,-6.8,-1.59,-1.6,-2.4,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,pts,8.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.579,0.552,0.027,0.557,2.0,0.578,0.1,0.03,2.2,-2.1,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,pts,8.5,under,pinnacle,116.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.421,0.448,0.027,0.454,2.0,0.463,-9.0,-1.67,-3.3,-0.9,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,pts,9.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.501,0.474,0.027,0.477,5.0,0.5,0.2,0.04,2.4,-2.3,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,pts,9.5,under,draftkings,-124.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.499,0.526,0.027,0.524,5.0,0.554,-9.8,-2.18,-2.5,-2.9,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,reb,3.5,over,pinnacle,-129.0,2026-12-25T14:55:04-05:00,23.3,4.14,0.563,0.536,0.027,0.554,8.0,0.563,-0.1,-0.02,0.8,-0.9,PASS,no edge,,,,0.0
-Gui Santos,GSW,DEN,reb,3.5,under,draftkings,120.0,2026-12-25T14:55:04-05:00,23.3,4.14,0.437,0.464,0.027,0.447,8.0,0.455,-3.8,-0.7,-0.9,-0.8,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,ast,3.5,over,betrivers,-141.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.515,0.488,0.027,0.574,6.0,0.585,-11.9,-2.79,-5.9,-1.1,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,ast,3.5,under,betmgm,120.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.485,0.512,0.027,0.429,6.0,0.455,6.6,1.2,5.6,-2.6,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,ast,4.5,over,pinnacle,136.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.357,0.33,0.027,0.406,1.0,0.424,-15.8,-2.68,-5.0,-1.7,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,ast,4.5,under,pinnacle,-172.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.643,0.67,0.027,0.594,1.0,0.632,1.7,0.43,5.0,-3.9,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,pts,9.5,over,betrivers,-117.0,2026-12-25T14:55:04-05:00,28.9,9.71,0.491,0.464,0.027,0.521,8.0,0.539,-9.0,-1.94,-3.1,-1.8,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,pts,9.5,under,draftkings,107.0,2026-12-25T14:55:04-05:00,28.9,9.71,0.509,0.536,0.027,0.48,8.0,0.483,5.4,1.05,2.9,-0.3,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,reb,11.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,28.9,10.84,0.435,0.407,0.027,0.49,8.0,0.5,-13.1,-2.61,-5.5,-1.0,PASS,no edge,,,,0.0
-Isaiah Hartenstein,OKC,MIN,reb,11.5,under,betrivers,-105.0,2026-12-25T14:55:04-05:00,28.9,10.84,0.565,0.593,0.027,0.513,8.0,0.512,10.4,2.13,5.2,0.1,WATCH,edge below the Rules §3 bar,0.546,3.41,,0.0
-Jaden McDaniels,MIN,OKC,ast,3.5,over,draftkings,-144.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.493,0.466,0.027,0.569,4.0,0.59,-16.4,-3.87,-7.6,-2.1,PASS,no edge,,,,0.0
-Jaden McDaniels,MIN,OKC,ast,3.5,under,betmgm,125.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.507,0.534,0.027,0.438,4.0,0.444,14.0,2.49,6.8,-0.6,WATCH,edge below the Rules §3 bar,0.462,1.71,,0.0
-Jaden McDaniels,MIN,OKC,ast,4.5,over,fanduel,124.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.337,0.31,0.027,0.43,3.0,0.446,-24.4,-4.36,-9.3,-1.6,PASS,no edge,,,,0.0
-Jaden McDaniels,MIN,OKC,ast,4.5,under,betrivers,-150.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.663,0.69,0.027,0.578,3.0,0.6,10.4,2.5,8.5,-2.2,WATCH,edge below the Rules §3 bar,0.608,0.82,,0.0
-Jaden McDaniels,MIN,OKC,pts,18.5,over,betrivers,-124.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.43,0.403,0.027,0.521,2.0,0.554,-22.4,-4.96,-9.1,-3.3,PASS,no edge,,,,0.0
-Jaden McDaniels,MIN,OKC,pts,18.5,under,draftkings,-103.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.57,0.597,0.027,0.482,2.0,0.507,12.4,2.52,8.8,-2.5,WATCH,edge below the Rules §3 bar,0.512,0.46,,0.0
-Jaden McDaniels,MIN,OKC,pts,19.5,over,fanduel,-102.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.376,0.349,0.027,0.48,5.0,0.505,-25.4,-5.14,-10.3,-2.5,PASS,no edge,,,,0.0
-Jaden McDaniels,MIN,OKC,pts,19.5,under,pinnacle,-116.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.624,0.651,0.027,0.52,5.0,0.537,16.1,3.46,10.3,-1.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.554,1.7,,0.0
-Jaden McDaniels,MIN,OKC,reb,5.5,over,betmgm,-140.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.496,0.469,0.027,0.561,7.0,0.583,-15.0,-3.5,-6.5,-2.2,PASS,no edge,,,,0.0
-Jaden McDaniels,MIN,OKC,reb,5.5,under,pinnacle,119.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.504,0.531,0.027,0.445,7.0,0.457,10.4,1.91,6.0,-1.2,WATCH,edge below the Rules §3 bar,0.47,1.3,,0.0
-Jaden McDaniels,MIN,OKC,reb,6.5,over,betrivers,120.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.378,0.35,0.027,0.424,1.0,0.455,-16.9,-3.08,-4.6,-3.1,PASS,no edge,,,,0.0
-Jaden McDaniels,MIN,OKC,reb,6.5,under,betrivers,-162.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.622,0.65,0.027,0.576,1.0,0.618,0.7,0.16,4.6,-4.2,PASS,no edge,,,,0.0
-Jake LaRavia,LAL,PHI,ast,1.5,over,betrivers,-177.0,2026-12-25T14:55:04-05:00,31.2,2.37,0.654,0.627,0.027,0.593,1.0,0.639,2.3,0.6,6.1,-4.6,PASS,no edge,,,,0.0
-Jake LaRavia,LAL,PHI,ast,1.5,under,betrivers,128.0,2026-12-25T14:55:04-05:00,31.2,2.37,0.346,0.373,0.027,0.407,1.0,0.439,-21.1,-3.7,-6.1,-3.2,PASS,no edge,,,,0.0
-Jake LaRavia,LAL,PHI,pts,7.5,over,pinnacle,-118.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.668,0.641,0.027,0.529,7.0,0.541,23.4,5.07,13.9,-1.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.556,1.48,,0.0
-Jake LaRavia,LAL,PHI,pts,7.5,under,betonlineag,104.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.332,0.359,0.027,0.472,7.0,0.49,-32.3,-6.33,-14.0,-1.8,PASS,no edge,,,,0.0
-Jake LaRavia,LAL,PHI,pts,8.5,over,betmgm,100.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.582,0.555,0.027,0.465,1.0,0.5,16.5,3.29,11.7,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.489,-1.14,,0.0
-Jake LaRavia,LAL,PHI,pts,8.5,under,betmgm,-135.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.418,0.445,0.027,0.535,1.0,0.574,-27.3,-6.27,-11.7,-4.0,PASS,no edge,,,,0.0
-Jake LaRavia,LAL,PHI,reb,4.5,over,pinnacle,-123.0,2026-12-25T14:55:04-05:00,31.2,4.98,0.538,0.51,0.027,0.533,8.0,0.552,-2.5,-0.56,0.4,-1.8,PASS,no edge,,,,0.0
-Jake LaRavia,LAL,PHI,reb,4.5,under,fanduel,104.0,2026-12-25T14:55:04-05:00,31.2,4.98,0.462,0.49,0.027,0.469,8.0,0.49,-5.7,-1.11,-0.6,-2.1,PASS,no edge,,,,0.0
-Jamal Murray,DEN,GSW,ast,6.5,over,betonlineag,-114.0,2026-12-25T14:55:04-05:00,33.5,5.98,0.416,0.389,0.027,0.518,8.0,0.533,-21.9,-4.67,-10.2,-1.4,PASS,no edge,,,,0.0
-Jamal Murray,DEN,GSW,ast,6.5,under,betrivers,105.0,2026-12-25T14:55:04-05:00,33.5,5.98,0.584,0.611,0.027,0.487,8.0,0.488,19.7,3.85,9.8,-0.1,BET,clears Rules §3 (model edge),0.512,2.46,model,0.5
-Jamal Murray,DEN,GSW,pts,22.5,over,pinnacle,-131.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.593,0.566,0.027,0.536,1.0,0.567,4.5,1.03,5.6,-3.1,PASS,no edge,,,,0.0
-Jamal Murray,DEN,GSW,pts,22.5,under,pinnacle,104.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.407,0.434,0.027,0.464,1.0,0.49,-16.9,-3.32,-5.6,-2.7,PASS,no edge,,,,0.0
-Jamal Murray,DEN,GSW,pts,23.5,over,draftkings,-111.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.544,0.517,0.027,0.5,7.0,0.526,3.5,0.73,4.4,-2.6,PASS,no edge,,,,0.0
-Jamal Murray,DEN,GSW,pts,23.5,under,betrivers,-109.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.456,0.483,0.027,0.5,7.0,0.522,-12.6,-2.63,-4.4,-2.2,PASS,no edge,,,,0.0
-Jamal Murray,DEN,GSW,reb,4.5,over,fanatics,120.0,2026-12-25T14:55:04-05:00,33.5,4.41,0.457,0.43,0.027,0.437,8.0,0.455,0.5,0.1,2.0,-1.7,PASS,no edge,,,,0.0
-Jamal Murray,DEN,GSW,reb,4.5,under,betrivers,-129.0,2026-12-25T14:55:04-05:00,33.5,4.41,0.543,0.57,0.027,0.566,8.0,0.563,-3.6,-0.81,-2.3,0.3,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,ast,1.5,over,betrivers,-103.0,2026-12-25T14:55:04-05:00,27.4,1.81,0.524,0.497,0.027,0.487,4.0,0.507,3.4,0.68,3.8,-2.1,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,ast,1.5,under,betmgm,-115.0,2026-12-25T14:55:04-05:00,27.4,1.81,0.476,0.503,0.027,0.518,4.0,0.535,-11.1,-2.37,-4.3,-1.7,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,pts,15.5,over,betrivers,-110.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.39,0.363,0.027,0.51,7.0,0.524,-25.6,-5.36,-12.0,-1.4,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,pts,15.5,under,draftkings,-104.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.61,0.637,0.027,0.5,7.0,0.51,19.7,4.01,11.0,-1.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.54,2.99,,0.0
-Jared McCain,OKC,MIN,pts,16.5,over,pinnacle,115.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.335,0.308,0.027,0.441,1.0,0.465,-27.9,-5.2,-10.6,-2.4,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,pts,16.5,under,pinnacle,-144.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.665,0.692,0.027,0.559,1.0,0.59,12.7,2.99,10.6,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.597,0.66,,0.0
-Jared McCain,OKC,MIN,reb,2.5,over,draftkings,-150.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.547,0.519,0.027,0.583,4.0,0.6,-8.9,-2.14,-3.7,-1.7,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,reb,2.5,under,fanduel,128.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.453,0.481,0.027,0.422,4.0,0.439,3.4,0.59,3.2,-1.7,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,reb,3.5,over,betrivers,125.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.372,0.345,0.027,0.411,1.0,0.444,-16.2,-2.88,-3.9,-3.3,PASS,no edge,,,,0.0
-Jared McCain,OKC,MIN,reb,3.5,under,betrivers,-175.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.628,0.655,0.027,0.589,1.0,0.636,-1.4,-0.35,3.9,-4.8,PASS,no edge,,,,0.0
-Jaylen Brown,PHI,LAL,ast,3.5,over,betrivers,120.0,2026-12-25T14:55:04-05:00,31.3,3.8,0.522,0.495,0.027,0.446,8.0,0.455,14.8,2.7,7.6,-0.9,WATCH,edge below the Rules §3 bar,0.453,-0.17,,0.0
-Jaylen Brown,PHI,LAL,ast,3.5,under,betmgm,-140.0,2026-12-25T14:55:04-05:00,31.3,3.8,0.478,0.505,0.027,0.557,8.0,0.583,-18.1,-4.21,-7.9,-2.6,PASS,no edge,,,,0.0
-Jaylen Brown,PHI,LAL,pts,22.5,over,fanduel,100.0,2026-12-25T14:55:04-05:00,31.3,20.92,0.412,0.385,0.027,0.484,8.0,0.5,-17.6,-3.51,-7.2,-1.6,PASS,no edge,,,,0.0
-Jaylen Brown,PHI,LAL,pts,22.5,under,pinnacle,-117.0,2026-12-25T14:55:04-05:00,31.3,20.92,0.588,0.615,0.027,0.518,8.0,0.539,9.0,1.94,6.9,-2.1,WATCH,edge below the Rules §3 bar,0.546,0.68,,0.0
-Jaylen Brown,PHI,LAL,reb,5.5,over,pinnacle,-104.0,2026-12-25T14:55:04-05:00,31.3,5.78,0.51,0.482,0.027,0.498,8.0,0.51,-0.0,-0.01,1.2,-1.2,PASS,no edge,,,,0.0
-Jaylen Brown,PHI,LAL,reb,5.5,under,betrivers,-108.0,2026-12-25T14:55:04-05:00,31.3,5.78,0.49,0.518,0.027,0.505,8.0,0.519,-5.5,-1.15,-1.4,-1.5,PASS,no edge,,,,0.0
-Jaylen Clark,MIN,OKC,pts,8.5,over,fanatics,-110.0,2026-12-25T14:55:04-05:00,23.7,7.87,0.416,0.389,0.027,0.49,1.0,0.524,-20.6,-4.31,-7.4,-3.4,PASS,no edge,,,,0.0
-Jaylen Clark,MIN,OKC,pts,8.5,under,fanatics,-120.0,2026-12-25T14:55:04-05:00,23.7,7.87,0.584,0.611,0.027,0.51,1.0,0.545,7.1,1.54,7.4,-3.5,WATCH,edge below the Rules §3 bar,0.536,-0.93,,0.0
-Jaylen Clark,MIN,OKC,reb,3.5,over,fanatics,-125.0,2026-12-25T14:55:04-05:00,23.7,3.33,0.438,0.411,0.027,0.52,1.0,0.556,-21.1,-4.68,-8.2,-3.5,PASS,no edge,,,,0.0
-Jaylen Clark,MIN,OKC,reb,3.5,under,fanatics,-105.0,2026-12-25T14:55:04-05:00,23.7,3.33,0.562,0.589,0.027,0.48,1.0,0.512,9.6,1.97,8.2,-3.2,WATCH,edge below the Rules §3 bar,0.502,-0.97,,0.0
-Jonathan Kuminga,MIN,OKC,ast,2.5,over,betonlineag,144.0,2026-12-25T14:55:04-05:00,30.6,2.68,0.499,0.472,0.027,0.385,1.0,0.41,21.8,3.57,11.4,-2.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.402,-0.77,,0.0
-Jonathan Kuminga,MIN,OKC,ast,2.5,under,betonlineag,-189.0,2026-12-25T14:55:04-05:00,30.6,2.68,0.501,0.528,0.027,0.615,1.0,0.654,-23.4,-6.12,-11.4,-3.9,PASS,no edge,,,,0.0
-Jonathan Kuminga,MIN,OKC,pts,15.5,over,betonlineag,-119.0,2026-12-25T14:55:04-05:00,30.6,15.24,0.465,0.438,0.027,0.51,1.0,0.543,-14.5,-3.14,-4.5,-3.3,PASS,no edge,,,,0.0
-Jonathan Kuminga,MIN,OKC,pts,15.5,under,betonlineag,-109.0,2026-12-25T14:55:04-05:00,30.6,15.24,0.535,0.562,0.027,0.49,1.0,0.522,2.6,0.55,4.5,-3.2,PASS,no edge,,,,0.0
-Jonathan Kuminga,MIN,OKC,reb,5.5,over,betonlineag,-116.0,2026-12-25T14:55:04-05:00,30.6,5.62,0.49,0.463,0.027,0.505,1.0,0.537,-8.7,-1.88,-1.5,-3.2,PASS,no edge,,,,0.0
-Jonathan Kuminga,MIN,OKC,reb,5.5,under,betonlineag,-111.0,2026-12-25T14:55:04-05:00,30.6,5.62,0.51,0.537,0.027,0.495,1.0,0.526,-3.1,-0.65,1.5,-3.1,PASS,no edge,,,,0.0
-Julian Strawther,DEN,GSW,pts,10.5,over,fanatics,-105.0,2026-12-25T14:55:04-05:00,15.4,8.01,0.303,0.276,0.027,0.48,1.0,0.512,-40.7,-8.35,-17.6,-3.2,PASS,no edge,,,,0.0
-Julian Strawther,DEN,GSW,pts,10.5,under,fanatics,-125.0,2026-12-25T14:55:04-05:00,15.4,8.01,0.697,0.724,0.027,0.52,1.0,0.556,25.4,5.64,17.6,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.569,1.38,,0.0
-Kenrich Williams,OKC,MIN,ast,1.5,over,betrivers,-121.0,2026-12-25T14:55:04-05:00,23.7,1.82,0.523,0.496,0.027,0.536,4.0,0.548,-4.4,-0.96,-1.2,-1.2,PASS,no edge,,,,0.0
-Kenrich Williams,OKC,MIN,ast,1.5,under,draftkings,103.0,2026-12-25T14:55:04-05:00,23.7,1.82,0.477,0.504,0.027,0.467,4.0,0.493,-3.3,-0.64,0.9,-2.5,PASS,no edge,,,,0.0
-Kenrich Williams,OKC,MIN,pts,9.5,over,pinnacle,104.0,2026-12-25T14:55:04-05:00,23.7,9.21,0.446,0.419,0.027,0.476,8.0,0.49,-9.0,-1.77,-3.0,-1.5,PASS,no edge,,,,0.0
-Kenrich Williams,OKC,MIN,pts,9.5,under,betrivers,-121.0,2026-12-25T14:55:04-05:00,23.7,9.21,0.554,0.581,0.027,0.525,8.0,0.548,1.2,0.26,2.9,-2.2,PASS,no edge,,,,0.0
-Kenrich Williams,OKC,MIN,reb,4.5,over,pinnacle,-107.0,2026-12-25T14:55:04-05:00,23.7,4.37,0.452,0.425,0.027,0.511,8.0,0.517,-12.6,-2.6,-5.9,-0.6,PASS,no edge,,,,0.0
-Kenrich Williams,OKC,MIN,reb,4.5,under,betrivers,100.0,2026-12-25T14:55:04-05:00,23.7,4.37,0.548,0.575,0.027,0.492,8.0,0.5,9.6,1.92,5.6,-0.8,WATCH,edge below the Rules §3 bar,0.518,1.82,,0.0
-Kentavious Caldwell-Pope,PHI,LAL,pts,5.5,over,fanatics,-105.0,2026-12-25T14:55:04-05:00,21.3,6.14,0.522,0.495,0.027,0.48,1.0,0.512,1.9,0.38,4.2,-3.2,PASS,no edge,,,,0.0
-Kentavious Caldwell-Pope,PHI,LAL,pts,5.5,under,fanatics,-125.0,2026-12-25T14:55:04-05:00,21.3,6.14,0.478,0.505,0.027,0.52,1.0,0.556,-13.9,-3.09,-4.2,-3.5,PASS,no edge,,,,0.0
-Kris Dunn,DEN,GSW,ast,3.5,over,fanatics,-120.0,2026-12-25T14:55:04-05:00,25.1,3.71,0.506,0.478,0.027,0.51,1.0,0.545,-7.3,-1.59,-0.4,-3.5,PASS,no edge,,,,0.0
-Kris Dunn,DEN,GSW,ast,3.5,under,fanatics,-110.0,2026-12-25T14:55:04-05:00,25.1,3.71,0.494,0.522,0.027,0.49,1.0,0.524,-5.6,-1.18,0.4,-3.4,PASS,no edge,,,,0.0
-Kris Dunn,DEN,GSW,pts,5.5,over,fanduel,-108.0,2026-12-25T14:55:04-05:00,25.1,7.14,0.626,0.599,0.027,0.5,7.0,0.519,20.5,4.26,12.6,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.52,0.08,,0.0
-Kris Dunn,DEN,GSW,pts,5.5,under,draftkings,-108.0,2026-12-25T14:55:04-05:00,25.1,7.14,0.374,0.401,0.027,0.502,7.0,0.519,-27.9,-5.8,-12.8,-1.7,PASS,no edge,,,,0.0
-Kris Dunn,DEN,GSW,reb,3.5,over,fanatics,115.0,2026-12-25T14:55:04-05:00,25.1,3.72,0.499,0.472,0.027,0.433,1.0,0.465,7.3,1.35,6.5,-3.2,PASS,no edge,,,,0.0
-Kris Dunn,DEN,GSW,reb,3.5,under,fanatics,-155.0,2026-12-25T14:55:04-05:00,25.1,3.72,0.501,0.528,0.027,0.567,1.0,0.608,-17.6,-4.27,-6.5,-4.1,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,ast,7.5,over,draftkings,102.0,2026-12-25T14:55:04-05:00,30.8,7.03,0.43,0.403,0.027,0.5,8.0,0.495,-13.1,-2.6,-7.0,0.5,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,ast,7.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,30.8,7.03,0.57,0.597,0.027,0.501,8.0,0.512,11.3,2.31,6.8,-1.1,WATCH,edge below the Rules §3 bar,0.529,1.71,,0.0
-LaMelo Ball,MIN,OKC,pts,21.5,over,betrivers,-118.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.483,0.456,0.027,0.504,1.0,0.541,-10.7,-2.32,-2.1,-3.7,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,pts,21.5,under,betrivers,-114.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.517,0.544,0.027,0.496,1.0,0.533,-3.0,-0.64,2.1,-3.7,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,pts,22.5,over,draftkings,-109.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.436,0.409,0.027,0.5,7.0,0.522,-16.3,-3.4,-6.4,-2.2,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,pts,22.5,under,pinnacle,-112.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.564,0.591,0.027,0.5,7.0,0.528,6.7,1.41,6.4,-2.8,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,reb,4.5,over,draftkings,-140.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.517,0.49,0.027,0.556,7.0,0.583,-11.3,-2.64,-3.8,-2.8,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,reb,4.5,under,fanduel,120.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.483,0.51,0.027,0.447,7.0,0.455,6.2,1.12,3.6,-0.8,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,reb,5.5,over,betrivers,118.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.385,0.358,0.027,0.426,1.0,0.459,-16.0,-2.94,-4.1,-3.3,PASS,no edge,,,,0.0
-LaMelo Ball,MIN,OKC,reb,5.5,under,betrivers,-162.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.615,0.642,0.027,0.574,1.0,0.618,-0.6,-0.14,4.1,-4.4,PASS,no edge,,,,0.0
-LeBron James,PHI,LAL,ast,6.5,over,pinnacle,-153.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.442,0.414,0.027,0.587,2.0,0.605,-27.0,-6.52,-14.5,-1.8,PASS,no edge,,,,0.0
-LeBron James,PHI,LAL,ast,6.5,under,betmgm,130.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.558,0.586,0.027,0.424,2.0,0.435,28.4,4.94,13.4,-1.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.459,2.37,,0.0
-LeBron James,PHI,LAL,ast,7.5,over,draftkings,116.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.331,0.303,0.027,0.455,5.0,0.463,-28.6,-5.29,-12.5,-0.8,PASS,no edge,,,,0.0
-LeBron James,PHI,LAL,ast,7.5,under,betrivers,-134.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.669,0.697,0.027,0.554,5.0,0.573,16.9,3.87,11.5,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.582,0.96,,0.0
-LeBron James,PHI,LAL,pts,18.5,over,betrivers,-118.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.431,0.404,0.027,0.504,1.0,0.541,-20.4,-4.42,-7.3,-3.7,PASS,no edge,,,,0.0
-LeBron James,PHI,LAL,pts,18.5,under,betrivers,-114.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.569,0.596,0.027,0.496,1.0,0.533,6.9,1.46,7.3,-3.7,PASS,no edge,,,,0.0
-LeBron James,PHI,LAL,pts,19.5,over,pinnacle,-107.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.378,0.351,0.027,0.5,7.0,0.517,-26.9,-5.55,-12.2,-1.7,PASS,no edge,,,,0.0
-LeBron James,PHI,LAL,pts,19.5,under,draftkings,-112.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.622,0.649,0.027,0.5,7.0,0.528,17.7,3.74,12.2,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.542,1.36,,0.0
-LeBron James,PHI,LAL,reb,6.5,over,betrivers,100.0,2026-12-25T14:55:04-05:00,32.6,5.99,0.421,0.394,0.027,0.498,8.0,0.5,-15.7,-3.15,-7.7,-0.2,PASS,no edge,,,,0.0
-LeBron James,PHI,LAL,reb,6.5,under,draftkings,-110.0,2026-12-25T14:55:04-05:00,32.6,5.99,0.579,0.606,0.027,0.507,8.0,0.524,10.5,2.2,7.2,-1.7,WATCH,edge below the Rules §3 bar,0.518,-0.59,,0.0
-Matisse Thybulle,LAL,PHI,pts,5.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.646,0.619,0.027,0.539,1.0,0.578,11.8,2.72,10.7,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.566,-1.23,,0.0
-Matisse Thybulle,LAL,PHI,pts,5.5,under,betrivers,102.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.354,0.381,0.027,0.461,1.0,0.495,-28.5,-5.65,-10.7,-3.4,PASS,no edge,,,,0.0
-Matisse Thybulle,LAL,PHI,pts,6.5,over,draftkings,106.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.554,0.527,0.027,0.472,7.0,0.485,14.1,2.74,8.2,-1.4,WATCH,edge below the Rules §3 bar,0.488,0.24,,0.0
-Matisse Thybulle,LAL,PHI,pts,6.5,under,espnbet,-125.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.446,0.473,0.027,0.529,7.0,0.556,-19.7,-4.38,-8.3,-2.7,PASS,no edge,,,,0.0
-Matisse Thybulle,LAL,PHI,reb,2.5,over,betmgm,-115.0,2026-12-25T14:55:04-05:00,22.9,2.69,0.487,0.46,0.027,0.509,4.0,0.535,-8.9,-1.91,-2.1,-2.6,PASS,no edge,,,,0.0
-Matisse Thybulle,LAL,PHI,reb,2.5,under,draftkings,-103.0,2026-12-25T14:55:04-05:00,22.9,2.69,0.513,0.54,0.027,0.494,4.0,0.507,1.1,0.22,1.9,-1.3,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,ast,8.5,over,draftkings,-145.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.561,0.534,0.027,0.554,1.0,0.592,-5.2,-1.23,0.7,-3.8,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,ast,8.5,under,draftkings,110.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.439,0.466,0.027,0.446,1.0,0.476,-7.8,-1.49,-0.7,-3.0,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,ast,9.5,over,pinnacle,117.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.455,0.428,0.027,0.446,7.0,0.461,-1.2,-0.22,0.9,-1.5,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,ast,9.5,under,fanduel,-140.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.545,0.572,0.027,0.556,7.0,0.583,-6.6,-1.55,-1.2,-2.7,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,pts,24.5,over,betonlineag,-103.0,2026-12-25T14:55:04-05:00,33.7,23.98,0.472,0.444,0.027,0.48,8.0,0.507,-7.0,-1.43,-0.9,-2.7,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,pts,24.5,under,betrivers,-106.0,2026-12-25T14:55:04-05:00,33.7,23.98,0.528,0.556,0.027,0.52,8.0,0.515,2.7,0.55,0.8,0.6,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,reb,10.5,over,betrivers,-118.0,2026-12-25T14:55:04-05:00,33.7,10.47,0.482,0.455,0.027,0.545,8.0,0.541,-10.9,-2.35,-6.2,0.3,PASS,no edge,,,,0.0
-Nikola Jokić,DEN,GSW,reb,10.5,under,draftkings,107.0,2026-12-25T14:55:04-05:00,33.7,10.47,0.518,0.545,0.027,0.457,8.0,0.483,7.1,1.38,6.1,-2.6,PASS,no edge,,,,0.0
-Quentin Grimes,LAL,PHI,ast,3.5,over,pinnacle,-141.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.414,0.387,0.027,0.567,6.0,0.585,-29.2,-6.84,-15.3,-1.8,PASS,no edge,,,,0.0
-Quentin Grimes,LAL,PHI,ast,3.5,under,draftkings,127.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.586,0.613,0.027,0.435,6.0,0.441,33.0,5.82,15.1,-0.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.466,2.58,,0.0
-Quentin Grimes,LAL,PHI,ast,4.5,over,betrivers,128.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.277,0.25,0.027,0.422,1.0,0.439,-36.8,-6.46,-14.5,-1.7,PASS,no edge,,,,0.0
-Quentin Grimes,LAL,PHI,ast,4.5,under,fanatics,-165.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.723,0.75,0.027,0.592,1.0,0.623,16.1,4.01,13.1,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.635,1.26,,0.0
-Quentin Grimes,LAL,PHI,pts,17.5,over,betonlineag,-114.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.3,0.273,0.027,0.515,7.0,0.533,-43.7,-9.31,-21.4,-1.8,PASS,no edge,,,,0.0
-Quentin Grimes,LAL,PHI,pts,17.5,under,betmgm,100.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.7,0.727,0.027,0.49,7.0,0.5,40.0,8.0,21.0,-1.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.54,4.0,,0.0
-Quentin Grimes,LAL,PHI,pts,18.5,over,betrivers,-112.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.259,0.231,0.027,0.49,1.0,0.528,-51.0,-10.79,-23.2,-3.8,PASS,no edge,,,,0.0
-Quentin Grimes,LAL,PHI,pts,18.5,under,betrivers,-122.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.741,0.769,0.027,0.51,1.0,0.55,34.9,7.67,23.2,-4.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.57,2.02,,0.0
-Quentin Grimes,LAL,PHI,reb,3.5,over,betmgm,-135.0,2026-12-25T14:55:04-05:00,28.8,3.36,0.439,0.412,0.027,0.56,8.0,0.574,-23.6,-5.42,-12.1,-1.5,PASS,no edge,,,,0.0
-Quentin Grimes,LAL,PHI,reb,3.5,under,betrivers,115.0,2026-12-25T14:55:04-05:00,28.8,3.36,0.561,0.588,0.027,0.445,8.0,0.465,20.6,3.83,11.6,-2.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.477,1.18,,0.0
-Rudy Gobert,MIN,OKC,ast,1.5,over,betrivers,-165.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.646,0.619,0.027,0.615,3.0,0.623,3.8,0.95,3.2,-0.8,PASS,no edge,,,,0.0
-Rudy Gobert,MIN,OKC,ast,1.5,under,draftkings,145.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.354,0.381,0.027,0.398,3.0,0.408,-13.4,-2.18,-4.5,-1.0,PASS,no edge,,,,0.0
-Rudy Gobert,MIN,OKC,ast,2.5,over,betmgm,140.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.428,0.401,0.027,0.389,1.0,0.417,2.8,0.47,4.0,-2.8,PASS,no edge,,,,0.0
-Rudy Gobert,MIN,OKC,ast,2.5,under,betmgm,-190.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.572,0.599,0.027,0.611,1.0,0.655,-12.8,-3.35,-4.0,-4.4,PASS,no edge,,,,0.0
-Rudy Gobert,MIN,OKC,pts,10.5,over,pinnacle,-104.0,2026-12-25T14:55:04-05:00,32.8,11.94,0.585,0.558,0.027,0.506,8.0,0.51,14.8,3.03,8.0,-0.4,WATCH,edge below the Rules §3 bar,0.515,0.56,,0.0
-Rudy Gobert,MIN,OKC,pts,10.5,under,draftkings,-106.0,2026-12-25T14:55:04-05:00,32.8,11.94,0.415,0.442,0.027,0.498,8.0,0.515,-19.4,-4.0,-8.4,-1.6,PASS,no edge,,,,0.0
-Rudy Gobert,MIN,OKC,reb,11.5,over,fanduel,-104.0,2026-12-25T14:55:04-05:00,32.8,11.01,0.449,0.422,0.027,0.486,8.0,0.51,-11.9,-2.43,-3.7,-2.4,PASS,no edge,,,,0.0
-Rudy Gobert,MIN,OKC,reb,11.5,under,draftkings,-117.0,2026-12-25T14:55:04-05:00,32.8,11.01,0.551,0.578,0.027,0.518,8.0,0.539,2.2,0.47,3.3,-2.1,PASS,no edge,,,,0.0
-Rui Hachimura,DEN,GSW,pts,13.5,over,pinnacle,-109.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.448,0.421,0.027,0.52,5.0,0.522,-14.0,-2.92,-7.2,-0.1,PASS,no edge,,,,0.0
-Rui Hachimura,DEN,GSW,pts,13.5,under,williamhill_us,-104.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.552,0.579,0.027,0.492,5.0,0.51,8.2,1.67,6.0,-1.8,WATCH,edge below the Rules §3 bar,0.511,0.16,,0.0
-Rui Hachimura,DEN,GSW,pts,14.5,over,fanduel,100.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.388,0.36,0.027,0.473,2.0,0.5,-22.5,-4.5,-8.6,-2.7,PASS,no edge,,,,0.0
-Rui Hachimura,DEN,GSW,pts,14.5,under,betrivers,-129.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.612,0.64,0.027,0.531,2.0,0.563,8.7,1.97,8.1,-3.2,WATCH,edge below the Rules §3 bar,0.551,-1.22,,0.0
-Rui Hachimura,DEN,GSW,reb,5.5,over,pinnacle,111.0,2026-12-25T14:55:04-05:00,27.8,4.77,0.375,0.348,0.027,0.469,8.0,0.474,-20.9,-3.96,-9.4,-0.5,PASS,no edge,,,,0.0
-Rui Hachimura,DEN,GSW,reb,5.5,under,betmgm,-125.0,2026-12-25T14:55:04-05:00,27.8,4.77,0.625,0.652,0.027,0.535,8.0,0.556,12.5,2.78,9.1,-2.1,WATCH,edge below the Rules §3 bar,0.569,1.34,,0.0
-Sandro Mamukelashvili,LAL,PHI,pts,7.5,over,fanatics,-120.0,2026-12-25T14:55:04-05:00,21.8,10.35,0.691,0.664,0.027,0.52,1.0,0.545,26.7,5.83,17.1,-2.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.549,0.32,,0.0
-Sandro Mamukelashvili,LAL,PHI,pts,7.5,under,espnbet,-105.0,2026-12-25T14:55:04-05:00,21.8,10.35,0.309,0.336,0.027,0.49,1.0,0.512,-39.7,-8.13,-18.1,-2.2,PASS,no edge,,,,0.0
-Sandro Mamukelashvili,LAL,PHI,reb,4.5,over,fanatics,110.0,2026-12-25T14:55:04-05:00,21.8,4.42,0.455,0.428,0.027,0.442,1.0,0.476,-4.3,-0.83,1.3,-3.4,PASS,no edge,,,,0.0
-Sandro Mamukelashvili,LAL,PHI,reb,4.5,under,fanatics,-150.0,2026-12-25T14:55:04-05:00,21.8,4.42,0.545,0.572,0.027,0.558,1.0,0.6,-9.2,-2.22,-1.3,-4.2,PASS,no edge,,,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,ast,4.5,over,draftkings,-157.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.654,0.627,0.027,0.572,1.0,0.611,7.1,1.73,8.2,-3.9,WATCH,edge below the Rules §3 bar,0.582,-2.93,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,ast,4.5,under,draftkings,119.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.346,0.373,0.027,0.428,1.0,0.457,-24.2,-4.43,-8.2,-2.9,PASS,no edge,,,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,ast,5.5,over,betmgm,115.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.515,0.488,0.027,0.442,7.0,0.465,10.8,2.0,7.3,-2.3,WATCH,edge below the Rules §3 bar,0.452,-1.35,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,ast,5.5,under,pinnacle,-141.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.485,0.512,0.027,0.559,7.0,0.585,-17.1,-4.01,-7.4,-2.6,PASS,no edge,,,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,pts,31.5,over,pinnacle,-108.0,2026-12-25T14:55:04-05:00,34.8,29.48,0.414,0.387,0.027,0.51,8.0,0.519,-20.2,-4.19,-9.6,-0.9,PASS,no edge,,,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,pts,31.5,under,fanatics,100.0,2026-12-25T14:55:04-05:00,34.8,29.48,0.586,0.613,0.027,0.491,8.0,0.5,17.1,3.42,9.5,-0.9,BET,clears Rules §3 (model edge),0.526,2.56,model,0.5
-Shai Gilgeous-Alexander,OKC,MIN,reb,3.5,over,fanatics,-150.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.601,0.574,0.027,0.583,3.0,0.6,0.1,0.03,1.7,-1.7,PASS,no edge,,,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,reb,3.5,under,williamhill_us,125.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.399,0.426,0.027,0.428,3.0,0.444,-10.2,-1.81,-2.9,-1.7,PASS,no edge,,,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,reb,4.5,over,pinnacle,135.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.45,0.422,0.027,0.413,4.0,0.426,5.6,0.96,3.7,-1.3,PASS,no edge,,,,0.0
-Shai Gilgeous-Alexander,OKC,MIN,reb,4.5,under,betrivers,-139.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.55,0.578,0.027,0.592,4.0,0.582,-5.4,-1.24,-4.2,1.1,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,ast,4.5,over,pinnacle,114.0,2026-12-25T14:55:04-05:00,30.0,4.38,0.453,0.425,0.027,0.458,8.0,0.467,-3.1,-0.59,-0.5,-0.9,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,ast,4.5,under,betmgm,-125.0,2026-12-25T14:55:04-05:00,30.0,4.38,0.547,0.575,0.027,0.544,8.0,0.556,-1.5,-0.33,0.3,-1.1,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,pts,26.5,over,pinnacle,-113.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.478,0.451,0.027,0.52,4.0,0.531,-9.8,-2.09,-4.2,-1.0,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,pts,26.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.522,0.549,0.027,0.485,4.0,0.512,1.8,0.38,3.6,-2.7,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,pts,27.5,over,betonlineag,-102.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.442,0.415,0.027,0.48,3.0,0.505,-12.4,-2.5,-3.8,-2.5,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,pts,27.5,under,draftkings,-123.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.558,0.585,0.027,0.524,3.0,0.552,1.1,0.24,3.4,-2.7,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,reb,3.5,over,pinnacle,-119.0,2026-12-25T14:55:04-05:00,30.0,3.98,0.537,0.509,0.027,0.535,8.0,0.543,-1.3,-0.27,0.1,-0.8,PASS,no edge,,,,0.0
-Stephen Curry,GSW,DEN,reb,3.5,under,betmgm,105.0,2026-12-25T14:55:04-05:00,30.0,3.98,0.463,0.491,0.027,0.469,8.0,0.488,-5.0,-0.97,-0.6,-1.8,PASS,no edge,,,,0.0
-Trey Lyles,MIN,OKC,pts,9.5,over,betrivers,-121.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.467,0.44,0.027,0.509,1.0,0.548,-14.6,-3.21,-4.2,-3.9,PASS,no edge,,,,0.0
-Trey Lyles,MIN,OKC,pts,9.5,under,betrivers,-112.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.533,0.56,0.027,0.491,1.0,0.528,0.8,0.17,4.2,-3.7,PASS,no edge,,,,0.0
-Trey Lyles,MIN,OKC,pts,10.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.394,0.367,0.027,0.485,5.0,0.5,-21.2,-4.24,-9.1,-1.5,PASS,no edge,,,,0.0
-Trey Lyles,MIN,OKC,pts,10.5,under,betmgm,-115.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.606,0.633,0.027,0.516,5.0,0.535,13.3,2.85,9.0,-1.8,WATCH,edge below the Rules §3 bar,0.546,1.16,,0.0
-Trey Lyles,MIN,OKC,reb,5.5,over,fanatics,-150.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.448,0.421,0.027,0.558,1.0,0.6,-25.3,-6.08,-11.0,-4.2,PASS,no edge,,,,0.0
-Trey Lyles,MIN,OKC,reb,5.5,under,fanatics,110.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.552,0.579,0.027,0.442,1.0,0.476,15.9,3.04,11.0,-3.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.465,-1.16,,0.0
-Trey Lyles,MIN,OKC,reb,6.5,over,draftkings,109.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.338,0.31,0.027,0.474,4.0,0.478,-29.5,-5.64,-13.7,-0.4,PASS,no edge,,,,0.0
-Trey Lyles,MIN,OKC,reb,6.5,under,espnbet,-120.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.662,0.69,0.027,0.54,4.0,0.545,21.5,4.68,12.2,-0.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.569,2.39,,0.0
-Tyrese Maxey,PHI,LAL,ast,4.5,over,betrivers,-122.0,2026-12-25T14:55:04-05:00,34.6,4.94,0.544,0.517,0.027,0.543,8.0,0.55,-1.0,-0.22,0.1,-0.7,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,LAL,ast,4.5,under,betmgm,110.0,2026-12-25T14:55:04-05:00,34.6,4.94,0.456,0.483,0.027,0.462,8.0,0.476,-4.3,-0.81,-0.6,-1.5,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,LAL,pts,24.5,over,betrivers,-124.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.368,0.341,0.027,0.52,2.0,0.554,-33.5,-7.41,-15.2,-3.3,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,LAL,pts,24.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.632,0.659,0.027,0.482,2.0,0.512,23.3,4.78,14.9,-3.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.536,2.38,,0.0
-Tyrese Maxey,PHI,LAL,pts,25.5,over,pinnacle,-101.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.328,0.3,0.027,0.485,5.0,0.502,-34.8,-6.99,-15.8,-1.7,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,LAL,pts,25.5,under,draftkings,-120.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.672,0.7,0.027,0.519,5.0,0.545,23.3,5.08,15.4,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.576,3.08,,0.0
-Tyrese Maxey,PHI,LAL,reb,3.5,over,pinnacle,110.0,2026-12-25T14:55:04-05:00,34.6,3.57,0.478,0.451,0.027,0.465,8.0,0.476,0.5,0.09,1.3,-1.1,PASS,no edge,,,,0.0
-Tyrese Maxey,PHI,LAL,reb,3.5,under,betrivers,-121.0,2026-12-25T14:55:04-05:00,34.6,3.57,0.522,0.549,0.027,0.537,8.0,0.548,-4.7,-1.04,-1.5,-1.1,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,ast,3.5,over,fanduel,-160.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.578,0.551,0.027,0.581,6.0,0.615,-6.1,-1.49,-0.3,-3.4,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,ast,3.5,under,pinnacle,139.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.422,0.449,0.027,0.421,6.0,0.418,0.8,0.14,0.1,0.3,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,ast,4.5,over,betrivers,125.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.415,0.388,0.027,0.417,1.0,0.444,-6.5,-1.16,-0.1,-2.8,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,ast,4.5,under,betmgm,-165.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.585,0.612,0.027,0.589,1.0,0.623,-6.1,-1.52,-0.4,-3.4,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,pts,12.5,over,draftkings,-113.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.54,0.513,0.027,0.516,7.0,0.531,1.9,0.4,2.4,-1.4,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,pts,12.5,under,fanduel,102.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.46,0.487,0.027,0.49,7.0,0.495,-7.2,-1.42,-3.0,-0.5,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,pts,13.5,over,espnbet,-105.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.472,0.445,0.027,0.48,1.0,0.512,-7.8,-1.59,-0.7,-3.2,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,pts,13.5,under,espnbet,-125.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.528,0.555,0.027,0.52,1.0,0.556,-5.0,-1.12,0.7,-3.5,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,reb,5.5,over,pinnacle,103.0,2026-12-25T14:55:04-05:00,34.0,5.35,0.453,0.426,0.027,0.481,8.0,0.493,-8.0,-1.59,-2.8,-1.1,PASS,no edge,,,,0.0
-VJ Edgecombe,PHI,LAL,reb,5.5,under,espnbet,-120.0,2026-12-25T14:55:04-05:00,34.0,5.35,0.547,0.574,0.027,0.52,8.0,0.545,0.3,0.06,2.7,-2.6,PASS,no edge,,,,0.0
-Walker Kessler,LAL,PHI,ast,2.5,over,betonlineag,117.0,2026-12-25T14:55:04-05:00,31.4,2.45,0.449,0.422,0.027,0.434,4.0,0.461,-2.5,-0.47,1.5,-2.6,PASS,no edge,,,,0.0
-Walker Kessler,LAL,PHI,ast,2.5,under,espnbet,-150.0,2026-12-25T14:55:04-05:00,31.4,2.45,0.551,0.578,0.027,0.567,4.0,0.6,-8.2,-1.97,-1.6,-3.3,PASS,no edge,,,,0.0
-Walker Kessler,LAL,PHI,pts,11.5,over,betrivers,-130.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.638,0.611,0.027,0.525,1.0,0.565,12.8,2.9,11.3,-4.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.561,-0.43,,0.0
-Walker Kessler,LAL,PHI,pts,11.5,under,betrivers,-105.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.362,0.389,0.027,0.475,1.0,0.512,-29.3,-6.0,-11.3,-3.7,PASS,no edge,,,,0.0
-Walker Kessler,LAL,PHI,pts,12.5,over,pinnacle,-111.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.569,0.542,0.027,0.518,7.0,0.526,8.3,1.74,5.1,-0.8,WATCH,edge below the Rules §3 bar,0.534,0.78,,0.0
-Walker Kessler,LAL,PHI,pts,12.5,under,draftkings,-103.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.431,0.458,0.027,0.49,7.0,0.507,-15.2,-3.07,-5.9,-1.8,PASS,no edge,,,,0.0
-Walker Kessler,LAL,PHI,reb,11.5,over,fanduel,-120.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.377,0.35,0.027,0.513,7.0,0.545,-30.8,-6.72,-13.6,-3.2,PASS,no edge,,,,0.0
-Walker Kessler,LAL,PHI,reb,11.5,under,pinnacle,-101.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.623,0.65,0.027,0.487,7.0,0.502,23.9,4.8,13.6,-1.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.52,1.78,,0.0
-Walker Kessler,LAL,PHI,reb,12.5,over,betrivers,102.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.303,0.276,0.027,0.461,1.0,0.495,-38.8,-7.67,-15.8,-3.4,PASS,no edge,,,,0.0
-Walker Kessler,LAL,PHI,reb,12.5,under,betrivers,-137.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.697,0.724,0.027,0.539,1.0,0.578,20.5,4.75,15.8,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.585,0.71,,0.0
-Yaxel Lendeborg,GSW,DEN,ast,3.5,over,pinnacle,-167.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.606,0.579,0.027,0.592,1.0,0.625,-3.1,-0.77,1.4,-3.3,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,ast,3.5,under,pinnacle,132.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.394,0.421,0.027,0.408,1.0,0.431,-8.7,-1.49,-1.4,-2.3,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,ast,4.5,over,draftkings,124.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.449,0.422,0.027,0.425,7.0,0.446,0.7,0.12,2.4,-2.2,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,ast,4.5,under,fanatics,-155.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.551,0.578,0.027,0.575,7.0,0.608,-9.4,-2.29,-2.4,-3.3,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,pts,19.5,over,pinnacle,101.0,2026-12-25T14:55:04-05:00,32.6,17.98,0.403,0.376,0.027,0.48,8.0,0.498,-19.1,-3.79,-7.7,-1.8,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,pts,19.5,under,williamhill_us,-118.0,2026-12-25T14:55:04-05:00,32.6,17.98,0.597,0.625,0.027,0.52,8.0,0.541,10.4,2.24,7.7,-2.1,WATCH,edge below the Rules §3 bar,0.547,0.58,,0.0
-Yaxel Lendeborg,GSW,DEN,reb,6.5,over,fanatics,-150.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.558,0.531,0.027,0.558,1.0,0.6,-6.9,-1.66,0.1,-4.2,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,reb,6.5,under,fanatics,110.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.442,0.469,0.027,0.442,1.0,0.476,-7.3,-1.38,-0.1,-3.4,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,reb,7.5,over,pinnacle,117.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.442,0.414,0.027,0.454,7.0,0.461,-4.2,-0.77,-1.3,-0.7,PASS,no edge,,,,0.0
-Yaxel Lendeborg,GSW,DEN,reb,7.5,under,williamhill_us,-139.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.558,0.586,0.027,0.55,7.0,0.582,-4.0,-0.93,0.9,-3.2,PASS,no edge,,,,0.0
-Ziaire Williams,LAL,PHI,pts,7.5,over,betrivers,-121.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.766,0.739,0.027,0.509,1.0,0.548,39.9,8.74,25.7,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.573,2.51,,0.0
-Ziaire Williams,LAL,PHI,pts,7.5,under,betrivers,-112.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.234,0.261,0.027,0.491,1.0,0.528,-55.7,-11.77,-25.7,-3.7,PASS,no edge,,,,0.0
-Ziaire Williams,LAL,PHI,pts,8.5,over,pinnacle,109.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.695,0.668,0.027,0.471,7.0,0.478,45.3,8.67,22.4,-0.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.526,4.74,,0.0
-Ziaire Williams,LAL,PHI,pts,8.5,under,draftkings,-125.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.305,0.332,0.027,0.535,7.0,0.556,-45.1,-10.03,-23.0,-2.1,PASS,no edge,,,,0.0
-Ziaire Williams,LAL,PHI,reb,2.5,over,betrivers,-141.0,2026-12-25T14:55:04-05:00,25.3,2.98,0.546,0.519,0.027,0.585,4.0,0.585,-6.7,-1.56,-3.9,-0.0,PASS,no edge,,,,0.0
-Ziaire Williams,LAL,PHI,reb,2.5,under,betmgm,130.0,2026-12-25T14:55:04-05:00,25.3,2.98,0.454,0.481,0.027,0.426,4.0,0.435,4.4,0.76,2.8,-0.8,PASS,no edge,,,,0.0
+date,player,team,opp,market,line,side,book,price,ts,min_proj,mu,p_model,p_model_raw,shadow_offset,p_market,n_ref_books,break_even,ev_model_pct,shrunk_edge_pts,model_vs_market_pts,market_edge_pts,decision,why,p_blend,blend_edge_pts,path,stake_pct
+2026-12-25,Aday Mara,OKC,MIN,ast,2.5,over,betrivers,112.0,2026-12-25T14:55:04-05:00,28.0,2.66,0.494,0.467,0.027,0.453,4.0,0.472,4.7,0.88,4.1,-1.9,PASS,no edge,,,,0.0
+2026-12-25,Aday Mara,OKC,MIN,ast,2.5,under,draftkings,-139.0,2026-12-25T14:55:04-05:00,28.0,2.66,0.506,0.533,0.027,0.551,4.0,0.582,-12.9,-3.01,-4.5,-3.0,PASS,no edge,,,,0.0
+2026-12-25,Aday Mara,OKC,MIN,pts,12.5,over,betrivers,-113.0,2026-12-25T14:55:04-05:00,28.0,12.94,0.507,0.48,0.027,0.52,8.0,0.531,-4.4,-0.94,-1.3,-1.1,PASS,no edge,,,,0.0
+2026-12-25,Aday Mara,OKC,MIN,pts,12.5,under,pinnacle,105.0,2026-12-25T14:55:04-05:00,28.0,12.94,0.493,0.52,0.027,0.485,8.0,0.488,1.1,0.21,0.8,-0.3,PASS,no edge,,,,0.0
+2026-12-25,Aday Mara,OKC,MIN,reb,8.5,over,pinnacle,107.0,2026-12-25T14:55:04-05:00,28.0,8.03,0.432,0.405,0.027,0.48,8.0,0.483,-10.5,-2.03,-4.7,-0.3,PASS,no edge,,,,0.0
+2026-12-25,Aday Mara,OKC,MIN,reb,8.5,under,betrivers,-113.0,2026-12-25T14:55:04-05:00,28.0,8.03,0.568,0.595,0.027,0.524,8.0,0.531,7.0,1.48,4.4,-0.7,PASS,no edge,,,,0.0
+2026-12-25,Adem Bona,PHI,LAL,ast,0.5,over,betmgm,105.0,2026-12-25T14:55:04-05:00,14.7,0.59,0.407,0.38,0.027,0.51,1.0,0.488,-16.6,-3.24,-10.3,2.2,PASS,no edge,,,,0.0
+2026-12-25,Adem Bona,PHI,LAL,ast,0.5,under,espnbet,-110.0,2026-12-25T14:55:04-05:00,14.7,0.59,0.593,0.62,0.027,0.545,1.0,0.524,13.3,2.78,4.9,2.1,WATCH,edge below the Rules §3 bar,0.56,3.67,,0.0
+2026-12-25,Adem Bona,PHI,LAL,pts,5.5,over,pinnacle,-104.0,2026-12-25T14:55:04-05:00,14.7,3.78,0.283,0.256,0.027,0.497,8.0,0.51,-44.5,-9.08,-21.5,-1.2,PASS,no edge,,,,0.0
+2026-12-25,Adem Bona,PHI,LAL,pts,5.5,under,betrivers,-103.0,2026-12-25T14:55:04-05:00,14.7,3.78,0.717,0.744,0.027,0.507,8.0,0.507,41.3,8.39,21.1,-0.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.574,6.66,,0.0
+2026-12-25,Adem Bona,PHI,LAL,reb,5.5,over,fanduel,104.0,2026-12-25T14:55:04-05:00,14.7,3.74,0.275,0.248,0.027,0.493,8.0,0.49,-43.9,-8.6,-21.8,0.3,PASS,no edge,,,,0.0
+2026-12-25,Adem Bona,PHI,LAL,reb,5.5,under,betrivers,-110.0,2026-12-25T14:55:04-05:00,14.7,3.74,0.725,0.752,0.027,0.51,8.0,0.524,38.4,8.04,21.5,-1.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.562,3.86,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,ast,2.5,over,betmgm,-105.0,2026-12-25T14:55:04-05:00,21.8,2.42,0.436,0.408,0.027,0.484,4.0,0.512,-15.0,-3.07,-4.9,-2.8,PASS,no edge,,,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,ast,2.5,under,draftkings,-117.0,2026-12-25T14:55:04-05:00,21.8,2.42,0.564,0.592,0.027,0.518,4.0,0.539,4.7,1.01,4.7,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,pts,7.5,over,fanatics,-120.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.51,0.483,0.027,0.535,1.0,0.545,-6.4,-1.41,-2.4,-1.1,PASS,no edge,,,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,pts,7.5,under,betmgm,100.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.49,0.517,0.027,0.49,1.0,0.5,-2.1,-0.41,-0.0,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,pts,8.5,over,pinnacle,105.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.433,0.406,0.027,0.475,4.0,0.488,-11.2,-2.18,-4.2,-1.3,PASS,no edge,,,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,pts,8.5,under,betrivers,-120.0,2026-12-25T14:55:04-05:00,21.8,8.03,0.567,0.594,0.027,0.528,4.0,0.545,3.9,0.85,3.8,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,reb,3.5,over,fanduel,102.0,2026-12-25T14:55:04-05:00,21.8,3.51,0.459,0.432,0.027,0.472,5.0,0.495,-7.3,-1.45,-1.4,-2.3,PASS,no edge,,,,0.0
+2026-12-25,Alex Caruso,OKC,MIN,reb,3.5,under,betmgm,-115.0,2026-12-25T14:55:04-05:00,21.8,3.51,0.541,0.568,0.027,0.535,5.0,0.535,1.2,0.26,0.7,-0.0,PASS,no edge,,,,0.0
+2026-12-25,Anfernee Simons,PHI,LAL,pts,6.5,over,betmgm,-105.0,2026-12-25T14:55:04-05:00,20.6,9.06,0.684,0.657,0.027,0.489,8.0,0.512,33.5,6.87,19.5,-2.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.524,1.23,,0.0
+2026-12-25,Anfernee Simons,PHI,LAL,pts,6.5,under,pinnacle,-113.0,2026-12-25T14:55:04-05:00,20.6,9.06,0.316,0.343,0.027,0.513,8.0,0.531,-40.4,-8.58,-19.7,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,ast,6.5,over,pinnacle,104.0,2026-12-25T14:55:04-05:00,34.8,5.4,0.343,0.316,0.027,0.5,8.0,0.49,-30.1,-5.9,-15.7,1.0,PASS,no edge,,,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,ast,6.5,under,betrivers,-110.0,2026-12-25T14:55:04-05:00,34.8,5.4,0.657,0.684,0.027,0.504,8.0,0.524,25.5,5.34,15.3,-2.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.555,3.16,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,pts,27.5,over,betrivers,-124.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.377,0.349,0.027,0.52,1.0,0.554,-32.0,-7.08,-14.4,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,pts,27.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.623,0.651,0.027,0.485,1.0,0.512,21.7,4.45,13.8,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.524,1.13,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,pts,28.5,over,pinnacle,-105.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.338,0.31,0.027,0.5,6.0,0.512,-34.1,-6.99,-16.2,-1.2,PASS,no edge,,,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,pts,28.5,under,draftkings,-112.0,2026-12-25T14:55:04-05:00,34.8,24.89,0.662,0.69,0.027,0.502,6.0,0.528,25.4,5.37,16.1,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.555,2.67,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,reb,4.5,over,pinnacle,105.0,2026-12-25T14:55:04-05:00,34.8,4.3,0.444,0.417,0.027,0.486,8.0,0.488,-8.9,-1.73,-4.2,-0.1,PASS,no edge,,,,0.0
+2026-12-25,Austin Reaves,LAL,PHI,reb,4.5,under,betmgm,-120.0,2026-12-25T14:55:04-05:00,34.8,4.3,0.556,0.583,0.027,0.516,8.0,0.545,1.8,0.4,3.9,-2.9,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,ast,3.5,over,pinnacle,-116.0,2026-12-25T14:55:04-05:00,32.8,3.99,0.552,0.524,0.027,0.533,8.0,0.537,2.7,0.58,1.9,-0.4,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,ast,3.5,under,fanduel,104.0,2026-12-25T14:55:04-05:00,32.8,3.99,0.448,0.476,0.027,0.472,8.0,0.49,-8.5,-1.67,-2.3,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,pts,17.5,over,betrivers,-129.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.523,0.496,0.027,0.523,1.0,0.563,-7.1,-1.6,0.1,-4.1,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,pts,17.5,under,betrivers,-106.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.477,0.504,0.027,0.477,1.0,0.515,-7.4,-1.52,-0.1,-3.7,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,pts,18.5,over,betmgm,-110.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.468,0.441,0.027,0.5,7.0,0.524,-10.6,-2.22,-3.2,-2.4,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,pts,18.5,under,draftkings,-108.0,2026-12-25T14:55:04-05:00,32.8,18.19,0.532,0.559,0.027,0.5,7.0,0.519,2.4,0.5,3.2,-1.9,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,reb,4.5,over,fanatics,115.0,2026-12-25T14:55:04-05:00,32.8,4.24,0.429,0.401,0.027,0.449,8.0,0.465,-7.8,-1.46,-2.0,-1.6,PASS,no edge,,,,0.0
+2026-12-25,Ayo Dosunmu,MIN,OKC,reb,4.5,under,betrivers,-137.0,2026-12-25T14:55:04-05:00,32.8,4.24,0.571,0.599,0.027,0.553,8.0,0.578,-1.2,-0.27,1.9,-2.5,PASS,no edge,,,,0.0
+2026-12-25,Bennett Stirtz,OKC,MIN,ast,1.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,23.8,2.05,0.575,0.548,0.027,0.569,4.0,0.578,-0.5,-0.12,0.7,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Bennett Stirtz,OKC,MIN,ast,1.5,under,betonlineag,120.0,2026-12-25T14:55:04-05:00,23.8,2.05,0.425,0.452,0.027,0.435,4.0,0.455,-6.5,-1.19,-1.0,-1.9,PASS,no edge,,,,0.0
+2026-12-25,Bennett Stirtz,OKC,MIN,pts,8.5,over,betmgm,-105.0,2026-12-25T14:55:04-05:00,23.8,9.79,0.574,0.547,0.027,0.491,8.0,0.512,12.2,2.49,8.3,-2.1,WATCH,edge below the Rules §3 bar,0.515,0.26,,0.0
+2026-12-25,Bennett Stirtz,OKC,MIN,pts,8.5,under,draftkings,-115.0,2026-12-25T14:55:04-05:00,23.8,9.79,0.426,0.453,0.027,0.511,8.0,0.535,-20.4,-4.37,-8.6,-2.3,PASS,no edge,,,,0.0
+2026-12-25,Bennett Stirtz,OKC,MIN,reb,2.5,over,espnbet,130.0,2026-12-25T14:55:04-05:00,23.8,2.61,0.47,0.443,0.027,0.415,5.0,0.435,8.1,1.41,5.5,-2.0,PASS,no edge,,,,0.0
+2026-12-25,Bennett Stirtz,OKC,MIN,reb,2.5,under,betrivers,-159.0,2026-12-25T14:55:04-05:00,23.8,2.61,0.53,0.557,0.027,0.59,5.0,0.614,-13.7,-3.36,-6.0,-2.3,PASS,no edge,,,,0.0
+2026-12-25,Brandin Podziemski,GSW,DEN,ast,3.5,over,betrivers,-141.0,2026-12-25T14:55:04-05:00,32.6,4.04,0.566,0.539,0.027,0.574,8.0,0.585,-3.2,-0.76,-0.8,-1.1,PASS,no edge,,,,0.0
+2026-12-25,Brandin Podziemski,GSW,DEN,ast,3.5,under,fanduel,124.0,2026-12-25T14:55:04-05:00,32.6,4.04,0.434,0.461,0.027,0.431,8.0,0.446,-2.8,-0.5,0.3,-1.6,PASS,no edge,,,,0.0
+2026-12-25,Brandin Podziemski,GSW,DEN,pts,15.5,over,pinnacle,-105.0,2026-12-25T14:55:04-05:00,32.6,16.56,0.551,0.524,0.027,0.5,8.0,0.512,7.5,1.54,5.1,-1.2,WATCH,edge below the Rules §3 bar,0.507,-0.47,,0.0
+2026-12-25,Brandin Podziemski,GSW,DEN,pts,15.5,under,draftkings,-104.0,2026-12-25T14:55:04-05:00,32.6,16.56,0.449,0.476,0.027,0.5,8.0,0.51,-11.9,-2.42,-5.1,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Brandin Podziemski,GSW,DEN,reb,5.5,over,draftkings,110.0,2026-12-25T14:55:04-05:00,32.6,5.34,0.455,0.427,0.027,0.455,8.0,0.476,-4.5,-0.87,-0.1,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Brandin Podziemski,GSW,DEN,reb,5.5,under,fanduel,-136.0,2026-12-25T14:55:04-05:00,32.6,5.34,0.545,0.573,0.027,0.545,8.0,0.576,-5.3,-1.23,0.1,-3.1,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,ast,2.5,over,espnbet,135.0,2026-12-25T14:55:04-05:00,23.7,2.13,0.378,0.351,0.027,0.41,5.0,0.426,-11.2,-1.91,-3.2,-1.6,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,ast,2.5,under,betmgm,-145.0,2026-12-25T14:55:04-05:00,23.7,2.13,0.622,0.649,0.027,0.591,5.0,0.592,5.1,1.21,3.1,-0.1,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,pts,11.5,over,pinnacle,-109.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.42,0.393,0.027,0.508,7.0,0.522,-19.4,-4.05,-8.8,-1.4,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,pts,11.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.58,0.607,0.027,0.5,7.0,0.512,13.2,2.7,8.0,-1.2,WATCH,edge below the Rules §3 bar,0.522,0.93,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,pts,12.5,over,draftkings,100.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.356,0.329,0.027,0.472,1.0,0.5,-28.8,-5.75,-11.6,-2.8,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,pts,12.5,under,draftkings,-127.0,2026-12-25T14:55:04-05:00,23.7,10.65,0.644,0.671,0.027,0.528,1.0,0.559,15.1,3.38,11.6,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.558,-0.1,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,reb,2.5,over,betrivers,-157.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.572,0.544,0.027,0.601,1.0,0.611,-6.4,-1.57,-2.9,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,reb,2.5,under,fanduel,134.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.428,0.456,0.027,0.431,1.0,0.427,0.3,0.04,-0.3,0.4,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,reb,3.5,over,draftkings,128.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.403,0.375,0.027,0.414,4.0,0.439,-8.2,-1.44,-1.2,-2.4,PASS,no edge,,,,0.0
+2026-12-25,Cameron Johnson,DEN,GSW,reb,3.5,under,betmgm,-165.0,2026-12-25T14:55:04-05:00,23.7,3.13,0.597,0.625,0.027,0.588,4.0,0.623,-4.1,-1.01,0.9,-3.5,PASS,no edge,,,,0.0
+2026-12-25,Christian Braun,DEN,GSW,ast,2.5,over,fanduel,114.0,2026-12-25T14:55:04-05:00,29.2,2.53,0.469,0.442,0.027,0.45,5.0,0.467,0.4,0.08,1.9,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Christian Braun,DEN,GSW,ast,2.5,under,betmgm,-140.0,2026-12-25T14:55:04-05:00,29.2,2.53,0.531,0.558,0.027,0.554,5.0,0.583,-9.0,-2.11,-2.3,-2.9,PASS,no edge,,,,0.0
+2026-12-25,Christian Braun,DEN,GSW,pts,10.5,over,draftkings,-102.0,2026-12-25T14:55:04-05:00,29.2,11.93,0.588,0.561,0.027,0.487,8.0,0.505,16.5,3.33,10.1,-1.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.514,0.87,,0.0
+2026-12-25,Christian Braun,DEN,GSW,pts,10.5,under,betrivers,-104.0,2026-12-25T14:55:04-05:00,29.2,11.93,0.412,0.439,0.027,0.518,8.0,0.51,-19.2,-3.92,-10.6,0.8,PASS,no edge,,,,0.0
+2026-12-25,Christian Braun,DEN,GSW,reb,3.5,over,fanatics,-165.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.6,0.573,0.027,0.578,1.0,0.623,-3.6,-0.9,2.2,-4.5,PASS,no edge,,,,0.0
+2026-12-25,Christian Braun,DEN,GSW,reb,3.5,under,fanatics,120.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.4,0.427,0.027,0.422,1.0,0.455,-12.0,-2.19,-2.2,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Christian Braun,DEN,GSW,reb,4.5,over,pinnacle,127.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.449,0.422,0.027,0.429,7.0,0.441,2.0,0.36,2.0,-1.1,PASS,no edge,,,,0.0
+2026-12-25,Christian Braun,DEN,GSW,reb,4.5,under,betrivers,-141.0,2026-12-25T14:55:04-05:00,29.2,4.35,0.551,0.578,0.027,0.575,7.0,0.585,-5.9,-1.38,-2.5,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,ast,2.5,over,draftkings,-127.0,2026-12-25T14:55:04-05:00,17.6,2.28,0.41,0.383,0.027,0.535,5.0,0.559,-26.7,-5.98,-12.5,-2.5,PASS,no edge,,,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,ast,2.5,under,fanduel,114.0,2026-12-25T14:55:04-05:00,17.6,2.28,0.59,0.617,0.027,0.465,5.0,0.467,26.2,4.91,12.5,-0.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.502,3.51,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,pts,13.5,over,espnbet,-105.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.341,0.314,0.027,0.496,6.0,0.512,-33.4,-6.85,-15.5,-1.6,PASS,no edge,,,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,pts,13.5,under,betmgm,-111.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.659,0.686,0.027,0.506,6.0,0.526,25.3,5.32,15.3,-2.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.548,2.16,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,pts,14.5,over,pinnacle,122.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.293,0.266,0.027,0.451,1.0,0.45,-34.9,-6.29,-15.8,0.0,PASS,no edge,,,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,pts,14.5,under,betrivers,-143.0,2026-12-25T14:55:04-05:00,17.6,11.17,0.707,0.734,0.027,0.574,1.0,0.588,20.1,4.73,13.3,-1.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.616,2.71,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,reb,1.5,over,espnbet,-190.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.528,0.501,0.027,0.611,1.0,0.655,-19.4,-5.09,-8.3,-4.4,PASS,no edge,,,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,reb,1.5,under,espnbet,140.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.472,0.499,0.027,0.389,1.0,0.417,13.3,2.22,8.3,-2.8,WATCH,edge below the Rules §3 bar,0.418,0.15,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,reb,2.5,over,betonlineag,144.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.325,0.298,0.027,0.396,2.0,0.41,-20.7,-3.39,-7.1,-1.4,PASS,no edge,,,,0.0
+2026-12-25,Collin Sexton,LAL,PHI,reb,2.5,under,betmgm,-185.0,2026-12-25T14:55:04-05:00,17.6,1.9,0.675,0.702,0.027,0.61,2.0,0.649,4.0,1.04,6.5,-4.0,PASS,no edge,,,,0.0
+2026-12-25,Dean Wade,PHI,LAL,pts,3.5,over,betrivers,-112.0,2026-12-25T14:55:04-05:00,22.8,5.25,0.668,0.641,0.027,0.516,7.0,0.528,26.5,5.6,15.2,-1.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.547,1.86,,0.0
+2026-12-25,Dean Wade,PHI,LAL,pts,3.5,under,fanduel,106.0,2026-12-25T14:55:04-05:00,22.8,5.25,0.332,0.359,0.027,0.49,7.0,0.485,-31.7,-6.15,-15.8,0.4,PASS,no edge,,,,0.0
+2026-12-25,Dean Wade,PHI,LAL,reb,3.5,over,fanduel,-111.0,2026-12-25T14:55:04-05:00,22.8,3.98,0.535,0.508,0.027,0.517,7.0,0.526,1.7,0.36,1.8,-0.9,PASS,no edge,,,,0.0
+2026-12-25,Dean Wade,PHI,LAL,reb,3.5,under,draftkings,102.0,2026-12-25T14:55:04-05:00,22.8,3.98,0.465,0.492,0.027,0.484,7.0,0.495,-6.1,-1.21,-1.9,-1.1,PASS,no edge,,,,0.0
+2026-12-25,De'Anthony Melton,,,pts,7.5,,,,,,,,,,,,,,,,,PASS,no projection (not in rotation / name mismatch),,,,0.0
+2026-12-25,Derrick Jones Jr.,DEN,GSW,pts,7.5,over,betrivers,-136.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.593,0.566,0.027,0.535,1.0,0.576,2.9,0.68,5.8,-4.1,PASS,no edge,,,,0.0
+2026-12-25,Derrick Jones Jr.,DEN,GSW,pts,7.5,under,betrivers,100.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.407,0.434,0.027,0.465,1.0,0.5,-18.6,-3.73,-5.8,-3.5,PASS,no edge,,,,0.0
+2026-12-25,Derrick Jones Jr.,DEN,GSW,pts,8.5,over,pinnacle,105.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.509,0.482,0.027,0.478,7.0,0.488,4.4,0.85,3.1,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Derrick Jones Jr.,DEN,GSW,pts,8.5,under,draftkings,-123.0,2026-12-25T14:55:04-05:00,22.5,8.98,0.491,0.518,0.027,0.528,7.0,0.552,-11.0,-2.43,-3.7,-2.4,PASS,no edge,,,,0.0
+2026-12-25,Derrick Jones Jr.,DEN,GSW,reb,3.5,over,espnbet,100.0,2026-12-25T14:55:04-05:00,22.5,3.61,0.478,0.451,0.027,0.48,7.0,0.5,-4.4,-0.89,-0.2,-2.0,PASS,no edge,,,,0.0
+2026-12-25,Derrick Jones Jr.,DEN,GSW,reb,3.5,under,betrivers,-112.0,2026-12-25T14:55:04-05:00,22.5,3.61,0.522,0.549,0.027,0.526,7.0,0.528,-1.2,-0.25,-0.3,-0.3,PASS,no edge,,,,0.0
+2026-12-25,Dominick Barlow,PHI,LAL,pts,6.5,over,fanatics,-105.0,2026-12-25T14:55:04-05:00,16.0,6.13,0.429,0.402,0.027,0.48,1.0,0.512,-16.2,-3.32,-5.1,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Dominick Barlow,PHI,LAL,pts,6.5,under,fanatics,-125.0,2026-12-25T14:55:04-05:00,16.0,6.13,0.571,0.598,0.027,0.52,1.0,0.556,2.7,0.61,5.1,-3.5,PASS,no edge,,,,0.0
+2026-12-25,Dominick Barlow,PHI,LAL,reb,3.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,16.0,3.5,0.46,0.433,0.027,0.465,1.0,0.5,-8.0,-1.61,-0.6,-3.5,PASS,no edge,,,,0.0
+2026-12-25,Dominick Barlow,PHI,LAL,reb,3.5,under,fanatics,-135.0,2026-12-25T14:55:04-05:00,16.0,3.5,0.54,0.567,0.027,0.535,1.0,0.574,-6.0,-1.37,0.6,-4.0,PASS,no edge,,,,0.0
+2026-12-25,Donte DiVincenzo,,,pts,7.5,,,,,,,,,,,,,,,,,PASS,no projection (not in rotation / name mismatch),,,,0.0
+2026-12-25,Donte DiVincenzo,,,pts,8.5,,,,,,,,,,,,,,,,,PASS,no projection (not in rotation / name mismatch),,,,0.0
+2026-12-25,Draymond Green,GSW,DEN,ast,6.5,over,pinnacle,-101.0,2026-12-25T14:55:04-05:00,28.4,5.74,0.389,0.362,0.027,0.491,8.0,0.502,-22.5,-4.52,-10.1,-1.2,PASS,no edge,,,,0.0
+2026-12-25,Draymond Green,GSW,DEN,ast,6.5,under,draftkings,-112.0,2026-12-25T14:55:04-05:00,28.4,5.74,0.611,0.638,0.027,0.51,8.0,0.528,15.6,3.29,10.0,-1.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.537,0.84,,0.0
+2026-12-25,Draymond Green,GSW,DEN,pts,4.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.728,0.701,0.027,0.539,1.0,0.578,25.9,6.0,18.9,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.58,0.23,,0.0
+2026-12-25,Draymond Green,GSW,DEN,pts,4.5,under,betrivers,102.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.272,0.299,0.027,0.461,1.0,0.495,-45.1,-8.92,-18.9,-3.4,PASS,no edge,,,,0.0
+2026-12-25,Draymond Green,GSW,DEN,pts,5.5,over,espnbet,110.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.624,0.597,0.027,0.467,7.0,0.476,31.0,5.91,15.7,-0.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.505,2.91,,0.0
+2026-12-25,Draymond Green,GSW,DEN,pts,5.5,under,betonlineag,-114.0,2026-12-25T14:55:04-05:00,28.4,7.09,0.376,0.403,0.027,0.535,7.0,0.533,-29.4,-6.26,-15.8,0.2,PASS,no edge,,,,0.0
+2026-12-25,Draymond Green,GSW,DEN,reb,4.5,over,pinnacle,-124.0,2026-12-25T14:55:04-05:00,28.4,5.36,0.592,0.565,0.027,0.531,8.0,0.554,7.0,1.54,6.1,-2.2,WATCH,edge below the Rules §3 bar,0.542,-1.14,,0.0
+2026-12-25,Draymond Green,GSW,DEN,reb,4.5,under,betrivers,110.0,2026-12-25T14:55:04-05:00,28.4,5.36,0.408,0.435,0.027,0.469,8.0,0.476,-14.3,-2.73,-6.1,-0.7,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,ast,2.5,over,betmgm,120.0,2026-12-25T14:55:04-05:00,23.3,2.49,0.457,0.429,0.027,0.445,5.0,0.455,0.4,0.08,1.1,-0.9,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,ast,2.5,under,espnbet,-140.0,2026-12-25T14:55:04-05:00,23.3,2.49,0.543,0.571,0.027,0.559,5.0,0.583,-6.8,-1.59,-1.6,-2.4,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,pts,8.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.579,0.552,0.027,0.557,2.0,0.578,0.1,0.03,2.2,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,pts,8.5,under,pinnacle,116.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.421,0.448,0.027,0.454,2.0,0.463,-9.0,-1.67,-3.3,-0.9,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,pts,9.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.501,0.474,0.027,0.477,5.0,0.5,0.2,0.04,2.4,-2.3,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,pts,9.5,under,draftkings,-124.0,2026-12-25T14:55:04-05:00,23.3,9.86,0.499,0.526,0.027,0.524,5.0,0.554,-9.8,-2.18,-2.5,-2.9,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,reb,3.5,over,pinnacle,-129.0,2026-12-25T14:55:04-05:00,23.3,4.14,0.563,0.536,0.027,0.554,8.0,0.563,-0.1,-0.02,0.8,-0.9,PASS,no edge,,,,0.0
+2026-12-25,Gui Santos,GSW,DEN,reb,3.5,under,draftkings,120.0,2026-12-25T14:55:04-05:00,23.3,4.14,0.437,0.464,0.027,0.447,8.0,0.455,-3.8,-0.7,-0.9,-0.8,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,ast,3.5,over,betrivers,-141.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.515,0.488,0.027,0.574,6.0,0.585,-11.9,-2.79,-5.9,-1.1,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,ast,3.5,under,betmgm,120.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.485,0.512,0.027,0.429,6.0,0.455,6.6,1.2,5.6,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,ast,4.5,over,pinnacle,136.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.357,0.33,0.027,0.406,1.0,0.424,-15.8,-2.68,-5.0,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,ast,4.5,under,pinnacle,-172.0,2026-12-25T14:55:04-05:00,28.9,3.76,0.643,0.67,0.027,0.594,1.0,0.632,1.7,0.43,5.0,-3.9,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,pts,9.5,over,betrivers,-117.0,2026-12-25T14:55:04-05:00,28.9,9.71,0.491,0.464,0.027,0.521,8.0,0.539,-9.0,-1.94,-3.1,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,pts,9.5,under,draftkings,107.0,2026-12-25T14:55:04-05:00,28.9,9.71,0.509,0.536,0.027,0.48,8.0,0.483,5.4,1.05,2.9,-0.3,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,reb,11.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,28.9,10.84,0.435,0.407,0.027,0.49,8.0,0.5,-13.1,-2.61,-5.5,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Isaiah Hartenstein,OKC,MIN,reb,11.5,under,betrivers,-105.0,2026-12-25T14:55:04-05:00,28.9,10.84,0.565,0.593,0.027,0.513,8.0,0.512,10.4,2.13,5.2,0.1,WATCH,edge below the Rules §3 bar,0.546,3.41,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,ast,3.5,over,draftkings,-144.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.493,0.466,0.027,0.569,4.0,0.59,-16.4,-3.87,-7.6,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,ast,3.5,under,betmgm,125.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.507,0.534,0.027,0.438,4.0,0.444,14.0,2.49,6.8,-0.6,WATCH,edge below the Rules §3 bar,0.462,1.71,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,ast,4.5,over,fanduel,124.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.337,0.31,0.027,0.43,3.0,0.446,-24.4,-4.36,-9.3,-1.6,PASS,no edge,,,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,ast,4.5,under,betrivers,-150.0,2026-12-25T14:55:04-05:00,34.7,3.63,0.663,0.69,0.027,0.578,3.0,0.6,10.4,2.5,8.5,-2.2,WATCH,edge below the Rules §3 bar,0.608,0.82,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,pts,18.5,over,betrivers,-124.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.43,0.403,0.027,0.521,2.0,0.554,-22.4,-4.96,-9.1,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,pts,18.5,under,draftkings,-103.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.57,0.597,0.027,0.482,2.0,0.507,12.4,2.52,8.8,-2.5,WATCH,edge below the Rules §3 bar,0.512,0.46,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,pts,19.5,over,fanduel,-102.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.376,0.349,0.027,0.48,5.0,0.505,-25.4,-5.14,-10.3,-2.5,PASS,no edge,,,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,pts,19.5,under,pinnacle,-116.0,2026-12-25T14:55:04-05:00,34.7,17.44,0.624,0.651,0.027,0.52,5.0,0.537,16.1,3.46,10.3,-1.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.554,1.7,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,reb,5.5,over,betmgm,-140.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.496,0.469,0.027,0.561,7.0,0.583,-15.0,-3.5,-6.5,-2.2,PASS,no edge,,,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,reb,5.5,under,pinnacle,119.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.504,0.531,0.027,0.445,7.0,0.457,10.4,1.91,6.0,-1.2,WATCH,edge below the Rules §3 bar,0.47,1.3,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,reb,6.5,over,betrivers,120.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.378,0.35,0.027,0.424,1.0,0.455,-16.9,-3.08,-4.6,-3.1,PASS,no edge,,,,0.0
+2026-12-25,Jaden McDaniels,MIN,OKC,reb,6.5,under,betrivers,-162.0,2026-12-25T14:55:04-05:00,34.7,5.64,0.622,0.65,0.027,0.576,1.0,0.618,0.7,0.16,4.6,-4.2,PASS,no edge,,,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,ast,1.5,over,betrivers,-177.0,2026-12-25T14:55:04-05:00,31.2,2.37,0.654,0.627,0.027,0.593,1.0,0.639,2.3,0.6,6.1,-4.6,PASS,no edge,,,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,ast,1.5,under,betrivers,128.0,2026-12-25T14:55:04-05:00,31.2,2.37,0.346,0.373,0.027,0.407,1.0,0.439,-21.1,-3.7,-6.1,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,pts,7.5,over,pinnacle,-118.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.668,0.641,0.027,0.529,7.0,0.541,23.4,5.07,13.9,-1.2,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.556,1.48,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,pts,7.5,under,betonlineag,104.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.332,0.359,0.027,0.472,7.0,0.49,-32.3,-6.33,-14.0,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,pts,8.5,over,betmgm,100.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.582,0.555,0.027,0.465,1.0,0.5,16.5,3.29,11.7,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.489,-1.14,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,pts,8.5,under,betmgm,-135.0,2026-12-25T14:55:04-05:00,31.2,9.86,0.418,0.445,0.027,0.535,1.0,0.574,-27.3,-6.27,-11.7,-4.0,PASS,no edge,,,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,reb,4.5,over,pinnacle,-123.0,2026-12-25T14:55:04-05:00,31.2,4.98,0.538,0.51,0.027,0.533,8.0,0.552,-2.5,-0.56,0.4,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Jake LaRavia,LAL,PHI,reb,4.5,under,fanduel,104.0,2026-12-25T14:55:04-05:00,31.2,4.98,0.462,0.49,0.027,0.469,8.0,0.49,-5.7,-1.11,-0.6,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Jamal Murray,DEN,GSW,ast,6.5,over,betonlineag,-114.0,2026-12-25T14:55:04-05:00,33.5,5.98,0.416,0.389,0.027,0.518,8.0,0.533,-21.9,-4.67,-10.2,-1.4,PASS,no edge,,,,0.0
+2026-12-25,Jamal Murray,DEN,GSW,ast,6.5,under,betrivers,105.0,2026-12-25T14:55:04-05:00,33.5,5.98,0.584,0.611,0.027,0.487,8.0,0.488,19.7,3.85,9.8,-0.1,BET,clears Rules §3 (model edge),0.512,2.46,model,0.5
+2026-12-25,Jamal Murray,DEN,GSW,pts,22.5,over,pinnacle,-131.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.593,0.566,0.027,0.536,1.0,0.567,4.5,1.03,5.6,-3.1,PASS,no edge,,,,0.0
+2026-12-25,Jamal Murray,DEN,GSW,pts,22.5,under,pinnacle,104.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.407,0.434,0.027,0.464,1.0,0.49,-16.9,-3.32,-5.6,-2.7,PASS,no edge,,,,0.0
+2026-12-25,Jamal Murray,DEN,GSW,pts,23.5,over,draftkings,-111.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.544,0.517,0.027,0.5,7.0,0.526,3.5,0.73,4.4,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Jamal Murray,DEN,GSW,pts,23.5,under,betrivers,-109.0,2026-12-25T14:55:04-05:00,33.5,24.57,0.456,0.483,0.027,0.5,7.0,0.522,-12.6,-2.63,-4.4,-2.2,PASS,no edge,,,,0.0
+2026-12-25,Jamal Murray,DEN,GSW,reb,4.5,over,fanatics,120.0,2026-12-25T14:55:04-05:00,33.5,4.41,0.457,0.43,0.027,0.437,8.0,0.455,0.5,0.1,2.0,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Jamal Murray,DEN,GSW,reb,4.5,under,betrivers,-129.0,2026-12-25T14:55:04-05:00,33.5,4.41,0.543,0.57,0.027,0.566,8.0,0.563,-3.6,-0.81,-2.3,0.3,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,ast,1.5,over,betrivers,-103.0,2026-12-25T14:55:04-05:00,27.4,1.81,0.524,0.497,0.027,0.487,4.0,0.507,3.4,0.68,3.8,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,ast,1.5,under,betmgm,-115.0,2026-12-25T14:55:04-05:00,27.4,1.81,0.476,0.503,0.027,0.518,4.0,0.535,-11.1,-2.37,-4.3,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,pts,15.5,over,betrivers,-110.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.39,0.363,0.027,0.51,7.0,0.524,-25.6,-5.36,-12.0,-1.4,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,pts,15.5,under,draftkings,-104.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.61,0.637,0.027,0.5,7.0,0.51,19.7,4.01,11.0,-1.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.54,2.99,,0.0
+2026-12-25,Jared McCain,OKC,MIN,pts,16.5,over,pinnacle,115.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.335,0.308,0.027,0.441,1.0,0.465,-27.9,-5.2,-10.6,-2.4,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,pts,16.5,under,pinnacle,-144.0,2026-12-25T14:55:04-05:00,27.4,13.95,0.665,0.692,0.027,0.559,1.0,0.59,12.7,2.99,10.6,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.597,0.66,,0.0
+2026-12-25,Jared McCain,OKC,MIN,reb,2.5,over,draftkings,-150.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.547,0.519,0.027,0.583,4.0,0.6,-8.9,-2.14,-3.7,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,reb,2.5,under,fanduel,128.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.453,0.481,0.027,0.422,4.0,0.439,3.4,0.59,3.2,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,reb,3.5,over,betrivers,125.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.372,0.345,0.027,0.411,1.0,0.444,-16.2,-2.88,-3.9,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Jared McCain,OKC,MIN,reb,3.5,under,betrivers,-175.0,2026-12-25T14:55:04-05:00,27.4,2.99,0.628,0.655,0.027,0.589,1.0,0.636,-1.4,-0.35,3.9,-4.8,PASS,no edge,,,,0.0
+2026-12-25,Jaylen Brown,PHI,LAL,ast,3.5,over,betrivers,120.0,2026-12-25T14:55:04-05:00,31.3,3.8,0.522,0.495,0.027,0.446,8.0,0.455,14.8,2.7,7.6,-0.9,WATCH,edge below the Rules §3 bar,0.453,-0.17,,0.0
+2026-12-25,Jaylen Brown,PHI,LAL,ast,3.5,under,betmgm,-140.0,2026-12-25T14:55:04-05:00,31.3,3.8,0.478,0.505,0.027,0.557,8.0,0.583,-18.1,-4.21,-7.9,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Jaylen Brown,PHI,LAL,pts,22.5,over,fanduel,100.0,2026-12-25T14:55:04-05:00,31.3,20.92,0.412,0.385,0.027,0.484,8.0,0.5,-17.6,-3.51,-7.2,-1.6,PASS,no edge,,,,0.0
+2026-12-25,Jaylen Brown,PHI,LAL,pts,22.5,under,pinnacle,-117.0,2026-12-25T14:55:04-05:00,31.3,20.92,0.588,0.615,0.027,0.518,8.0,0.539,9.0,1.94,6.9,-2.1,WATCH,edge below the Rules §3 bar,0.546,0.68,,0.0
+2026-12-25,Jaylen Brown,PHI,LAL,reb,5.5,over,pinnacle,-104.0,2026-12-25T14:55:04-05:00,31.3,5.78,0.51,0.482,0.027,0.498,8.0,0.51,-0.0,-0.01,1.2,-1.2,PASS,no edge,,,,0.0
+2026-12-25,Jaylen Brown,PHI,LAL,reb,5.5,under,betrivers,-108.0,2026-12-25T14:55:04-05:00,31.3,5.78,0.49,0.518,0.027,0.505,8.0,0.519,-5.5,-1.15,-1.4,-1.5,PASS,no edge,,,,0.0
+2026-12-25,Jaylen Clark,MIN,OKC,pts,8.5,over,fanatics,-110.0,2026-12-25T14:55:04-05:00,23.7,7.87,0.416,0.389,0.027,0.49,1.0,0.524,-20.6,-4.31,-7.4,-3.4,PASS,no edge,,,,0.0
+2026-12-25,Jaylen Clark,MIN,OKC,pts,8.5,under,fanatics,-120.0,2026-12-25T14:55:04-05:00,23.7,7.87,0.584,0.611,0.027,0.51,1.0,0.545,7.1,1.54,7.4,-3.5,WATCH,edge below the Rules §3 bar,0.536,-0.93,,0.0
+2026-12-25,Jaylen Clark,MIN,OKC,reb,3.5,over,fanatics,-125.0,2026-12-25T14:55:04-05:00,23.7,3.33,0.438,0.411,0.027,0.52,1.0,0.556,-21.1,-4.68,-8.2,-3.5,PASS,no edge,,,,0.0
+2026-12-25,Jaylen Clark,MIN,OKC,reb,3.5,under,fanatics,-105.0,2026-12-25T14:55:04-05:00,23.7,3.33,0.562,0.589,0.027,0.48,1.0,0.512,9.6,1.97,8.2,-3.2,WATCH,edge below the Rules §3 bar,0.502,-0.97,,0.0
+2026-12-25,Jonathan Kuminga,MIN,OKC,ast,2.5,over,betonlineag,144.0,2026-12-25T14:55:04-05:00,30.6,2.68,0.499,0.472,0.027,0.385,1.0,0.41,21.8,3.57,11.4,-2.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.402,-0.77,,0.0
+2026-12-25,Jonathan Kuminga,MIN,OKC,ast,2.5,under,betonlineag,-189.0,2026-12-25T14:55:04-05:00,30.6,2.68,0.501,0.528,0.027,0.615,1.0,0.654,-23.4,-6.12,-11.4,-3.9,PASS,no edge,,,,0.0
+2026-12-25,Jonathan Kuminga,MIN,OKC,pts,15.5,over,betonlineag,-119.0,2026-12-25T14:55:04-05:00,30.6,15.24,0.465,0.438,0.027,0.51,1.0,0.543,-14.5,-3.14,-4.5,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Jonathan Kuminga,MIN,OKC,pts,15.5,under,betonlineag,-109.0,2026-12-25T14:55:04-05:00,30.6,15.24,0.535,0.562,0.027,0.49,1.0,0.522,2.6,0.55,4.5,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Jonathan Kuminga,MIN,OKC,reb,5.5,over,betonlineag,-116.0,2026-12-25T14:55:04-05:00,30.6,5.62,0.49,0.463,0.027,0.505,1.0,0.537,-8.7,-1.88,-1.5,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Jonathan Kuminga,MIN,OKC,reb,5.5,under,betonlineag,-111.0,2026-12-25T14:55:04-05:00,30.6,5.62,0.51,0.537,0.027,0.495,1.0,0.526,-3.1,-0.65,1.5,-3.1,PASS,no edge,,,,0.0
+2026-12-25,Julian Strawther,DEN,GSW,pts,10.5,over,fanatics,-105.0,2026-12-25T14:55:04-05:00,15.4,8.01,0.303,0.276,0.027,0.48,1.0,0.512,-40.7,-8.35,-17.6,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Julian Strawther,DEN,GSW,pts,10.5,under,fanatics,-125.0,2026-12-25T14:55:04-05:00,15.4,8.01,0.697,0.724,0.027,0.52,1.0,0.556,25.4,5.64,17.6,-3.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.569,1.38,,0.0
+2026-12-25,Kenrich Williams,OKC,MIN,ast,1.5,over,betrivers,-121.0,2026-12-25T14:55:04-05:00,23.7,1.82,0.523,0.496,0.027,0.536,4.0,0.548,-4.4,-0.96,-1.2,-1.2,PASS,no edge,,,,0.0
+2026-12-25,Kenrich Williams,OKC,MIN,ast,1.5,under,draftkings,103.0,2026-12-25T14:55:04-05:00,23.7,1.82,0.477,0.504,0.027,0.467,4.0,0.493,-3.3,-0.64,0.9,-2.5,PASS,no edge,,,,0.0
+2026-12-25,Kenrich Williams,OKC,MIN,pts,9.5,over,pinnacle,104.0,2026-12-25T14:55:04-05:00,23.7,9.21,0.446,0.419,0.027,0.476,8.0,0.49,-9.0,-1.77,-3.0,-1.5,PASS,no edge,,,,0.0
+2026-12-25,Kenrich Williams,OKC,MIN,pts,9.5,under,betrivers,-121.0,2026-12-25T14:55:04-05:00,23.7,9.21,0.554,0.581,0.027,0.525,8.0,0.548,1.2,0.26,2.9,-2.2,PASS,no edge,,,,0.0
+2026-12-25,Kenrich Williams,OKC,MIN,reb,4.5,over,pinnacle,-107.0,2026-12-25T14:55:04-05:00,23.7,4.37,0.452,0.425,0.027,0.511,8.0,0.517,-12.6,-2.6,-5.9,-0.6,PASS,no edge,,,,0.0
+2026-12-25,Kenrich Williams,OKC,MIN,reb,4.5,under,betrivers,100.0,2026-12-25T14:55:04-05:00,23.7,4.37,0.548,0.575,0.027,0.492,8.0,0.5,9.6,1.92,5.6,-0.8,WATCH,edge below the Rules §3 bar,0.518,1.82,,0.0
+2026-12-25,Kentavious Caldwell-Pope,PHI,LAL,pts,5.5,over,fanatics,-105.0,2026-12-25T14:55:04-05:00,21.3,6.14,0.522,0.495,0.027,0.48,1.0,0.512,1.9,0.38,4.2,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Kentavious Caldwell-Pope,PHI,LAL,pts,5.5,under,fanatics,-125.0,2026-12-25T14:55:04-05:00,21.3,6.14,0.478,0.505,0.027,0.52,1.0,0.556,-13.9,-3.09,-4.2,-3.5,PASS,no edge,,,,0.0
+2026-12-25,Kris Dunn,DEN,GSW,ast,3.5,over,fanatics,-120.0,2026-12-25T14:55:04-05:00,25.1,3.71,0.506,0.478,0.027,0.51,1.0,0.545,-7.3,-1.59,-0.4,-3.5,PASS,no edge,,,,0.0
+2026-12-25,Kris Dunn,DEN,GSW,ast,3.5,under,fanatics,-110.0,2026-12-25T14:55:04-05:00,25.1,3.71,0.494,0.522,0.027,0.49,1.0,0.524,-5.6,-1.18,0.4,-3.4,PASS,no edge,,,,0.0
+2026-12-25,Kris Dunn,DEN,GSW,pts,5.5,over,fanduel,-108.0,2026-12-25T14:55:04-05:00,25.1,7.14,0.626,0.599,0.027,0.5,7.0,0.519,20.5,4.26,12.6,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.52,0.08,,0.0
+2026-12-25,Kris Dunn,DEN,GSW,pts,5.5,under,draftkings,-108.0,2026-12-25T14:55:04-05:00,25.1,7.14,0.374,0.401,0.027,0.502,7.0,0.519,-27.9,-5.8,-12.8,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Kris Dunn,DEN,GSW,reb,3.5,over,fanatics,115.0,2026-12-25T14:55:04-05:00,25.1,3.72,0.499,0.472,0.027,0.433,1.0,0.465,7.3,1.35,6.5,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Kris Dunn,DEN,GSW,reb,3.5,under,fanatics,-155.0,2026-12-25T14:55:04-05:00,25.1,3.72,0.501,0.528,0.027,0.567,1.0,0.608,-17.6,-4.27,-6.5,-4.1,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,ast,7.5,over,draftkings,102.0,2026-12-25T14:55:04-05:00,30.8,7.03,0.43,0.403,0.027,0.5,8.0,0.495,-13.1,-2.6,-7.0,0.5,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,ast,7.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,30.8,7.03,0.57,0.597,0.027,0.501,8.0,0.512,11.3,2.31,6.8,-1.1,WATCH,edge below the Rules §3 bar,0.529,1.71,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,pts,21.5,over,betrivers,-118.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.483,0.456,0.027,0.504,1.0,0.541,-10.7,-2.32,-2.1,-3.7,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,pts,21.5,under,betrivers,-114.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.517,0.544,0.027,0.496,1.0,0.533,-3.0,-0.64,2.1,-3.7,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,pts,22.5,over,draftkings,-109.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.436,0.409,0.027,0.5,7.0,0.522,-16.3,-3.4,-6.4,-2.2,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,pts,22.5,under,pinnacle,-112.0,2026-12-25T14:55:04-05:00,30.8,21.38,0.564,0.591,0.027,0.5,7.0,0.528,6.7,1.41,6.4,-2.8,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,reb,4.5,over,draftkings,-140.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.517,0.49,0.027,0.556,7.0,0.583,-11.3,-2.64,-3.8,-2.8,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,reb,4.5,under,fanduel,120.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.483,0.51,0.027,0.447,7.0,0.455,6.2,1.12,3.6,-0.8,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,reb,5.5,over,betrivers,118.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.385,0.358,0.027,0.426,1.0,0.459,-16.0,-2.94,-4.1,-3.3,PASS,no edge,,,,0.0
+2026-12-25,LaMelo Ball,MIN,OKC,reb,5.5,under,betrivers,-162.0,2026-12-25T14:55:04-05:00,30.8,4.83,0.615,0.642,0.027,0.574,1.0,0.618,-0.6,-0.14,4.1,-4.4,PASS,no edge,,,,0.0
+2026-12-25,LeBron James,PHI,LAL,ast,6.5,over,pinnacle,-153.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.442,0.414,0.027,0.587,2.0,0.605,-27.0,-6.52,-14.5,-1.8,PASS,no edge,,,,0.0
+2026-12-25,LeBron James,PHI,LAL,ast,6.5,under,betmgm,130.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.558,0.586,0.027,0.424,2.0,0.435,28.4,4.94,13.4,-1.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.459,2.37,,0.0
+2026-12-25,LeBron James,PHI,LAL,ast,7.5,over,draftkings,116.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.331,0.303,0.027,0.455,5.0,0.463,-28.6,-5.29,-12.5,-0.8,PASS,no edge,,,,0.0
+2026-12-25,LeBron James,PHI,LAL,ast,7.5,under,betrivers,-134.0,2026-12-25T14:55:04-05:00,32.6,6.19,0.669,0.697,0.027,0.554,5.0,0.573,16.9,3.87,11.5,-1.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.582,0.96,,0.0
+2026-12-25,LeBron James,PHI,LAL,pts,18.5,over,betrivers,-118.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.431,0.404,0.027,0.504,1.0,0.541,-20.4,-4.42,-7.3,-3.7,PASS,no edge,,,,0.0
+2026-12-25,LeBron James,PHI,LAL,pts,18.5,under,betrivers,-114.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.569,0.596,0.027,0.496,1.0,0.533,6.9,1.46,7.3,-3.7,PASS,no edge,,,,0.0
+2026-12-25,LeBron James,PHI,LAL,pts,19.5,over,pinnacle,-107.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.378,0.351,0.027,0.5,7.0,0.517,-26.9,-5.55,-12.2,-1.7,PASS,no edge,,,,0.0
+2026-12-25,LeBron James,PHI,LAL,pts,19.5,under,draftkings,-112.0,2026-12-25T14:55:04-05:00,32.6,17.48,0.622,0.649,0.027,0.5,7.0,0.528,17.7,3.74,12.2,-2.8,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.542,1.36,,0.0
+2026-12-25,LeBron James,PHI,LAL,reb,6.5,over,betrivers,100.0,2026-12-25T14:55:04-05:00,32.6,5.99,0.421,0.394,0.027,0.498,8.0,0.5,-15.7,-3.15,-7.7,-0.2,PASS,no edge,,,,0.0
+2026-12-25,LeBron James,PHI,LAL,reb,6.5,under,draftkings,-110.0,2026-12-25T14:55:04-05:00,32.6,5.99,0.579,0.606,0.027,0.507,8.0,0.524,10.5,2.2,7.2,-1.7,WATCH,edge below the Rules §3 bar,0.518,-0.59,,0.0
+2026-12-25,Matisse Thybulle,LAL,PHI,pts,5.5,over,betrivers,-137.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.646,0.619,0.027,0.539,1.0,0.578,11.8,2.72,10.7,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.566,-1.23,,0.0
+2026-12-25,Matisse Thybulle,LAL,PHI,pts,5.5,under,betrivers,102.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.354,0.381,0.027,0.461,1.0,0.495,-28.5,-5.65,-10.7,-3.4,PASS,no edge,,,,0.0
+2026-12-25,Matisse Thybulle,LAL,PHI,pts,6.5,over,draftkings,106.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.554,0.527,0.027,0.472,7.0,0.485,14.1,2.74,8.2,-1.4,WATCH,edge below the Rules §3 bar,0.488,0.24,,0.0
+2026-12-25,Matisse Thybulle,LAL,PHI,pts,6.5,under,espnbet,-125.0,2026-12-25T14:55:04-05:00,22.9,7.54,0.446,0.473,0.027,0.529,7.0,0.556,-19.7,-4.38,-8.3,-2.7,PASS,no edge,,,,0.0
+2026-12-25,Matisse Thybulle,LAL,PHI,reb,2.5,over,betmgm,-115.0,2026-12-25T14:55:04-05:00,22.9,2.69,0.487,0.46,0.027,0.509,4.0,0.535,-8.9,-1.91,-2.1,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Matisse Thybulle,LAL,PHI,reb,2.5,under,draftkings,-103.0,2026-12-25T14:55:04-05:00,22.9,2.69,0.513,0.54,0.027,0.494,4.0,0.507,1.1,0.22,1.9,-1.3,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,ast,8.5,over,draftkings,-145.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.561,0.534,0.027,0.554,1.0,0.592,-5.2,-1.23,0.7,-3.8,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,ast,8.5,under,draftkings,110.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.439,0.466,0.027,0.446,1.0,0.476,-7.8,-1.49,-0.7,-3.0,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,ast,9.5,over,pinnacle,117.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.455,0.428,0.027,0.446,7.0,0.461,-1.2,-0.22,0.9,-1.5,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,ast,9.5,under,fanduel,-140.0,2026-12-25T14:55:04-05:00,33.7,9.19,0.545,0.572,0.027,0.556,7.0,0.583,-6.6,-1.55,-1.2,-2.7,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,pts,24.5,over,betonlineag,-103.0,2026-12-25T14:55:04-05:00,33.7,23.98,0.472,0.444,0.027,0.48,8.0,0.507,-7.0,-1.43,-0.9,-2.7,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,pts,24.5,under,betrivers,-106.0,2026-12-25T14:55:04-05:00,33.7,23.98,0.528,0.556,0.027,0.52,8.0,0.515,2.7,0.55,0.8,0.6,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,reb,10.5,over,betrivers,-118.0,2026-12-25T14:55:04-05:00,33.7,10.47,0.482,0.455,0.027,0.545,8.0,0.541,-10.9,-2.35,-6.2,0.3,PASS,no edge,,,,0.0
+2026-12-25,Nikola Jokić,DEN,GSW,reb,10.5,under,draftkings,107.0,2026-12-25T14:55:04-05:00,33.7,10.47,0.518,0.545,0.027,0.457,8.0,0.483,7.1,1.38,6.1,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,ast,3.5,over,pinnacle,-141.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.414,0.387,0.027,0.567,6.0,0.585,-29.2,-6.84,-15.3,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,ast,3.5,under,draftkings,127.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.586,0.613,0.027,0.435,6.0,0.441,33.0,5.82,15.1,-0.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.466,2.58,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,ast,4.5,over,betrivers,128.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.277,0.25,0.027,0.422,1.0,0.439,-36.8,-6.46,-14.5,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,ast,4.5,under,fanatics,-165.0,2026-12-25T14:55:04-05:00,28.8,3.2,0.723,0.75,0.027,0.592,1.0,0.623,16.1,4.01,13.1,-3.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.635,1.26,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,pts,17.5,over,betonlineag,-114.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.3,0.273,0.027,0.515,7.0,0.533,-43.7,-9.31,-21.4,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,pts,17.5,under,betmgm,100.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.7,0.727,0.027,0.49,7.0,0.5,40.0,8.0,21.0,-1.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.54,4.0,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,pts,18.5,over,betrivers,-112.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.259,0.231,0.027,0.49,1.0,0.528,-51.0,-10.79,-23.2,-3.8,PASS,no edge,,,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,pts,18.5,under,betrivers,-122.0,2026-12-25T14:55:04-05:00,28.8,14.02,0.741,0.769,0.027,0.51,1.0,0.55,34.9,7.67,23.2,-4.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.57,2.02,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,reb,3.5,over,betmgm,-135.0,2026-12-25T14:55:04-05:00,28.8,3.36,0.439,0.412,0.027,0.56,8.0,0.574,-23.6,-5.42,-12.1,-1.5,PASS,no edge,,,,0.0
+2026-12-25,Quentin Grimes,LAL,PHI,reb,3.5,under,betrivers,115.0,2026-12-25T14:55:04-05:00,28.8,3.36,0.561,0.588,0.027,0.445,8.0,0.465,20.6,3.83,11.6,-2.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.477,1.18,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,ast,1.5,over,betrivers,-165.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.646,0.619,0.027,0.615,3.0,0.623,3.8,0.95,3.2,-0.8,PASS,no edge,,,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,ast,1.5,under,draftkings,145.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.354,0.381,0.027,0.398,3.0,0.408,-13.4,-2.18,-4.5,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,ast,2.5,over,betmgm,140.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.428,0.401,0.027,0.389,1.0,0.417,2.8,0.47,4.0,-2.8,PASS,no edge,,,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,ast,2.5,under,betmgm,-190.0,2026-12-25T14:55:04-05:00,32.8,2.35,0.572,0.599,0.027,0.611,1.0,0.655,-12.8,-3.35,-4.0,-4.4,PASS,no edge,,,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,pts,10.5,over,pinnacle,-104.0,2026-12-25T14:55:04-05:00,32.8,11.94,0.585,0.558,0.027,0.506,8.0,0.51,14.8,3.03,8.0,-0.4,WATCH,edge below the Rules §3 bar,0.515,0.56,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,pts,10.5,under,draftkings,-106.0,2026-12-25T14:55:04-05:00,32.8,11.94,0.415,0.442,0.027,0.498,8.0,0.515,-19.4,-4.0,-8.4,-1.6,PASS,no edge,,,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,reb,11.5,over,fanduel,-104.0,2026-12-25T14:55:04-05:00,32.8,11.01,0.449,0.422,0.027,0.486,8.0,0.51,-11.9,-2.43,-3.7,-2.4,PASS,no edge,,,,0.0
+2026-12-25,Rudy Gobert,MIN,OKC,reb,11.5,under,draftkings,-117.0,2026-12-25T14:55:04-05:00,32.8,11.01,0.551,0.578,0.027,0.518,8.0,0.539,2.2,0.47,3.3,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Rui Hachimura,DEN,GSW,pts,13.5,over,pinnacle,-109.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.448,0.421,0.027,0.52,5.0,0.522,-14.0,-2.92,-7.2,-0.1,PASS,no edge,,,,0.0
+2026-12-25,Rui Hachimura,DEN,GSW,pts,13.5,under,williamhill_us,-104.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.552,0.579,0.027,0.492,5.0,0.51,8.2,1.67,6.0,-1.8,WATCH,edge below the Rules §3 bar,0.511,0.16,,0.0
+2026-12-25,Rui Hachimura,DEN,GSW,pts,14.5,over,fanduel,100.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.388,0.36,0.027,0.473,2.0,0.5,-22.5,-4.5,-8.6,-2.7,PASS,no edge,,,,0.0
+2026-12-25,Rui Hachimura,DEN,GSW,pts,14.5,under,betrivers,-129.0,2026-12-25T14:55:04-05:00,27.8,12.97,0.612,0.64,0.027,0.531,2.0,0.563,8.7,1.97,8.1,-3.2,WATCH,edge below the Rules §3 bar,0.551,-1.22,,0.0
+2026-12-25,Rui Hachimura,DEN,GSW,reb,5.5,over,pinnacle,111.0,2026-12-25T14:55:04-05:00,27.8,4.77,0.375,0.348,0.027,0.469,8.0,0.474,-20.9,-3.96,-9.4,-0.5,PASS,no edge,,,,0.0
+2026-12-25,Rui Hachimura,DEN,GSW,reb,5.5,under,betmgm,-125.0,2026-12-25T14:55:04-05:00,27.8,4.77,0.625,0.652,0.027,0.535,8.0,0.556,12.5,2.78,9.1,-2.1,WATCH,edge below the Rules §3 bar,0.569,1.34,,0.0
+2026-12-25,Sandro Mamukelashvili,LAL,PHI,pts,7.5,over,fanatics,-120.0,2026-12-25T14:55:04-05:00,21.8,10.35,0.691,0.664,0.027,0.52,1.0,0.545,26.7,5.83,17.1,-2.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.549,0.32,,0.0
+2026-12-25,Sandro Mamukelashvili,LAL,PHI,pts,7.5,under,espnbet,-105.0,2026-12-25T14:55:04-05:00,21.8,10.35,0.309,0.336,0.027,0.49,1.0,0.512,-39.7,-8.13,-18.1,-2.2,PASS,no edge,,,,0.0
+2026-12-25,Sandro Mamukelashvili,LAL,PHI,reb,4.5,over,fanatics,110.0,2026-12-25T14:55:04-05:00,21.8,4.42,0.455,0.428,0.027,0.442,1.0,0.476,-4.3,-0.83,1.3,-3.4,PASS,no edge,,,,0.0
+2026-12-25,Sandro Mamukelashvili,LAL,PHI,reb,4.5,under,fanatics,-150.0,2026-12-25T14:55:04-05:00,21.8,4.42,0.545,0.572,0.027,0.558,1.0,0.6,-9.2,-2.22,-1.3,-4.2,PASS,no edge,,,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,ast,4.5,over,draftkings,-157.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.654,0.627,0.027,0.572,1.0,0.611,7.1,1.73,8.2,-3.9,WATCH,edge below the Rules §3 bar,0.582,-2.93,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,ast,4.5,under,draftkings,119.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.346,0.373,0.027,0.428,1.0,0.457,-24.2,-4.43,-8.2,-2.9,PASS,no edge,,,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,ast,5.5,over,betmgm,115.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.515,0.488,0.027,0.442,7.0,0.465,10.8,2.0,7.3,-2.3,WATCH,edge below the Rules §3 bar,0.452,-1.35,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,ast,5.5,under,pinnacle,-141.0,2026-12-25T14:55:04-05:00,34.8,5.75,0.485,0.512,0.027,0.559,7.0,0.585,-17.1,-4.01,-7.4,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,pts,31.5,over,pinnacle,-108.0,2026-12-25T14:55:04-05:00,34.8,29.48,0.414,0.387,0.027,0.51,8.0,0.519,-20.2,-4.19,-9.6,-0.9,PASS,no edge,,,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,pts,31.5,under,fanatics,100.0,2026-12-25T14:55:04-05:00,34.8,29.48,0.586,0.613,0.027,0.491,8.0,0.5,17.1,3.42,9.5,-0.9,BET,clears Rules §3 (model edge),0.526,2.56,model,0.5
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,reb,3.5,over,fanatics,-150.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.601,0.574,0.027,0.583,3.0,0.6,0.1,0.03,1.7,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,reb,3.5,under,williamhill_us,125.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.399,0.426,0.027,0.428,3.0,0.444,-10.2,-1.81,-2.9,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,reb,4.5,over,pinnacle,135.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.45,0.422,0.027,0.413,4.0,0.426,5.6,0.96,3.7,-1.3,PASS,no edge,,,,0.0
+2026-12-25,Shai Gilgeous-Alexander,OKC,MIN,reb,4.5,under,betrivers,-139.0,2026-12-25T14:55:04-05:00,34.8,4.37,0.55,0.578,0.027,0.592,4.0,0.582,-5.4,-1.24,-4.2,1.1,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,ast,4.5,over,pinnacle,114.0,2026-12-25T14:55:04-05:00,30.0,4.38,0.453,0.425,0.027,0.458,8.0,0.467,-3.1,-0.59,-0.5,-0.9,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,ast,4.5,under,betmgm,-125.0,2026-12-25T14:55:04-05:00,30.0,4.38,0.547,0.575,0.027,0.544,8.0,0.556,-1.5,-0.33,0.3,-1.1,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,pts,26.5,over,pinnacle,-113.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.478,0.451,0.027,0.52,4.0,0.531,-9.8,-2.09,-4.2,-1.0,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,pts,26.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.522,0.549,0.027,0.485,4.0,0.512,1.8,0.38,3.6,-2.7,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,pts,27.5,over,betonlineag,-102.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.442,0.415,0.027,0.48,3.0,0.505,-12.4,-2.5,-3.8,-2.5,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,pts,27.5,under,draftkings,-123.0,2026-12-25T14:55:04-05:00,30.0,26.06,0.558,0.585,0.027,0.524,3.0,0.552,1.1,0.24,3.4,-2.7,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,reb,3.5,over,pinnacle,-119.0,2026-12-25T14:55:04-05:00,30.0,3.98,0.537,0.509,0.027,0.535,8.0,0.543,-1.3,-0.27,0.1,-0.8,PASS,no edge,,,,0.0
+2026-12-25,Stephen Curry,GSW,DEN,reb,3.5,under,betmgm,105.0,2026-12-25T14:55:04-05:00,30.0,3.98,0.463,0.491,0.027,0.469,8.0,0.488,-5.0,-0.97,-0.6,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,pts,9.5,over,betrivers,-121.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.467,0.44,0.027,0.509,1.0,0.548,-14.6,-3.21,-4.2,-3.9,PASS,no edge,,,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,pts,9.5,under,betrivers,-112.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.533,0.56,0.027,0.491,1.0,0.528,0.8,0.17,4.2,-3.7,PASS,no edge,,,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,pts,10.5,over,fanatics,100.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.394,0.367,0.027,0.485,5.0,0.5,-21.2,-4.24,-9.1,-1.5,PASS,no edge,,,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,pts,10.5,under,betmgm,-115.0,2026-12-25T14:55:04-05:00,23.9,9.43,0.606,0.633,0.027,0.516,5.0,0.535,13.3,2.85,9.0,-1.8,WATCH,edge below the Rules §3 bar,0.546,1.16,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,reb,5.5,over,fanatics,-150.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.448,0.421,0.027,0.558,1.0,0.6,-25.3,-6.08,-11.0,-4.2,PASS,no edge,,,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,reb,5.5,under,fanatics,110.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.552,0.579,0.027,0.442,1.0,0.476,15.9,3.04,11.0,-3.4,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.465,-1.16,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,reb,6.5,over,draftkings,109.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.338,0.31,0.027,0.474,4.0,0.478,-29.5,-5.64,-13.7,-0.4,PASS,no edge,,,,0.0
+2026-12-25,Trey Lyles,MIN,OKC,reb,6.5,under,espnbet,-120.0,2026-12-25T14:55:04-05:00,23.9,5.31,0.662,0.69,0.027,0.54,4.0,0.545,21.5,4.68,12.2,-0.5,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.569,2.39,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,ast,4.5,over,betrivers,-122.0,2026-12-25T14:55:04-05:00,34.6,4.94,0.544,0.517,0.027,0.543,8.0,0.55,-1.0,-0.22,0.1,-0.7,PASS,no edge,,,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,ast,4.5,under,betmgm,110.0,2026-12-25T14:55:04-05:00,34.6,4.94,0.456,0.483,0.027,0.462,8.0,0.476,-4.3,-0.81,-0.6,-1.5,PASS,no edge,,,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,pts,24.5,over,betrivers,-124.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.368,0.341,0.027,0.52,2.0,0.554,-33.5,-7.41,-15.2,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,pts,24.5,under,betmgm,-105.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.632,0.659,0.027,0.482,2.0,0.512,23.3,4.78,14.9,-3.0,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.536,2.38,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,pts,25.5,over,pinnacle,-101.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.328,0.3,0.027,0.485,5.0,0.502,-34.8,-6.99,-15.8,-1.7,PASS,no edge,,,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,pts,25.5,under,draftkings,-120.0,2026-12-25T14:55:04-05:00,34.6,21.93,0.672,0.7,0.027,0.519,5.0,0.545,23.3,5.08,15.4,-2.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.576,3.08,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,reb,3.5,over,pinnacle,110.0,2026-12-25T14:55:04-05:00,34.6,3.57,0.478,0.451,0.027,0.465,8.0,0.476,0.5,0.09,1.3,-1.1,PASS,no edge,,,,0.0
+2026-12-25,Tyrese Maxey,PHI,LAL,reb,3.5,under,betrivers,-121.0,2026-12-25T14:55:04-05:00,34.6,3.57,0.522,0.549,0.027,0.537,8.0,0.548,-4.7,-1.04,-1.5,-1.1,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,ast,3.5,over,fanduel,-160.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.578,0.551,0.027,0.581,6.0,0.615,-6.1,-1.49,-0.3,-3.4,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,ast,3.5,under,pinnacle,139.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.422,0.449,0.027,0.421,6.0,0.418,0.8,0.14,0.1,0.3,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,ast,4.5,over,betrivers,125.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.415,0.388,0.027,0.417,1.0,0.444,-6.5,-1.16,-0.1,-2.8,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,ast,4.5,under,betmgm,-165.0,2026-12-25T14:55:04-05:00,34.0,4.13,0.585,0.612,0.027,0.589,1.0,0.623,-6.1,-1.52,-0.4,-3.4,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,pts,12.5,over,draftkings,-113.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.54,0.513,0.027,0.516,7.0,0.531,1.9,0.4,2.4,-1.4,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,pts,12.5,under,fanduel,102.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.46,0.487,0.027,0.49,7.0,0.495,-7.2,-1.42,-3.0,-0.5,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,pts,13.5,over,espnbet,-105.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.472,0.445,0.027,0.48,1.0,0.512,-7.8,-1.59,-0.7,-3.2,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,pts,13.5,under,espnbet,-125.0,2026-12-25T14:55:04-05:00,34.0,13.39,0.528,0.555,0.027,0.52,1.0,0.556,-5.0,-1.12,0.7,-3.5,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,reb,5.5,over,pinnacle,103.0,2026-12-25T14:55:04-05:00,34.0,5.35,0.453,0.426,0.027,0.481,8.0,0.493,-8.0,-1.59,-2.8,-1.1,PASS,no edge,,,,0.0
+2026-12-25,VJ Edgecombe,PHI,LAL,reb,5.5,under,espnbet,-120.0,2026-12-25T14:55:04-05:00,34.0,5.35,0.547,0.574,0.027,0.52,8.0,0.545,0.3,0.06,2.7,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,ast,2.5,over,betonlineag,117.0,2026-12-25T14:55:04-05:00,31.4,2.45,0.449,0.422,0.027,0.434,4.0,0.461,-2.5,-0.47,1.5,-2.6,PASS,no edge,,,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,ast,2.5,under,espnbet,-150.0,2026-12-25T14:55:04-05:00,31.4,2.45,0.551,0.578,0.027,0.567,4.0,0.6,-8.2,-1.97,-1.6,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,pts,11.5,over,betrivers,-130.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.638,0.611,0.027,0.525,1.0,0.565,12.8,2.9,11.3,-4.1,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.561,-0.43,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,pts,11.5,under,betrivers,-105.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.362,0.389,0.027,0.475,1.0,0.512,-29.3,-6.0,-11.3,-3.7,PASS,no edge,,,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,pts,12.5,over,pinnacle,-111.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.569,0.542,0.027,0.518,7.0,0.526,8.3,1.74,5.1,-0.8,WATCH,edge below the Rules §3 bar,0.534,0.78,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,pts,12.5,under,draftkings,-103.0,2026-12-25T14:55:04-05:00,31.4,13.8,0.431,0.458,0.027,0.49,7.0,0.507,-15.2,-3.07,-5.9,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,reb,11.5,over,fanduel,-120.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.377,0.35,0.027,0.513,7.0,0.545,-30.8,-6.72,-13.6,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,reb,11.5,under,pinnacle,-101.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.623,0.65,0.027,0.487,7.0,0.502,23.9,4.8,13.6,-1.6,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.52,1.78,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,reb,12.5,over,betrivers,102.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.303,0.276,0.027,0.461,1.0,0.495,-38.8,-7.67,-15.8,-3.4,PASS,no edge,,,,0.0
+2026-12-25,Walker Kessler,LAL,PHI,reb,12.5,under,betrivers,-137.0,2026-12-25T14:55:04-05:00,31.4,10.17,0.697,0.724,0.027,0.539,1.0,0.578,20.5,4.75,15.8,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.585,0.71,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,ast,3.5,over,pinnacle,-167.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.606,0.579,0.027,0.592,1.0,0.625,-3.1,-0.77,1.4,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,ast,3.5,under,pinnacle,132.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.394,0.421,0.027,0.408,1.0,0.431,-8.7,-1.49,-1.4,-2.3,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,ast,4.5,over,draftkings,124.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.449,0.422,0.027,0.425,7.0,0.446,0.7,0.12,2.4,-2.2,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,ast,4.5,under,fanatics,-155.0,2026-12-25T14:55:04-05:00,32.6,4.33,0.551,0.578,0.027,0.575,7.0,0.608,-9.4,-2.29,-2.4,-3.3,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,pts,19.5,over,pinnacle,101.0,2026-12-25T14:55:04-05:00,32.6,17.98,0.403,0.376,0.027,0.48,8.0,0.498,-19.1,-3.79,-7.7,-1.8,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,pts,19.5,under,williamhill_us,-118.0,2026-12-25T14:55:04-05:00,32.6,17.98,0.597,0.625,0.027,0.52,8.0,0.541,10.4,2.24,7.7,-2.1,WATCH,edge below the Rules §3 bar,0.547,0.58,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,reb,6.5,over,fanatics,-150.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.558,0.531,0.027,0.558,1.0,0.6,-6.9,-1.66,0.1,-4.2,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,reb,6.5,under,fanatics,110.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.442,0.469,0.027,0.442,1.0,0.476,-7.3,-1.38,-0.1,-3.4,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,reb,7.5,over,pinnacle,117.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.442,0.414,0.027,0.454,7.0,0.461,-4.2,-0.77,-1.3,-0.7,PASS,no edge,,,,0.0
+2026-12-25,Yaxel Lendeborg,GSW,DEN,reb,7.5,under,williamhill_us,-139.0,2026-12-25T14:55:04-05:00,32.6,7.17,0.558,0.586,0.027,0.55,7.0,0.582,-4.0,-0.93,0.9,-3.2,PASS,no edge,,,,0.0
+2026-12-25,Ziaire Williams,LAL,PHI,pts,7.5,over,betrivers,-121.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.766,0.739,0.027,0.509,1.0,0.548,39.9,8.74,25.7,-3.9,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.573,2.51,,0.0
+2026-12-25,Ziaire Williams,LAL,PHI,pts,7.5,under,betrivers,-112.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.234,0.261,0.027,0.491,1.0,0.528,-55.7,-11.77,-25.7,-3.7,PASS,no edge,,,,0.0
+2026-12-25,Ziaire Williams,LAL,PHI,pts,8.5,over,pinnacle,109.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.695,0.668,0.027,0.471,7.0,0.478,45.3,8.67,22.4,-0.7,WATCH,"model-market gap >10 pts: likely missing info, investigate",0.526,4.74,,0.0
+2026-12-25,Ziaire Williams,LAL,PHI,pts,8.5,under,draftkings,-125.0,2026-12-25T14:55:04-05:00,25.3,11.49,0.305,0.332,0.027,0.535,7.0,0.556,-45.1,-10.03,-23.0,-2.1,PASS,no edge,,,,0.0
+2026-12-25,Ziaire Williams,LAL,PHI,reb,2.5,over,betrivers,-141.0,2026-12-25T14:55:04-05:00,25.3,2.98,0.546,0.519,0.027,0.585,4.0,0.585,-6.7,-1.56,-3.9,-0.0,PASS,no edge,,,,0.0
+2026-12-25,Ziaire Williams,LAL,PHI,reb,2.5,under,betmgm,130.0,2026-12-25T14:55:04-05:00,25.3,2.98,0.454,0.481,0.027,0.426,4.0,0.435,4.4,0.76,2.8,-0.8,PASS,no edge,,,,0.0
