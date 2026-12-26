@@ -16,6 +16,8 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **NFL rush attempts can't go in an SGP/SGPx** (12/19).
 - A boost on a regular cross-game parlay beats an SGP boost of the same size (no same-game price cut).
 
+- **NBA 25% SGP(X) boost (ID W5WKRZ, 12/26 terms):** one token, 12/26/2026 NBA SGP or SGPx only, 3+ legs, total odds +100 or longer, max $10, profit only, select token before placing, expires at the end of the last 12/26 game.
+
 ## Live and time-window boosts (DK)
 - **NBA Live Game Leader 30% (12/23 terms):** live "Game Leaders" markets only (Most Points / Threes / Rebounds / Assists / PRA), **singles only**, odds **-200 or longer**, max $10 wager, profit boost. Ties settle by **dead heat** (split payout). Price with `engine/live_leaders.py` using **live** lines (`nbalive:` tag), never pregame stats alone. Best timing: halftime.
 - **NBA After Dark 20% (12/23 terms):** singles / parlays / SGP / SGPx on games tipping **after 8 PM ET**, every leg -200 or longer, max $10, prematch or live.

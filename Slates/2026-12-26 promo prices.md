@@ -12,3 +12,14 @@ raw +575 boosted +748 EV 17.3% unboosted -6.5% stake 1.1
 raw +604 boosted +785 EV 22.6% unboosted -2.5% stake 1.36
 
 Backup: swap NAW for Donovan Clingan U10.5 pts -113 (same-game pair becomes POR), min raw about +527.
+
+# 12:30 ET update (odds 12:28, alts 12:29, injury report 12:15) - SUGGESTED, NOT PLACED
+Balance 95.33 (user), unchanged. Davis + K. George now OUT for WAS; Dybantsa books moved 17.5 -> 19.5/20.5 while Pick6 discount stayed 15.5.
+Fair P(MORE) on Pick6 discounts (alt ladders less vig): Dybantsa 15.5 .74, Randle 18.5 .69, Avdija 20.5 .68, Booker 25.5 .67, Siakam 19.5 .665, Coward 16.5 .655, NAW 19.5 .645, Miller 19.5 .62.
+1.3x: Powell LESS 22.5 .535 is best; others about .49-.54.
+Pick6 2-picks (assume 3x base, partner 1x):
+- $2 Dybantsa MORE 15.5 pts + Suggs MORE 16.5 pts (.53)
+- $2 Dybantsa MORE 15.5 pts + Flagg LESS 30.5 pts (.535)
+- $2 Dybantsa MORE 15.5 pts + Clingan MORE 10.5 reb (.526)
+- $2 optional Avdija MORE 20.5 pts + Trae Young MORE 18.5 pts (.528)
+25% SGPx (id W5WKRZ), hold to ~5:45 re-pull: Flagg U8.5 ast +103 + M. Bridges U1.5 3PM +137 + Queen U6.5 reb -123. p .118, breakeven raw +598, take +650 or longer, ~$0.80 at +700. Rule-7 pick swapped Bridges for Gafford O12.5 pts; rejected because Flagg assists and Gafford points work against each other.
