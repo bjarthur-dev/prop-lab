@@ -1,4 +1,4 @@
-# 12/26 card v1 (built 13:50 ET, odds 13:43, injuries 12:30)
+# 12/26 card v1 (built 13:52 ET, odds 13:43, alts 13:41, pick6 13:42, injuries 13:30)
 
 ## Pick6 (engine/pick6_promo_nba.py)
 ```
@@ -50,7 +50,7 @@ CHECK BEFORE PLACING: each partner shows 1.0x on the app (if 0.8x/0.9x, tell the
 
 ## 25% SGPx W5WKRZ (engine/parlay_builder.py --sgpx)
 ```
-INJURY REPORT: 2026-12-26T12:30-05:00 (Out/Doubtful/Questionable excluded)
+INJURY REPORT: 2026-12-26T13:30-05:00 (Out/Doubtful/Questionable excluded)
 NOTE: same-game pair = opposing teams; hit prob assumes independence
 SLIP:
 1. Kelly Oubre Jr. | points | 12.5 | under | DK +101 | fair 0.502 | books 7 | game Indiana Pacers@Utah Jazz
