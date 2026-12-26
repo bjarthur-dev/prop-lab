@@ -1,0 +1,519 @@
+game,player,team,stat,line,side,books,raw_p,adj_p,dk,dk_value,tier,teammate_out
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,assists,2.5,MORE,6,0.513,0.513,-117.0,0.951,B,False
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,assists,2.5,LESS,6,0.487,0.487,-113.0,0.918,B,False
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,assists,4.5,MORE,8,0.421,0.421,113.0,0.897,A?,True
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,assists,4.5,LESS,8,0.579,0.579,-149.0,0.968,A?,True
+Detroit Pistons@Chicago Bulls,Ausar Thompson,DET,assists,5.5,MORE,9,0.485,0.485,-111.0,0.921,A?,False
+Detroit Pistons@Chicago Bulls,Ausar Thompson,DET,assists,5.5,LESS,9,0.515,0.515,-119.0,0.948,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brandon Ingram,LAC,assists,3.5,MORE,9,0.512,0.512,-125.0,0.921,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brandon Ingram,LAC,assists,3.5,LESS,9,0.488,0.488,-105.0,0.953,A?,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,assists,3.5,MORE,7,0.48,0.48,-103.0,0.945,A?,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,assists,3.5,LESS,7,0.52,0.52,-127.0,0.93,A?,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,assists,2.5,MORE,5,0.395,0.395,128.0,0.901,C,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,assists,2.5,LESS,5,0.605,0.605,-169.0,0.963,C,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,assists,3.5,MORE,5,0.423,0.423,,,C,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,assists,3.5,LESS,5,0.577,0.577,,,C,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,assists,6.5,MORE,7,0.549,0.549,-126.0,0.985,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,assists,6.5,LESS,7,0.451,0.451,-104.0,0.884,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,assists,3.5,MORE,6,0.434,0.434,115.0,0.934,B,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,assists,3.5,LESS,6,0.566,0.566,-151.0,0.94,B,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,assists,3.5,MORE,7,0.449,0.449,115.0,0.965,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,assists,3.5,LESS,7,0.551,0.551,-152.0,0.914,A?,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,assists,8.5,MORE,9,0.491,0.491,-111.0,0.934,A?,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,assists,8.5,LESS,9,0.509,0.509,-119.0,0.936,A?,False
+Phoenix Suns@Dallas Mavericks,Daniel Gafford,DAL,assists,2.5,MORE,5,0.438,0.438,116.0,0.947,C,False
+Phoenix Suns@Dallas Mavericks,Daniel Gafford,DAL,assists,2.5,LESS,5,0.562,0.562,-153.0,0.929,C,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,assists,4.5,MORE,8,0.549,0.549,-136.0,0.953,A?,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,assists,4.5,LESS,8,0.451,0.451,104.0,0.919,A?,False
+New Orleans Pelicans@Brooklyn Nets,Day'Ron Sharpe,BKN,assists,3.5,MORE,7,0.469,0.469,-101.0,0.934,A?,False
+New Orleans Pelicans@Brooklyn Nets,Day'Ron Sharpe,BKN,assists,3.5,LESS,7,0.531,0.531,-130.0,0.939,A?,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,assists,4.5,MORE,5,0.425,0.425,,,C,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,assists,4.5,LESS,5,0.575,0.575,,,C,False
+Charlotte Hornets@Atlanta Hawks,Dennis Schroder,CHA,assists,4.5,MORE,8,0.532,0.532,-135.0,0.926,A?,False
+Charlotte Hornets@Atlanta Hawks,Dennis Schroder,CHA,assists,4.5,LESS,8,0.468,0.468,102.0,0.945,A?,False
+New Orleans Pelicans@Brooklyn Nets,Derik Queen,NOP,assists,2.5,MORE,5,0.442,0.442,111.0,0.932,C,False
+New Orleans Pelicans@Brooklyn Nets,Derik Queen,NOP,assists,2.5,LESS,5,0.558,0.558,-146.0,0.941,C,False
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,assists,4.5,MORE,8,0.557,0.557,-147.0,0.935,A?,False
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,assists,4.5,LESS,8,0.443,0.443,111.0,0.935,A?,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,assists,2.5,MORE,5,0.451,0.451,109.0,0.943,C,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,assists,2.5,LESS,5,0.549,0.549,-143.0,0.932,C,False
+Charlotte Hornets@Atlanta Hawks,Dyson Daniels,ATL,assists,6.5,MORE,8,0.469,0.469,-103.0,0.925,A?,False
+Charlotte Hornets@Atlanta Hawks,Dyson Daniels,ATL,assists,6.5,LESS,8,0.531,0.531,-128.0,0.945,A?,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,assists,2.5,MORE,6,0.505,0.505,-119.0,0.93,B,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,assists,2.5,LESS,6,0.495,0.495,-111.0,0.94,B,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,assists,5.5,MORE,5,0.562,0.562,-150.0,0.936,C,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,assists,5.5,LESS,5,0.438,0.438,114.0,0.938,C,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,assists,3.5,MORE,7,0.574,0.574,-155.0,0.945,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,assists,3.5,LESS,7,0.426,0.426,118.0,0.928,A?,False
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,assists,5.5,MORE,9,0.518,0.518,-124.0,0.936,A?,True
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,assists,5.5,LESS,9,0.482,0.482,-106.0,0.936,A?,True
+Toronto Raptors@Orlando Magic,Jamal Shead,TOR,assists,5.5,MORE,9,0.521,0.521,-126.0,0.934,A?,False
+Toronto Raptors@Orlando Magic,Jamal Shead,TOR,assists,5.5,LESS,9,0.479,0.479,-104.0,0.94,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,assists,5.5,MORE,9,0.492,0.492,-107.0,0.951,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,assists,5.5,LESS,9,0.508,0.508,-123.0,0.922,A?,False
+Detroit Pistons@Chicago Bulls,Josh Giddey,CHI,assists,7.5,MORE,7,0.537,0.537,-122.0,0.977,A?,False
+Detroit Pistons@Chicago Bulls,Josh Giddey,CHI,assists,7.5,LESS,7,0.463,0.463,-108.0,0.892,A?,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,assists,4.5,MORE,8,0.445,0.445,117.0,0.965,A?,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,assists,4.5,LESS,8,0.555,0.555,-154.0,0.916,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,assists,2.5,MORE,5,0.577,0.577,-164.0,0.929,C,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,assists,2.5,LESS,5,0.423,0.423,124.0,0.948,C,False
+Detroit Pistons@Chicago Bulls,Kevin Huerter,DET,assists,3.5,MORE,6,0.427,0.427,117.0,0.926,B,False
+Detroit Pistons@Chicago Bulls,Kevin Huerter,DET,assists,3.5,LESS,6,0.573,0.573,-155.0,0.943,B,False
+Toronto Raptors@Orlando Magic,Kevin Porter Jr.,ORL,assists,2.5,MORE,5,0.536,0.536,-119.0,0.987,C,True
+Toronto Raptors@Orlando Magic,Kevin Porter Jr.,ORL,assists,2.5,LESS,5,0.464,0.464,-110.0,0.886,C,True
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,assists,7.5,MORE,9,0.496,0.496,-132.0,0.872,A?,False
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,assists,7.5,LESS,9,0.504,0.504,100.0,1.008,A?,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,assists,6.5,MORE,5,0.434,0.434,,,C,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,assists,6.5,LESS,5,0.566,0.566,,,C,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,assists,4.5,MORE,9,0.506,0.506,-117.0,0.938,A?,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,assists,4.5,LESS,9,0.494,0.494,-113.0,0.932,A?,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,assists,2.5,MORE,5,0.45,0.45,109.0,0.941,C,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,assists,2.5,LESS,5,0.55,0.55,-144.0,0.931,C,False
+Phoenix Suns@Dallas Mavericks,Morez Johnson Jr.,DAL,assists,2.5,MORE,5,0.413,0.413,118.0,0.901,C,False
+Phoenix Suns@Dallas Mavericks,Morez Johnson Jr.,DAL,assists,2.5,LESS,5,0.587,0.587,-155.0,0.965,C,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,assists,2.5,MORE,5,0.569,0.569,-155.0,0.935,C,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,assists,2.5,LESS,5,0.431,0.431,117.0,0.936,C,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,assists,2.5,MORE,6,0.496,0.496,-109.0,0.95,B,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,assists,2.5,LESS,6,0.504,0.504,-121.0,0.921,B,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,assists,3.5,MORE,8,0.435,0.435,113.0,0.926,A?,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,assists,3.5,LESS,8,0.565,0.565,-149.0,0.944,A?,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,assists,3.5,MORE,8,0.505,0.505,-113.0,0.951,A?,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,assists,3.5,LESS,8,0.495,0.495,-116.0,0.923,A?,False
+Detroit Pistons@Chicago Bulls,Tre Jones,CHI,assists,4.5,MORE,5,0.505,0.505,,,C,False
+Detroit Pistons@Chicago Bulls,Tre Jones,CHI,assists,4.5,LESS,5,0.495,0.495,,,C,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,assists,2.5,MORE,5,0.529,0.529,-132.0,0.93,C,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,assists,2.5,LESS,5,0.471,0.471,100.0,0.942,C,False
+New Orleans Pelicans@Brooklyn Nets,Zion Williamson,NOP,assists,2.5,MORE,5,0.571,0.571,-163.0,0.922,C,False
+New Orleans Pelicans@Brooklyn Nets,Zion Williamson,NOP,assists,2.5,LESS,5,0.429,0.429,123.0,0.956,C,False
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,points,13.5,MORE,9,0.485,0.475,-109.0,0.911,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,points,13.5,LESS,9,0.515,0.525,-117.0,0.973,A?,False
+Indiana Pacers@Utah Jazz,Aaron Nesmith,IND,points,15.5,MORE,7,0.495,0.485,,,A?,False
+Indiana Pacers@Utah Jazz,Aaron Nesmith,IND,points,15.5,LESS,7,0.505,0.515,,,A?,False
+Indiana Pacers@Utah Jazz,Ace Bailey,UTA,points,14.5,MORE,6,0.482,0.472,,,B,False
+Indiana Pacers@Utah Jazz,Ace Bailey,UTA,points,14.5,LESS,6,0.518,0.528,,,B,False
+Toronto Raptors@Orlando Magic,Allen Graves,TOR,points,8.5,MORE,7,0.477,0.467,-103.0,0.921,A?,False
+Toronto Raptors@Orlando Magic,Allen Graves,TOR,points,8.5,LESS,7,0.523,0.533,-123.0,0.966,A?,False
+Indiana Pacers@Utah Jazz,Andrew Nembhard,IND,points,14.5,MORE,9,0.497,0.487,-113.0,0.918,A?,False
+Indiana Pacers@Utah Jazz,Andrew Nembhard,IND,points,14.5,LESS,9,0.503,0.513,-113.0,0.967,A?,False
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,points,12.5,MORE,9,0.501,0.521,-107.0,1.009,C,True
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,points,12.5,LESS,9,0.499,0.479,-119.0,0.881,A?,True
+Detroit Pistons@Chicago Bulls,Ausar Thompson,DET,points,12.5,MORE,9,0.476,0.466,-111.0,0.886,A?,False
+Detroit Pistons@Chicago Bulls,Ausar Thompson,DET,points,12.5,LESS,9,0.524,0.534,-115.0,0.998,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brandon Ingram,LAC,points,19.5,MORE,7,0.486,0.476,-106.0,0.926,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brandon Ingram,LAC,points,19.5,LESS,7,0.514,0.524,-120.0,0.96,A?,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,points,22.5,MORE,5,0.477,0.457,,,C,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,points,22.5,LESS,5,0.523,0.543,,,C,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,points,13.5,MORE,6,0.498,0.488,-111.0,0.927,B,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,points,13.5,LESS,6,0.502,0.512,-115.0,0.958,B,False
+Memphis Grizzlies@Los Angeles Clippers,Brook Lopez,LAC,points,9.5,MORE,9,0.51,0.5,-121.0,0.913,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brook Lopez,LAC,points,9.5,LESS,9,0.49,0.5,-105.0,0.976,A?,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,points,8.5,MORE,9,0.507,0.497,-114.0,0.934,A?,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,points,8.5,LESS,9,0.493,0.503,-112.0,0.951,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,points,15.5,MORE,6,0.521,0.511,,,B,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,points,15.5,LESS,6,0.479,0.489,,,B,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,points,12.5,MORE,7,0.504,0.494,-120.0,0.907,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,points,12.5,LESS,7,0.496,0.506,-106.0,0.982,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,points,19.5,MORE,9,0.498,0.488,-119.0,0.898,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,points,19.5,LESS,9,0.502,0.512,-107.0,0.991,A?,False
+Toronto Raptors@Orlando Magic,Collin Murray-Boyles,TOR,points,13.5,MORE,5,0.485,0.475,-111.0,0.903,C,False
+Toronto Raptors@Orlando Magic,Collin Murray-Boyles,TOR,points,13.5,LESS,5,0.515,0.525,-115.0,0.982,C,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,points,30.5,MORE,5,0.489,0.469,-107.0,0.907,C,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,points,30.5,LESS,5,0.511,0.531,-119.0,0.977,C,False
+Phoenix Suns@Dallas Mavericks,Daniel Gafford,DAL,points,12.5,MORE,9,0.516,0.506,-111.0,0.963,A?,False
+Phoenix Suns@Dallas Mavericks,Daniel Gafford,DAL,points,12.5,LESS,9,0.484,0.494,-115.0,0.923,A?,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,points,15.5,MORE,8,0.482,0.472,-115.0,0.883,A?,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,points,15.5,LESS,8,0.518,0.528,-110.0,1.007,C,False
+New Orleans Pelicans@Brooklyn Nets,Danny Wolf,BKN,points,7.5,MORE,5,0.53,0.52,-116.0,0.969,C,False
+New Orleans Pelicans@Brooklyn Nets,Danny Wolf,BKN,points,7.5,LESS,5,0.47,0.48,-110.0,0.916,C,False
+New Orleans Pelicans@Brooklyn Nets,Day'Ron Sharpe,BKN,points,9.5,MORE,9,0.48,0.47,-106.0,0.913,A?,False
+New Orleans Pelicans@Brooklyn Nets,Day'Ron Sharpe,BKN,points,9.5,LESS,9,0.52,0.53,-120.0,0.972,A?,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,points,14.5,MORE,9,0.506,0.496,-113.0,0.935,A?,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,points,14.5,LESS,9,0.494,0.504,-113.0,0.95,A?,False
+New Orleans Pelicans@Brooklyn Nets,Derik Queen,NOP,points,10.5,MORE,7,0.485,0.475,,,A?,False
+New Orleans Pelicans@Brooklyn Nets,Derik Queen,NOP,points,10.5,LESS,7,0.515,0.525,,,A?,False
+Toronto Raptors@Orlando Magic,Desmond Bane,ORL,points,19.5,MORE,9,0.517,0.537,-115.0,1.005,C,True
+Toronto Raptors@Orlando Magic,Desmond Bane,ORL,points,19.5,LESS,9,0.483,0.463,-111.0,0.879,A?,True
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,points,29.5,MORE,8,0.503,0.483,-105.0,0.944,A?,False
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,points,29.5,LESS,8,0.497,0.517,-122.0,0.94,A?,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,points,13.5,MORE,6,0.482,0.472,,,B,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,points,13.5,LESS,6,0.518,0.528,,,B,False
+Charlotte Hornets@Atlanta Hawks,Dyson Daniels,ATL,points,9.5,MORE,9,0.492,0.482,-112.0,0.913,A?,False
+Charlotte Hornets@Atlanta Hawks,Dyson Daniels,ATL,points,9.5,LESS,9,0.508,0.518,-114.0,0.972,A?,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,points,10.5,MORE,8,0.487,0.477,-112.0,0.903,A?,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,points,10.5,LESS,8,0.513,0.523,-114.0,0.982,A?,False
+Charlotte Hornets@Atlanta Hawks,Grayson Allen,CHA,points,13.5,MORE,6,0.509,0.499,-113.0,0.941,B,False
+Charlotte Hornets@Atlanta Hawks,Grayson Allen,CHA,points,13.5,LESS,6,0.491,0.501,-113.0,0.944,B,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,points,18.5,MORE,7,0.519,0.509,-118.0,0.941,A?,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,points,18.5,LESS,7,0.481,0.491,-108.0,0.945,A?,False
+Detroit Pistons@Chicago Bulls,Isaac Okoro,CHI,points,6.5,MORE,6,0.5,0.49,,,B,False
+Detroit Pistons@Chicago Bulls,Isaac Okoro,CHI,points,6.5,LESS,6,0.5,0.51,,,B,False
+Detroit Pistons@Chicago Bulls,Isaiah Joe,DET,points,15.5,MORE,7,0.481,0.471,-112.0,0.892,A?,False
+Detroit Pistons@Chicago Bulls,Isaiah Joe,DET,points,15.5,LESS,7,0.519,0.529,-114.0,0.992,A?,False
+Indiana Pacers@Utah Jazz,Ivica Zubac,IND,points,13.5,MORE,5,0.493,0.483,-106.0,0.938,C,False
+Indiana Pacers@Utah Jazz,Ivica Zubac,IND,points,13.5,LESS,5,0.507,0.517,-120.0,0.949,C,False
+Toronto Raptors@Orlando Magic,Ja'Kobe Walter,TOR,points,10.5,MORE,8,0.484,0.474,100.0,0.948,A?,False
+Toronto Raptors@Orlando Magic,Ja'Kobe Walter,TOR,points,10.5,LESS,8,0.516,0.526,-127.0,0.94,A?,False
+Toronto Raptors@Orlando Magic,Jakob Poeltl,TOR,points,11.5,MORE,5,0.483,0.473,-106.0,0.918,C,False
+Toronto Raptors@Orlando Magic,Jakob Poeltl,TOR,points,11.5,LESS,5,0.517,0.527,-120.0,0.967,C,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,points,16.5,MORE,8,0.503,0.493,,,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,points,16.5,LESS,8,0.497,0.507,,,A?,False
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,points,17.5,MORE,8,0.507,0.527,-122.0,0.96,A?,True
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,points,17.5,LESS,8,0.493,0.473,-105.0,0.923,A?,True
+Toronto Raptors@Orlando Magic,Jamal Shead,TOR,points,8.5,MORE,8,0.523,0.513,,,A?,False
+Toronto Raptors@Orlando Magic,Jamal Shead,TOR,points,8.5,LESS,8,0.477,0.487,,,A?,False
+Indiana Pacers@Utah Jazz,Jaren Jackson Jr,UTA,points,13.5,MORE,9,0.513,0.503,-121.0,0.919,A?,False
+Indiana Pacers@Utah Jazz,Jaren Jackson Jr,UTA,points,13.5,LESS,9,0.487,0.497,-106.0,0.965,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jaylen Wells,MEM,points,8.5,MORE,8,0.495,0.485,100.0,0.97,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jaylen Wells,MEM,points,8.5,LESS,8,0.505,0.515,-127.0,0.92,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jerami Grant,MEM,points,11.5,MORE,9,0.485,0.475,-108.0,0.914,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jerami Grant,MEM,points,11.5,LESS,9,0.515,0.525,-118.0,0.97,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,points,14.5,MORE,8,0.514,0.504,-110.0,0.963,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,points,14.5,LESS,8,0.486,0.496,-116.0,0.923,A?,False
+Detroit Pistons@Chicago Bulls,John Collins,DET,points,14.5,MORE,5,0.471,0.461,-103.0,0.908,C,False
+Detroit Pistons@Chicago Bulls,John Collins,DET,points,14.5,LESS,5,0.529,0.539,-124.0,0.975,C,False
+Phoenix Suns@Dallas Mavericks,Jordan Goodwin,PHX,points,7.5,MORE,8,0.492,0.482,-112.0,0.912,A?,False
+Phoenix Suns@Dallas Mavericks,Jordan Goodwin,PHX,points,7.5,LESS,8,0.508,0.518,-114.0,0.973,A?,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,points,21.5,MORE,5,0.525,0.505,-122.0,0.918,C,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,points,21.5,LESS,5,0.475,0.495,-104.0,0.972,C,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,points,15.5,MORE,7,0.481,0.471,-102.0,0.934,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,points,15.5,LESS,7,0.519,0.529,-125.0,0.951,A?,False
+Indiana Pacers@Utah Jazz,Kelly Oubre Jr.,IND,points,12.5,MORE,7,0.508,0.498,-128.0,0.887,A?,False
+Indiana Pacers@Utah Jazz,Kelly Oubre Jr.,IND,points,12.5,LESS,7,0.492,0.502,101.0,1.009,C,False
+Detroit Pistons@Chicago Bulls,Kevin Huerter,DET,points,9.5,MORE,9,0.483,0.473,-108.0,0.911,A?,False
+Detroit Pistons@Chicago Bulls,Kevin Huerter,DET,points,9.5,LESS,9,0.517,0.527,-118.0,0.974,A?,False
+Toronto Raptors@Orlando Magic,Kevin Porter Jr.,ORL,points,10.5,MORE,8,0.476,0.496,-103.0,0.978,A?,True
+Toronto Raptors@Orlando Magic,Kevin Porter Jr.,ORL,points,10.5,LESS,8,0.524,0.504,-124.0,0.91,A?,True
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,points,19.5,MORE,9,0.505,0.495,-115.0,0.926,A?,False
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,points,19.5,LESS,9,0.495,0.505,-111.0,0.96,A?,False
+Phoenix Suns@Dallas Mavericks,Khaman Maluach,PHX,points,8.5,MORE,8,0.485,0.475,100.0,0.95,A?,False
+Phoenix Suns@Dallas Mavericks,Khaman Maluach,PHX,points,8.5,LESS,8,0.515,0.525,-127.0,0.939,A?,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,points,11.5,MORE,6,0.51,0.5,-105.0,0.976,B,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,points,11.5,LESS,6,0.49,0.5,-122.0,0.91,B,False
+Memphis Grizzlies@Los Angeles Clippers,Kobe Sanders,LAC,points,8.5,MORE,7,0.486,0.476,100.0,0.952,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Kobe Sanders,LAC,points,8.5,LESS,7,0.514,0.524,-128.0,0.934,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Kris Murray,MEM,points,5.5,MORE,7,0.498,0.488,-117.0,0.906,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Kris Murray,MEM,points,5.5,LESS,7,0.502,0.512,-109.0,0.981,A?,False
+Indiana Pacers@Utah Jazz,Lauri Markkanen,UTA,points,19.5,MORE,9,0.488,0.478,-114.0,0.898,A?,False
+Indiana Pacers@Utah Jazz,Lauri Markkanen,UTA,points,19.5,LESS,9,0.512,0.522,-112.0,0.987,A?,False
+Charlotte Hornets@Atlanta Hawks,Luguentz Dort,ATL,points,11.5,MORE,9,0.502,0.492,-113.0,0.927,A?,False
+Charlotte Hornets@Atlanta Hawks,Luguentz Dort,ATL,points,11.5,LESS,9,0.498,0.508,-113.0,0.958,A?,False
+Detroit Pistons@Chicago Bulls,Matas Buzelis,CHI,points,14.5,MORE,9,0.499,0.489,-108.0,0.942,A?,False
+Detroit Pistons@Chicago Bulls,Matas Buzelis,CHI,points,14.5,LESS,9,0.501,0.511,-119.0,0.94,A?,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,points,18.5,MORE,5,0.484,0.474,,,C,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,points,18.5,LESS,5,0.516,0.526,,,C,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,points,16.5,MORE,8,0.479,0.469,-104.0,0.921,A?,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,points,16.5,LESS,8,0.521,0.531,-123.0,0.962,A?,False
+Phoenix Suns@Dallas Mavericks,Morez Johnson Jr.,DAL,points,11.5,MORE,7,0.514,0.504,-123.0,0.913,A?,False
+Phoenix Suns@Dallas Mavericks,Morez Johnson Jr.,DAL,points,11.5,LESS,7,0.486,0.496,-104.0,0.974,A?,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,points,18.5,MORE,8,0.504,0.494,-102.0,0.978,A?,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,points,18.5,LESS,8,0.496,0.506,-125.0,0.911,A?,False
+Detroit Pistons@Chicago Bulls,Nic Claxton,CHI,points,8.5,MORE,8,0.495,0.485,-112.0,0.917,A?,False
+Detroit Pistons@Chicago Bulls,Nic Claxton,CHI,points,8.5,LESS,8,0.505,0.515,-113.0,0.972,A?,False
+Charlotte Hornets@Atlanta Hawks,Nickeil Alexander-Walker,ATL,points,22.5,MORE,8,0.487,0.467,-106.0,0.908,A?,False
+Charlotte Hornets@Atlanta Hawks,Nickeil Alexander-Walker,ATL,points,22.5,LESS,8,0.513,0.533,-121.0,0.973,A?,False
+Toronto Raptors@Orlando Magic,Nikola Vucevic,ORL,points,10.5,MORE,8,0.508,0.528,-102.0,1.045,A?,True
+Toronto Raptors@Orlando Magic,Nikola Vucevic,ORL,points,10.5,LESS,8,0.492,0.472,-125.0,0.85,A?,True
+Detroit Pistons@Chicago Bulls,Norman Powell,CHI,points,21.5,MORE,5,0.485,0.465,,,C,False
+Detroit Pistons@Chicago Bulls,Norman Powell,CHI,points,21.5,LESS,5,0.515,0.535,,,C,False
+Indiana Pacers@Utah Jazz,Obi Toppin,IND,points,11.5,MORE,5,0.489,0.479,-103.0,0.945,C,False
+Indiana Pacers@Utah Jazz,Obi Toppin,IND,points,11.5,LESS,5,0.511,0.521,-124.0,0.941,C,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,points,14.5,MORE,6,0.512,0.502,-121.0,0.917,B,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,points,14.5,LESS,6,0.488,0.498,-106.0,0.968,B,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,points,22.5,MORE,9,0.504,0.484,-112.0,0.916,A?,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,points,22.5,LESS,9,0.496,0.516,-114.0,0.969,A?,False
+Detroit Pistons@Chicago Bulls,Paul Reed Jr,DET,points,10.5,MORE,6,0.476,0.466,101.0,0.937,B,False
+Detroit Pistons@Chicago Bulls,Paul Reed Jr,DET,points,10.5,LESS,6,0.524,0.534,-128.0,0.951,B,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,points,19.5,MORE,9,0.491,0.481,-110.0,0.919,A?,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,points,19.5,LESS,9,0.509,0.519,-116.0,0.966,A?,False
+Charlotte Hornets@Atlanta Hawks,Ryan Kalkbrenner,CHA,points,8.5,MORE,7,0.49,0.48,100.0,0.96,A?,False
+Charlotte Hornets@Atlanta Hawks,Ryan Kalkbrenner,CHA,points,8.5,LESS,7,0.51,0.52,-127.0,0.93,A?,False
+New Orleans Pelicans@Brooklyn Nets,Saddiq Bey,NOP,points,10.5,MORE,9,0.494,0.484,-112.0,0.917,A?,False
+New Orleans Pelicans@Brooklyn Nets,Saddiq Bey,NOP,points,10.5,LESS,9,0.506,0.516,-113.0,0.972,A?,False
+Phoenix Suns@Dallas Mavericks,Santi Aldama,DAL,points,9.5,MORE,9,0.496,0.486,-102.0,0.963,A?,False
+Phoenix Suns@Dallas Mavericks,Santi Aldama,DAL,points,9.5,LESS,9,0.504,0.514,-125.0,0.925,A?,False
+Detroit Pistons@Chicago Bulls,Tre Jones,CHI,points,12.5,MORE,5,0.494,0.484,,,C,False
+Detroit Pistons@Chicago Bulls,Tre Jones,CHI,points,12.5,LESS,5,0.506,0.516,,,C,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,points,17.5,MORE,6,0.488,0.478,-105.0,0.933,B,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,points,17.5,LESS,6,0.512,0.522,-122.0,0.951,B,False
+Toronto Raptors@Orlando Magic,Tristan da Silva,,points,12.5,MORE,7,0.514,0.504,-120.0,0.925,A?,False
+Toronto Raptors@Orlando Magic,Tristan da Silva,,points,12.5,LESS,7,0.486,0.496,-106.0,0.963,A?,False
+Toronto Raptors@Orlando Magic,Wendell Carter Jr,ORL,points,11.5,MORE,8,0.489,0.509,-111.0,0.967,A?,True
+Toronto Raptors@Orlando Magic,Wendell Carter Jr,ORL,points,11.5,LESS,8,0.511,0.491,-115.0,0.918,A?,True
+New Orleans Pelicans@Brooklyn Nets,Yves Missi,NOP,points,5.5,MORE,6,0.496,0.486,-112.0,0.919,B,False
+New Orleans Pelicans@Brooklyn Nets,Yves Missi,NOP,points,5.5,LESS,6,0.504,0.514,-114.0,0.966,B,False
+Phoenix Suns@Dallas Mavericks,Zaccharie Risacher,DAL,points,12.5,MORE,7,0.483,0.473,-107.0,0.916,A?,False
+Phoenix Suns@Dallas Mavericks,Zaccharie Risacher,DAL,points,12.5,LESS,7,0.517,0.527,-120.0,0.966,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Zach Edey,MEM,points,9.5,MORE,9,0.512,0.502,-117.0,0.932,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Zach Edey,MEM,points,9.5,LESS,9,0.488,0.498,-109.0,0.954,A?,False
+New Orleans Pelicans@Brooklyn Nets,Zion Williamson,NOP,points,22.5,MORE,5,0.48,0.46,,,C,False
+New Orleans Pelicans@Brooklyn Nets,Zion Williamson,NOP,points,22.5,LESS,5,0.52,0.54,,,C,False
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,rebounds,5.5,MORE,8,0.457,0.452,103.0,0.917,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,rebounds,5.5,LESS,8,0.543,0.548,-136.0,0.951,A?,False
+Indiana Pacers@Utah Jazz,Aaron Nesmith,IND,rebounds,3.5,MORE,7,0.572,0.567,-160.0,0.921,A?,False
+Indiana Pacers@Utah Jazz,Aaron Nesmith,IND,rebounds,3.5,LESS,7,0.428,0.433,121.0,0.958,A?,False
+Indiana Pacers@Utah Jazz,Ace Bailey,UTA,rebounds,4.5,MORE,7,0.533,0.528,-149.0,0.883,A?,False
+Indiana Pacers@Utah Jazz,Ace Bailey,UTA,rebounds,4.5,LESS,7,0.467,0.472,113.0,1.005,C,False
+Toronto Raptors@Orlando Magic,Allen Graves,TOR,rebounds,5.5,MORE,7,0.435,0.43,112.0,0.911,A?,False
+Toronto Raptors@Orlando Magic,Allen Graves,TOR,rebounds,5.5,LESS,7,0.565,0.57,-148.0,0.956,A?,False
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,rebounds,4.5,MORE,6,0.442,0.437,124.0,0.978,B,True
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,rebounds,4.5,LESS,6,0.558,0.563,-163.0,0.909,B,True
+Detroit Pistons@Chicago Bulls,Ausar Thompson,DET,rebounds,8.5,MORE,6,0.439,0.439,111.0,0.926,B,False
+Detroit Pistons@Chicago Bulls,Ausar Thompson,DET,rebounds,8.5,LESS,6,0.561,0.561,-146.0,0.946,B,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,rebounds,4.5,MORE,7,0.559,0.554,-128.0,0.986,A?,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,rebounds,4.5,LESS,7,0.441,0.446,-103.0,0.88,A?,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,rebounds,3.5,MORE,7,0.51,0.505,-127.0,0.903,A?,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,rebounds,3.5,LESS,7,0.49,0.495,-104.0,0.97,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brook Lopez,LAC,rebounds,3.5,MORE,5,0.558,0.553,,,C,False
+Memphis Grizzlies@Los Angeles Clippers,Brook Lopez,LAC,rebounds,3.5,LESS,5,0.442,0.447,,,C,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,rebounds,3.5,MORE,8,0.554,0.549,-148.0,0.92,A?,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,rebounds,3.5,LESS,8,0.446,0.451,112.0,0.956,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,rebounds,3.5,MORE,8,0.492,0.487,-117.0,0.902,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,rebounds,3.5,LESS,8,0.508,0.513,-112.0,0.972,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,rebounds,6.5,MORE,7,0.456,0.451,101.0,0.906,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,rebounds,6.5,LESS,7,0.544,0.549,-132.0,0.965,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,rebounds,7.5,MORE,8,0.469,0.469,-102.0,0.928,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,rebounds,7.5,LESS,8,0.531,0.531,-129.0,0.943,A?,False
+Toronto Raptors@Orlando Magic,Collin Murray-Boyles,TOR,rebounds,6.5,MORE,6,0.479,0.474,-115.0,0.886,B,False
+Toronto Raptors@Orlando Magic,Collin Murray-Boyles,TOR,rebounds,6.5,LESS,6,0.521,0.526,-115.0,0.984,B,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,rebounds,7.5,MORE,6,0.441,0.441,,,B,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,rebounds,7.5,LESS,6,0.559,0.559,,,B,False
+Charlotte Hornets@Atlanta Hawks,Corey Kispert,ATL,rebounds,3.5,MORE,6,0.461,0.456,-107.0,0.883,B,False
+Charlotte Hornets@Atlanta Hawks,Corey Kispert,ATL,rebounds,3.5,LESS,6,0.539,0.544,-123.0,0.985,B,False
+Phoenix Suns@Dallas Mavericks,Daniel Gafford,DAL,rebounds,7.5,MORE,9,0.497,0.497,-120.0,0.912,A?,False
+Phoenix Suns@Dallas Mavericks,Daniel Gafford,DAL,rebounds,7.5,LESS,9,0.503,0.503,-109.0,0.964,A?,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,rebounds,3.5,MORE,7,0.433,0.428,111.0,0.903,A?,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,rebounds,3.5,LESS,7,0.567,0.572,-146.0,0.964,A?,False
+New Orleans Pelicans@Brooklyn Nets,Danny Wolf,BKN,rebounds,5.5,MORE,8,0.477,0.472,-112.0,0.893,A?,False
+New Orleans Pelicans@Brooklyn Nets,Danny Wolf,BKN,rebounds,5.5,LESS,8,0.523,0.528,-118.0,0.975,A?,False
+New Orleans Pelicans@Brooklyn Nets,Day'Ron Sharpe,BKN,rebounds,8.5,MORE,5,0.538,0.538,-132.0,0.946,C,False
+New Orleans Pelicans@Brooklyn Nets,Day'Ron Sharpe,BKN,rebounds,8.5,LESS,5,0.462,0.462,100.0,0.924,C,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,rebounds,3.5,MORE,5,0.579,0.574,,,C,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,rebounds,3.5,LESS,5,0.421,0.426,,,C,False
+Charlotte Hornets@Atlanta Hawks,Dennis Schroder,CHA,rebounds,2.5,MORE,5,0.522,0.517,-127.0,0.924,C,False
+Charlotte Hornets@Atlanta Hawks,Dennis Schroder,CHA,rebounds,2.5,LESS,5,0.478,0.483,-104.0,0.947,C,False
+New Orleans Pelicans@Brooklyn Nets,Derik Queen,NOP,rebounds,6.5,MORE,5,0.447,0.442,103.0,0.897,C,False
+New Orleans Pelicans@Brooklyn Nets,Derik Queen,NOP,rebounds,6.5,LESS,5,0.553,0.558,-136.0,0.969,C,False
+Toronto Raptors@Orlando Magic,Desmond Bane,ORL,rebounds,3.5,MORE,8,0.463,0.458,105.0,0.94,A?,True
+Toronto Raptors@Orlando Magic,Desmond Bane,ORL,rebounds,3.5,LESS,8,0.537,0.542,-138.0,0.934,A?,True
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,rebounds,3.5,MORE,8,0.458,0.453,-105.0,0.885,A?,False
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,rebounds,3.5,LESS,8,0.542,0.547,-126.0,0.981,A?,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,rebounds,2.5,MORE,5,0.458,0.453,,,C,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,rebounds,2.5,LESS,5,0.542,0.547,,,C,False
+Charlotte Hornets@Atlanta Hawks,Dyson Daniels,ATL,rebounds,8.5,MORE,6,0.451,0.451,110.0,0.948,B,False
+Charlotte Hornets@Atlanta Hawks,Dyson Daniels,ATL,rebounds,8.5,LESS,6,0.549,0.549,-145.0,0.927,B,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,rebounds,2.5,MORE,5,0.456,0.451,104.0,0.92,C,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,rebounds,2.5,LESS,5,0.544,0.549,-137.0,0.949,C,False
+Charlotte Hornets@Atlanta Hawks,Grayson Allen,CHA,rebounds,3.5,MORE,7,0.443,0.438,105.0,0.899,A?,False
+Charlotte Hornets@Atlanta Hawks,Grayson Allen,CHA,rebounds,3.5,LESS,7,0.557,0.562,-138.0,0.969,A?,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,rebounds,3.5,MORE,8,0.486,0.481,-110.0,0.919,A?,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,rebounds,3.5,LESS,8,0.514,0.519,-119.0,0.954,A?,False
+Detroit Pistons@Chicago Bulls,Isaac Okoro,CHI,rebounds,2.5,MORE,5,0.49,0.485,,,C,False
+Detroit Pistons@Chicago Bulls,Isaac Okoro,CHI,rebounds,2.5,LESS,5,0.51,0.515,,,C,False
+Detroit Pistons@Chicago Bulls,Isaiah Joe,DET,rebounds,2.5,MORE,5,0.547,0.542,-144.0,0.919,C,False
+Detroit Pistons@Chicago Bulls,Isaiah Joe,DET,rebounds,2.5,LESS,5,0.453,0.458,109.0,0.957,C,False
+Indiana Pacers@Utah Jazz,Ivica Zubac,IND,rebounds,10.5,MORE,9,0.492,0.512,-113.0,0.965,A?,False
+Indiana Pacers@Utah Jazz,Ivica Zubac,IND,rebounds,10.5,LESS,9,0.508,0.488,-116.0,0.909,A?,False
+Toronto Raptors@Orlando Magic,Ja'Kobe Walter,TOR,rebounds,3.5,MORE,7,0.46,0.455,-106.0,0.885,A?,False
+Toronto Raptors@Orlando Magic,Ja'Kobe Walter,TOR,rebounds,3.5,LESS,7,0.54,0.545,-125.0,0.98,A?,False
+Toronto Raptors@Orlando Magic,Jakob Poeltl,TOR,rebounds,6.5,MORE,8,0.496,0.491,-128.0,0.874,A?,False
+Toronto Raptors@Orlando Magic,Jakob Poeltl,TOR,rebounds,6.5,LESS,8,0.504,0.509,-103.0,1.004,C,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,rebounds,3.5,MORE,7,0.567,0.562,,,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,rebounds,3.5,LESS,7,0.433,0.438,,,A?,False
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,rebounds,4.5,MORE,7,0.556,0.551,-150.0,0.918,A?,True
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,rebounds,4.5,LESS,7,0.444,0.449,114.0,0.961,A?,True
+Indiana Pacers@Utah Jazz,Jaren Jackson Jr,UTA,rebounds,4.5,MORE,8,0.439,0.434,107.0,0.898,A?,False
+Indiana Pacers@Utah Jazz,Jaren Jackson Jr,UTA,rebounds,4.5,LESS,8,0.561,0.566,-141.0,0.968,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jaylen Wells,MEM,rebounds,2.5,MORE,5,0.552,0.547,-153.0,0.904,C,False
+Memphis Grizzlies@Los Angeles Clippers,Jaylen Wells,MEM,rebounds,2.5,LESS,5,0.448,0.453,116.0,0.979,C,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,rebounds,4.5,MORE,8,0.466,0.461,-103.0,0.909,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,rebounds,4.5,LESS,8,0.534,0.539,-128.0,0.96,A?,False
+Detroit Pistons@Chicago Bulls,John Collins,DET,rebounds,6.5,MORE,7,0.441,0.436,108.0,0.907,A?,False
+Detroit Pistons@Chicago Bulls,John Collins,DET,rebounds,6.5,LESS,7,0.559,0.564,-142.0,0.961,A?,False
+Phoenix Suns@Dallas Mavericks,Jordan Goodwin,PHX,rebounds,4.5,MORE,8,0.479,0.474,-103.0,0.933,A?,False
+Phoenix Suns@Dallas Mavericks,Jordan Goodwin,PHX,rebounds,4.5,LESS,8,0.521,0.526,-128.0,0.938,A?,False
+Detroit Pistons@Chicago Bulls,Josh Giddey,CHI,rebounds,7.5,MORE,7,0.451,0.451,,,A?,False
+Detroit Pistons@Chicago Bulls,Josh Giddey,CHI,rebounds,7.5,LESS,7,0.549,0.549,,,A?,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,rebounds,6.5,MORE,7,0.542,0.537,,,A?,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,rebounds,6.5,LESS,7,0.458,0.463,,,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,rebounds,4.5,MORE,5,0.425,0.42,122.0,0.932,C,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,rebounds,4.5,LESS,5,0.575,0.58,-161.0,0.941,C,False
+Indiana Pacers@Utah Jazz,Kelly Oubre Jr.,IND,rebounds,3.5,MORE,7,0.556,0.551,-145.0,0.931,A?,False
+Indiana Pacers@Utah Jazz,Kelly Oubre Jr.,IND,rebounds,3.5,LESS,7,0.444,0.449,110.0,0.943,A?,False
+Toronto Raptors@Orlando Magic,Kevin Porter Jr.,ORL,rebounds,3.5,MORE,6,0.41,0.405,122.0,0.9,B,True
+Toronto Raptors@Orlando Magic,Kevin Porter Jr.,ORL,rebounds,3.5,LESS,6,0.59,0.595,-162.0,0.962,B,True
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,rebounds,3.5,MORE,8,0.535,0.53,-144.0,0.899,A?,False
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,rebounds,3.5,LESS,8,0.465,0.47,109.0,0.982,A?,False
+Phoenix Suns@Dallas Mavericks,Khaman Maluach,PHX,rebounds,6.5,MORE,8,0.534,0.529,-131.0,0.932,A?,False
+Phoenix Suns@Dallas Mavericks,Khaman Maluach,PHX,rebounds,6.5,LESS,8,0.466,0.471,100.0,0.943,A?,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,rebounds,3.5,MORE,7,0.514,0.509,-127.0,0.91,A?,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,rebounds,3.5,LESS,7,0.486,0.491,-103.0,0.967,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Kobe Sanders,LAC,rebounds,2.5,MORE,5,0.486,0.481,-104.0,0.943,C,False
+Memphis Grizzlies@Los Angeles Clippers,Kobe Sanders,LAC,rebounds,2.5,LESS,5,0.514,0.519,-126.0,0.932,C,False
+Memphis Grizzlies@Los Angeles Clippers,Kris Murray,MEM,rebounds,3.5,MORE,7,0.539,0.534,-146.0,0.9,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Kris Murray,MEM,rebounds,3.5,LESS,7,0.461,0.466,111.0,0.983,A?,False
+Indiana Pacers@Utah Jazz,Lauri Markkanen,UTA,rebounds,6.5,MORE,8,0.45,0.445,100.0,0.89,A?,False
+Indiana Pacers@Utah Jazz,Lauri Markkanen,UTA,rebounds,6.5,LESS,8,0.55,0.555,-132.0,0.975,A?,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,rebounds,2.5,MORE,5,0.539,0.534,-136.0,0.926,C,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,rebounds,2.5,LESS,5,0.461,0.466,104.0,0.951,C,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,rebounds,5.5,MORE,8,0.533,0.528,-149.0,0.882,A?,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,rebounds,5.5,LESS,8,0.467,0.472,113.0,1.005,C,False
+Phoenix Suns@Dallas Mavericks,Morez Johnson Jr.,DAL,rebounds,7.5,MORE,6,0.48,0.48,102.0,0.969,B,False
+Phoenix Suns@Dallas Mavericks,Morez Johnson Jr.,DAL,rebounds,7.5,LESS,6,0.52,0.52,-134.0,0.908,B,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,rebounds,8.5,MORE,6,0.54,0.54,-138.0,0.932,B,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,rebounds,8.5,LESS,6,0.46,0.46,105.0,0.942,B,False
+Detroit Pistons@Chicago Bulls,Nic Claxton,CHI,rebounds,6.5,MORE,6,0.443,0.438,,,B,False
+Detroit Pistons@Chicago Bulls,Nic Claxton,CHI,rebounds,6.5,LESS,6,0.557,0.562,,,B,False
+Charlotte Hornets@Atlanta Hawks,Nickeil Alexander-Walker,ATL,rebounds,3.5,MORE,8,0.435,0.43,111.0,0.907,A?,False
+Charlotte Hornets@Atlanta Hawks,Nickeil Alexander-Walker,ATL,rebounds,3.5,LESS,8,0.565,0.57,-146.0,0.961,A?,False
+Toronto Raptors@Orlando Magic,Nikola Vucevic,ORL,rebounds,7.5,MORE,8,0.479,0.479,105.0,0.981,A?,True
+Toronto Raptors@Orlando Magic,Nikola Vucevic,ORL,rebounds,7.5,LESS,8,0.521,0.521,-138.0,0.899,A?,True
+Detroit Pistons@Chicago Bulls,Norman Powell,CHI,rebounds,2.5,MORE,5,0.48,0.475,,,C,False
+Detroit Pistons@Chicago Bulls,Norman Powell,CHI,rebounds,2.5,LESS,5,0.52,0.525,,,C,False
+Indiana Pacers@Utah Jazz,Obi Toppin,IND,rebounds,4.5,MORE,7,0.421,0.416,122.0,0.922,A?,False
+Indiana Pacers@Utah Jazz,Obi Toppin,IND,rebounds,4.5,LESS,7,0.579,0.584,-161.0,0.948,A?,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,rebounds,7.5,MORE,8,0.458,0.458,101.0,0.921,A?,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,rebounds,7.5,LESS,8,0.542,0.542,-132.0,0.953,A?,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,rebounds,5.5,MORE,9,0.491,0.486,-111.0,0.924,A?,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,rebounds,5.5,LESS,9,0.509,0.514,-119.0,0.946,A?,False
+Detroit Pistons@Chicago Bulls,Paul Reed Jr,DET,rebounds,6.5,MORE,5,0.435,0.43,,,C,False
+Detroit Pistons@Chicago Bulls,Paul Reed Jr,DET,rebounds,6.5,LESS,5,0.565,0.57,,,C,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,rebounds,5.5,MORE,8,0.477,0.472,-105.0,0.921,A?,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,rebounds,5.5,LESS,8,0.523,0.528,-126.0,0.947,A?,False
+Charlotte Hornets@Atlanta Hawks,Ryan Kalkbrenner,CHA,rebounds,7.5,MORE,7,0.526,0.526,-135.0,0.916,A?,False
+Charlotte Hornets@Atlanta Hawks,Ryan Kalkbrenner,CHA,rebounds,7.5,LESS,7,0.474,0.474,102.0,0.957,A?,False
+New Orleans Pelicans@Brooklyn Nets,Saddiq Bey,NOP,rebounds,3.5,MORE,7,0.487,0.482,-103.0,0.949,A?,False
+New Orleans Pelicans@Brooklyn Nets,Saddiq Bey,NOP,rebounds,3.5,LESS,7,0.513,0.518,-128.0,0.923,A?,False
+Phoenix Suns@Dallas Mavericks,Santi Aldama,DAL,rebounds,4.5,MORE,9,0.488,0.483,-111.0,0.918,A?,False
+Phoenix Suns@Dallas Mavericks,Santi Aldama,DAL,rebounds,4.5,LESS,9,0.512,0.517,-119.0,0.952,A?,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,rebounds,4.5,MORE,7,0.524,0.519,-130.0,0.919,A?,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,rebounds,4.5,LESS,7,0.476,0.481,-101.0,0.956,A?,False
+Toronto Raptors@Orlando Magic,Tristan da Silva,,rebounds,4.5,MORE,6,0.43,0.425,115.0,0.913,B,False
+Toronto Raptors@Orlando Magic,Tristan da Silva,,rebounds,4.5,LESS,6,0.57,0.575,-152.0,0.954,B,False
+Toronto Raptors@Orlando Magic,Wendell Carter Jr,ORL,rebounds,7.5,MORE,7,0.538,0.538,-127.0,0.962,A?,True
+Toronto Raptors@Orlando Magic,Wendell Carter Jr,ORL,rebounds,7.5,LESS,7,0.462,0.462,-103.0,0.91,A?,True
+New Orleans Pelicans@Brooklyn Nets,Yves Missi,NOP,rebounds,6.5,MORE,7,0.449,0.444,107.0,0.919,A?,False
+New Orleans Pelicans@Brooklyn Nets,Yves Missi,NOP,rebounds,6.5,LESS,7,0.551,0.556,-141.0,0.951,A?,False
+Phoenix Suns@Dallas Mavericks,Zaccharie Risacher,DAL,rebounds,4.5,MORE,8,0.474,0.469,100.0,0.939,A?,False
+Phoenix Suns@Dallas Mavericks,Zaccharie Risacher,DAL,rebounds,4.5,LESS,8,0.526,0.531,-132.0,0.933,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Zach Edey,MEM,rebounds,7.5,MORE,9,0.481,0.481,-108.0,0.927,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Zach Edey,MEM,rebounds,7.5,LESS,9,0.519,0.519,-122.0,0.944,A?,False
+New Orleans Pelicans@Brooklyn Nets,Zion Williamson,NOP,rebounds,5.5,MORE,8,0.489,0.484,-106.0,0.94,A?,False
+New Orleans Pelicans@Brooklyn Nets,Zion Williamson,NOP,rebounds,5.5,LESS,8,0.511,0.516,-124.0,0.933,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,threes,1.5,MORE,8,0.374,0.374,152.0,0.942,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Aaron Gordon,LAC,threes,1.5,LESS,8,0.626,0.626,-203.0,0.935,A?,False
+Indiana Pacers@Utah Jazz,Aaron Nesmith,IND,threes,2.5,MORE,8,0.403,0.403,132.0,0.935,A?,False
+Indiana Pacers@Utah Jazz,Aaron Nesmith,IND,threes,2.5,LESS,8,0.597,0.597,-174.0,0.94,A?,False
+Indiana Pacers@Utah Jazz,Ace Bailey,UTA,threes,1.5,MORE,8,0.565,0.565,-155.0,0.929,A?,False
+Indiana Pacers@Utah Jazz,Ace Bailey,UTA,threes,1.5,LESS,8,0.435,0.435,117.0,0.944,A?,False
+Toronto Raptors@Orlando Magic,Allen Graves,TOR,threes,1.5,MORE,5,0.338,0.338,172.0,0.92,C,False
+Toronto Raptors@Orlando Magic,Allen Graves,TOR,threes,1.5,LESS,5,0.662,0.662,-230.0,0.949,C,False
+Indiana Pacers@Utah Jazz,Andrew Nembhard,IND,threes,1.5,MORE,8,0.538,0.538,-147.0,0.905,A?,False
+Indiana Pacers@Utah Jazz,Andrew Nembhard,IND,threes,1.5,LESS,8,0.462,0.462,111.0,0.974,A?,False
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,threes,1.5,MORE,8,0.362,0.362,150.0,0.905,A?,True
+Toronto Raptors@Orlando Magic,Anthony Black,ORL,threes,1.5,LESS,8,0.638,0.638,-200.0,0.957,A?,True
+Memphis Grizzlies@Los Angeles Clippers,Brandon Ingram,LAC,threes,1.5,MORE,8,0.463,0.463,102.0,0.935,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brandon Ingram,LAC,threes,1.5,LESS,8,0.537,0.537,-134.0,0.938,A?,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,threes,2.5,MORE,8,0.581,0.581,-154.0,0.958,A?,False
+Charlotte Hornets@Atlanta Hawks,Brandon Miller,CHA,threes,2.5,LESS,8,0.419,0.419,117.0,0.909,A?,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,threes,2.5,MORE,5,0.39,0.39,132.0,0.904,C,False
+Indiana Pacers@Utah Jazz,Brice Sensabaugh,UTA,threes,2.5,LESS,5,0.61,0.61,-174.0,0.961,C,False
+Memphis Grizzlies@Los Angeles Clippers,Brook Lopez,LAC,threes,1.5,MORE,8,0.466,0.466,107.0,0.965,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Brook Lopez,LAC,threes,1.5,LESS,8,0.534,0.534,-141.0,0.912,A?,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,threes,1.5,MORE,8,0.456,0.456,116.0,0.985,A?,False
+Phoenix Suns@Dallas Mavericks,Caleb Martin,DAL,threes,1.5,LESS,8,0.544,0.544,-153.0,0.9,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,threes,2.5,MORE,8,0.445,0.445,119.0,0.975,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cam Spencer,MEM,threes,2.5,LESS,8,0.555,0.555,-156.0,0.911,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,threes,1.5,MORE,8,0.389,0.389,133.0,0.905,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cameron Boozer,MEM,threes,1.5,LESS,8,0.611,0.611,-176.0,0.959,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,threes,2.5,MORE,8,0.488,0.488,104.0,0.996,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Cedric Coward,MEM,threes,2.5,LESS,8,0.512,0.512,-136.0,0.888,A?,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,threes,1.5,MORE,8,0.527,0.527,-136.0,0.915,A?,False
+Phoenix Suns@Dallas Mavericks,Cooper Flagg,DAL,threes,1.5,LESS,8,0.473,0.473,103.0,0.96,A?,False
+Charlotte Hornets@Atlanta Hawks,Corey Kispert,ATL,threes,2.5,MORE,6,0.38,0.38,140.0,0.913,B,False
+Charlotte Hornets@Atlanta Hawks,Corey Kispert,ATL,threes,2.5,LESS,6,0.62,0.62,-186.0,0.953,B,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,threes,2.5,MORE,6,0.388,0.388,140.0,0.932,B,False
+Detroit Pistons@Chicago Bulls,Daniss Jenkins,DET,threes,2.5,LESS,6,0.612,0.612,-185.0,0.942,B,False
+New Orleans Pelicans@Brooklyn Nets,Danny Wolf,BKN,threes,1.5,MORE,7,0.433,0.433,110.0,0.91,A?,False
+New Orleans Pelicans@Brooklyn Nets,Danny Wolf,BKN,threes,1.5,LESS,7,0.567,0.567,-146.0,0.955,A?,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,threes,1.5,MORE,8,0.368,0.368,147.0,0.908,A?,False
+Phoenix Suns@Dallas Mavericks,Dejounte Murray,PHX,threes,1.5,LESS,8,0.632,0.632,-195.0,0.956,A?,False
+Toronto Raptors@Orlando Magic,Desmond Bane,ORL,threes,3.5,MORE,8,0.465,0.465,101.0,0.934,A?,True
+Toronto Raptors@Orlando Magic,Desmond Bane,ORL,threes,3.5,LESS,8,0.535,0.535,-133.0,0.938,A?,True
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,threes,2.5,MORE,8,0.458,0.458,105.0,0.939,A?,False
+Phoenix Suns@Dallas Mavericks,Devin Booker,PHX,threes,2.5,LESS,8,0.542,0.542,-139.0,0.932,A?,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,threes,2.5,MORE,7,0.538,0.538,-135.0,0.936,A?,False
+Detroit Pistons@Chicago Bulls,Duncan Robinson,DET,threes,2.5,LESS,7,0.462,0.462,102.0,0.933,A?,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,threes,1.5,MORE,8,0.594,0.594,-161.0,0.964,A?,False
+New Orleans Pelicans@Brooklyn Nets,Egor Demin,,threes,1.5,LESS,8,0.406,0.406,122.0,0.9,A?,False
+Charlotte Hornets@Atlanta Hawks,Grayson Allen,CHA,threes,2.5,MORE,8,0.504,0.504,-101.0,1.003,A?,False
+Charlotte Hornets@Atlanta Hawks,Grayson Allen,CHA,threes,2.5,LESS,8,0.496,0.496,-130.0,0.877,A?,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,threes,2.5,MORE,8,0.473,0.473,-101.0,0.941,A?,False
+Toronto Raptors@Orlando Magic,Immanuel Quickley,TOR,threes,2.5,LESS,8,0.527,0.527,-131.0,0.93,A?,False
+Detroit Pistons@Chicago Bulls,Isaiah Joe,DET,threes,2.5,MORE,7,0.534,0.534,-127.0,0.954,A?,False
+Detroit Pistons@Chicago Bulls,Isaiah Joe,DET,threes,2.5,LESS,7,0.466,0.466,-104.0,0.915,A?,False
+Toronto Raptors@Orlando Magic,Ja'Kobe Walter,TOR,threes,1.5,MORE,8,0.563,0.563,-151.0,0.937,A?,False
+Toronto Raptors@Orlando Magic,Ja'Kobe Walter,TOR,threes,1.5,LESS,8,0.437,0.437,114.0,0.934,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,threes,1.5,MORE,8,0.563,0.563,-149.0,0.941,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jalen Green,NOP,threes,1.5,LESS,8,0.437,0.437,113.0,0.931,A?,False
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,threes,1.5,MORE,8,0.599,0.599,,,A?,True
+Toronto Raptors@Orlando Magic,Jalen Suggs,ORL,threes,1.5,LESS,8,0.401,0.401,,,A?,True
+Toronto Raptors@Orlando Magic,Jamal Shead,TOR,threes,1.5,MORE,8,0.347,0.347,171.0,0.94,A?,False
+Toronto Raptors@Orlando Magic,Jamal Shead,TOR,threes,1.5,LESS,8,0.653,0.653,-229.0,0.938,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jaylen Wells,MEM,threes,1.5,MORE,8,0.447,0.447,117.0,0.969,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jaylen Wells,MEM,threes,1.5,LESS,8,0.553,0.553,-154.0,0.913,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jerami Grant,MEM,threes,1.5,MORE,9,0.5,0.5,-119.0,0.919,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Jerami Grant,MEM,threes,1.5,LESS,9,0.5,0.5,-111.0,0.951,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,threes,1.5,MORE,7,0.367,0.367,151.0,0.922,A?,False
+New Orleans Pelicans@Brooklyn Nets,Jeremiah Fears,NOP,threes,1.5,LESS,7,0.633,0.633,-201.0,0.948,A?,False
+Detroit Pistons@Chicago Bulls,John Collins,DET,threes,1.5,MORE,7,0.462,0.462,113.0,0.984,A?,False
+Detroit Pistons@Chicago Bulls,John Collins,DET,threes,1.5,LESS,7,0.538,0.538,-149.0,0.899,A?,False
+Phoenix Suns@Dallas Mavericks,Jordan Goodwin,PHX,threes,1.5,MORE,8,0.497,0.497,-116.0,0.926,A?,False
+Phoenix Suns@Dallas Mavericks,Jordan Goodwin,PHX,threes,1.5,LESS,8,0.503,0.503,-114.0,0.944,A?,False
+Detroit Pistons@Chicago Bulls,Josh Giddey,CHI,threes,1.5,MORE,7,0.41,0.41,120.0,0.902,A?,False
+Detroit Pistons@Chicago Bulls,Josh Giddey,CHI,threes,1.5,LESS,7,0.59,0.59,-158.0,0.963,A?,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,threes,1.5,MORE,8,0.527,0.527,-135.0,0.917,A?,False
+New Orleans Pelicans@Brooklyn Nets,Julius Randle,BKN,threes,1.5,LESS,8,0.473,0.473,102.0,0.956,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,threes,1.5,MORE,8,0.518,0.518,-132.0,0.91,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Keaton Wagler,LAC,threes,1.5,LESS,8,0.482,0.482,100.0,0.964,A?,False
+Indiana Pacers@Utah Jazz,Kelly Oubre Jr.,IND,threes,1.5,MORE,8,0.468,0.468,-101.0,0.931,A?,False
+Indiana Pacers@Utah Jazz,Kelly Oubre Jr.,IND,threes,1.5,LESS,8,0.532,0.532,-130.0,0.942,A?,False
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,threes,2.5,MORE,8,0.419,0.419,115.0,0.9,A?,False
+Indiana Pacers@Utah Jazz,Keyonte George,UTA,threes,2.5,LESS,8,0.581,0.581,-152.0,0.964,A?,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,threes,0.5,MORE,5,0.575,0.575,-159.0,0.937,C,False
+Charlotte Hornets@Atlanta Hawks,Kingston Flemings,ATL,threes,0.5,LESS,5,0.425,0.425,120.0,0.934,C,False
+Memphis Grizzlies@Los Angeles Clippers,Kobe Sanders,LAC,threes,1.5,MORE,8,0.455,0.455,104.0,0.927,A?,False
+Memphis Grizzlies@Los Angeles Clippers,Kobe Sanders,LAC,threes,1.5,LESS,8,0.545,0.545,-137.0,0.943,A?,False
+Indiana Pacers@Utah Jazz,Lauri Markkanen,UTA,threes,3.5,MORE,6,0.409,0.409,128.0,0.933,B,False
+Indiana Pacers@Utah Jazz,Lauri Markkanen,UTA,threes,3.5,LESS,6,0.591,0.591,-169.0,0.941,B,False
+Charlotte Hornets@Atlanta Hawks,Luguentz Dort,ATL,threes,1.5,MORE,6,0.606,0.606,-178.0,0.946,B,False
+Charlotte Hornets@Atlanta Hawks,Luguentz Dort,ATL,threes,1.5,LESS,6,0.394,0.394,134.0,0.923,B,False
+Detroit Pistons@Chicago Bulls,Matas Buzelis,CHI,threes,2.5,MORE,6,0.383,0.383,147.0,0.946,B,False
+Detroit Pistons@Chicago Bulls,Matas Buzelis,CHI,threes,2.5,LESS,6,0.617,0.617,-195.0,0.933,B,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,threes,2.5,MORE,8,0.548,0.548,-136.0,0.951,A?,False
+New Orleans Pelicans@Brooklyn Nets,Mikel Brown Jr.,,threes,2.5,LESS,8,0.452,0.452,103.0,0.918,A?,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,threes,1.5,MORE,8,0.578,0.578,-182.0,0.896,A?,False
+Phoenix Suns@Dallas Mavericks,Miles Bridges,PHX,threes,1.5,LESS,8,0.422,0.422,137.0,1.0,A?,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,threes,2.5,MORE,8,0.431,0.431,116.0,0.931,A?,False
+Charlotte Hornets@Atlanta Hawks,Naz Reid,CHA,threes,2.5,LESS,8,0.569,0.569,-153.0,0.941,A?,False
+Charlotte Hornets@Atlanta Hawks,Nickeil Alexander-Walker,ATL,threes,3.5,MORE,7,0.406,0.406,132.0,0.941,A?,False
+Charlotte Hornets@Atlanta Hawks,Nickeil Alexander-Walker,ATL,threes,3.5,LESS,7,0.594,0.594,-175.0,0.934,A?,False
+Detroit Pistons@Chicago Bulls,Norman Powell,CHI,threes,2.5,MORE,7,0.47,0.47,-111.0,0.894,A?,False
+Detroit Pistons@Chicago Bulls,Norman Powell,CHI,threes,2.5,LESS,7,0.53,0.53,-119.0,0.975,A?,False
+Indiana Pacers@Utah Jazz,Obi Toppin,IND,threes,1.5,MORE,9,0.519,0.519,-120.0,0.952,A?,False
+Indiana Pacers@Utah Jazz,Obi Toppin,IND,threes,1.5,LESS,9,0.481,0.481,-110.0,0.918,A?,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,threes,2.5,MORE,6,0.379,0.379,,,B,False
+Charlotte Hornets@Atlanta Hawks,Onyeka Okongwu,ATL,threes,2.5,LESS,6,0.621,0.621,,,B,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,threes,1.5,MORE,8,0.544,0.544,-142.0,0.926,A?,False
+Indiana Pacers@Utah Jazz,Pascal Siakam,IND,threes,1.5,LESS,8,0.456,0.456,108.0,0.949,A?,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,threes,1.5,MORE,9,0.492,0.492,-112.0,0.932,A?,False
+Toronto Raptors@Orlando Magic,R.J. Barrett,,threes,1.5,LESS,9,0.508,0.508,-118.0,0.938,A?,False
+New Orleans Pelicans@Brooklyn Nets,Saddiq Bey,NOP,threes,1.5,MORE,9,0.503,0.503,-114.0,0.945,A?,False
+New Orleans Pelicans@Brooklyn Nets,Saddiq Bey,NOP,threes,1.5,LESS,9,0.497,0.497,-115.0,0.928,A?,False
+Phoenix Suns@Dallas Mavericks,Santi Aldama,DAL,threes,1.5,MORE,6,0.36,0.36,171.0,0.977,B,False
+Phoenix Suns@Dallas Mavericks,Santi Aldama,DAL,threes,1.5,LESS,6,0.64,0.64,-229.0,0.919,B,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,threes,2.5,MORE,8,0.531,0.531,-136.0,0.922,A?,False
+New Orleans Pelicans@Brooklyn Nets,Trey Murphy III,BKN,threes,2.5,LESS,8,0.469,0.469,103.0,0.951,A?,False
+Toronto Raptors@Orlando Magic,Tristan da Silva,,threes,2.5,MORE,8,0.527,0.527,-129.0,0.935,A?,False
+Toronto Raptors@Orlando Magic,Tristan da Silva,,threes,2.5,LESS,8,0.473,0.473,-102.0,0.937,A?,False
+Phoenix Suns@Dallas Mavericks,Zaccharie Risacher,DAL,threes,1.5,MORE,8,0.411,0.411,119.0,0.9,A?,False
+Phoenix Suns@Dallas Mavericks,Zaccharie Risacher,DAL,threes,1.5,LESS,8,0.589,0.589,-157.0,0.964,A?,False
