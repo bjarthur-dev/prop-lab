@@ -53,6 +53,8 @@ def main():
     a.add_argument("--qrule", default="direct", choices=["team", "direct", "none"]); a.add_argument("--qthresh", type=float, default=0.02)
     a.add_argument("--max-per-game", type=int, default=MAX_PER_GAME); a.add_argument("--show-q", action="store_true")
     a.add_argument("--show-pool", type=int, default=0)
+    a.add_argument("--multi", action="store_true", help="diversified card: several 3-pick slips per promo, tiered by EV (user 12/26)")
+    a.add_argument("--promo-partners", action="store_true", help="allow a promo player's REGULAR line as a partner in another promo's slip")
     o = a.parse_args()
     odds = fair.load("nba", o.date)
     now = o.after or pd.Timestamp.now(tz="America/New_York").strftime("%H:%M")
@@ -129,7 +131,8 @@ def main():
     Pt = pd.DataFrame(parts).sort_values(["p", "player"], ascending=[False, True])
     Pt = Pt.drop_duplicates("player")            # one prop per player: keep his best side/stat
     promo_keys = {fair.norm(n) for n in pd.read_csv(o.promos).player}
-    Pt = Pt[~Pt.player.map(fair.norm).isin(promo_keys)]   # promo players never used as regular partners (rules panel 12/26)
+    if not o.promo_partners:
+        Pt = Pt[~Pt.player.map(fair.norm).isin(promo_keys)]   # promo players never used as regular partners (rules panel 12/26)
     if o.show_pool:
         print(f"PARTNER POOL top {o.show_pool} (p after shrink {o.shrink}):")
         for r in Pt.head(o.show_pool).itertuples(): print(f"  {r.p:.3f} {r.player} {r.side} {r.line} {r.stat} | {r.game} | {r.how}")
@@ -152,6 +155,39 @@ def main():
     print("PROMO PICKS (fair, fair.py):")
     for r in Pm.sort_values("p", ascending=False).itertuples():
         print(f"  {r.player} {r.side} {r.line} {r.stat} x{r.mult} [{r.kind}] fair {r.p:.3f} | {r.how}")
+
+    if o.multi:
+        # Tiers (user 12/26): slips per promo by its best 3-pick EV: >=12% -> 5, >=4% -> 3, >=2% -> 1, else 0.
+        # Every slip: promo + 2 partners, 3 different games, EV >= +2%, $1. A partner appears in at most 2 slips;
+        # promos processed strongest first; combos ranked by EV minus 0.4 pt per prior use of each partner (spread).
+        TIERS = [(0.12, 5), (0.04, 3), (0.02, 1)]
+        PL = list(Pt.itertuples(index=False)); use = {}; card = []
+        def combos(pr):
+            c = [x for x in PL if x.game != pr["game"] and fair.norm(x.player) != fair.norm(pr["player"])]
+            out = []
+            for a_, b_ in itertools.combinations(c, 2):
+                if a_.game == b_.game: continue
+                q = pr["p"] * a_.p * b_.p; out.append((q * 6 * pr["mult"] - 1, q, a_, b_))
+            return sorted(out, key=lambda t: (-t[0], t[2].player, t[3].player))
+        ranked = sorted(Pm.to_dict("records"), key=lambda r: -(combos(r)[0][0] if combos(r) else -1))
+        live = {fair.norm(r["player"]) for r in ranked if combos(r) and combos(r)[0][0] >= TIERS[-1][0]}
+        PL = [x for x in PL if fair.norm(x.player) not in live]   # a promo we bet is never also a partner (no self-hedging)
+        for pr in ranked:
+            cs = combos(pr)
+            if not cs: continue
+            n = next((k for th, k in TIERS if cs[0][0] >= th), 0); got = 0
+            while got < n:
+                cs.sort(key=lambda t: (-(t[0] - 0.004 * (use.get(t[2].player, 0) + use.get(t[3].player, 0))), t[2].player, t[3].player))
+                pick = next((t for t in cs if use.get(t[2].player, 0) < 2 and use.get(t[3].player, 0) < 2 and t[0] >= 0.02), None)
+                if not pick: break
+                cs.remove(pick); use[pick[2].player] = use.get(pick[2].player, 0) + 1; use[pick[3].player] = use.get(pick[3].player, 0) + 1
+                card.append((pr, pick)); got += 1
+        ev_tot = sum(t[0] for _, t in card)
+        print(f"\nMULTI CARD ({len(card)} slips x $1, expected profit ${ev_tot:.2f}):")
+        for i, (pr, (ev, q, a_, b_)) in enumerate(card, 1):
+            tip = min(odds[odds.game.isin([pr['game'], a_.game, b_.game])].start_et.str[11:16])
+            print(f"{i}. {pr['player']} {pr['side']} {pr['line']} [{pr['kind']} x{pr['mult']}] ({pr['p']:.3f}) + {a_.player} {a_.side} {a_.line} {a_.stat} ({a_.p:.3f}) + {b_.player} {b_.side} {b_.line} {b_.stat} ({b_.p:.3f}) | pays {6*pr['mult']:.1f}x | hit {q:.1%} | EV {ev:+.1%} | lock {tip}")
+        return
 
     def best_entry(pr, pool):
         pool = pool[(pool.game != pr["game"]) & (pool.player != pr["player"])].head(15)
