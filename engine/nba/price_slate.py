@@ -32,6 +32,13 @@ except FileNotFoundError: pass
 tg=bx.groupby('team').date.apply(lambda s:sorted(s.unique())[-3:]); lastd=bx.groupby('player').date.max()
 out_teams={last.team.get(p) for p in outs if p in last.index and last.m5.get(p,0)>=28 and lastd.get(p,'') in tg.get(last.team.get(p),[])}
 print('teammate_out teams (recent absences only):',sorted(t for t in out_teams if t))
+# box files abbreviate some names ("R. Kalkbrenner"): resolve odds names by initial + surname (suffixes ignored), unique matches only
+_sfx={'jr.','jr','sr.','ii','iii','iv'}
+_key=lambda n:(n[0].lower(),' '.join(t for t in n.lower().replace('.',' ').split()[1:] if t not in _sfx))
+_bykey={}
+for _n in last.index: _bykey.setdefault(_key(_n),[]).append(_n)
+def boxname(pl): return pl if pl in last.index else (_bykey.get(_key(pl),[None])[0] if len(_bykey.get(_key(pl),[]))==1 else None)
+outs=outs+[boxname(o) for o in list(outs) if boxname(o) and boxname(o)!=o]
 rows=[]
 for (mk,pl,ln),g in d.groupby(['market','player','line']):
     if pl in outs: continue
@@ -40,7 +47,7 @@ for (mk,pl,ln),g in d.groupby(['market','player','line']):
     po,pu=ip(b.over.values),ip(b.under.values); q=po/(po+pu)
     if q.std()>.035: continue
     p=float(np.average(q,weights=b.book.map(lambda k:W.get(k,1))))
-    tm=last.team.get(pl); pa=adjust(p,'NBA',ST[mk],ln,{'teammate_out':tm in out_teams})
+    tm=last.team.get(boxname(pl) or pl); pa=adjust(p,'NBA',ST[mk],ln,{'teammate_out':tm in out_teams})
     for side,pp,price in [('MORE',pa,dk.over.iloc[0] if len(dk) else np.nan),('LESS',1-pa,dk.under.iloc[0] if len(dk) else np.nan)]:
         raw=p if side=='MORE' else 1-p
         val=pp*dec(price) if pd.notna(price) else np.nan
