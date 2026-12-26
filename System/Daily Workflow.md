@@ -26,3 +26,12 @@ Send the live market screenshots (e.g. Game Leaders) + the score. Claude pulls `
 
 ## Multi-leg settlement
 autosettle.py grades singles only. Pick6 entries, parlays and SGP(x) are graded leg by leg from data/box (see the settle snippet in the skill) and written with a csv patch; Pick6 wins are booked at the listed multiplier until the user's DK screen confirms the exact payout.
+
+## Consistency rules (so every chat gives the same card)
+1. One driver chat places bets. Other chats are checks only; paste their output into the driver, never place from two chats.
+2. Every card is stamped with the odds-file timestamp it used. The newest pull wins; re-pull if the card is >30 min old or a line on the screen differs.
+3. Fixed models, no ad-hoc refits: NBA = engine/nba/price_slate.py; NFL Pick6 = engine/pick6_nfl_scan.py (its SD table); live = engine/live_leaders.py. Exact-line consensus beats a fitted line when >=5 books post the exact line.
+4. Fixed stakes by bet type: boost-only edge singles/parlays 0.75 Kelly (tier B); SGP/SGPx 0.5 Kelly; Pick6 slips $1 at ~1/6 hit rate; gimme ring min(10, floor(cash)) x $1; bonus bets maximize value p*(D-1) among +EV-at-DK legs, no overlap with open bets.
+5. Mandatory news check before final: official injury report / inactives for every player in the card (NBA PDF via nba_injuries.py; NFL: team inactives ~90 min pre-kick), plus weather for outdoor NFL.
+6. Order of placement: gimme rings and anything locking earliest first; then boosts by tip time.
+7. Two cards within ~3% EV of each other are equivalent: pick the one with fewer overlapping legs and higher hit rate.

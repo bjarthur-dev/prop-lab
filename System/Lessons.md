@@ -346,3 +346,8 @@ Rules from this (they override earlier notes where they conflict):
 - Lopez O1.5 threes (After Dark 20%): Lopez made 5 (would win if placed). Luka Game Leader: lost (Murray 39 pts, 8 threes, swept all leader markets in a 22-pt blowout).
 - Calibration through 12/23: DK boosted 5 wins vs 4.9 expected (+$11.38); Pick6 15 vs 13.6 (+$49.86); DK unboosted 2 vs 5.0 (-$28.77). Keep: no unboosted DK.
 - Balance $85.70 at 12/24 02:27 (DK header).
+
+## 2026-12-25 Christmas (settled 12/26 from official box)
+- Placed: Bo Nix U8.5 rush 50% boost W (+14.20; 1 carry 0 yds), Swishmas 50% parlay L (-1.80; LeBron 12 reb), SGPx 50% W (+10.23; LaMelo 3 threes), $10 bonus 2-leg L (Corum 3 catches), Curry 5+ threes super boost L (-10; 4 threes). Net about +$12.63.
+- Missed: Allen 0.5 gimme ring never entered (locked at 4:30 kickoff). Graded hypothetically: DEN legs 4/10, SEA legs 2/4 -> 2 wins x $6 = +$2 on $10. Lesson: enter gimme rings FIRST, before any DK bets, right after inactives.
+- Multi-chat drift (12/24-12/25): parallel chats gave different slips from (1) different odds snapshots (lines moved 1-6 units within hours), (2) ad-hoc model choices (Collins 37.5 at 68% normal fit vs 64% skewed), (3) unequal news checks (one chat caught Tank Dell questionable + weather), (4) stake-rule interpretation (0.5 vs 0.75 Kelly). See Daily Workflow "Consistency rules".
