@@ -13,7 +13,7 @@ Opening = first saved snapshot, closing = last saved snapshot before start (no-v
 | 8-100 pts | 45 | 50.2% | 62.0% | 66.7% | +16.4 | 7.1 |
 
 ## NBA player props (over side, same line at open and close)
-350 props with 2+ snapshots. Brier (lower = more accurate): open 0.2429, close 0.2451 -> open more accurate.
+351 props with 2+ snapshots. Brier (lower = more accurate): open 0.2430, close 0.2453 -> open more accurate.
 
 | moved toward a side by | n | open said | close said | that side won | won - open | noise ± |
 |---|---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Opening = first saved snapshot, closing = last saved snapshot before start (no-v
 
 Read: if 'that side won' beats 'open said' by more than ~2x noise, line moves carry information -> bet early with the move / avoid betting against it. If close is more accurate than open, our prices should always come from the latest snapshot.
 ## NBA props by implied mean (line changes included)
-20863 player-stat-days with an open and a close snapshot (median gap 6.4 h).
+20885 player-stat-days with an open and a close snapshot (median gap 6.4 h).
 Average miss: open mean 3.10, close mean 3.09 (close more accurate).
 
 ### Found on (Oct 24 - Nov 14)
@@ -44,21 +44,21 @@ Average miss: open mean 3.10, close mean 3.09 (close more accurate).
 | ALL | 0.75-1.5 | 251 | 1.02 | +1.36 ± 0.44 | 133% |
 | ALL | 1.5-99 | 111 | 2.32 | +1.47 ± 0.73 | 63% |
 
-### Forward test (from Nov 15, 14390 so far)
+### Forward test (from Nov 15, 14412 so far)
 | stat | mean moved by | n | avg move | result vs open, in move direction | share of move realised |
 |---|---|---|---|---|---|
 | 3pm | 0.25-0.75 | 51 | 0.34 | +0.53 ± 0.26 | 156% |
 | ast | 0.25-0.75 | 300 | 0.38 | +0.47 ± 0.13 | 125% |
 | ast | 0.75-1.5 | 33 | 0.93 | +1.08 ± 0.53 | 116% |
-| pra | 0.25-0.75 | 605 | 0.46 | +0.34 ± 0.32 | 75% |
+| pra | 0.25-0.75 | 608 | 0.46 | +0.37 ± 0.32 | 80% |
 | pra | 0.75-1.5 | 224 | 0.99 | +0.75 ± 0.52 | 76% |
 | pra | 1.5-99 | 81 | 2.34 | +2.65 ± 0.87 | 113% |
-| pts | 0.25-0.75 | 789 | 0.46 | -0.03 ± 0.23 | -6% |
+| pts | 0.25-0.75 | 790 | 0.46 | -0.03 ± 0.23 | -6% |
 | pts | 0.75-1.5 | 375 | 0.99 | +0.75 ± 0.35 | 76% |
 | pts | 1.5-99 | 110 | 2.12 | +2.16 ± 0.61 | 102% |
 | reb | 0.25-0.75 | 421 | 0.38 | +0.19 ± 0.13 | 50% |
 | reb | 0.75-1.5 | 45 | 0.96 | +0.76 ± 0.44 | 79% |
-| ALL | 0.25-0.75 | 2166 | 0.43 | +0.20 ± 0.13 | 47% |
+| ALL | 0.25-0.75 | 2170 | 0.43 | +0.21 ± 0.13 | 48% |
 | ALL | 0.75-1.5 | 677 | 0.99 | +0.77 ± 0.26 | 78% |
 | ALL | 1.5-99 | 196 | 2.20 | +2.35 ± 0.50 | 107% |
 
