@@ -1,395 +1,861 @@
 sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ian Thomas,player_reception_yds,8.5,LESS,0.69,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ollie Gordon II,player_reception_yds,11.5,LESS,0.633,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Patrick Mahomes,player_rush_yds,13.5,LESS,0.62,11.5,0.504,2,fit from 11.5 (sd 6.3),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Spencer Rattler,player_rush_yds,15.5,MORE,0.616,18.5,0.5,2,fit from 18.5 (sd 10.2),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brandin Cooks,player_reception_yds,2.5,MORE,0.787,5.5,0.467,1,fit from 5.5 (sd 3.4),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Tez Johnson,player_reception_yds,3.5,MORE,0.753,6.5,0.476,1,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Ollie Gordon II,player_reception_yds,11.5,LESS,0.633,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,KaVontae Turpin,player_reception_yds,6.5,LESS,0.615,5.5,0.5,2,fit from 5.5 (sd 3.4),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Nikola Topic,player_points,10.5,LESS,0.61,9.5,0.529,1,fit from 9.5 (sd 2.9),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Jacoby Brissett,player_rush_yds,5.5,MORE,0.607,6.5,0.497,2,fit from 6.5 (sd 3.6),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brandin Cooks,player_reception_yds,5.5,MORE,0.598,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Daniel Bellinger,player_reception_yds,10.5,LESS,0.595,9.5,0.472,2,fit from 9.5 (sd 5.9),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_reception_yds,7.5,LESS,0.588,6.5,0.511,1,fit from 6.5 (sd 4.0),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Emmett Johnson,player_rush_yds,9.5,LESS,0.585,8.5,0.5,1,fit from 8.5 (sd 4.7),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ian Thomas,player_reception_yds,7.5,LESS,0.598,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_rush_yds,31.5,LESS,0.595,26.5,0.54,1,fit from 26.5 (sd 14.6),-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_reception_yds,17.5,LESS,0.582,15.5,0.5,1,fit from 15.5 (sd 9.6),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Chris Rodriguez Jr.,player_rush_yds,8.5,MORE,0.576,9.5,0.5,2,fit from 9.5 (sd 5.2),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_reception_yds,7.5,LESS,0.581,6.5,0.518,1,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Spencer Rattler,player_rush_yds,16.5,MORE,0.578,18.5,0.5,2,fit from 18.5 (sd 10.2),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Daniel Bellinger,player_reception_yds,10.5,LESS,0.576,9.5,0.491,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_attempts,15.5,LESS,0.576,14.5,0.516,1,fit from 14.5 (sd 4.3),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Josh Cuevas,player_reception_yds,7.5,MORE,0.575,8.5,0.5,1,fit from 8.5 (sd 5.3),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Simi Fehoko,player_reception_yds,16.5,MORE,0.569,18.5,0.5,2,fit from 18.5 (sd 11.5),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_reception_yds,10.5,LESS,0.567,9.5,0.5,1,fit from 9.5 (sd 5.9),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Rhamondre Stevenson,player_reception_yds,21.5,LESS,0.566,19.5,0.5,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Trey Murphy III,player_points,17.5,LESS,0.574,16.5,0.476,2,fit from 16.5 (sd 8.0),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Raheim Sanders,player_rush_yds,11.5,LESS,0.569,10.5,0.5,1,fit from 10.5 (sd 5.8),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_rush_attempts,16.5,LESS,0.568,15.5,0.518,1,fit from 15.5 (sd 4.6),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Noah Fant,player_reception_yds,10.5,LESS,0.567,9.5,0.5,1,fit from 9.5 (sd 5.9),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Grayson Allen,player_rebounds,3.5,LESS,0.567,3.5,0.433,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Julius Randle,player_points,19.5,MORE,0.565,20.5,0.51,1,fit from 20.5 (sd 7.3),-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Kenyon Sadiq,player_reception_yds,22.5,LESS,0.563,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Eli Raridon,player_reception_yds,22.5,LESS,0.563,20.5,0.5,1,fit from 20.5 (sd 12.7),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_reception_yds,7.5,MORE,0.563,8.5,0.488,2,fit from 8.5 (sd 5.3),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Tez Johnson,player_reception_yds,6.5,MORE,0.562,7.5,0.477,2,fit from 7.5 (sd 4.7),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Matthew Hibner,player_reception_yds,9.5,MORE,0.561,10.5,0.5,1,fit from 10.5 (sd 6.5),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mack Hollins,player_reception_yds,34.5,LESS,0.561,31.5,0.5,2,fit from 31.5 (sd 19.5),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Emmett Johnson,player_reception_yds,9.5,LESS,0.561,8.5,0.515,1,fit from 8.5 (sd 5.3),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_rush_yds,39.5,LESS,0.559,36.5,0.5,1,fit from 36.5 (sd 20.1),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Raheim Sanders,player_rush_yds,11.5,MORE,0.558,12.5,0.5,1,fit from 12.5 (sd 6.9),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Patrick Mahomes,player_rush_yds,12.5,LESS,0.559,11.5,0.504,2,fit from 11.5 (sd 6.3),-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Dak Prescott,player_rush_yds,13.5,LESS,0.558,12.5,0.5,2,fit from 12.5 (sd 6.9),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_reception_yds,36.5,LESS,0.557,33.5,0.5,1,fit from 33.5 (sd 20.8),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Xavier Worthy,player_reception_yds,13.5,LESS,0.556,12.5,0.495,2,fit from 12.5 (sd 7.8),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Godwin,player_reception_yds,12.5,LESS,0.554,11.5,0.502,2,fit from 11.5 (sd 7.1),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Emeka Egbuka,player_reception_yds,40.5,LESS,0.554,36.5,0.517,2,fit from 36.5 (sd 22.6),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jahan Dotson,player_reception_yds,41.5,LESS,0.55,38.5,0.5,1,fit from 38.5 (sd 23.9),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Harold Fannin Jr.,player_reception_yds,56.5,LESS,0.549,52.5,0.5,2,fit from 52.5 (sd 32.5),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Denzel Boston,player_reception_yds,35.5,MORE,0.549,38.5,0.499,2,fit from 38.5 (sd 23.9),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,DeMario Douglas,player_reception_yds,24.5,MORE,0.548,26.5,0.5,2,fit from 26.5 (sd 16.4),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Alex Sarr,player_rebounds,6.5,LESS,0.556,6.5,0.444,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Tommy DeVito,player_rush_yds,11.5,LESS,0.554,10.5,0.515,1,fit from 10.5 (sd 5.8),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jalen McMillan,player_reception_yds,28.5,LESS,0.553,26.5,0.496,1,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_receptions,2.5,MORE,0.553,2.5,0.553,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Stephon Castle,player_points,19.5,MORE,0.551,20.5,0.493,2,fit from 20.5 (sd 7.0),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Deni Avdija,player_points,23.5,LESS,0.551,22.5,0.511,2,fit from 22.5 (sd 6.4),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_reception_yds,13.5,LESS,0.551,12.5,0.5,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jonathon Brooks,player_rush_yds,18.5,LESS,0.551,16.5,0.536,1,fit from 16.5 (sd 9.1),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Baker Mayfield,player_rush_yds,15.5,LESS,0.55,14.5,0.5,2,fit from 14.5 (sd 8.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,CeeDee Lamb,player_reception_yds,92.5,LESS,0.55,85.5,0.502,2,fit from 85.5 (sd 53.0),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Harold Fannin Jr.,player_reception_yds,56.5,LESS,0.549,52.5,0.5,1,fit from 52.5 (sd 32.5),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_rush_attempts,11.5,LESS,0.549,11.5,0.451,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Devaughn Vele,player_reception_yds,28.5,LESS,0.548,26.5,0.5,1,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Kevin Coleman Jr.,player_reception_yds,14.5,LESS,0.548,13.5,0.5,1,fit from 13.5 (sd 8.4),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Danny Wolf,player_rebounds,5.5,LESS,0.548,5.5,0.452,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brian Thomas Jr,player_reception_yds,14.5,LESS,0.548,13.5,0.5,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_reception_yds,14.5,LESS,0.547,13.5,0.501,2,fit from 13.5 (sd 8.4),-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brenton Strange,player_reception_yds,29.5,LESS,0.547,27.5,0.5,1,fit from 27.5 (sd 17.1),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jonathon Brooks,player_rush_yds,17.5,LESS,0.545,16.5,0.499,2,fit from 16.5 (sd 9.1),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Mitchell Evans,player_reception_yds,15.5,LESS,0.544,14.5,0.5,1,fit from 14.5 (sd 9.0),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_rush_yds,29.5,LESS,0.542,26.5,0.54,1,fit from 26.5 (sd 14.6),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Zachariah Branch,player_reception_yds,32.5,LESS,0.542,30.5,0.5,1,fit from 30.5 (sd 18.9),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Charlie Kolar,player_reception_yds,16.5,LESS,0.541,15.5,0.5,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Paul Reed Jr,player_points,13.5,LESS,0.545,12.5,0.524,1,fit from 12.5 (sd 5.7),-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_receptions,1.5,MORE,0.545,1.5,0.545,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Trae Young,player_assists,9.5,LESS,0.545,9.5,0.455,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Jared McCain,player_points,20.5,LESS,0.545,19.5,0.524,1,fit from 19.5 (sd 5.8),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Aday Mara,player_points,15.5,LESS,0.544,14.5,0.533,1,fit from 14.5 (sd 5.1),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Omar Cooper Jr.,player_reception_yds,28.5,LESS,0.544,25.5,0.531,1,fit from 25.5 (sd 15.8),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Ryan Rollins,player_rebounds,4.5,LESS,0.544,4.5,0.456,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Will Howard,player_rush_yds,18.5,LESS,0.543,17.5,0.498,1,fit from 17.5 (sd 9.6),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_assists,3.5,MORE,0.542,3.5,0.542,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Jakobi Meyers,player_reception_yds,48.5,LESS,0.542,45.5,0.5,1,fit from 45.5 (sd 28.2),-137.0,1.0
 nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tony Pollard,player_reception_yds,16.5,LESS,0.541,15.5,0.5,2,fit from 15.5 (sd 9.6),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brock Purdy,player_rush_yds,16.5,MORE,0.539,17.5,0.498,2,fit from 17.5 (sd 9.6),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Josh Cameron,player_reception_yds,15.5,MORE,0.539,16.5,0.5,2,fit from 16.5 (sd 10.2),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_rush_yds,37.5,LESS,0.541,35.5,0.5,1,fit from 35.5 (sd 19.5),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mack Hollins,player_reception_yds,33.5,LESS,0.541,31.5,0.5,1,fit from 31.5 (sd 19.5),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cameron Boozer,player_points,12.5,LESS,0.54,12.5,0.46,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Demarcus Robinson,player_reception_yds,17.5,LESS,0.539,16.5,0.5,1,fit from 16.5 (sd 10.2),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_reception_yds,17.5,LESS,0.539,16.5,0.5,1,fit from 16.5 (sd 10.2),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_reception_yds,35.5,LESS,0.538,33.5,0.5,1,fit from 33.5 (sd 20.8),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_reception_yds,22.5,MORE,0.538,22.5,0.538,1,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_receptions,2.5,LESS,0.537,2.5,0.463,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Josh Cameron,player_reception_yds,15.5,MORE,0.539,16.5,0.5,2,fit from 16.5 (sd 10.2),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_reception_yds,39.5,LESS,0.539,36.5,0.514,2,fit from 36.5 (sd 22.6),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brock Purdy,player_rush_yds,16.5,MORE,0.539,17.5,0.498,2,fit from 17.5 (sd 9.6),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_rush_attempts,12.5,LESS,0.538,12.5,0.462,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Draymond Green,player_rebounds,4.5,LESS,0.538,4.5,0.462,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Luguentz Dort,player_assists,1.5,MORE,0.537,1.5,0.537,4,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Deni Avdija,player_rebounds,7.5,LESS,0.537,7.5,0.463,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Cyrus Allen,player_reception_yds,18.5,LESS,0.537,17.5,0.5,1,fit from 17.5 (sd 10.8),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Shedeur Sanders,player_rush_yds,27.5,LESS,0.536,25.5,0.521,2,fit from 25.5 (sd 14.0),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Will Howard,player_rush_yds,18.5,LESS,0.535,17.5,0.506,1,fit from 17.5 (sd 9.6),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Tommy Tremble,player_reception_yds,39.5,LESS,0.535,37.5,0.499,2,fit from 37.5 (sd 23.2),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_receptions,2.5,LESS,0.536,2.5,0.464,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Tommy Tremble,player_reception_yds,37.5,LESS,0.536,35.5,0.5,1,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brevyn Spann-Ford,player_reception_yds,16.5,MORE,0.536,16.5,0.536,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Corey Kiner,player_rush_yds,21.5,LESS,0.535,20.5,0.5,1,fit from 20.5 (sd 11.3),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_assists,6.5,LESS,0.535,6.5,0.465,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Kelly Oubre Jr.,player_points,13.5,LESS,0.535,13.5,0.465,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Simi Fehoko,player_reception_yds,19.5,LESS,0.535,18.5,0.5,2,fit from 18.5 (sd 11.5),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Jerry Jeudy,player_reception_yds,17.5,MORE,0.535,18.5,0.5,2,fit from 18.5 (sd 11.5),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Harrison Wallace III,player_reception_yds,49.5,MORE,0.535,50.5,0.523,2,fit from 50.5 (sd 31.3),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Fred VanVleet,player_threes,2.5,LESS,0.534,2.5,0.466,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_reception_yds,17.5,LESS,0.534,16.5,0.505,2,fit from 16.5 (sd 10.2),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_reception_yds,20.5,LESS,0.533,19.5,0.5,2,fit from 19.5 (sd 12.1),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Reggie Virgil,player_reception_yds,36.5,LESS,0.533,34.5,0.504,1,fit from 34.5 (sd 21.4),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Chuba Hubbard,player_reception_yds,20.5,LESS,0.532,19.5,0.501,2,fit from 19.5 (sd 12.1),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_attempts,15.5,LESS,0.531,15.5,0.469,1,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Romeo Doubs,player_reception_yds,23.5,MORE,0.53,24.5,0.504,1,fit from 24.5 (sd 15.2),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Ja'Kobi Lane,player_reception_yds,41.5,LESS,0.53,39.5,0.502,2,fit from 39.5 (sd 24.5),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ollie Gordon II,player_rush_attempts,15.5,LESS,0.534,15.5,0.466,1,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Cam Ward,player_pass_yds,241.5,LESS,0.534,230.5,0.545,1,fit from 230.5 (sd 55.3),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Fernando Mendoza,player_rush_yds,20.5,LESS,0.534,19.5,0.503,2,fit from 19.5 (sd 10.7),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Quentin Johnston,player_reception_yds,46.5,LESS,0.533,44.5,0.496,1,fit from 44.5 (sd 27.6),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Tyrese Maxey,player_points,25.5,LESS,0.533,24.5,0.526,2,fit from 24.5 (sd 6.7),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Desmond Bane,player_points,22.5,LESS,0.533,22.5,0.467,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Alperen Sengun,player_points,20.5,LESS,0.533,19.5,0.519,2,fit from 19.5 (sd 7.7),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cam Spencer,player_rebounds,3.5,LESS,0.533,3.5,0.467,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Davion Mitchell,player_points,12.5,LESS,0.533,12.5,0.467,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ja Morant,player_assists,5.5,MORE,0.532,5.5,0.532,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_rush_yds,80.5,LESS,0.532,77.5,0.496,1,fit from 77.5 (sd 42.6),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Rhamondre Stevenson,player_reception_yds,20.5,LESS,0.532,19.5,0.501,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Alex Sarr,player_points,11.5,LESS,0.532,11.5,0.468,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Dak Prescott,player_pass_yds,268.5,LESS,0.532,263.5,0.5,1,fit from 263.5 (sd 63.2),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Omarion Hampton,player_rush_attempts,18.5,LESS,0.531,17.5,0.545,1,fit from 17.5 (sd 5.2),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,LaMelo Ball,player_assists,7.5,LESS,0.531,7.5,0.469,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Pascal Siakam,player_points,21.5,MORE,0.531,22.5,0.465,2,fit from 22.5 (sd 6.1),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jonathan Kuminga,player_rebounds,5.5,LESS,0.531,5.5,0.469,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jonathan Kuminga,player_points,15.5,LESS,0.53,15.5,0.47,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Precious Achiuwa,player_points,11.5,MORE,0.53,12.5,0.469,2,fit from 12.5 (sd 6.6),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Zach LaVine,player_points,18.5,LESS,0.53,17.5,0.521,1,fit from 17.5 (sd 7.9),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Jaylen Brown,player_points,20.5,LESS,0.53,20.5,0.47,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Malik Willis,player_rush_yds,25.5,LESS,0.53,24.5,0.5,1,fit from 24.5 (sd 13.5),-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Ivica Zubac,player_points,12.5,MORE,0.53,12.5,0.53,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,David Njoku,player_reception_yds,22.5,LESS,0.53,21.5,0.5,1,fit from 21.5 (sd 13.3),-137.0,1.0
 nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_rush_attempts,13.5,LESS,0.529,13.5,0.471,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_reception_yds,36.5,MORE,0.529,38.5,0.496,2,fit from 38.5 (sd 23.9),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,CeeDee Lamb,player_reception_yds,89.5,LESS,0.528,85.5,0.502,2,fit from 85.5 (sd 53.0),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_receptions,1.5,LESS,0.528,1.5,0.472,1,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,David Njoku,player_reception_yds,23.5,LESS,0.528,22.5,0.501,2,fit from 22.5 (sd 13.9),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Quentin Johnston,player_reception_yds,42.5,MORE,0.525,44.5,0.496,1,fit from 44.5 (sd 27.6),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Audric Estime,player_rush_yds,30.5,LESS,0.525,29.5,0.5,1,fit from 29.5 (sd 16.2),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_reception_yds,4.5,MORE,0.524,4.5,0.524,1,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Garrett Wilson,player_reception_yds,54.5,LESS,0.523,52.5,0.501,2,fit from 52.5 (sd 32.5),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_receptions,2.5,MORE,0.523,2.5,0.523,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_reception_yds,5.5,LESS,0.523,5.5,0.477,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jalen Nailor,player_reception_yds,14.5,MORE,0.522,15.5,0.481,2,fit from 15.5 (sd 9.6),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_attempts,7.5,LESS,0.522,7.5,0.478,1,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Malik Willis,player_rush_yds,25.5,MORE,0.522,26.5,0.495,2,fit from 26.5 (sd 14.6),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Adonai Mitchell,player_reception_yds,30.5,LESS,0.522,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Jarrett Allen,player_points,13.5,LESS,0.529,12.5,0.531,2,fit from 12.5 (sd 6.7),-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dyson Daniels,player_points,10.5,LESS,0.529,10.5,0.471,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Elic Ayomanor,player_reception_yds,54.5,LESS,0.529,51.5,0.508,1,fit from 51.5 (sd 31.9),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Caleb Douglas,player_reception_yds,46.5,LESS,0.529,44.5,0.5,2,fit from 44.5 (sd 27.6),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_points,18.5,LESS,0.529,18.5,0.471,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Ollie Gordon II,player_rush_yds,58.5,LESS,0.528,57.5,0.484,2,fit from 57.5 (sd 31.6),-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Nickeil Alexander-Walker,player_rebounds,3.5,LESS,0.528,3.5,0.472,1,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Gunnar Helm,player_reception_yds,37.5,LESS,0.528,35.5,0.508,1,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jalen Nailor,player_reception_yds,14.5,MORE,0.528,15.5,0.487,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cam Spencer,player_points,15.5,MORE,0.528,15.5,0.528,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Darnell Washington,player_reception_yds,22.5,LESS,0.528,21.5,0.502,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_receptions,1.5,MORE,0.528,1.5,0.528,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Kingston Flemings,player_assists,6.5,LESS,0.528,6.5,0.472,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Tobias Harris,player_points_rebounds_assists,18.5,MORE,0.528,18.5,0.528,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Toumani Camara,player_threes,2.5,LESS,0.528,2.5,0.472,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ja Morant,player_points,20.5,LESS,0.528,20.5,0.472,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Scoot Henderson,player_rebounds,2.5,LESS,0.528,2.5,0.472,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Brandon Williams,player_points,10.5,LESS,0.528,10.5,0.472,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Bam Adebayo,player_points,18.5,LESS,0.528,18.5,0.472,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_receptions,1.5,MORE,0.528,1.5,0.528,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jonathan Kuminga,player_points_rebounds_assists,23.5,LESS,0.528,23.5,0.472,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Onyeka Okongwu,player_points,16.5,LESS,0.527,15.5,0.535,2,fit from 15.5 (sd 6.4),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jack Bech,player_reception_yds,22.5,MORE,0.527,23.5,0.5,1,fit from 23.5 (sd 14.6),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Nikola Vucevic,player_points,10.5,LESS,0.527,10.5,0.473,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Karl-Anthony Towns,player_assists,3.5,MORE,0.526,3.5,0.526,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Karl-Anthony Towns,player_rebounds,12.5,LESS,0.526,12.5,0.474,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Bennett Stirtz,player_points,13.5,LESS,0.526,12.5,0.555,1,fit from 12.5 (sd 4.9),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,AJ Dybantsa,player_rebounds,6.5,MORE,0.526,6.5,0.526,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Rudy Gobert,player_rebounds,11.5,LESS,0.526,11.5,0.474,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_reception_yds,19.5,LESS,0.526,18.5,0.509,2,fit from 18.5 (sd 11.5),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Brandon Miller,player_points,24.5,LESS,0.526,24.5,0.474,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_points,28.5,LESS,0.526,28.5,0.474,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Yaxel Lendeborg,player_points,16.5,MORE,0.526,17.5,0.478,2,fit from 17.5 (sd 8.3),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Isaiah Joe,player_points_rebounds_assists,21.5,MORE,0.524,21.5,0.524,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Patrick Mahomes,player_pass_yds,246.5,LESS,0.524,242.5,0.503,2,fit from 242.5 (sd 58.2),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Scoot Henderson,player_threes,1.5,MORE,0.524,1.5,0.524,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Daniss Jenkins,player_points_rebounds_assists,23.5,MORE,0.524,23.5,0.524,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Ja'Kobi Lane,player_reception_yds,41.5,LESS,0.524,39.5,0.508,2,fit from 39.5 (sd 24.5),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Davion Mitchell,player_points_rebounds_assists,22.5,LESS,0.524,22.5,0.476,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Peyton Watson,player_points_rebounds_assists,16.5,LESS,0.524,16.5,0.476,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Jared McCain,player_assists,2.5,LESS,0.524,2.5,0.476,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Kris Murray,player_rebounds,3.5,LESS,0.524,3.5,0.476,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Stephon Castle,player_points_rebounds_assists,33.5,MORE,0.524,33.5,0.524,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Romeo Doubs,player_reception_yds,27.5,MORE,0.523,28.5,0.5,1,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Calvin Ridley,player_reception_yds,28.5,LESS,0.523,27.5,0.5,2,fit from 27.5 (sd 17.1),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Ryan Rollins,player_assists,4.5,MORE,0.523,4.5,0.523,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Giannis Antetokounmpo,player_points,25.5,MORE,0.523,25.5,0.523,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Sam Merrill,player_points,9.5,MORE,0.522,9.5,0.522,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Donovan Clingan,player_points,10.5,MORE,0.522,10.5,0.522,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Ryan Flournoy,player_reception_yds,30.5,LESS,0.522,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Dennis Schroder,player_points,12.5,MORE,0.522,12.5,0.522,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_yds,32.5,LESS,0.522,31.5,0.501,2,fit from 31.5 (sd 17.3),-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Rhamondre Stevenson,player_rush_yds,66.5,LESS,0.522,64.5,0.5,1,fit from 64.5 (sd 35.5),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_rush_yds,51.5,LESS,0.522,49.5,0.507,2,fit from 49.5 (sd 27.2),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_rush_yds,63.5,LESS,0.522,59.5,0.527,1,fit from 59.5 (sd 32.7),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Adonai Mitchell,player_reception_yds,30.5,LESS,0.522,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Garrett Wilson,player_reception_yds,54.5,LESS,0.522,52.5,0.502,1,fit from 52.5 (sd 32.5),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_rebounds,3.5,MORE,0.522,3.5,0.522,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tony Pollard,player_rush_yds,93.5,LESS,0.522,90.5,0.502,1,fit from 90.5 (sd 49.8),-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Jamal Murray,player_points_rebounds_assists,37.5,LESS,0.522,37.5,0.478,2,same line,-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_receptions,1.5,LESS,0.522,1.5,0.478,2,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Omar Cooper Jr.,player_reception_yds,26.5,LESS,0.522,25.5,0.504,2,fit from 25.5 (sd 15.8),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_attempts,15.5,LESS,0.522,15.5,0.478,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Trey McBride,player_reception_yds,59.5,MORE,0.521,61.5,0.5,2,fit from 61.5 (sd 38.1),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Chris Bell,player_reception_yds,29.5,MORE,0.521,30.5,0.5,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_points,20.5,LESS,0.521,20.5,0.479,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_yds,67.5,MORE,0.521,69.5,0.5,2,fit from 69.5 (sd 38.2),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Stephen Curry,player_points,26.5,LESS,0.521,25.5,0.52,2,fit from 25.5 (sd 9.9),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Kyshawn George,player_points,15.5,MORE,0.521,16.5,0.462,2,fit from 16.5 (sd 6.8),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Jalen Suggs,player_points_rebounds_assists,28.5,LESS,0.521,28.5,0.479,2,same line,-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_rush_yds,25.5,LESS,0.521,23.5,0.54,1,fit from 23.5 (sd 12.9),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Braelon Allen,player_rush_yds,56.5,MORE,0.521,58.5,0.496,2,fit from 58.5 (sd 32.2),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Hunter Henry,player_reception_yds,31.5,MORE,0.52,32.5,0.5,2,fit from 32.5 (sd 20.1),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,DK Metcalf,player_receptions,3.5,LESS,0.52,3.5,0.48,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jalen McMillan,player_reception_yds,25.5,MORE,0.52,26.5,0.496,1,fit from 26.5 (sd 16.4),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ausar Thompson,player_rebounds,7.5,MORE,0.521,7.5,0.521,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_threes,2.5,MORE,0.52,2.5,0.52,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_assists,7.5,LESS,0.52,7.5,0.48,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,KC Concepcion,player_reception_yds,47.5,LESS,0.52,45.5,0.508,2,fit from 45.5 (sd 28.2),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Tyrese Maxey,player_assists,4.5,LESS,0.519,4.5,0.481,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Day'Ron Sharpe,player_points_rebounds_assists,19.5,MORE,0.519,19.5,0.519,1,same line,-137.0,1.0
 nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jalen Nailor,player_receptions,1.5,LESS,0.519,1.5,0.481,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_reception_yds,70.5,LESS,0.519,68.5,0.5,1,fit from 68.5 (sd 42.5),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Elic Ayomanor,player_reception_yds,53.5,LESS,0.519,51.5,0.506,1,fit from 51.5 (sd 31.9),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Mike Washington Jr.,player_rush_yds,36.5,MORE,0.519,37.5,0.5,2,fit from 37.5 (sd 20.6),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Josh Downs,player_reception_yds,37.5,LESS,0.518,36.5,0.5,1,fit from 36.5 (sd 22.6),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Yanic Konan Niederhauser,player_rebounds,4.5,LESS,0.519,4.5,0.481,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Jabari Smith Jr,player_points_rebounds_assists,21.5,LESS,0.519,21.5,0.481,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_threes,1.5,MORE,0.519,1.5,0.519,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Aaron Nesmith,player_rebounds,3.5,MORE,0.519,3.5,0.519,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Nikola Jokic,player_points,24.5,MORE,0.519,24.5,0.519,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,LaMelo Ball,player_points,21.5,MORE,0.519,21.5,0.519,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Brandin Podziemski,player_assists,3.5,LESS,0.519,3.5,0.481,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_assists,3.5,MORE,0.519,3.5,0.519,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dylan Harper,player_assists,5.5,MORE,0.519,5.5,0.519,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Naz Reid,player_points,18.5,MORE,0.519,19.5,0.46,2,fit from 19.5 (sd 6.8),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Brice Sensabaugh,player_rebounds,3.5,LESS,0.519,3.5,0.481,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_yds,78.5,LESS,0.519,76.5,0.5,1,fit from 76.5 (sd 42.1),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,LeBron James,player_rebounds,6.5,LESS,0.519,6.5,0.481,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Amen Thompson,player_points,14.5,MORE,0.519,14.5,0.519,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Walker Kessler,player_points_rebounds_assists,25.5,LESS,0.519,25.5,0.481,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Brandon Miller,player_assists,3.5,MORE,0.519,3.5,0.519,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dyson Daniels,player_points_rebounds_assists,24.5,MORE,0.519,24.5,0.519,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikal Bridges,player_rebounds,3.5,LESS,0.519,3.5,0.481,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Collin Sexton,player_points,12.5,LESS,0.518,12.5,0.482,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_rebounds,12.5,LESS,0.518,12.5,0.482,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_reception_yds,5.5,LESS,0.518,5.5,0.482,2,same line,-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_receptions,2.5,MORE,0.518,2.5,0.518,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kevin Durant,player_assists,3.5,LESS,0.518,3.5,0.482,2,same line,-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,George Pickens,player_reception_yds,74.5,LESS,0.518,72.5,0.5,2,fit from 72.5 (sd 45.0),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brevyn Spann-Ford,player_reception_yds,16.5,MORE,0.518,16.5,0.518,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Charlie Kolar,player_receptions,1.5,MORE,0.518,1.5,0.518,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_receptions,2.5,LESS,0.518,2.5,0.482,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_receptions,2.5,MORE,0.517,2.5,0.517,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tony Pollard,player_rush_yds,90.5,LESS,0.516,88.5,0.5,1,fit from 88.5 (sd 48.7),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Chris Bell,player_receptions,2.5,MORE,0.516,2.5,0.516,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_rush_yds,44.5,MORE,0.516,45.5,0.5,2,fit from 45.5 (sd 25.0),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Carson Beck,player_rush_yds,4.5,MORE,0.516,4.5,0.516,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Kel'el Ware,player_points,13.5,MORE,0.518,13.5,0.518,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Josh Downs,player_reception_yds,37.5,LESS,0.518,36.5,0.5,1,fit from 36.5 (sd 22.6),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_rush_yds,42.5,MORE,0.517,43.5,0.5,1,fit from 43.5 (sd 23.9),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jahan Dotson,player_reception_yds,39.5,LESS,0.517,38.5,0.5,1,fit from 38.5 (sd 23.9),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_rush_yds,42.5,LESS,0.517,41.5,0.5,1,fit from 41.5 (sd 22.8),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Charlie Kolar,player_receptions,1.5,MORE,0.517,1.5,0.517,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_rush_yds,51.5,LESS,0.517,49.5,0.512,2,fit from 49.5 (sd 27.2),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Zachariah Branch,player_reception_yds,31.5,LESS,0.517,30.5,0.504,1,fit from 30.5 (sd 18.9),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Travis Kelce,player_reception_yds,59.5,LESS,0.516,58.5,0.495,2,fit from 58.5 (sd 36.3),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_receptions,5.5,MORE,0.516,5.5,0.516,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jalen Coker,player_reception_yds,40.5,LESS,0.516,39.5,0.5,1,fit from 39.5 (sd 24.5),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Carson Beck,player_rush_yds,4.5,MORE,0.516,4.5,0.516,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Jalen Suggs,player_points,16.5,LESS,0.516,16.5,0.484,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Chris Bell,player_receptions,2.5,MORE,0.516,2.5,0.516,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_attempts,7.5,LESS,0.516,7.5,0.484,1,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Brook Lopez,player_points_rebounds_assists,16.5,MORE,0.516,16.5,0.516,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Ayo Dosunmu,player_points_rebounds_assists,27.5,LESS,0.516,27.5,0.484,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_reception_yds,23.5,LESS,0.516,22.5,0.513,2,fit from 22.5 (sd 13.9),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Keenan Allen,player_receptions,4.5,LESS,0.515,4.5,0.485,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_reception_yds,43.5,LESS,0.515,42.5,0.5,2,fit from 42.5 (sd 26.4),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_receptions,2.5,MORE,0.515,2.5,0.515,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Germie Bernard,player_reception_yds,26.5,MORE,0.515,26.5,0.515,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Bryce Young,player_rush_yds,2.5,MORE,0.515,2.5,0.515,1,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Tommy DeVito,player_rush_yds,11.5,MORE,0.515,11.5,0.515,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Kyshawn George,player_rebounds,4.5,LESS,0.515,4.5,0.485,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,DK Metcalf,player_reception_yds,44.5,LESS,0.515,43.5,0.5,2,fit from 43.5 (sd 27.0),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_rush_attempts,14.5,LESS,0.515,14.5,0.485,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mason Taylor,player_reception_yds,23.5,LESS,0.515,22.5,0.514,2,fit from 22.5 (sd 13.9),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Tyrese Maxey,player_points_rebounds_assists,33.5,LESS,0.515,33.5,0.485,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_points,14.5,MORE,0.515,14.5,0.515,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Bryce Young,player_rush_yds,2.5,MORE,0.515,2.5,0.515,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_points_rebounds_assists,39.5,LESS,0.515,39.5,0.485,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Nate Boerkircher,player_reception_yds,7.5,LESS,0.515,7.5,0.485,1,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Aaron Gordon,player_points,12.5,MORE,0.515,12.5,0.515,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Fred VanVleet,player_points_rebounds_assists,19.5,MORE,0.515,19.5,0.515,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Tobias Harris,player_points,11.5,LESS,0.514,11.5,0.486,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Duncan Robinson,player_points_rebounds_assists,18.5,MORE,0.514,18.5,0.514,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Kris Dunn,player_assists,3.5,LESS,0.514,3.5,0.486,1,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Cyrus Allen,player_receptions,1.5,LESS,0.514,1.5,0.486,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Baba Miller,player_points_rebounds_assists,18.5,MORE,0.514,18.5,0.514,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Devin Vassell,player_points,14.5,LESS,0.514,14.5,0.486,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_receptions,2.5,MORE,0.514,2.5,0.514,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cedric Coward,player_points,18.5,MORE,0.514,18.5,0.514,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,VJ Edgecombe,player_rebounds,5.5,LESS,0.514,5.5,0.486,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Cameron Johnson,player_points_rebounds_assists,20.5,LESS,0.514,20.5,0.486,1,same line,-137.0,1.0
 nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Ted Hurst III,player_reception_yds,37.5,LESS,0.514,36.5,0.503,2,fit from 36.5 (sd 22.6),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_receptions,4.5,LESS,0.514,4.5,0.486,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Caleb Douglas,player_reception_yds,45.5,LESS,0.514,44.5,0.5,2,fit from 44.5 (sd 27.6),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_rush_yds,54.5,MORE,0.513,54.5,0.513,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Josh Cameron,player_receptions,1.5,MORE,0.513,1.5,0.513,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ladd McConkey,player_reception_yds,61.5,MORE,0.512,61.5,0.512,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ja Morant,player_threes,1.5,LESS,0.514,1.5,0.486,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Reggie Virgil,player_reception_yds,35.5,LESS,0.514,34.5,0.504,1,fit from 34.5 (sd 21.4),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_points_rebounds_assists,31.5,MORE,0.514,31.5,0.514,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Julian Champagnie,player_points_rebounds_assists,20.5,MORE,0.514,20.5,0.514,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Dennis Schroder,player_points_rebounds_assists,21.5,MORE,0.514,21.5,0.514,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Trevor Lawrence,player_pass_yds,259.5,LESS,0.513,257.5,0.5,2,fit from 257.5 (sd 61.8),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_reception_yds,43.5,LESS,0.513,42.5,0.502,2,fit from 42.5 (sd 26.4),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Xavier Restrepo,player_reception_yds,48.5,MORE,0.513,49.5,0.5,1,fit from 49.5 (sd 30.7),-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Julian Champagnie,player_points,12.5,MORE,0.513,12.5,0.513,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,DK Metcalf,player_receptions,3.5,LESS,0.513,3.5,0.487,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_receptions,2.5,LESS,0.513,2.5,0.487,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Grayson Allen,player_threes,2.5,MORE,0.513,2.5,0.513,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,AJ Dybantsa,player_points_rebounds_assists,30.5,LESS,0.513,30.5,0.487,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Zach Edey,player_points,8.5,LESS,0.513,8.5,0.487,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_points_rebounds_assists,36.5,MORE,0.513,36.5,0.513,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Trey McBride,player_receptions,6.5,LESS,0.512,6.5,0.488,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Ladd McConkey,player_reception_yds,61.5,MORE,0.512,61.5,0.512,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Josh Hart,player_assists,4.5,LESS,0.512,4.5,0.488,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_assists,7.5,LESS,0.512,7.5,0.488,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Evan Mobley,player_rebounds,8.5,MORE,0.512,8.5,0.512,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,OG Anunoby,player_points,16.5,LESS,0.512,16.5,0.488,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,AJ Dybantsa,player_points,19.5,LESS,0.512,19.5,0.488,2,same line,-137.0,1.0
 nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Reggie Virgil,player_receptions,2.5,LESS,0.512,2.5,0.488,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Omarion Hampton,player_rush_yds,75.5,LESS,0.512,74.5,0.498,2,fit from 74.5 (sd 41.0),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_reception_yds,17.5,MORE,0.511,17.5,0.511,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ollie Gordon II,player_rush_yds,55.5,MORE,0.511,57.5,0.486,2,fit from 57.5 (sd 31.6),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Jaren Jackson Jr,player_points,13.5,MORE,0.512,13.5,0.512,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_points_rebounds_assists,28.5,LESS,0.512,28.5,0.488,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_receptions,4.5,LESS,0.511,4.5,0.489,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_rush_yds,59.5,LESS,0.511,58.5,0.501,2,fit from 58.5 (sd 32.2),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Tetairoa McMillan,player_reception_yds,68.5,LESS,0.51,67.5,0.5,2,fit from 67.5 (sd 41.9),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Gunnar Helm,player_reception_yds,36.5,LESS,0.51,35.5,0.508,1,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_reception_yds,17.5,MORE,0.511,17.5,0.511,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_rush_attempts,5.5,MORE,0.511,5.5,0.511,3,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_rush_yds,54.5,LESS,0.511,52.5,0.517,1,fit from 52.5 (sd 28.9),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Walker Kessler,player_rebounds,11.5,LESS,0.511,11.5,0.489,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Chris Olave,player_reception_yds,69.5,MORE,0.511,69.5,0.511,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brock Purdy,player_pass_yds,255.5,LESS,0.511,255.5,0.489,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Anthony Black,player_points_rebounds_assists,24.5,MORE,0.51,24.5,0.51,1,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Brayden Burries,player_points_rebounds_assists,20.5,MORE,0.51,20.5,0.51,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Trey McBride,player_reception_yds,60.5,MORE,0.51,61.5,0.5,2,fit from 61.5 (sd 38.1),-137.0,1.0
 nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Devaughn Vele,player_receptions,2.5,MORE,0.51,2.5,0.51,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_yds,60.5,LESS,0.509,59.5,0.503,2,fit from 59.5 (sd 32.7),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_rush_yds,78.5,LESS,0.509,77.5,0.5,2,fit from 77.5 (sd 42.6),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_yds,77.5,LESS,0.509,76.5,0.5,1,fit from 76.5 (sd 42.1),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Gui Santos,player_points,8.5,MORE,0.51,8.5,0.51,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Naz Reid,player_points_rebounds_assists,30.5,LESS,0.51,30.5,0.49,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Jaren Jackson Jr,player_points_rebounds_assists,19.5,MORE,0.51,19.5,0.51,1,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Brandon Ingram,player_points,18.5,MORE,0.51,18.5,0.51,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,LaMelo Ball,player_points_rebounds_assists,34.5,MORE,0.51,34.5,0.51,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Anthony Black,player_points,14.5,MORE,0.51,14.5,0.51,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Zach Edey,player_rebounds,6.5,LESS,0.51,6.5,0.49,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Trae Young,player_rebounds,2.5,LESS,0.51,2.5,0.49,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Jalen Brunson,player_points,24.5,MORE,0.51,24.5,0.51,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikel Brown Jr.,player_rebounds,2.5,MORE,0.51,2.5,0.51,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,James Harden,player_threes,2.5,LESS,0.51,2.5,0.49,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Germie Bernard,player_reception_yds,26.5,MORE,0.51,26.5,0.51,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Trae Young,player_points,17.5,MORE,0.51,17.5,0.51,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Jalen Duren,player_points,9.5,MORE,0.509,9.5,0.509,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,LESS,0.509,25.5,0.491,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Evan Mobley,player_points,16.5,MORE,0.509,16.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_receptions,2.5,MORE,0.509,2.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_receptions,5.5,MORE,0.509,5.5,0.509,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Trey Murphy III,player_rebounds,4.5,LESS,0.509,4.5,0.491,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Pelle Larsson,player_points,9.5,MORE,0.509,9.5,0.509,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Aday Mara,player_rebounds,9.5,LESS,0.509,9.5,0.491,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_reception_yds,69.5,LESS,0.509,68.5,0.5,1,fit from 68.5 (sd 42.5),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Quentin Grimes,player_points,18.5,LESS,0.509,17.5,0.538,1,fit from 17.5 (sd 8.4),-137.0,1.0
 nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Brock Bowers,player_receptions,6.5,LESS,0.509,6.5,0.491,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Chuba Hubbard,player_rush_yds,79.5,MORE,0.509,80.5,0.5,2,fit from 80.5 (sd 44.3),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Brock Bowers,player_reception_yds,82.5,LESS,0.508,81.5,0.5,1,fit from 81.5 (sd 50.5),-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Aaron Nesmith,player_points,15.5,LESS,0.508,15.5,0.492,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Onyeka Okongwu,player_rebounds,7.5,MORE,0.508,7.5,0.508,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Donovan Mitchell,player_points,25.5,LESS,0.508,25.5,0.492,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Rashee Rice,player_receptions,3.5,MORE,0.508,3.5,0.508,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Parker Washington,player_reception_yds,76.5,MORE,0.508,77.5,0.5,1,fit from 77.5 (sd 48.0),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_yds,66.5,LESS,0.507,65.5,0.504,2,fit from 65.5 (sd 36.0),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Geno Smith,player_rush_yds,4.5,MORE,0.507,4.5,0.507,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,George Kittle,player_reception_yds,67.5,LESS,0.507,65.5,0.513,1,fit from 65.5 (sd 40.6),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Michael Pittman Jr.,player_reception_yds,8.5,MORE,0.507,8.5,0.507,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,VJ Edgecombe,player_points_rebounds_assists,23.5,LESS,0.508,23.5,0.492,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Braelon Allen,player_rush_yds,58.5,LESS,0.508,58.5,0.492,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Josh Cameron,player_receptions,1.5,MORE,0.508,1.5,0.508,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cedric Coward,player_points_rebounds_assists,29.5,MORE,0.508,29.5,0.508,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Parker Washington,player_reception_yds,79.5,LESS,0.508,78.5,0.5,1,fit from 78.5 (sd 48.7),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_yds,60.5,LESS,0.508,59.5,0.504,2,fit from 59.5 (sd 32.7),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Brock Bowers,player_reception_yds,82.5,LESS,0.508,81.5,0.5,1,fit from 81.5 (sd 50.5),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Bam Adebayo,player_points_rebounds_assists,29.5,MORE,0.508,29.5,0.508,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Alperen Sengun,player_assists,6.5,MORE,0.507,6.5,0.507,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Lauri Markkanen,player_points,19.5,LESS,0.507,19.5,0.493,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Tyler Herro,player_points,19.5,MORE,0.507,19.5,0.507,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Rashee Rice,player_reception_yds,37.5,MORE,0.507,37.5,0.507,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Cade Otton,player_reception_yds,25.5,LESS,0.506,24.5,0.52,1,fit from 24.5 (sd 15.2),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,KC Concepcion,player_reception_yds,46.5,LESS,0.506,45.5,0.508,2,fit from 45.5 (sd 28.2),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,LeBron James,player_points,17.5,MORE,0.507,17.5,0.507,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Geno Smith,player_rush_yds,4.5,MORE,0.507,4.5,0.507,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Derrick Jones Jr.,player_points,11.5,LESS,0.507,11.5,0.493,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Denzel Boston,player_reception_yds,37.5,MORE,0.507,38.5,0.49,2,fit from 38.5 (sd 23.9),-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Michael Pittman Jr.,player_reception_yds,8.5,MORE,0.507,8.5,0.507,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,George Kittle,player_receptions,5.5,MORE,0.506,5.5,0.506,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Collin Sexton,player_points_rebounds_assists,17.5,MORE,0.506,17.5,0.506,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Jarrett Allen,player_assists,1.5,MORE,0.506,1.5,0.506,4,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Quentin Grimes,player_assists,3.5,MORE,0.506,3.5,0.506,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Isaiah Joe,player_points,15.5,MORE,0.506,15.5,0.506,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Jrue Holiday,player_points,12.5,LESS,0.506,12.5,0.494,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_threes,2.5,LESS,0.506,2.5,0.494,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mason Taylor,player_receptions,2.5,LESS,0.506,2.5,0.494,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,LeBron James,player_threes,1.5,MORE,0.506,1.5,0.506,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Aaron Nesmith,player_points_rebounds_assists,21.5,MORE,0.506,21.5,0.506,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Christian Braun,player_points_rebounds_assists,18.5,MORE,0.506,18.5,0.506,1,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Justin Herbert,player_rush_yds,20.5,LESS,0.506,20.5,0.494,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikal Bridges,player_points_rebounds_assists,20.5,MORE,0.506,20.5,0.506,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_attempts,18.5,LESS,0.506,18.5,0.494,1,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Fernando Mendoza,player_pass_yds,232.5,LESS,0.506,231.5,0.501,2,fit from 231.5 (sd 55.6),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Anthony Davis,player_points_rebounds_assists,36.5,MORE,0.506,36.5,0.506,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,OG Anunoby,player_points_rebounds_assists,23.5,MORE,0.506,23.5,0.506,1,same line,-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Garrett Wilson,player_receptions,4.5,MORE,0.505,4.5,0.505,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_rush_yds,53.5,LESS,0.505,52.5,0.508,2,fit from 52.5 (sd 28.9),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Roman Wilson,player_reception_yds,5.5,MORE,0.505,5.5,0.505,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_receptions,1.5,LESS,0.504,1.5,0.496,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_attempts,18.5,LESS,0.504,18.5,0.496,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_reception_yds,37.5,LESS,0.504,36.5,0.514,2,fit from 36.5 (sd 22.6),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_yds,31.5,LESS,0.504,31.5,0.496,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Chris Olave,player_reception_yds,69.5,MORE,0.503,69.5,0.503,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Fernando Mendoza,player_rush_yds,19.5,MORE,0.503,19.5,0.503,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Peyton Watson,player_points,10.5,MORE,0.505,10.5,0.505,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Fred VanVleet,player_rebounds,2.5,LESS,0.505,2.5,0.495,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kevin Durant,player_points,20.5,MORE,0.505,20.5,0.505,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Brook Lopez,player_points,10.5,MORE,0.505,10.5,0.505,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Duncan Robinson,player_points,13.5,LESS,0.505,13.5,0.495,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Anthony Davis,player_points,23.5,LESS,0.505,23.5,0.495,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Mitchell Evans,player_reception_yds,14.5,MORE,0.505,14.5,0.505,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kenrich Williams,player_points,12.5,MORE,0.504,12.5,0.504,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Bobby Portis,player_rebounds,4.5,LESS,0.504,4.5,0.496,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kenrich Williams,player_assists,2.5,LESS,0.504,2.5,0.496,1,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Jalen Suggs,player_assists,6.5,LESS,0.504,6.5,0.496,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Cade Otton,player_reception_yds,27.5,LESS,0.504,27.5,0.496,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Trey Murphy III,player_assists,2.5,MORE,0.504,2.5,0.504,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_reception_yds,38.5,LESS,0.504,38.5,0.496,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,George Kittle,player_reception_yds,68.5,LESS,0.504,67.5,0.505,1,fit from 67.5 (sd 41.9),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Ryan Rollins,player_points,15.5,LESS,0.504,15.5,0.496,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Brice Sensabaugh,player_points,11.5,LESS,0.504,11.5,0.496,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_reception_yds,44.5,MORE,0.503,44.5,0.503,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_points_rebounds_assists,31.5,LESS,0.503,31.5,0.497,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Tari Eason,player_rebounds,5.5,MORE,0.503,5.5,0.503,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Harrison Wallace III,player_reception_yds,52.5,LESS,0.503,50.5,0.523,2,fit from 50.5 (sd 31.3),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Noah Gray,player_reception_yds,15.5,LESS,0.503,15.5,0.497,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Jaylen Brown,player_points_rebounds_assists,28.5,MORE,0.503,28.5,0.503,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Karl-Anthony Towns,player_points,20.5,MORE,0.503,20.5,0.503,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_rush_yds,48.5,MORE,0.503,46.5,0.534,1,fit from 46.5 (sd 25.6),-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Kelly Oubre Jr.,player_threes,1.5,LESS,0.503,1.5,0.497,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,VJ Edgecombe,player_points,13.5,MORE,0.503,13.5,0.503,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Tari Eason,player_points_rebounds_assists,16.5,LESS,0.502,16.5,0.498,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikal Bridges,player_points,13.5,LESS,0.502,13.5,0.498,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_rush_attempts,19.5,MORE,0.502,19.5,0.502,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_rush_yds,64.5,MORE,0.502,64.5,0.502,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Chuba Hubbard,player_rush_yds,80.5,LESS,0.502,80.5,0.498,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_points,25.5,LESS,0.502,25.5,0.498,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Jamal Murray,player_points,26.5,LESS,0.502,26.5,0.498,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Roman Wilson,player_reception_yds,5.5,MORE,0.502,5.5,0.502,2,same line,-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Trevor Lawrence,player_rush_yds,11.5,LESS,0.502,11.5,0.498,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_rush_yds,13.5,MORE,0.502,13.5,0.502,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_reception_yds,18.5,LESS,0.502,18.5,0.498,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_receptions,3.5,LESS,0.502,3.5,0.498,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Darnell Washington,player_reception_yds,21.5,MORE,0.502,21.5,0.502,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_rush_yds,37.5,LESS,0.502,37.5,0.498,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Jakobi Meyers,player_reception_yds,47.5,LESS,0.501,47.5,0.499,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Nate Boerkircher,player_reception_yds,8.5,MORE,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Nate Boerkircher,player_reception_yds,8.5,LESS,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Noah Fant,player_reception_yds,9.5,MORE,0.5,9.5,0.5,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Noah Fant,player_reception_yds,9.5,LESS,0.5,9.5,0.5,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_reception_yds,5.5,MORE,0.5,5.5,0.5,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_reception_yds,5.5,LESS,0.5,5.5,0.5,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Ryan Flournoy,player_reception_yds,29.5,MORE,0.5,29.5,0.5,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Ryan Flournoy,player_reception_yds,29.5,LESS,0.5,29.5,0.5,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_reception_yds,43.5,LESS,0.5,43.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_reception_yds,43.5,MORE,0.5,43.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_reception_yds,8.5,LESS,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_reception_yds,8.5,MORE,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Cam Ward,player_rush_yds,14.5,LESS,0.5,14.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Cam Ward,player_rush_yds,14.5,MORE,0.5,14.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Jordan Watkins,player_reception_yds,31.5,MORE,0.5,31.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Jordan Watkins,player_reception_yds,31.5,LESS,0.5,31.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Keenan Allen,player_reception_yds,44.5,LESS,0.5,44.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kyle Juszczyk,player_reception_yds,7.5,MORE,0.5,7.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Noah Gray,player_reception_yds,13.5,MORE,0.5,13.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Noah Gray,player_reception_yds,13.5,LESS,0.5,13.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kyle Juszczyk,player_reception_yds,7.5,LESS,0.5,7.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_receptions,4.5,LESS,0.5,4.5,0.5,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_receptions,4.5,MORE,0.5,4.5,0.5,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_receptions,1.5,LESS,0.5,1.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Baker Mayfield,player_rush_yds,14.5,LESS,0.5,14.5,0.5,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_receptions,1.5,MORE,0.5,1.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_rush_yds,8.5,LESS,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Keenan Allen,player_reception_yds,44.5,MORE,0.5,44.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_rush_yds,8.5,MORE,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_rush_yds,8.5,MORE,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_rush_yds,8.5,LESS,0.5,8.5,0.5,1,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_reception_yds,8.5,MORE,0.5,8.5,0.5,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Elijah Sarratt,player_reception_yds,9.5,LESS,0.5,9.5,0.5,1,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Elijah Sarratt,player_reception_yds,9.5,MORE,0.5,9.5,0.5,1,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_reception_yds,8.5,LESS,0.5,8.5,0.5,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Baker Mayfield,player_rush_yds,14.5,MORE,0.5,14.5,0.5,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kaelon Black,player_rush_yds,27.5,MORE,0.5,27.5,0.5,1,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kaelon Black,player_rush_yds,27.5,LESS,0.5,27.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Xavier Restrepo,player_reception_yds,50.5,LESS,0.5,50.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Xavier Restrepo,player_reception_yds,50.5,MORE,0.5,50.5,0.5,1,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,DK Metcalf,player_reception_yds,43.5,MORE,0.5,43.5,0.5,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,DK Metcalf,player_reception_yds,43.5,LESS,0.5,43.5,0.5,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_reception_yds,17.5,LESS,0.5,17.5,0.5,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_reception_yds,17.5,MORE,0.5,17.5,0.5,2,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Corey Kiner,player_rush_yds,20.5,MORE,0.5,20.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jack Bech,player_reception_yds,22.5,LESS,0.5,22.5,0.5,1,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Corey Kiner,player_rush_yds,20.5,LESS,0.5,20.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jack Bech,player_reception_yds,22.5,MORE,0.5,22.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Calvin Ridley,player_reception_yds,27.5,LESS,0.5,27.5,0.5,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Calvin Ridley,player_reception_yds,27.5,MORE,0.5,27.5,0.5,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Greg Dulcich,player_reception_yds,29.5,LESS,0.5,29.5,0.5,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Greg Dulcich,player_reception_yds,29.5,MORE,0.5,29.5,0.5,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Kevin Coleman Jr.,player_reception_yds,13.5,LESS,0.5,13.5,0.5,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Kevin Coleman Jr.,player_reception_yds,13.5,MORE,0.5,13.5,0.5,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_rush_yds,46.5,MORE,0.5,46.5,0.5,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_rush_yds,46.5,LESS,0.5,46.5,0.5,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Alperen Sengun,player_threes,0.5,LESS,0.502,0.5,0.498,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Chuba Hubbard,player_reception_yds,19.5,MORE,0.501,19.5,0.501,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Emeka Egbuka,player_reception_yds,37.5,LESS,0.501,36.5,0.517,2,fit from 36.5 (sd 22.6),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Davion Mitchell,player_threes,1.5,MORE,0.501,1.5,0.501,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Omarion Hampton,player_rush_yds,75.5,MORE,0.501,74.5,0.511,2,fit from 74.5 (sd 41.0),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Eli Raridon,player_reception_yds,22.5,LESS,0.5,22.5,0.5,1,same line,-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Braelon Allen,player_reception_yds,8.5,MORE,0.5,8.5,0.5,2,same line,-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Braelon Allen,player_reception_yds,8.5,LESS,0.5,8.5,0.5,2,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mason Taylor,player_reception_yds,20.5,MORE,0.5,20.5,0.5,2,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mason Taylor,player_reception_yds,20.5,LESS,0.5,20.5,0.5,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Justin Herbert,player_rush_yds,20.5,MORE,0.5,20.5,0.5,1,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Justin Herbert,player_rush_yds,20.5,LESS,0.5,20.5,0.5,1,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_rush_yds,41.5,MORE,0.5,41.5,0.5,1,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_rush_yds,41.5,LESS,0.5,41.5,0.5,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Eli Raridon,player_reception_yds,22.5,MORE,0.5,22.5,0.5,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Daniss Jenkins,player_points,15.5,LESS,0.5,15.5,0.5,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Daniss Jenkins,player_points,15.5,MORE,0.5,15.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_rush_yds,17.5,LESS,0.5,17.5,0.5,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Hunter Henry,player_reception_yds,32.5,LESS,0.5,32.5,0.5,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,DeMario Douglas,player_reception_yds,24.5,LESS,0.5,24.5,0.5,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Hunter Henry,player_reception_yds,32.5,MORE,0.5,32.5,0.5,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,DeMario Douglas,player_reception_yds,24.5,MORE,0.5,24.5,0.5,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Bilal Coulibaly,player_rebounds,3.5,MORE,0.5,3.5,0.5,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Bilal Coulibaly,player_rebounds,3.5,LESS,0.5,3.5,0.5,1,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Cam Ward,player_rush_yds,14.5,LESS,0.5,14.5,0.5,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Elijah Sarratt,player_reception_yds,9.5,LESS,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Elijah Sarratt,player_reception_yds,9.5,MORE,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Matthew Hibner,player_reception_yds,10.5,MORE,0.5,10.5,0.5,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Egor Demin,player_points,9.5,LESS,0.5,9.5,0.5,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Josh Hart,player_points_rebounds_assists,20.5,MORE,0.5,20.5,0.5,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Josh Hart,player_points_rebounds_assists,20.5,LESS,0.5,20.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Godwin,player_reception_yds,10.5,LESS,0.5,10.5,0.5,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Egor Demin,player_points,9.5,MORE,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Rico Dowdle,player_reception_yds,8.5,MORE,0.5,8.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Rico Dowdle,player_reception_yds,8.5,LESS,0.5,8.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jalen Coker,player_reception_yds,40.5,LESS,0.5,40.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jalen Coker,player_reception_yds,40.5,MORE,0.5,40.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jaylen Warren,player_reception_yds,17.5,MORE,0.5,17.5,0.5,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Tetairoa McMillan,player_reception_yds,67.5,MORE,0.5,67.5,0.5,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cedric Coward,player_assists,3.5,MORE,0.5,3.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jaylen Warren,player_reception_yds,17.5,LESS,0.5,17.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_rush_yds,17.5,MORE,0.5,17.5,0.5,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cedric Coward,player_assists,3.5,LESS,0.5,3.5,0.5,1,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Mike Washington Jr.,player_rush_yds,37.5,LESS,0.5,37.5,0.5,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Mike Washington Jr.,player_rush_yds,37.5,MORE,0.5,37.5,0.5,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dylan Harper,player_points,23.5,LESS,0.5,23.5,0.5,1,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Cam Ward,player_rush_yds,14.5,MORE,0.5,14.5,0.5,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_attempts,15.5,LESS,0.5,15.5,0.5,1,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Charlie Kolar,player_reception_yds,15.5,LESS,0.5,15.5,0.5,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Charlie Kolar,player_reception_yds,15.5,MORE,0.5,15.5,0.5,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Greg Dulcich,player_reception_yds,29.5,LESS,0.5,29.5,0.5,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Godwin,player_reception_yds,10.5,MORE,0.5,10.5,0.5,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_reception_yds,5.5,MORE,0.5,5.5,0.5,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_receptions,4.5,MORE,0.5,4.5,0.5,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_receptions,4.5,LESS,0.5,4.5,0.5,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_rush_yds,8.5,LESS,0.5,8.5,0.5,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Matthew Hibner,player_reception_yds,10.5,LESS,0.5,10.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jalen McMillan,player_receptions,2.5,LESS,0.5,2.5,0.5,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jalen McMillan,player_receptions,2.5,MORE,0.5,2.5,0.5,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikel Brown Jr.,player_points,15.5,MORE,0.5,15.5,0.5,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikel Brown Jr.,player_points,15.5,LESS,0.5,15.5,0.5,1,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Chris Bell,player_reception_yds,30.5,LESS,0.5,30.5,0.5,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_attempts,15.5,MORE,0.5,15.5,0.5,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_reception_yds,19.5,MORE,0.5,19.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_reception_yds,8.5,LESS,0.5,8.5,0.5,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_receptions,3.5,MORE,0.5,3.5,0.5,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Audric Estime,player_rush_yds,29.5,LESS,0.5,29.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_reception_yds,9.5,MORE,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_reception_yds,9.5,LESS,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Audric Estime,player_rush_yds,29.5,MORE,0.5,29.5,0.5,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_receptions,3.5,LESS,0.5,3.5,0.5,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_rush_yds,9.5,MORE,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_rush_yds,9.5,LESS,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_rush_yds,8.5,MORE,0.5,8.5,0.5,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Juwan Johnson,player_reception_yds,35.5,MORE,0.5,35.5,0.5,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Juwan Johnson,player_reception_yds,35.5,LESS,0.5,35.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_reception_yds,8.5,MORE,0.5,8.5,0.5,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_reception_yds,19.5,LESS,0.5,19.5,0.5,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Greg Dulcich,player_reception_yds,29.5,MORE,0.5,29.5,0.5,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jaylen Warren,player_rush_yds,53.5,LESS,0.5,53.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jaylen Warren,player_rush_yds,53.5,MORE,0.5,53.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_reception_yds,17.5,LESS,0.5,17.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_reception_yds,17.5,MORE,0.5,17.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_reception_yds,9.5,MORE,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_reception_yds,9.5,LESS,0.5,9.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Rico Dowdle,player_rush_yds,37.5,LESS,0.5,37.5,0.5,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Rico Dowdle,player_rush_yds,37.5,MORE,0.5,37.5,0.5,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kyle Juszczyk,player_reception_yds,7.5,LESS,0.5,7.5,0.5,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Tetairoa McMillan,player_reception_yds,67.5,LESS,0.5,67.5,0.5,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Chris Bell,player_reception_yds,30.5,MORE,0.5,30.5,0.5,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_reception_yds,5.5,LESS,0.5,5.5,0.5,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_reception_yds,5.5,MORE,0.5,5.5,0.5,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_reception_yds,5.5,LESS,0.5,5.5,0.5,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Klay Thompson,player_points_rebounds_assists,16.5,LESS,0.5,16.5,0.5,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Klay Thompson,player_points_rebounds_assists,16.5,MORE,0.5,16.5,0.5,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Chris Rodriguez Jr.,player_rush_yds,9.5,MORE,0.5,9.5,0.5,2,same line,-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_reception_yds,12.5,LESS,0.5,12.5,0.5,2,same line,-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_reception_yds,12.5,MORE,0.5,12.5,0.5,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_reception_yds,13.5,LESS,0.5,13.5,0.5,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_reception_yds,13.5,MORE,0.5,13.5,0.5,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brian Thomas Jr,player_reception_yds,13.5,MORE,0.5,13.5,0.5,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brian Thomas Jr,player_reception_yds,13.5,LESS,0.5,13.5,0.5,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_reception_yds,12.5,LESS,0.5,12.5,0.5,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_reception_yds,12.5,MORE,0.5,12.5,0.5,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Devaughn Vele,player_reception_yds,26.5,LESS,0.5,26.5,0.5,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Devaughn Vele,player_reception_yds,26.5,MORE,0.5,26.5,0.5,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Juwan Johnson,player_reception_yds,33.5,MORE,0.5,33.5,0.5,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Juwan Johnson,player_reception_yds,33.5,LESS,0.5,33.5,0.5,1,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Jakobi Meyers,player_reception_yds,47.5,MORE,0.499,47.5,0.499,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Jordan Watkins,player_reception_yds,31.5,LESS,0.5,31.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Jordan Watkins,player_reception_yds,31.5,MORE,0.5,31.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Keenan Allen,player_reception_yds,44.5,LESS,0.5,44.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Keenan Allen,player_reception_yds,44.5,MORE,0.5,44.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kyle Juszczyk,player_reception_yds,7.5,MORE,0.5,7.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Emmett Johnson,player_rush_yds,8.5,LESS,0.5,8.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Emmett Johnson,player_rush_yds,8.5,MORE,0.5,8.5,0.5,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kaelon Black,player_rush_yds,27.5,LESS,0.5,27.5,0.5,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Chris Rodriguez Jr.,player_rush_yds,9.5,LESS,0.5,9.5,0.5,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kaelon Black,player_rush_yds,27.5,MORE,0.5,27.5,0.5,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dylan Harper,player_points,23.5,MORE,0.5,23.5,0.5,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Jrue Holiday,player_points_rebounds_assists,20.5,MORE,0.5,20.5,0.5,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Jrue Holiday,player_points_rebounds_assists,20.5,LESS,0.5,20.5,0.5,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Davion Mitchell,player_threes,1.5,LESS,0.499,1.5,0.501,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Omarion Hampton,player_rush_yds,75.5,LESS,0.499,74.5,0.511,2,fit from 74.5 (sd 41.0),-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Chuba Hubbard,player_reception_yds,19.5,LESS,0.499,19.5,0.501,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Emeka Egbuka,player_reception_yds,37.5,MORE,0.499,36.5,0.517,2,fit from 36.5 (sd 22.6),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Tari Eason,player_points_rebounds_assists,16.5,MORE,0.498,16.5,0.498,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikal Bridges,player_points,13.5,MORE,0.498,13.5,0.498,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Chuba Hubbard,player_rush_yds,80.5,MORE,0.498,80.5,0.498,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_rush_attempts,19.5,LESS,0.498,19.5,0.502,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Roman Wilson,player_reception_yds,5.5,LESS,0.498,5.5,0.502,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Jamal Murray,player_points,26.5,MORE,0.498,26.5,0.498,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_rush_yds,64.5,LESS,0.498,64.5,0.502,1,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_points,25.5,MORE,0.498,25.5,0.498,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Alperen Sengun,player_threes,0.5,MORE,0.498,0.5,0.498,1,same line,-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Trevor Lawrence,player_rush_yds,11.5,MORE,0.498,11.5,0.498,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_receptions,3.5,MORE,0.498,3.5,0.498,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_rush_yds,13.5,LESS,0.498,13.5,0.502,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_reception_yds,18.5,MORE,0.498,18.5,0.498,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Darnell Washington,player_reception_yds,21.5,LESS,0.498,21.5,0.502,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_rush_yds,37.5,MORE,0.498,37.5,0.498,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Chris Olave,player_reception_yds,69.5,LESS,0.497,69.5,0.503,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Fernando Mendoza,player_rush_yds,19.5,LESS,0.497,19.5,0.503,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_attempts,18.5,MORE,0.496,18.5,0.496,1,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_reception_yds,37.5,MORE,0.496,36.5,0.514,2,fit from 36.5 (sd 22.6),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_receptions,1.5,MORE,0.496,1.5,0.496,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_yds,31.5,MORE,0.496,31.5,0.496,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_rush_yds,53.5,MORE,0.495,52.5,0.508,2,fit from 52.5 (sd 28.9),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Roman Wilson,player_reception_yds,5.5,LESS,0.495,5.5,0.505,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_rush_yds,48.5,LESS,0.497,46.5,0.534,1,fit from 46.5 (sd 25.6),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Noah Gray,player_reception_yds,15.5,MORE,0.497,15.5,0.497,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_points_rebounds_assists,31.5,MORE,0.497,31.5,0.497,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Tari Eason,player_rebounds,5.5,LESS,0.497,5.5,0.503,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Jaylen Brown,player_points_rebounds_assists,28.5,LESS,0.497,28.5,0.503,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Harrison Wallace III,player_reception_yds,52.5,MORE,0.497,50.5,0.523,2,fit from 50.5 (sd 31.3),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Kyle Pitts,player_reception_yds,44.5,LESS,0.497,44.5,0.503,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Kelly Oubre Jr.,player_threes,1.5,MORE,0.497,1.5,0.497,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,VJ Edgecombe,player_points,13.5,LESS,0.497,13.5,0.503,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Karl-Anthony Towns,player_points,20.5,LESS,0.497,20.5,0.503,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,George Kittle,player_reception_yds,68.5,MORE,0.496,67.5,0.505,1,fit from 67.5 (sd 41.9),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Cade Otton,player_reception_yds,27.5,MORE,0.496,27.5,0.496,1,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Brice Sensabaugh,player_points,11.5,MORE,0.496,11.5,0.496,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kenrich Williams,player_points,12.5,LESS,0.496,12.5,0.504,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kenrich Williams,player_assists,2.5,MORE,0.496,2.5,0.496,1,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Jalen Suggs,player_assists,6.5,MORE,0.496,6.5,0.496,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Bobby Portis,player_rebounds,4.5,MORE,0.496,4.5,0.496,1,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Ryan Rollins,player_points,15.5,MORE,0.496,15.5,0.496,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Trey Murphy III,player_assists,2.5,LESS,0.496,2.5,0.504,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_reception_yds,38.5,MORE,0.496,38.5,0.496,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Mitchell Evans,player_reception_yds,14.5,LESS,0.495,14.5,0.505,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Anthony Davis,player_points,23.5,MORE,0.495,23.5,0.495,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Peyton Watson,player_points,10.5,LESS,0.495,10.5,0.505,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Fred VanVleet,player_rebounds,2.5,MORE,0.495,2.5,0.495,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Duncan Robinson,player_points,13.5,MORE,0.495,13.5,0.495,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Brook Lopez,player_points,10.5,LESS,0.495,10.5,0.505,2,same line,-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Garrett Wilson,player_receptions,4.5,LESS,0.495,4.5,0.505,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kevin Durant,player_points,20.5,LESS,0.495,20.5,0.505,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Christian Braun,player_points_rebounds_assists,18.5,LESS,0.494,18.5,0.506,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Aaron Nesmith,player_points_rebounds_assists,21.5,LESS,0.494,21.5,0.506,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_attempts,18.5,MORE,0.494,18.5,0.494,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_threes,2.5,MORE,0.494,2.5,0.494,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Justin Herbert,player_rush_yds,20.5,MORE,0.494,20.5,0.494,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,OG Anunoby,player_points_rebounds_assists,23.5,LESS,0.494,23.5,0.506,1,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,George Kittle,player_receptions,5.5,LESS,0.494,5.5,0.506,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Cade Otton,player_reception_yds,25.5,MORE,0.494,24.5,0.52,1,fit from 24.5 (sd 15.2),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,KC Concepcion,player_reception_yds,46.5,MORE,0.494,45.5,0.508,2,fit from 45.5 (sd 28.2),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Michael Pittman Jr.,player_reception_yds,8.5,LESS,0.493,8.5,0.507,2,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Geno Smith,player_rush_yds,4.5,LESS,0.493,4.5,0.507,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,George Kittle,player_reception_yds,67.5,MORE,0.493,65.5,0.513,1,fit from 65.5 (sd 40.6),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_yds,66.5,MORE,0.493,65.5,0.504,2,fit from 65.5 (sd 36.0),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Jrue Holiday,player_points,12.5,MORE,0.494,12.5,0.494,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Quentin Grimes,player_assists,3.5,LESS,0.494,3.5,0.506,1,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mason Taylor,player_receptions,2.5,MORE,0.494,2.5,0.494,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,LeBron James,player_threes,1.5,LESS,0.494,1.5,0.506,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Isaiah Joe,player_points,15.5,LESS,0.494,15.5,0.506,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikal Bridges,player_points_rebounds_assists,20.5,LESS,0.494,20.5,0.506,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Anthony Davis,player_points_rebounds_assists,36.5,LESS,0.494,36.5,0.506,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Jarrett Allen,player_assists,1.5,LESS,0.494,1.5,0.506,4,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Fernando Mendoza,player_pass_yds,232.5,MORE,0.494,231.5,0.501,2,fit from 231.5 (sd 55.6),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Collin Sexton,player_points_rebounds_assists,17.5,LESS,0.494,17.5,0.506,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Alperen Sengun,player_assists,6.5,LESS,0.493,6.5,0.507,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Lauri Markkanen,player_points,19.5,MORE,0.493,19.5,0.493,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,LeBron James,player_points,17.5,LESS,0.493,17.5,0.507,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Derrick Jones Jr.,player_points,11.5,MORE,0.493,11.5,0.493,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Rashee Rice,player_reception_yds,37.5,LESS,0.493,37.5,0.507,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Brock Bowers,player_reception_yds,82.5,MORE,0.492,81.5,0.5,1,fit from 81.5 (sd 50.5),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Geno Smith,player_rush_yds,4.5,LESS,0.493,4.5,0.507,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Michael Pittman Jr.,player_reception_yds,8.5,LESS,0.493,8.5,0.507,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Denzel Boston,player_reception_yds,37.5,LESS,0.493,38.5,0.49,2,fit from 38.5 (sd 23.9),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Tyler Herro,player_points,19.5,LESS,0.493,19.5,0.507,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Rashee Rice,player_receptions,3.5,LESS,0.492,3.5,0.508,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Parker Washington,player_reception_yds,76.5,LESS,0.492,77.5,0.5,1,fit from 77.5 (sd 48.0),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_rush_yds,78.5,MORE,0.491,77.5,0.5,2,fit from 77.5 (sd 42.6),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_yds,60.5,MORE,0.491,59.5,0.503,2,fit from 59.5 (sd 32.7),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_yds,77.5,MORE,0.491,76.5,0.5,1,fit from 76.5 (sd 42.1),-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Onyeka Okongwu,player_rebounds,7.5,LESS,0.492,7.5,0.508,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Parker Washington,player_reception_yds,79.5,MORE,0.492,78.5,0.5,1,fit from 78.5 (sd 48.7),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Brock Bowers,player_reception_yds,82.5,MORE,0.492,81.5,0.5,1,fit from 81.5 (sd 50.5),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Josh Cameron,player_receptions,1.5,LESS,0.492,1.5,0.508,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cedric Coward,player_points_rebounds_assists,29.5,LESS,0.492,29.5,0.508,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Aaron Nesmith,player_points,15.5,MORE,0.492,15.5,0.492,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Bam Adebayo,player_points_rebounds_assists,29.5,LESS,0.492,29.5,0.508,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Donovan Mitchell,player_points,25.5,MORE,0.492,25.5,0.492,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,VJ Edgecombe,player_points_rebounds_assists,23.5,MORE,0.492,23.5,0.492,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Braelon Allen,player_rush_yds,58.5,MORE,0.492,58.5,0.492,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_yds,60.5,MORE,0.492,59.5,0.504,2,fit from 59.5 (sd 32.7),-137.0,1.0
 nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Brock Bowers,player_receptions,6.5,MORE,0.491,6.5,0.491,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Chuba Hubbard,player_rush_yds,79.5,LESS,0.491,80.5,0.5,2,fit from 80.5 (sd 44.3),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Gunnar Helm,player_reception_yds,36.5,MORE,0.49,35.5,0.508,1,fit from 35.5 (sd 22.0),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Tetairoa McMillan,player_reception_yds,68.5,MORE,0.49,67.5,0.5,2,fit from 67.5 (sd 41.9),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Trey Murphy III,player_rebounds,4.5,MORE,0.491,4.5,0.491,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Jalen Duren,player_points,9.5,LESS,0.491,9.5,0.509,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ausar Thompson,player_points_rebounds_assists,25.5,MORE,0.491,25.5,0.491,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Pelle Larsson,player_points,9.5,LESS,0.491,9.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_reception_yds,69.5,MORE,0.491,68.5,0.5,1,fit from 68.5 (sd 42.5),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Evan Mobley,player_points,16.5,LESS,0.491,16.5,0.509,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_receptions,2.5,LESS,0.491,2.5,0.509,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Quentin Grimes,player_points,18.5,MORE,0.491,17.5,0.538,1,fit from 17.5 (sd 8.4),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_receptions,5.5,LESS,0.491,5.5,0.509,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Aday Mara,player_rebounds,9.5,MORE,0.491,9.5,0.491,2,same line,-137.0,1.0
 nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Devaughn Vele,player_receptions,2.5,LESS,0.49,2.5,0.51,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_reception_yds,17.5,LESS,0.489,17.5,0.511,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Germie Bernard,player_reception_yds,26.5,LESS,0.49,26.5,0.51,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Zach Edey,player_rebounds,6.5,MORE,0.49,6.5,0.49,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Gui Santos,player_points,8.5,LESS,0.49,8.5,0.51,1,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Brandon Ingram,player_points,18.5,LESS,0.49,18.5,0.51,1,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Trey McBride,player_reception_yds,60.5,LESS,0.49,61.5,0.5,2,fit from 61.5 (sd 38.1),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikel Brown Jr.,player_rebounds,2.5,LESS,0.49,2.5,0.51,1,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Jalen Brunson,player_points,24.5,LESS,0.49,24.5,0.51,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Trae Young,player_points,17.5,LESS,0.49,17.5,0.51,1,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Anthony Black,player_points,14.5,LESS,0.49,14.5,0.51,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Naz Reid,player_points_rebounds_assists,30.5,MORE,0.49,30.5,0.49,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Anthony Black,player_points_rebounds_assists,24.5,LESS,0.49,24.5,0.51,1,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Jaren Jackson Jr,player_points_rebounds_assists,19.5,LESS,0.49,19.5,0.51,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,James Harden,player_threes,2.5,MORE,0.49,2.5,0.49,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Trae Young,player_rebounds,2.5,MORE,0.49,2.5,0.49,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,LaMelo Ball,player_points_rebounds_assists,34.5,LESS,0.49,34.5,0.51,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Brayden Burries,player_points_rebounds_assists,20.5,LESS,0.49,20.5,0.51,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_rush_yds,54.5,MORE,0.489,52.5,0.517,1,fit from 52.5 (sd 28.9),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Chris Olave,player_reception_yds,69.5,LESS,0.489,69.5,0.511,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_rush_attempts,5.5,LESS,0.489,5.5,0.511,3,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brock Purdy,player_pass_yds,255.5,MORE,0.489,255.5,0.489,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_receptions,4.5,MORE,0.489,4.5,0.489,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_rush_yds,59.5,MORE,0.489,58.5,0.501,2,fit from 58.5 (sd 32.2),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ollie Gordon II,player_rush_yds,55.5,LESS,0.489,57.5,0.486,2,fit from 57.5 (sd 31.6),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Walker Kessler,player_rebounds,11.5,MORE,0.489,11.5,0.489,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_reception_yds,17.5,LESS,0.489,17.5,0.511,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,AJ Dybantsa,player_points,19.5,MORE,0.488,19.5,0.488,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Josh Hart,player_assists,4.5,MORE,0.488,4.5,0.488,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Evan Mobley,player_rebounds,8.5,LESS,0.488,8.5,0.512,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_points_rebounds_assists,28.5,MORE,0.488,28.5,0.488,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,OG Anunoby,player_points,16.5,MORE,0.488,16.5,0.488,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Jaren Jackson Jr,player_points,13.5,LESS,0.488,13.5,0.512,2,same line,-137.0,1.0
 nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Reggie Virgil,player_receptions,2.5,MORE,0.488,2.5,0.488,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Omarion Hampton,player_rush_yds,75.5,MORE,0.488,74.5,0.498,2,fit from 74.5 (sd 41.0),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ladd McConkey,player_reception_yds,61.5,LESS,0.488,61.5,0.512,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Josh Cameron,player_receptions,1.5,LESS,0.487,1.5,0.513,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_rush_yds,54.5,LESS,0.487,54.5,0.513,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Trey McBride,player_receptions,6.5,MORE,0.488,6.5,0.488,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_assists,7.5,MORE,0.488,7.5,0.488,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Ladd McConkey,player_reception_yds,61.5,LESS,0.488,61.5,0.512,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,DK Metcalf,player_receptions,3.5,MORE,0.487,3.5,0.487,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Xavier Restrepo,player_reception_yds,48.5,LESS,0.487,49.5,0.5,1,fit from 49.5 (sd 30.7),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Zach Edey,player_points,8.5,MORE,0.487,8.5,0.487,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_reception_yds,43.5,MORE,0.487,42.5,0.502,2,fit from 42.5 (sd 26.4),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_points_rebounds_assists,36.5,LESS,0.487,36.5,0.513,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Trevor Lawrence,player_pass_yds,259.5,MORE,0.487,257.5,0.5,2,fit from 257.5 (sd 61.8),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Grayson Allen,player_threes,2.5,LESS,0.487,2.5,0.513,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_receptions,2.5,MORE,0.487,2.5,0.487,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Julian Champagnie,player_points,12.5,LESS,0.487,12.5,0.513,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,AJ Dybantsa,player_points_rebounds_assists,30.5,MORE,0.487,30.5,0.487,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cedric Coward,player_points,18.5,LESS,0.486,18.5,0.514,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Duncan Robinson,player_points_rebounds_assists,18.5,LESS,0.486,18.5,0.514,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Tobias Harris,player_points,11.5,MORE,0.486,11.5,0.486,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Devin Vassell,player_points,14.5,MORE,0.486,14.5,0.486,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_points_rebounds_assists,31.5,LESS,0.486,31.5,0.514,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Julian Champagnie,player_points_rebounds_assists,20.5,LESS,0.486,20.5,0.514,1,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Baba Miller,player_points_rebounds_assists,18.5,LESS,0.486,18.5,0.514,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Kris Dunn,player_assists,3.5,MORE,0.486,3.5,0.486,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Cameron Johnson,player_points_rebounds_assists,20.5,MORE,0.486,20.5,0.486,1,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Cyrus Allen,player_receptions,1.5,MORE,0.486,1.5,0.486,2,same line,-137.0,1.0
 nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Ted Hurst III,player_reception_yds,37.5,MORE,0.486,36.5,0.503,2,fit from 36.5 (sd 22.6),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_receptions,4.5,MORE,0.486,4.5,0.486,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Caleb Douglas,player_reception_yds,45.5,MORE,0.486,44.5,0.5,2,fit from 44.5 (sd 27.6),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Reggie Virgil,player_reception_yds,35.5,MORE,0.486,34.5,0.504,1,fit from 34.5 (sd 21.4),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Dennis Schroder,player_points_rebounds_assists,21.5,LESS,0.486,21.5,0.514,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_receptions,2.5,LESS,0.486,2.5,0.514,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,VJ Edgecombe,player_rebounds,5.5,MORE,0.486,5.5,0.486,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ja Morant,player_threes,1.5,MORE,0.486,1.5,0.486,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Nate Boerkircher,player_reception_yds,7.5,MORE,0.485,7.5,0.485,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Kyshawn George,player_rebounds,4.5,MORE,0.485,4.5,0.485,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Tyrese Maxey,player_points_rebounds_assists,33.5,MORE,0.485,33.5,0.485,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Bryce Young,player_rush_yds,2.5,LESS,0.485,2.5,0.515,1,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Keenan Allen,player_receptions,4.5,MORE,0.485,4.5,0.485,2,same line,-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_reception_yds,43.5,MORE,0.485,42.5,0.5,2,fit from 42.5 (sd 26.4),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Tommy DeVito,player_rush_yds,11.5,LESS,0.485,11.5,0.515,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Bryce Young,player_rush_yds,2.5,LESS,0.485,2.5,0.515,1,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Germie Bernard,player_reception_yds,26.5,LESS,0.485,26.5,0.515,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jaylen Warren,player_receptions,2.5,LESS,0.485,2.5,0.515,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_rush_yds,44.5,LESS,0.484,45.5,0.5,2,fit from 45.5 (sd 25.0),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Chris Bell,player_receptions,2.5,LESS,0.484,2.5,0.516,2,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_receptions,5.5,LESS,0.484,5.5,0.516,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Carson Beck,player_rush_yds,4.5,LESS,0.484,4.5,0.516,2,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jalen Coker,player_reception_yds,40.5,MORE,0.484,39.5,0.5,1,fit from 39.5 (sd 24.5),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tony Pollard,player_rush_yds,90.5,MORE,0.484,88.5,0.5,1,fit from 88.5 (sd 48.7),-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,DK Metcalf,player_reception_yds,44.5,MORE,0.485,43.5,0.5,2,fit from 43.5 (sd 27.0),-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Aaron Gordon,player_points,12.5,LESS,0.485,12.5,0.515,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Fred VanVleet,player_points_rebounds_assists,19.5,LESS,0.485,19.5,0.515,1,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Christian McCaffrey,player_rush_attempts,14.5,MORE,0.485,14.5,0.485,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_points_rebounds_assists,39.5,MORE,0.485,39.5,0.485,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_points,14.5,LESS,0.485,14.5,0.515,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mason Taylor,player_reception_yds,23.5,MORE,0.485,22.5,0.514,2,fit from 22.5 (sd 13.9),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Travis Kelce,player_reception_yds,59.5,MORE,0.484,58.5,0.495,2,fit from 58.5 (sd 36.3),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_receptions,2.5,LESS,0.483,2.5,0.517,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brevyn Spann-Ford,player_reception_yds,16.5,LESS,0.482,16.5,0.518,2,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Charlie Kolar,player_receptions,1.5,LESS,0.482,1.5,0.518,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Carson Beck,player_rush_yds,4.5,LESS,0.484,4.5,0.516,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Ayo Dosunmu,player_points_rebounds_assists,27.5,MORE,0.484,27.5,0.484,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Brook Lopez,player_points_rebounds_assists,16.5,LESS,0.484,16.5,0.516,1,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Chris Bell,player_receptions,2.5,LESS,0.484,2.5,0.516,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_attempts,7.5,MORE,0.484,7.5,0.484,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_reception_yds,23.5,MORE,0.484,22.5,0.513,2,fit from 22.5 (sd 13.9),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Jalen Suggs,player_points,16.5,MORE,0.484,16.5,0.484,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_rush_yds,51.5,MORE,0.483,49.5,0.512,2,fit from 49.5 (sd 27.2),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Tyler Allgeier,player_rush_yds,42.5,LESS,0.483,43.5,0.5,1,fit from 43.5 (sd 23.9),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Charlie Kolar,player_receptions,1.5,LESS,0.483,1.5,0.517,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jahan Dotson,player_reception_yds,39.5,MORE,0.483,38.5,0.5,1,fit from 38.5 (sd 23.9),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Zachariah Branch,player_reception_yds,31.5,MORE,0.483,30.5,0.504,1,fit from 30.5 (sd 18.9),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_rush_yds,42.5,MORE,0.483,41.5,0.5,1,fit from 41.5 (sd 22.8),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Kevin Durant,player_assists,3.5,MORE,0.482,3.5,0.482,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,George Pickens,player_reception_yds,74.5,MORE,0.482,72.5,0.5,2,fit from 72.5 (sd 45.0),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_receptions,2.5,LESS,0.482,2.5,0.518,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Josh Downs,player_reception_yds,37.5,MORE,0.482,36.5,0.5,1,fit from 36.5 (sd 22.6),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_receptions,2.5,MORE,0.482,2.5,0.482,2,same line,-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,George Pickens,player_reception_yds,74.5,MORE,0.482,72.5,0.5,2,fit from 72.5 (sd 45.0),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Collin Sexton,player_points,12.5,MORE,0.482,12.5,0.482,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_rebounds,12.5,MORE,0.482,12.5,0.482,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Kel'el Ware,player_points,13.5,LESS,0.482,13.5,0.518,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_reception_yds,5.5,MORE,0.482,5.5,0.482,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_rush_yds,78.5,MORE,0.481,76.5,0.5,1,fit from 76.5 (sd 42.1),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Amen Thompson,player_points,14.5,LESS,0.481,14.5,0.519,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,LeBron James,player_rebounds,6.5,MORE,0.481,6.5,0.481,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_threes,1.5,LESS,0.481,1.5,0.519,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Tyrese Maxey,player_assists,4.5,MORE,0.481,4.5,0.481,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Jabari Smith Jr,player_points_rebounds_assists,21.5,MORE,0.481,21.5,0.481,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,LaMelo Ball,player_points,21.5,LESS,0.481,21.5,0.519,1,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Yanic Konan Niederhauser,player_rebounds,4.5,MORE,0.481,4.5,0.481,1,same line,-137.0,1.0
 nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jalen Nailor,player_receptions,1.5,MORE,0.481,1.5,0.481,2,same line,-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Mike Washington Jr.,player_rush_yds,36.5,LESS,0.481,37.5,0.5,2,fit from 37.5 (sd 20.6),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Zay Flowers,player_reception_yds,70.5,MORE,0.481,68.5,0.5,1,fit from 68.5 (sd 42.5),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Elic Ayomanor,player_reception_yds,53.5,MORE,0.481,51.5,0.506,1,fit from 51.5 (sd 31.9),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Hunter Henry,player_reception_yds,31.5,LESS,0.48,32.5,0.5,2,fit from 32.5 (sd 20.1),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,DK Metcalf,player_receptions,3.5,MORE,0.48,3.5,0.48,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jalen McMillan,player_reception_yds,25.5,LESS,0.48,26.5,0.496,1,fit from 26.5 (sd 16.4),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Chris Bell,player_reception_yds,29.5,LESS,0.479,30.5,0.5,2,fit from 30.5 (sd 18.9),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Day'Ron Sharpe,player_points_rebounds_assists,19.5,LESS,0.481,19.5,0.519,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Brandon Miller,player_assists,3.5,LESS,0.481,3.5,0.519,2,same line,-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Mikal Bridges,player_rebounds,3.5,MORE,0.481,3.5,0.481,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dyson Daniels,player_points_rebounds_assists,24.5,LESS,0.481,24.5,0.519,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dylan Harper,player_assists,5.5,LESS,0.481,5.5,0.519,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Nikola Jokic,player_points,24.5,LESS,0.481,24.5,0.519,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Brandin Podziemski,player_assists,3.5,MORE,0.481,3.5,0.481,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_assists,3.5,LESS,0.481,3.5,0.519,1,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Aaron Nesmith,player_rebounds,3.5,LESS,0.481,3.5,0.519,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Naz Reid,player_points,18.5,LESS,0.481,19.5,0.46,2,fit from 19.5 (sd 6.8),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Walker Kessler,player_points_rebounds_assists,25.5,MORE,0.481,25.5,0.481,1,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Brice Sensabaugh,player_rebounds,3.5,MORE,0.481,3.5,0.481,1,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_assists,7.5,MORE,0.48,7.5,0.48,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,KC Concepcion,player_reception_yds,47.5,MORE,0.48,45.5,0.508,2,fit from 45.5 (sd 28.2),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Darius Acuff Jr.,player_threes,2.5,LESS,0.48,2.5,0.52,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Stephen Curry,player_points,26.5,MORE,0.479,25.5,0.52,2,fit from 25.5 (sd 9.9),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Jalen Suggs,player_points_rebounds_assists,28.5,MORE,0.479,28.5,0.479,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ausar Thompson,player_rebounds,7.5,LESS,0.479,7.5,0.521,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Kyshawn George,player_points,15.5,LESS,0.479,16.5,0.462,2,fit from 16.5 (sd 6.8),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_yds,67.5,LESS,0.479,69.5,0.5,2,fit from 69.5 (sd 38.2),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Justice Hill,player_rush_yds,25.5,MORE,0.479,23.5,0.54,1,fit from 23.5 (sd 12.9),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Braelon Allen,player_rush_yds,56.5,LESS,0.479,58.5,0.496,2,fit from 58.5 (sd 32.2),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Trey McBride,player_reception_yds,59.5,LESS,0.479,61.5,0.5,2,fit from 61.5 (sd 38.1),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_rush_attempts,15.5,MORE,0.478,15.5,0.478,1,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_receptions,1.5,MORE,0.478,1.5,0.478,2,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Omar Cooper Jr.,player_reception_yds,26.5,MORE,0.478,25.5,0.504,2,fit from 25.5 (sd 15.8),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_rush_yds,51.5,MORE,0.478,49.5,0.507,2,fit from 49.5 (sd 27.2),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_rush_yds,63.5,MORE,0.478,59.5,0.527,1,fit from 59.5 (sd 32.7),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_attempts,7.5,MORE,0.478,7.5,0.478,1,same line,-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Adonai Mitchell,player_reception_yds,30.5,MORE,0.478,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jalen Nailor,player_reception_yds,14.5,LESS,0.478,15.5,0.481,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_points,20.5,MORE,0.479,20.5,0.479,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Dennis Schroder,player_points,12.5,LESS,0.478,12.5,0.522,2,same line,-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Rhamondre Stevenson,player_rush_yds,66.5,MORE,0.478,64.5,0.5,1,fit from 64.5 (sd 35.5),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Malik Willis,player_rush_yds,25.5,LESS,0.478,26.5,0.495,2,fit from 26.5 (sd 14.6),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Garrett Wilson,player_reception_yds,54.5,MORE,0.477,52.5,0.501,2,fit from 52.5 (sd 32.5),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_receptions,2.5,LESS,0.477,2.5,0.523,2,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_reception_yds,5.5,MORE,0.477,5.5,0.477,2,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_reception_yds,4.5,LESS,0.476,4.5,0.524,1,same line,-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Audric Estime,player_rush_yds,30.5,MORE,0.475,29.5,0.5,1,fit from 29.5 (sd 16.2),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Quentin Johnston,player_reception_yds,42.5,LESS,0.475,44.5,0.496,1,fit from 44.5 (sd 27.6),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_receptions,1.5,MORE,0.472,1.5,0.472,1,same line,-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,David Njoku,player_reception_yds,23.5,MORE,0.472,22.5,0.501,2,fit from 22.5 (sd 13.9),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,CeeDee Lamb,player_reception_yds,89.5,MORE,0.472,85.5,0.502,2,fit from 85.5 (sd 53.0),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jordyn Tyson,player_reception_yds,36.5,LESS,0.471,38.5,0.496,2,fit from 38.5 (sd 23.9),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_receptions,1.5,MORE,0.478,1.5,0.478,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tony Pollard,player_rush_yds,93.5,MORE,0.478,90.5,0.502,1,fit from 90.5 (sd 49.8),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Donovan Clingan,player_points,10.5,LESS,0.478,10.5,0.522,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Jamal Murray,player_points_rebounds_assists,37.5,MORE,0.478,37.5,0.478,2,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Sam Merrill,player_points,9.5,LESS,0.478,9.5,0.522,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Adonai Mitchell,player_reception_yds,30.5,MORE,0.478,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,J.K. Dobbins,player_rush_yds,32.5,MORE,0.478,31.5,0.501,2,fit from 31.5 (sd 17.3),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Garrett Wilson,player_reception_yds,54.5,MORE,0.478,52.5,0.502,1,fit from 52.5 (sd 32.5),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Ryan Flournoy,player_reception_yds,30.5,MORE,0.478,29.5,0.5,2,fit from 29.5 (sd 18.3),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Keyonte George,player_rebounds,3.5,LESS,0.478,3.5,0.522,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Ryan Rollins,player_assists,4.5,LESS,0.477,4.5,0.523,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Giannis Antetokounmpo,player_points,25.5,LESS,0.477,25.5,0.523,2,same line,-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Romeo Doubs,player_reception_yds,27.5,LESS,0.477,28.5,0.5,1,fit from 28.5 (sd 17.7),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Calvin Ridley,player_reception_yds,28.5,MORE,0.477,27.5,0.5,2,fit from 27.5 (sd 17.1),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Daniss Jenkins,player_points_rebounds_assists,23.5,LESS,0.476,23.5,0.524,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Jared McCain,player_assists,2.5,MORE,0.476,2.5,0.476,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Scoot Henderson,player_threes,1.5,LESS,0.476,1.5,0.524,2,same line,-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Patrick Mahomes,player_pass_yds,246.5,MORE,0.476,242.5,0.503,2,fit from 242.5 (sd 58.2),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Davion Mitchell,player_points_rebounds_assists,22.5,MORE,0.476,22.5,0.476,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Peyton Watson,player_points_rebounds_assists,16.5,MORE,0.476,16.5,0.476,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Stephon Castle,player_points_rebounds_assists,33.5,LESS,0.476,33.5,0.524,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Kris Murray,player_rebounds,3.5,MORE,0.476,3.5,0.476,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Isaiah Joe,player_points_rebounds_assists,21.5,LESS,0.476,21.5,0.524,1,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Ja'Kobi Lane,player_reception_yds,41.5,MORE,0.476,39.5,0.508,2,fit from 39.5 (sd 24.5),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Karl-Anthony Towns,player_assists,3.5,LESS,0.474,3.5,0.526,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_points,28.5,MORE,0.474,28.5,0.474,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Yaxel Lendeborg,player_points,16.5,LESS,0.474,17.5,0.478,2,fit from 17.5 (sd 8.3),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,AJ Dybantsa,player_rebounds,6.5,LESS,0.474,6.5,0.526,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Rudy Gobert,player_rebounds,11.5,MORE,0.474,11.5,0.474,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Bennett Stirtz,player_points,13.5,MORE,0.474,12.5,0.555,1,fit from 12.5 (sd 4.9),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Josh Williams,player_reception_yds,19.5,MORE,0.474,18.5,0.509,2,fit from 18.5 (sd 11.5),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Karl-Anthony Towns,player_rebounds,12.5,MORE,0.474,12.5,0.474,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Brandon Miller,player_points,24.5,MORE,0.474,24.5,0.474,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jack Bech,player_reception_yds,22.5,LESS,0.473,23.5,0.5,1,fit from 23.5 (sd 14.6),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Nikola Vucevic,player_points,10.5,MORE,0.473,10.5,0.473,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Onyeka Okongwu,player_points,16.5,MORE,0.473,15.5,0.535,2,fit from 15.5 (sd 6.4),-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Darnell Washington,player_reception_yds,22.5,MORE,0.472,21.5,0.502,2,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Nickeil Alexander-Walker,player_rebounds,3.5,MORE,0.472,3.5,0.472,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Kingston Flemings,player_assists,6.5,MORE,0.472,6.5,0.472,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Jalen Nailor,player_reception_yds,14.5,LESS,0.472,15.5,0.487,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Ollie Gordon II,player_rush_yds,58.5,MORE,0.472,57.5,0.484,2,fit from 57.5 (sd 31.6),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Gunnar Helm,player_reception_yds,37.5,MORE,0.472,35.5,0.508,1,fit from 35.5 (sd 22.0),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_receptions,1.5,LESS,0.472,1.5,0.528,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Khalil Herbert,player_receptions,1.5,LESS,0.472,1.5,0.528,1,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cam Spencer,player_points,15.5,LESS,0.472,15.5,0.528,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ja Morant,player_points,20.5,MORE,0.472,20.5,0.472,1,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Tobias Harris,player_points_rebounds_assists,18.5,LESS,0.472,18.5,0.528,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jonathan Kuminga,player_points_rebounds_assists,23.5,MORE,0.472,23.5,0.472,1,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Bam Adebayo,player_points,18.5,MORE,0.472,18.5,0.472,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Brandon Williams,player_points,10.5,MORE,0.472,10.5,0.472,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Scoot Henderson,player_rebounds,2.5,MORE,0.472,2.5,0.472,1,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Toumani Camara,player_threes,2.5,MORE,0.472,2.5,0.472,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jaden McDaniels,player_points,18.5,MORE,0.471,18.5,0.471,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Elic Ayomanor,player_reception_yds,54.5,MORE,0.471,51.5,0.508,1,fit from 51.5 (sd 31.9),-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Dyson Daniels,player_points,10.5,MORE,0.471,10.5,0.471,2,same line,-137.0,1.0
 nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_rush_attempts,13.5,MORE,0.471,13.5,0.471,1,same line,-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Ja'Kobi Lane,player_reception_yds,41.5,MORE,0.47,39.5,0.502,2,fit from 39.5 (sd 24.5),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Romeo Doubs,player_reception_yds,23.5,LESS,0.47,24.5,0.504,1,fit from 24.5 (sd 15.2),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_attempts,15.5,MORE,0.469,15.5,0.469,1,same line,-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Chuba Hubbard,player_reception_yds,20.5,MORE,0.468,19.5,0.501,2,fit from 19.5 (sd 12.1),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Reggie Virgil,player_reception_yds,36.5,MORE,0.467,34.5,0.504,1,fit from 34.5 (sd 21.4),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Dylan Sampson,player_reception_yds,20.5,MORE,0.467,19.5,0.5,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Caleb Douglas,player_reception_yds,46.5,MORE,0.471,44.5,0.5,2,fit from 44.5 (sd 27.6),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Jarrett Allen,player_points,13.5,MORE,0.471,12.5,0.531,2,fit from 12.5 (sd 6.7),-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Ivica Zubac,player_points,12.5,LESS,0.47,12.5,0.53,2,same line,-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,David Njoku,player_reception_yds,22.5,MORE,0.47,21.5,0.5,1,fit from 21.5 (sd 13.3),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Precious Achiuwa,player_points,11.5,LESS,0.47,12.5,0.469,2,fit from 12.5 (sd 6.6),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jonathan Kuminga,player_points,15.5,MORE,0.47,15.5,0.47,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Jaylen Brown,player_points,20.5,MORE,0.47,20.5,0.47,2,same line,-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Zach LaVine,player_points,18.5,MORE,0.47,17.5,0.521,1,fit from 17.5 (sd 7.9),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Malik Willis,player_rush_yds,25.5,MORE,0.47,24.5,0.5,1,fit from 24.5 (sd 13.5),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Omarion Hampton,player_rush_attempts,18.5,MORE,0.469,17.5,0.545,1,fit from 17.5 (sd 5.2),-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Pascal Siakam,player_points,21.5,LESS,0.469,22.5,0.465,2,fit from 22.5 (sd 6.1),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Jonathan Kuminga,player_rebounds,5.5,MORE,0.469,5.5,0.469,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,LaMelo Ball,player_assists,7.5,MORE,0.469,7.5,0.469,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Dak Prescott,player_pass_yds,268.5,MORE,0.468,263.5,0.5,1,fit from 263.5 (sd 63.2),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Rhamondre Stevenson,player_reception_yds,20.5,MORE,0.468,19.5,0.501,2,fit from 19.5 (sd 12.1),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Sean Tucker,player_rush_yds,80.5,MORE,0.468,77.5,0.496,1,fit from 77.5 (sd 42.6),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Ja Morant,player_assists,5.5,LESS,0.468,5.5,0.532,1,same line,-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Alex Sarr,player_points,11.5,MORE,0.468,11.5,0.468,2,same line,-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cam Spencer,player_rebounds,3.5,MORE,0.467,3.5,0.467,2,same line,-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Desmond Bane,player_points,22.5,MORE,0.467,22.5,0.467,2,same line,-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Davion Mitchell,player_points,12.5,MORE,0.467,12.5,0.467,2,same line,-137.0,1.0
+nba,Philadelphia 76ers@Los Angeles Clippers,2026-12-27T21:10-05:00,Tyrese Maxey,player_points,25.5,MORE,0.467,24.5,0.526,2,fit from 24.5 (sd 6.7),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Quentin Johnston,player_reception_yds,46.5,MORE,0.467,44.5,0.496,1,fit from 44.5 (sd 27.6),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Alperen Sengun,player_points,20.5,MORE,0.467,19.5,0.519,2,fit from 19.5 (sd 7.7),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Kenneth Walker III,player_reception_yds,17.5,MORE,0.466,16.5,0.505,2,fit from 16.5 (sd 10.2),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Will Howard,player_rush_yds,18.5,MORE,0.465,17.5,0.506,1,fit from 17.5 (sd 9.6),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Tommy Tremble,player_reception_yds,39.5,MORE,0.465,37.5,0.499,2,fit from 37.5 (sd 23.2),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ollie Gordon II,player_rush_attempts,15.5,MORE,0.466,15.5,0.466,1,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Fred VanVleet,player_threes,2.5,MORE,0.466,2.5,0.466,2,same line,-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Fernando Mendoza,player_rush_yds,20.5,MORE,0.466,19.5,0.503,2,fit from 19.5 (sd 10.7),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Cam Ward,player_pass_yds,241.5,MORE,0.466,230.5,0.545,1,fit from 230.5 (sd 55.3),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Jerry Jeudy,player_reception_yds,17.5,LESS,0.465,18.5,0.5,2,fit from 18.5 (sd 11.5),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Harrison Wallace III,player_reception_yds,49.5,LESS,0.465,50.5,0.523,2,fit from 50.5 (sd 31.3),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Corey Kiner,player_rush_yds,21.5,MORE,0.465,20.5,0.5,1,fit from 20.5 (sd 11.3),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Austin Reaves,player_assists,6.5,MORE,0.465,6.5,0.465,2,same line,-137.0,1.0
+nba,Indiana Pacers@Denver Nuggets,2026-12-27T20:10-05:00,Kelly Oubre Jr.,player_points,13.5,MORE,0.465,13.5,0.465,2,same line,-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Simi Fehoko,player_reception_yds,19.5,MORE,0.465,18.5,0.5,2,fit from 18.5 (sd 11.5),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brevyn Spann-Ford,player_reception_yds,16.5,LESS,0.464,16.5,0.536,1,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Tommy Tremble,player_reception_yds,37.5,MORE,0.464,35.5,0.5,1,fit from 35.5 (sd 22.0),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Shedeur Sanders,player_rush_yds,27.5,MORE,0.464,25.5,0.521,2,fit from 25.5 (sd 14.0),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_receptions,2.5,MORE,0.463,2.5,0.463,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Javonte Williams,player_receptions,2.5,MORE,0.464,2.5,0.464,2,same line,-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Luguentz Dort,player_assists,1.5,LESS,0.463,1.5,0.537,4,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Deni Avdija,player_rebounds,7.5,MORE,0.463,7.5,0.463,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Cyrus Allen,player_reception_yds,18.5,MORE,0.463,17.5,0.5,1,fit from 17.5 (sd 10.8),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_reception_yds,35.5,MORE,0.462,33.5,0.5,1,fit from 33.5 (sd 20.8),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Mark Andrews,player_reception_yds,22.5,LESS,0.462,22.5,0.538,1,same line,-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Blair,player_reception_yds,17.5,MORE,0.461,16.5,0.5,1,fit from 16.5 (sd 10.2),-137.0,1.0
+nba,Minnesota Timberwolves@Golden State Warriors,2026-12-27T20:40-05:00,Draymond Green,player_rebounds,4.5,MORE,0.462,4.5,0.462,2,same line,-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_rush_attempts,12.5,MORE,0.462,12.5,0.462,1,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Demarcus Robinson,player_reception_yds,17.5,MORE,0.461,16.5,0.5,1,fit from 16.5 (sd 10.2),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brock Purdy,player_rush_yds,16.5,LESS,0.461,17.5,0.498,2,fit from 17.5 (sd 9.6),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_reception_yds,39.5,MORE,0.461,36.5,0.514,2,fit from 36.5 (sd 22.6),-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Josh Cameron,player_reception_yds,15.5,LESS,0.461,16.5,0.5,2,fit from 16.5 (sd 10.2),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Charlie Kolar,player_reception_yds,16.5,MORE,0.459,15.5,0.5,2,fit from 15.5 (sd 9.6),-137.0,1.0
+nba,Memphis Grizzlies@Los Angeles Lakers,2026-12-27T21:10-05:00,Cameron Boozer,player_points,12.5,MORE,0.46,12.5,0.46,2,same line,-137.0,1.0
 nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tony Pollard,player_reception_yds,16.5,MORE,0.459,15.5,0.5,2,fit from 15.5 (sd 9.6),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Zachariah Branch,player_reception_yds,32.5,MORE,0.458,30.5,0.5,1,fit from 30.5 (sd 18.9),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_rush_yds,29.5,MORE,0.458,26.5,0.54,1,fit from 26.5 (sd 14.6),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Mitchell Evans,player_reception_yds,15.5,MORE,0.456,14.5,0.5,1,fit from 14.5 (sd 9.0),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Jonathon Brooks,player_rush_yds,17.5,MORE,0.455,16.5,0.499,2,fit from 16.5 (sd 9.1),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_rush_yds,37.5,MORE,0.459,35.5,0.5,1,fit from 35.5 (sd 19.5),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mack Hollins,player_reception_yds,33.5,MORE,0.459,31.5,0.5,1,fit from 31.5 (sd 19.5),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Jakobi Meyers,player_reception_yds,48.5,MORE,0.458,45.5,0.5,1,fit from 45.5 (sd 28.2),-137.0,1.0
+nba,Utah Jazz@Sacramento Kings,2026-12-27T18:10-05:00,Domantas Sabonis,player_assists,3.5,LESS,0.458,3.5,0.542,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Will Howard,player_rush_yds,18.5,MORE,0.457,17.5,0.498,1,fit from 17.5 (sd 9.6),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Omar Cooper Jr.,player_reception_yds,28.5,MORE,0.456,25.5,0.531,1,fit from 25.5 (sd 15.8),-137.0,1.0
+nba,Milwaukee Bucks@Orlando Magic,2026-12-27T18:10-05:00,Ryan Rollins,player_rebounds,4.5,MORE,0.456,4.5,0.456,2,same line,-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Aday Mara,player_points,15.5,MORE,0.456,14.5,0.533,1,fit from 14.5 (sd 5.1),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Trae Young,player_assists,9.5,MORE,0.455,9.5,0.455,2,same line,-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_receptions,1.5,LESS,0.455,1.5,0.545,2,same line,-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Paul Reed Jr,player_points,13.5,MORE,0.455,12.5,0.524,1,fit from 12.5 (sd 5.7),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Jared McCain,player_points,20.5,MORE,0.455,19.5,0.524,1,fit from 19.5 (sd 5.8),-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brenton Strange,player_reception_yds,29.5,MORE,0.453,27.5,0.5,1,fit from 27.5 (sd 17.1),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,DeMario Douglas,player_reception_yds,24.5,LESS,0.452,26.5,0.5,2,fit from 26.5 (sd 16.4),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Denzel Boston,player_reception_yds,35.5,LESS,0.451,38.5,0.499,2,fit from 38.5 (sd 23.9),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Harold Fannin Jr.,player_reception_yds,56.5,MORE,0.451,52.5,0.5,2,fit from 52.5 (sd 32.5),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jahan Dotson,player_reception_yds,41.5,MORE,0.45,38.5,0.5,1,fit from 38.5 (sd 23.9),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Emeka Egbuka,player_reception_yds,40.5,MORE,0.446,36.5,0.517,2,fit from 36.5 (sd 22.6),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Chris Godwin,player_reception_yds,12.5,MORE,0.446,11.5,0.502,2,fit from 11.5 (sd 7.1),-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Bhayshul Tuten,player_reception_yds,14.5,MORE,0.453,13.5,0.501,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Danny Wolf,player_rebounds,5.5,MORE,0.452,5.5,0.452,2,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Brian Thomas Jr,player_reception_yds,14.5,MORE,0.452,13.5,0.5,2,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Devaughn Vele,player_reception_yds,28.5,MORE,0.452,26.5,0.5,1,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Kevin Coleman Jr.,player_reception_yds,14.5,MORE,0.452,13.5,0.5,1,fit from 13.5 (sd 8.4),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Harold Fannin Jr.,player_reception_yds,56.5,MORE,0.451,52.5,0.5,1,fit from 52.5 (sd 32.5),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_rush_attempts,11.5,MORE,0.451,11.5,0.451,1,same line,-137.0,1.0
+nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,CeeDee Lamb,player_reception_yds,92.5,MORE,0.45,85.5,0.502,2,fit from 85.5 (sd 53.0),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Baker Mayfield,player_rush_yds,15.5,MORE,0.45,14.5,0.5,2,fit from 14.5 (sd 8.0),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Travis Etienne Jr.,player_reception_yds,13.5,MORE,0.449,12.5,0.5,2,fit from 12.5 (sd 7.8),-137.0,1.0
+nba,Portland Trail Blazers@Detroit Pistons,2026-12-27T19:10-05:00,Deni Avdija,player_points,23.5,MORE,0.449,22.5,0.511,2,fit from 22.5 (sd 6.4),-137.0,1.0
+nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:05-05:00,Jonathon Brooks,player_rush_yds,18.5,MORE,0.449,16.5,0.536,1,fit from 16.5 (sd 9.1),-137.0,1.0
+nba,Atlanta Hawks@San Antonio Spurs,2026-12-27T19:10-05:00,Stephon Castle,player_points,19.5,LESS,0.449,20.5,0.493,2,fit from 20.5 (sd 7.0),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Tre Tucker,player_receptions,2.5,LESS,0.447,2.5,0.553,2,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Jalen McMillan,player_reception_yds,28.5,MORE,0.447,26.5,0.496,1,fit from 26.5 (sd 16.4),-137.0,1.0
+nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Tommy DeVito,player_rush_yds,11.5,MORE,0.446,10.5,0.515,1,fit from 10.5 (sd 5.8),-137.0,1.0
+nba,Washington Wizards@Cleveland Cavaliers,2026-12-27T18:10-05:00,Alex Sarr,player_rebounds,6.5,MORE,0.444,6.5,0.444,2,same line,-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Xavier Worthy,player_reception_yds,13.5,MORE,0.444,12.5,0.495,2,fit from 12.5 (sd 7.8),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Raheim Sanders,player_rush_yds,11.5,LESS,0.442,12.5,0.5,1,fit from 12.5 (sd 6.9),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ashton Jeanty,player_reception_yds,36.5,MORE,0.443,33.5,0.5,1,fit from 33.5 (sd 20.8),-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Dak Prescott,player_rush_yds,13.5,MORE,0.442,12.5,0.5,2,fit from 12.5 (sd 6.9),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_rush_yds,39.5,MORE,0.441,36.5,0.5,1,fit from 36.5 (sd 20.1),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Mack Hollins,player_reception_yds,34.5,MORE,0.439,31.5,0.5,2,fit from 31.5 (sd 19.5),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Matthew Hibner,player_reception_yds,9.5,LESS,0.439,10.5,0.5,1,fit from 10.5 (sd 6.5),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Patrick Mahomes,player_rush_yds,12.5,MORE,0.441,11.5,0.504,2,fit from 11.5 (sd 6.3),-137.0,1.0
 nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Emmett Johnson,player_reception_yds,9.5,MORE,0.439,8.5,0.515,1,fit from 8.5 (sd 5.3),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Tez Johnson,player_reception_yds,6.5,LESS,0.438,7.5,0.477,2,fit from 7.5 (sd 4.7),-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Kenyon Sadiq,player_reception_yds,22.5,MORE,0.437,20.5,0.5,2,fit from 20.5 (sd 12.7),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Eli Raridon,player_reception_yds,22.5,MORE,0.437,20.5,0.5,1,fit from 20.5 (sd 12.7),-137.0,1.0
-nfl,Carolina Panthers@Pittsburgh Steelers,2026-12-27T13:00-05:00,Rico Dowdle,player_reception_yds,7.5,LESS,0.437,8.5,0.488,2,fit from 8.5 (sd 5.3),-137.0,1.0
-nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Rhamondre Stevenson,player_reception_yds,21.5,MORE,0.434,19.5,0.5,2,fit from 19.5 (sd 12.1),-137.0,1.0
-nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_reception_yds,10.5,MORE,0.433,9.5,0.5,1,fit from 9.5 (sd 5.9),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Simi Fehoko,player_reception_yds,16.5,LESS,0.431,18.5,0.5,2,fit from 18.5 (sd 11.5),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Julius Randle,player_points,19.5,LESS,0.435,20.5,0.51,1,fit from 20.5 (sd 7.3),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Noah Fant,player_reception_yds,10.5,MORE,0.433,9.5,0.5,1,fit from 9.5 (sd 5.9),-137.0,1.0
+nba,Charlotte Hornets@Miami Heat,2026-12-27T18:10-05:00,Grayson Allen,player_rebounds,3.5,MORE,0.433,3.5,0.433,1,same line,-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Brian Robinson Jr.,player_rush_attempts,16.5,MORE,0.432,15.5,0.518,1,fit from 15.5 (sd 4.6),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Raheim Sanders,player_rush_yds,11.5,MORE,0.431,10.5,0.5,1,fit from 10.5 (sd 5.8),-137.0,1.0
+nba,Brooklyn Nets@New York Knicks,2026-12-27T18:10-05:00,Trey Murphy III,player_points,17.5,MORE,0.426,16.5,0.476,2,fit from 16.5 (sd 8.0),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Josh Cuevas,player_reception_yds,7.5,LESS,0.425,8.5,0.5,1,fit from 8.5 (sd 5.3),-137.0,1.0
-nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,Chris Rodriguez Jr.,player_rush_yds,8.5,LESS,0.424,9.5,0.5,2,fit from 9.5 (sd 5.2),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Daniel Bellinger,player_reception_yds,10.5,MORE,0.424,9.5,0.491,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Derrick Henry,player_rush_attempts,15.5,MORE,0.424,14.5,0.516,1,fit from 14.5 (sd 4.3),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Spencer Rattler,player_rush_yds,16.5,LESS,0.422,18.5,0.5,2,fit from 18.5 (sd 10.2),-137.0,1.0
+nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_reception_yds,7.5,MORE,0.419,6.5,0.518,1,fit from 6.5 (sd 4.0),-137.0,1.0
 nfl,New England Patriots@New York Jets,2026-12-27T13:00-05:00,Breece Hall,player_reception_yds,17.5,MORE,0.418,15.5,0.5,1,fit from 15.5 (sd 9.6),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Emmett Johnson,player_rush_yds,9.5,MORE,0.415,8.5,0.5,1,fit from 8.5 (sd 4.7),-137.0,1.0
-nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Quinshon Judkins,player_reception_yds,7.5,MORE,0.412,6.5,0.511,1,fit from 6.5 (sd 4.0),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Daniel Bellinger,player_reception_yds,10.5,MORE,0.405,9.5,0.472,2,fit from 9.5 (sd 5.9),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brandin Cooks,player_reception_yds,5.5,LESS,0.402,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Jeremiyah Love,player_rush_yds,31.5,MORE,0.405,26.5,0.54,1,fit from 26.5 (sd 14.6),-137.0,1.0
+nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ian Thomas,player_reception_yds,7.5,MORE,0.402,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0
 nfl,Cleveland Browns@Baltimore Ravens,2026-12-27T13:00-05:00,Jacoby Brissett,player_rush_yds,5.5,LESS,0.393,6.5,0.497,2,fit from 6.5 (sd 3.6),-137.0,1.0
+nba,Oklahoma City Thunder@Houston Rockets,2026-12-27T15:40-05:00,Nikola Topic,player_points,10.5,MORE,0.39,9.5,0.529,1,fit from 9.5 (sd 2.9),-137.0,1.0
 nfl,Jacksonville Jaguars@Dallas Cowboys,2026-12-27T20:20-05:00,KaVontae Turpin,player_reception_yds,6.5,MORE,0.385,5.5,0.5,2,fit from 5.5 (sd 3.4),-137.0,1.0
-nfl,Arizona Cardinals@New Orleans Saints,2026-12-27T13:00-05:00,Spencer Rattler,player_rush_yds,15.5,LESS,0.384,18.5,0.5,2,fit from 18.5 (sd 10.2),-137.0,1.0
-nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Patrick Mahomes,player_rush_yds,13.5,MORE,0.38,11.5,0.504,2,fit from 11.5 (sd 6.3),-137.0,1.0
-nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:00-05:00,Ollie Gordon II,player_reception_yds,11.5,MORE,0.367,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
-nfl,Tennessee Titans@Las Vegas Raiders,2026-12-27T16:05-05:00,Ian Thomas,player_reception_yds,8.5,MORE,0.31,6.5,0.5,1,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,Los Angeles Chargers@Miami Dolphins,2026-12-27T13:05-05:00,Ollie Gordon II,player_reception_yds,11.5,MORE,0.367,9.5,0.5,2,fit from 9.5 (sd 5.9),-137.0,1.0
+nfl,Tampa Bay Buccaneers@Atlanta Falcons,2026-12-27T13:00-05:00,Tez Johnson,player_reception_yds,3.5,LESS,0.247,6.5,0.476,1,fit from 6.5 (sd 4.0),-137.0,1.0
+nfl,San Francisco 49ers@Kansas City Chiefs,2026-12-27T16:25-05:00,Brandin Cooks,player_reception_yds,2.5,LESS,0.213,5.5,0.467,1,fit from 5.5 (sd 3.4),-137.0,1.0
