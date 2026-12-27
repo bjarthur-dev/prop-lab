@@ -141,3 +141,9 @@ hit vs fair = are we accurate (0 = perfectly calibrated). ROI = what betting eve
 - Betting every prop at DK's price loses in every bucket (vig). The edge only appears when **DK is within 1 pt of our fair**: -135 to -200 favorites in that subset hit 69.6% vs fair 60.5% (n=283, ROI about +15%; multiple-slice caveat, needs forward test).
 - -200 and shorter: calibrated (±1 pt) but ROI -4 to -8% at DK prices; no edge. Alt ladder overs at plus money/near even: we OVERRATE them by 2-3 pts.
 - Forward test: tag new value picks by bucket in the shadow log; re-run `python3 engine/study_favorites.py` weekly.
+
+## "Due" / streak / chase test (12/27, 36,000+ NBA main DK sides)
+- After N straight misses on the same player+prop+side, next-game hit rate = our fair within the error bar (0 to 6+ misses: -1.3 to +1.7 pts, all inside ±CI). No "due" effect: books move the line after cold streaks.
+- "3-in-10" props (fair 25-40%) after 3 straight misses: 25.6% vs 37.7% fair (n=82): if anything colder, not due.
+- Hot streaks: no carry-over either (+1.3 to -1.4 pts).
+- Martingale chase sim (30% prop at +210, raise stake to recover losses, $165 bank, 60 days): 35.6% bust, mean -$17.80 (median +$34). Rejected.
