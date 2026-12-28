@@ -6,7 +6,9 @@ description: Front door for every DraftKings promo screenshot. Read first in any
 Set up 12/28/2026. Everything older is still in the vault: see [[File Map]]. Restore point from just before this setup: commit `2f7f5cf0f07450719000db3e684af74a35a71fea`.
 
 ## What the user sends
-`/prop-lab-promo-night bal 161.63` plus screenshots of the promos (the Details/terms screen, not only the banner). For Predictions, also say `pred 0.21` (that wallet is separate).
+`/prop-lab-promo-night bal 161.63` plus screenshots of the promos (the Details/terms screen, not only the banner). The balance can come from the DK header in any screenshot instead. For Predictions, also say `pred 0.21` (that wallet is separate).
+
+**One new chat per day.** Keep that day's follow-ups (prices, placed slips, live questions) in the same chat, then start fresh tomorrow. Long chats lose old details; these files don't.
 
 ## Which section
 | Screenshot shows | Section | Playbook |
