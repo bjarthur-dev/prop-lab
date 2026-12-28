@@ -1,3 +1,5 @@
+> **12/28:** current rules live in [[DraftKings/START HERE]]. This page is history; keep it for the reasoning, don't take numbers from it.
+
 # Betting Rules v2 (2026-11-16)
 Built from our own record (Oct 22 – Nov 15, 120+ real bets) and the 11-16 pricing mistakes.
 

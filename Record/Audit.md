@@ -1,22 +1,57 @@
 # Audit (real money)
 
-Updated 2026-12-28 16:27 ET. Built by engine/audit.py.
+Updated 2026-12-28 18:03 ET. Built by engine/audit.py.
 
-- Settled bets: **139**, staked **$884.82**, profit **$+196.48** (+22%).
-- Without the single biggest win ($105.67): **$+90.81**. That is the number to judge the method by.
-- Open bets: 0.
+- Settled bets: **265**, staked **$1134.88**, profit **$+306.80** (+27%).
+- Without the single biggest win ($105.67): **$+201.13**. That is the number to judge the method by.
+- Open bets: 1.
 
 ## By bet type
 
-| kind       |   bets |   staked |   profit |   wins |   roi_pct |
-|:-----------|-------:|---------:|---------:|-------:|----------:|
-| parlay     |     60 |   320.12 |   223.56 |     18 |        70 |
-| single     |     36 |   249.32 |   -11.18 |     16 |        -4 |
-| moonshot   |      9 |   181    |   -47.4  |      3 |       -26 |
-| pick6      |     30 |   100    |    16.21 |      5 |        16 |
-| live_hedge |      1 |    16.38 |   -16.38 |      0 |      -100 |
-| betr       |      2 |    15    |     9.5  |      1 |        63 |
-| sgpx       |      1 |     3    |    22.17 |      1 |       739 |
+| kind                                        |   bets |   staked |   profit |   wins |   roi_pct |
+|:--------------------------------------------|-------:|---------:|---------:|-------:|----------:|
+| parlay                                      |     66 |   339.58 |   210.1  |     18 |        62 |
+| single                                      |     44 |   304    |   -18.49 |     18 |        -6 |
+| moonshot                                    |      9 |   181    |   -47.4  |      3 |       -26 |
+| pick6                                       |     65 |   152    |     8.95 |     12 |         6 |
+| live_hedge                                  |      1 |    16.38 |   -16.38 |      0 |      -100 |
+| pick6 3-pick                                |     13 |    15    |    59.4  |      9 |       396 |
+| betr                                        |      2 |    15    |     9.5  |      1 |        63 |
+| pick6 gimme 3-pick                          |     10 |    10    |    20    |      5 |       200 |
+| pick6 gimme                                 |     10 |    10    |    -4.6  |      1 |       -46 |
+| single boosted 50% (Bells & Boosts JGX572)  |      1 |    10    |    14.2  |      1 |       142 |
+| single (CFB 50% boost, -149 base)           |      1 |    10    |    10.1  |      1 |       101 |
+| super boost single                          |      1 |    10    |   -10    |      0 |      -100 |
+| parlay (50% boost, +312 base)               |      1 |    10    |   -10    |      0 |      -100 |
+| pick6 2-pick                                |      5 |     5    |     5.8  |      3 |       116 |
+| single + King of the Court token            |      1 |     5    |    -5    |      0 |      -100 |
+| single (King of the Court token)            |      1 |     5    |    -5    |      0 |      -100 |
+| single boosted 30% (Climb the Threes token) |      1 |     3.86 |    -3.86 |      0 |      -100 |
+| single boosted 30% (Clash on the Court)     |      1 |     3.48 |    -3.48 |      0 |      -100 |
+| pick6 promo 3-pick                          |      3 |     3    |    -3    |      0 |      -100 |
+| sgpx                                        |      1 |     3    |    22.17 |      1 |       739 |
+| parlay boosted 30%                          |      1 |     2.56 |    20.24 |      1 |       791 |
+| SGPx boosted 50%                            |      4 |     2.19 |    -2.19 |      0 |      -100 |
+| single boosted 25%                          |      1 |     2.05 |     4.2  |      1 |       205 |
+| parlay boost 50% (Swishmas)                 |      1 |     1.8  |    -1.8  |      0 |      -100 |
+| single (NBA Cup Final 50% boost)            |      1 |     1.7  |     1.93 |      1 |       114 |
+| sgpx boost 25%                              |      2 |     1.49 |     3.42 |      1 |       230 |
+| SGPx boosted 25%                            |      3 |     1.48 |    -1.48 |      0 |      -100 |
+| SGPx boosted 50% (+1063)                    |      1 |     1.18 |    -1.18 |      0 |      -100 |
+| single boosted 30% (COTC)                   |      1 |     1    |     1.14 |      1 |       114 |
+| single (COTC 30% boost)                     |      1 |     1    |     1.19 |      1 |       119 |
+| parlay boost 30%                            |      1 |     1    |    -1    |      0 |      -100 |
+| SGPx boost 50%                              |      1 |     1    |    10.23 |      1 |      1023 |
+| SGPx boosted 25% (+667)                     |      1 |     0.98 |    -0.98 |      0 |      -100 |
+| parlay boosted 30% (NFL Sunday)             |      1 |     0.87 |    -0.87 |      0 |      -100 |
+| SGP boosted 25%                             |      1 |     0.8  |    -0.8  |      0 |      -100 |
+| props parlay boosted 30%                    |      1 |     0.79 |    -0.79 |      0 |      -100 |
+| SGP boosted 20%                             |      1 |     0.74 |    -0.74 |      0 |      -100 |
+| SGPx (NBA Cup 50% boost, +415 base)         |      1 |     0.5  |    -0.5  |      0 |      -100 |
+| parlay boosted 25%                          |      1 |     0.28 |    -0.28 |      0 |      -100 |
+| SGP boosted 30%                             |      1 |     0.17 |    -0.17 |      0 |      -100 |
+| bonus_bet                                   |      1 |     0    |     5    |      1 |       inf |
+| single (bonus bet $37 KOTC)                 |      1 |     0    |    39.22 |      1 |       inf |
 
 ## By day
 
@@ -43,14 +78,35 @@ Updated 2026-12-28 16:27 ET. Built by engine/audit.py.
 | 2026-11-16 |      5 |    20    |     1.96 |
 | 2026-11-17 |      5 |    21    |    15.27 |
 | 2026-11-18 |      4 |    26.23 |   -11.73 |
-| 2026-11-19 |      4 |    30    |   -30    |
+| 2026-11-19 |      5 |    30    |   -25    |
 | 2026-11-20 |      4 |    15.4  |    41.15 |
-| 2026-11-21 |      1 |     5    |     5.45 |
-| 2026-11-22 |      3 |    89.25 |    30.61 |
-| 2026-11-23 |      2 |    10    |   -10    |
+| 2026-11-21 |      5 |    26    |   -15.55 |
+| 2026-11-22 |      6 |   132.63 |    25.83 |
+| 2026-11-23 |      6 |    16.46 |   -16.46 |
+| 2026-11-24 |      5 |    18    |    -4.5  |
+| 2026-11-27 |      2 |    20    |     0.1  |
+| 2026-12-08 |      2 |     1.5  |     0.69 |
+| 2026-12-10 |      2 |     2    |     1    |
+| 2026-12-11 |      2 |     2.7  |     0.93 |
+| 2026-12-12 |     11 |    14.77 |     6.37 |
+| 2026-12-13 |      2 |     0.42 |    -0.42 |
+| 2026-12-14 |      1 |     0.24 |    -0.24 |
+| 2026-12-15 |     12 |    15.15 |    -9.75 |
+| 2026-12-16 |      3 |     1.1  |    38.12 |
+| 2026-12-17 |      9 |     9.33 |    16.41 |
+| 2026-12-18 |     15 |    16.56 |     6.24 |
+| 2026-12-19 |      6 |     8.27 |    -0.75 |
+| 2026-12-20 |      2 |     1.86 |    -1.86 |
+| 2026-12-21 |      2 |     4.84 |    -4.84 |
+| 2026-12-22 |      2 |     6.18 |    -6.18 |
+| 2026-12-23 |     11 |    11.01 |    18.99 |
+| 2026-12-24 |      3 |     3    |    -3    |
+| 2026-12-25 |      4 |    22.8  |    12.63 |
+| 2026-12-26 |     16 |    17.73 |    69.38 |
+| 2026-12-27 |      2 |     1.76 |    -1.76 |
 
 ## Did our stated hit chances come true?
 
-- 100 bets carried a stated chance. They added up to **31.8 expected wins**; **31 won**.
-- Chance of doing this badly by luck alone if the numbers were right: **48%**.
+- 223 bets carried a stated chance. They added up to **62.0 expected wins**; **69 won**.
+- Chance of doing this badly by luck alone if the numbers were right: **88%**.
 - Under ~10% means the stated chances were too high, not that we were unlucky.

@@ -49,6 +49,7 @@ jobs:
         run: |
           python engine/live_report.py | head -5 || echo "live report failed (non-fatal)"
           python engine/stat_sheet.py || echo "stat sheet failed (non-fatal)"
+          python engine/sections.py || echo "sections hub failed (non-fatal)"
           python engine/health.py || echo "health check failed (non-fatal)"
           python engine/game_grade.py | tail -3 || echo "game-line grading failed (non-fatal)"
           python engine/steam_scan.py grade || echo "steam grading failed (non-fatal)"
@@ -63,7 +64,7 @@ jobs:
       - name: Commit
         if: always()
         env: { COMMIT_MSG: "bot: results + autosettle" }
-        run: .github/scripts/commit.sh data status Record engine/data
+        run: .github/scripts/commit.sh data status Record engine/data DraftKings
       - name: Fire Claude morning audit (optional)
         if: ${{ env.CLAUDE_FIRE_URL != '' }}
         run: |

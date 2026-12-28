@@ -1,6 +1,8 @@
 """Our own stat sheet: every real-money bet since the system started (2026-10-26), by venue, sport, type, boost and month,
 plus withdrawals/tool costs and the bankroll path.  python engine/stat_sheet.py  -> Record/Stat Sheet.md"""
 import os
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ledger
 import pandas as pd
 
 def venue(r):
@@ -8,8 +10,7 @@ def venue(r):
     return "Pick6" if "pick6" in b or m == "pick6" else "Sportsbook"
 
 def main():
-    b = pd.read_csv("Record/bets.csv")
-    b = b[(b.decision == "live") & b.result.isin(["win", "loss", "push", "refund"])].copy()
+    b = ledger.load_real(); b = b[b.result.isin(["win", "loss", "push", "refund"])].copy()
     b["profit"] = b.profit.fillna(0); b["venue"] = b.apply(venue, axis=1)
     b["boosted"] = b.notes.fillna("").str.contains("boost", case=False) | b.player.fillna("").str.contains("boost", case=False)
     b["kind"] = b.type.fillna("single").replace({"pick6": "Pick6 entry", "single": "single", "parlay": "parlay", "live_hedge": "live hedge"})

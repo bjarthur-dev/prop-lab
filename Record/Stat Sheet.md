@@ -6,66 +6,108 @@ tags: [record, stat-sheet]
 
 Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/expenses.csv. DraftKings' own 'Stat Sheet' also counts older play and Predictions; this one is only what we've bet together.
 
-- **Bets:** 90 settled, 23 won (26%).
-- **Staked:** $353.89. **Profit:** $+51.92 (ROI +14.7%).
-- **Tools paid from winnings:** $60.00. **Net after tools:** $-8.08.
+- **Bets:** 257 settled, 80 won (31%).
+- **Staked:** $1041.28. **Profit:** $+294.25 (ROI +28.3%).
+- **Tools paid from winnings:** $60.00. **Net after tools:** $+234.25.
 - **Bankroll now:** $153.30 (DraftKings).
 
 ### By venue
 
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
-| Pick6 | 29 | 8 | $81.00 | $+45.99 | +57% |
-| Sportsbook | 61 | 15 | $272.89 | $+5.93 | +2% |
+| Pick6 | 110 | 34 | $206.00 | $+105.83 | +51% |
+| Sportsbook | 147 | 46 | $835.28 | $+188.42 | +23% |
 
 ### By sport
 
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
 | BOX | 1 | 1 | $1.82 | $+2.18 | +120% |
-| CFB | 2 | 2 | $4.00 | $+4.14 | +104% |
-| NBA | 44 | 10 | $164.93 | $+46.38 | +28% |
-| NCAAB | 6 | 0 | $39.85 | $-39.85 | -100% |
-| NCAAF | 7 | 2 | $33.67 | $+5.02 | +15% |
-| NFL | 21 | 6 | $75.04 | $+43.33 | +58% |
+| CBB | 2 | 0 | $4.20 | $-4.20 | -100% |
+| CFB | 4 | 3 | $6.33 | $+8.06 | +127% |
+| MMA | 1 | 0 | $3.77 | $-3.77 | -100% |
+| MULTI | 1 | 0 | $10.00 | $-10.00 | -100% |
+| NBA | 153 | 50 | $476.44 | $+246.84 | +52% |
+| NBA/NFL | 1 | 0 | $10.00 | $+0.00 | +0% |
+| NCAAB | 13 | 3 | $60.71 | $-46.98 | -77% |
+| NCAAF | 13 | 5 | $67.67 | $+56.70 | +84% |
+| NFL | 48 | 15 | $340.76 | $+74.30 | +22% |
 | NFL+NBA | 4 | 1 | $20.00 | $-5.50 | -28% |
-| NHL | 3 | 1 | $13.00 | $-2.20 | -17% |
-| NHL+NBA | 1 | 0 | $0.00 | $+0.00 | +0% |
+| NHL | 14 | 2 | $33.00 | $-16.80 | -51% |
+| UFC | 1 | 0 | $5.00 | $-5.00 | -100% |
 | WNBA | 1 | 0 | $1.58 | $-1.58 | -100% |
 
 ### By bet type
 
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
-| Pick6 entry | 24 | 4 | $69.00 | $+27.39 | +40% |
+| Pick6 entry | 64 | 12 | $151.00 | $+9.63 | +6% |
+| SGP boosted 20% | 1 | 0 | $0.74 | $-0.74 | -100% |
+| SGP boosted 25% | 1 | 0 | $0.80 | $-0.80 | -100% |
+| SGP boosted 30% | 1 | 0 | $0.17 | $-0.17 | -100% |
+| SGPx (NBA Cup 50% boost, +415 base) | 1 | 0 | $0.50 | $-0.50 | -100% |
+| SGPx boost 50% | 1 | 1 | $1.00 | $+10.23 | +1023% |
+| SGPx boosted 25% | 3 | 0 | $1.48 | $-1.48 | -100% |
+| SGPx boosted 25% (+667) | 1 | 0 | $0.98 | $-0.98 | -100% |
+| SGPx boosted 50% | 4 | 0 | $2.19 | $-2.19 | -100% |
+| SGPx boosted 50% (+1063) | 1 | 0 | $1.18 | $-1.18 | -100% |
+| betr | 2 | 1 | $15.00 | $+9.50 | +63% |
+| bonus_bet | 1 | 1 | $0.00 | $+5.00 | +50000% |
 | live hedge | 1 | 0 | $16.38 | $-16.38 | -100% |
-| moonshot | 4 | 1 | $24.00 | $-18.00 | -75% |
-| parlay | 42 | 12 | $160.67 | $+107.06 | +67% |
-| single | 19 | 6 | $83.84 | $-48.15 | -57% |
+| moonshot | 6 | 1 | $137.00 | $-63.80 | -47% |
+| parlay | 63 | 18 | $326.58 | $+213.27 | +65% |
+| parlay (50% boost, +312 base) | 1 | 0 | $10.00 | $-10.00 | -100% |
+| parlay boost 30% | 1 | 0 | $1.00 | $-1.00 | -100% |
+| parlay boost 50% (Swishmas) | 1 | 0 | $1.80 | $-1.80 | -100% |
+| parlay boosted 25% | 1 | 0 | $0.28 | $-0.28 | -100% |
+| parlay boosted 30% | 1 | 1 | $2.56 | $+20.24 | +791% |
+| parlay boosted 30% (NFL Sunday) | 1 | 0 | $0.87 | $-0.87 | -100% |
+| pick6 2-pick | 5 | 3 | $5.00 | $+5.80 | +116% |
+| pick6 3-pick | 13 | 9 | $15.00 | $+59.40 | +396% |
+| pick6 gimme | 10 | 1 | $10.00 | $-4.60 | -46% |
+| pick6 gimme 3-pick | 10 | 5 | $10.00 | $+20.00 | +200% |
+| pick6 promo 3-pick | 3 | 0 | $3.00 | $-3.00 | -100% |
+| props parlay boosted 30% | 1 | 0 | $0.79 | $-0.79 | -100% |
+| sgpx | 1 | 1 | $3.00 | $+22.17 | +739% |
+| sgpx boost 25% | 2 | 1 | $1.49 | $+3.42 | +230% |
+| single | 43 | 18 | $268.40 | $-18.49 | -7% |
+| single (CFB 50% boost, -149 base) | 1 | 1 | $10.00 | $+10.10 | +101% |
+| single (COTC 30% boost) | 1 | 1 | $1.00 | $+1.19 | +119% |
+| single (King of the Court token) | 1 | 0 | $5.00 | $-5.00 | -100% |
+| single (NBA Cup Final 50% boost) | 1 | 1 | $1.70 | $+1.93 | +114% |
+| single (bonus bet $37 KOTC) | 1 | 1 | $0.00 | $+39.22 | +392200% |
+| single + King of the Court token | 1 | 0 | $5.00 | $-5.00 | -100% |
+| single boosted 25% | 1 | 1 | $2.05 | $+4.20 | +205% |
+| single boosted 30% (COTC) | 1 | 1 | $1.00 | $+1.14 | +114% |
+| single boosted 30% (Clash on the Court) | 1 | 0 | $3.48 | $-3.48 | -100% |
+| single boosted 30% (Climb the Threes token) | 1 | 0 | $3.86 | $-3.86 | -100% |
+| single boosted 50% (Bells & Boosts JGX572) | 1 | 1 | $10.00 | $+14.20 | +142% |
+| super boost single | 1 | 0 | $10.00 | $-10.00 | -100% |
 
 ### By boosted (True = a profit boost or promo was applied)
 
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
-| False | 41 | 9 | $166.18 | $-78.41 | -47% |
-| True | 49 | 14 | $187.71 | $+130.33 | +69% |
+| False | 148 | 46 | $645.16 | $+53.81 | +8% |
+| True | 109 | 34 | $396.12 | $+240.44 | +61% |
 
 ### By month
 
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
 | 2026-10 | 9 | 4 | $31.00 | $-9.86 | -32% |
-| 2026-11 | 81 | 19 | $322.89 | $+61.78 | +19% |
+| 2026-11 | 141 | 41 | $869.06 | $+162.15 | +19% |
+| 2026-12 | 107 | 35 | $141.22 | $+141.96 | +101% |
 
 ### Biggest wins
 
 | date | bet | stake | profit |
 |---|---|---:|---:|
 | 2026-11-01 | SGPx: Garland u7.5 ast / Kris Dunn u5.5 ast / Keaton Wagler o3.5 reb (LAC@GSW) + Jay Huff  | $5.14 | $+105.67 |
+| 2026-11-15 | Live ML parlay: CAR Panthers (-282) + IND Colts (-256) | $63.05 | $+55.72 |
 | 2026-11-05 | Pick6 3-pick: Cameron LESS 1.5 rec (0.7x) + Henry LESS 68.5 rush yds (1.3x) + Ja'Kobi Lane | $5.00 | $+41.41 |
-| 2026-11-12 | Gobert/Bridges/Ighodaro | $5.00 | $+30.87 |
-| 2026-11-05 | Pick6 2-pick: Ja'Kobi Lane LESS 18.5 rec yds + Trevor Lawrence MORE 199.5 pass yds (promo  | $5.00 | $+27.26 |
-| 2026-11-07 | 4-leg parlay: Arizona State ML + Louisiana Tech ML + Texas ML + UCLA ML | $3.67 | $+25.72 |
+| 2026-11-14 | Stockton/Washington/UNC | $5.00 | $+41.30 |
+| 2026-12-16 | Fred VanVleet | $0.00 | $+39.22 |
 
 ### Withdrawals and tool costs
 

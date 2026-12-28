@@ -3,6 +3,8 @@ tags: [system, bankroll, plan]
 updated: 2026-10-26
 source: "Deep research 2026-10-26 (promos, alt lines, SGPs, Pick6, Kelly) — see chat report"
 ---
+> **12/28:** current rules live in [[DraftKings/START HERE]]. This page is history.
+
 
 # Bankroll Growth Plan ($30, DraftKings + Pick6)
 

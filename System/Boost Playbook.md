@@ -1,3 +1,5 @@
+> **12/28:** current rules live in [[DraftKings/START HERE]]. "CURRENT RULES v2" below still applies where the hub is silent.
+
 # Boost Playbook (from 159 real bets, Oct 26 – Nov 27, 2026)
 
 ## What the record shows

@@ -1,4 +1,209 @@
 row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close,clv_pct,min_mins_before_tip
+1,2,2026-10-22,NFL,paper,single,1,0,SBD,10.0,loss,,,,
+4,5,2026-10-22,NBA,paper,single,1,0,Polymarket,10.0,win,,,,
+5,6,2026-10-22,NBA,paper,single,1,0,StatMuse,10.0,loss,,,,
+6,7,2026-10-22,NBA,paper,single,1,0,StatMuse,10.0,win,,,,
+7,8,2026-10-22,NBA,paper,single,1,0,BetMGM,10.0,loss,,,,
+8,9,2026-10-22,NBA,paper,single,1,0,DraftKings,10.0,loss,,,,
+9,10,2026-10-24,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5491,0.5595,1.88,8.0
+10,11,2026-10-24,NBA,paper,single,1,1,DraftKings,0.0,loss,0.56,0.5581,-0.34,9.0
+51,52,2026-10-26,NBA,paper,single,1,1,DraftKings,0.0,win,0.4635,0.4607,-0.62,34.0
+52,53,2026-10-26,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5165,0.5227,1.21,9.0
+62,63,2026-10-27,NBA,paper,single,1,1,DraftKings,0.0,loss,0.4407,0.4391,-0.34,236.0
+65,66,2026-10-28,NBA,paper,slip_leg,1,1,DraftKings,0.0,loss,0.5181,0.505,-2.52,112.0
+66,67,2026-10-28,NBA,paper,slip_leg,1,1,DraftKings,0.0,loss,0.5073,0.5081,0.16,112.0
+69,70,2026-10-28,NBA,paper,slip_leg,1,1,DraftKings,0.0,loss,0.5072,0.5072,0.0,52.0
+70,71,2026-10-28,NBA,paper,slip_leg,1,1,DraftKings,0.0,win,0.426,0.4384,2.92,59.0
+72,73,2026-10-29,NBA,paper,single,1,1,DraftKings,0.0,win,0.4024,0.3978,-1.16,232.0
+73,74,2026-10-29,NBA,paper,pick6_alt,1,0,DraftKings Pick6,0.0,win,,,,
+75,76,2026-10-29,NBA,paper,single,1,1,DraftKings,0.0,win,0.4593,0.4593,0.0,112.0
+77,81,2026-10-29,NBA,paper,single,1,1,DraftKings,0.0,win,0.4593,0.4593,0.0,112.0
+78,77,2026-10-29,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5333,0.5389,1.04,112.0
+83,84,2026-10-30,NBA,paper,single,1,1,DraftKings,0.0,win,0.4528,0.4576,1.08,3.0
+110,111,2026-11-02,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5813,0.5759,-0.92,123.0
+111,112,2026-11-02,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5819,0.5855,0.62,123.0
+112,113,2026-11-02,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5956,0.5938,-0.3,183.0
+113,114,2026-11-02,NBA,paper,single,1,1,DraftKings,0.0,loss,0.554,0.554,0.0,123.0
+116,117,2026-11-04,NBA,paper,single,1,1,DraftKings,0.0,win,0.6269,0.6269,0.0,276.0
+117,118,2026-11-04,NBA,paper,single,1,1,DraftKings,0.0,loss,0.564,0.564,0.0,316.0
+118,119,2026-11-04,NBA,paper,single,1,1,DraftKings,0.0,win,0.5742,0.5742,0.0,286.0
+120,121,2026-11-04,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5885,0.5954,1.17,39.0
+121,122,2026-11-04,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5855,0.5841,-0.25,39.0
+122,123,2026-11-04,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5804,0.5804,0.0,316.0
+126,127,2026-11-05,NBA,paper,single_leg,1,0,DraftKings,0.0,win,,,,
+127,128,2026-11-05,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.6487,0.6614,1.95,64.0
+128,129,2026-11-05,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5541,0.5484,-1.03,4.0
+130,131,2026-11-05,NFL,paper,single_leg,1,1,DraftKings,0.0,win,0.5762,0.5743,-0.33,84.0
+131,132,2026-11-05,NFL,paper,single_leg,1,1,DraftKings,0.0,loss,0.5797,0.5785,-0.2,84.0
+132,133,2026-11-05,NFL,paper,single_leg,1,1,DraftKings,0.0,win,0.5819,0.5717,-1.74,84.0
+141,142,2026-11-06,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5766,0.5645,-2.1,5.0
+144,145,2026-11-06,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5872,0.5841,-0.52,5.0
+145,146,2026-11-06,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.6035,0.6125,1.49,5.0
+146,147,2026-11-06,NBA,paper,single,1,1,DraftKings,0.0,,0.5348,0.5348,0.0,231.0
+161,162,2026-11-07,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5358,0.5358,0.0,136.0
+162,163,2026-11-07,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.565,0.565,0.0,136.0
+163,164,2026-11-07,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5959,0.5959,0.0,136.0
+164,165,2026-11-07,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5695,0.5685,-0.17,171.0
+165,166,2026-11-07,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5718,0.5761,0.75,141.0
+166,167,2026-11-07,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5665,0.5528,-2.42,111.0
+178,179,2026-11-08,NBA,paper,single,1,1,DraftKings,0.0,win,0.5384,0.5441,1.07,107.0
+179,180,2026-11-08,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.573,0.5745,0.26,47.0
+181,182,2026-11-08,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5551,0.5579,0.51,107.0
+212,213,2026-11-09,NBA,paper,single,1,1,DraftKings,0.0,win,0.4994,0.4979,-0.3,219.0
+213,214,2026-11-09,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5879,0.5907,0.49,8.0
+214,215,2026-11-09,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.6065,0.6089,0.4,68.0
+215,216,2026-11-09,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5378,0.5547,3.14,8.0
+217,218,2026-11-09,NFL,paper,single,1,1,DraftKings,0.0,,0.4837,0.4148,-14.25,73.0
+238,239,2026-11-10,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5564,0.5553,-0.2,41.0
+246,247,2026-11-10,NBA,paper,single_leg,1,1,DraftKings,0.0,,0.564,0.564,0.0,231.0
+258,259,2026-11-11,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5995,0.6007,0.19,112.0
+259,260,2026-11-11,NBA,paper,single_leg,1,0,DraftKings,0.0,loss,,,,
+300,301,2026-11-14,NBA,paper,single_leg,1,0,DraftKings,0.0,win,,,,
+301,302,2026-11-14,NBA,paper,single_leg,1,1,DraftKings,0.0,win,0.5919,0.6018,1.66,59.0
+302,303,2026-11-14,NBA,paper,single_leg,1,1,DraftKings,0.0,loss,0.5887,0.5954,1.13,59.0
+328,329,2026-11-16,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5726,0.5786,1.05,11.0
+331,332,2026-11-16,NBA,paper,single,1,1,DraftKings,0.0,win,0.5942,0.5986,0.73,15.0
+333,334,2026-11-16,NBA,paper,single,1,1,DraftKings,0.0,,0.5805,0.5826,0.36,41.0
+342,343,2026-11-16,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5611,0.4871,-13.19,11.0
+344,345,2026-11-16,NBA,paper,single,1,1,DraftKings,0.0,win,0.5767,0.5702,-1.12,11.0
+353,366,2026-11-17,NBA,paper,single,1,1,DraftKings,0.0,W,0.5914,0.545,-7.84,3.0
+354,367,2026-11-17,NBA,paper,single,1,1,DraftKings,0.0,W,0.568,0.5689,0.16,33.0
+356,369,2026-11-17,NBA,paper,single,1,1,DraftKings,0.0,win,0.5642,0.5369,-4.83,33.0
+357,370,2026-11-17,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5702,0.5744,0.73,33.0
+370,374,2026-11-18,NBA,paper,single,1,1,DraftKings,0.0,loss,0.6342,0.6282,-0.94,38.0
+372,376,2026-11-18,NBA,paper,single,1,1,DraftKings,0.0,win,0.5821,0.5813,-0.13,218.0
+373,377,2026-11-18,NBA,paper,single,1,1,DraftKings,0.0,,0.5589,0.5684,1.7,158.0
+374,378,2026-11-18,NBA,paper,single,1,1,DraftKings,0.0,win,0.5606,0.572,2.04,218.0
+385,386,2026-11-19,NBA,paper,single,1,1,DraftKings,0.0,win,0.5794,0.5907,1.93,110.0
+387,388,2026-11-19,NBA,paper,single,1,1,DraftKings,0.0,win,0.5804,0.5838,0.59,110.0
+408,401,2026-11-20,NBA,paper,single,1,1,DraftKings,0.0,win,0.6232,0.6259,0.43,-3.0
+411,404,2026-11-20,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5821,0.5821,0.0,201.0
+420,412,2026-11-21,NBA,paper,parlay,2,2,DraftKings,0.0,win,0.3448,0.3448,0.0,81.0
+421,413,2026-11-21,NBA,paper,parlay,3,3,DraftKings,0.0,loss,0.2066,0.2066,0.0,111.0
+439,431,2026-11-22,NFL,bet,parlay,2,0,DraftKings,5.0,cashout,,,,
+442,434,2026-11-22,NBA,paper,parlay,2,2,DraftKings,0.0,loss,0.3613,0.3618,0.14,7.0
+443,435,2026-11-22,NBA,paper,parlay,3,3,DraftKings,0.0,win,0.2005,0.2021,0.79,7.0
+455,447,2026-11-22,NBA,bet,single,1,1,DraftKings,2.78,L,0.5225,0.5228,0.04,7.0
+458,450,2026-11-23,NFL,bet,pick6,1,1,DK Pick6,1.0,L,0.5966,0.6037,1.19,116.0
+459,451,2026-11-23,NBA,bet,pick6,3,2,DK Pick6,1.0,L,,,,
+460,452,2026-11-23,NBA,bet,pick6,3,3,DK Pick6,1.0,L,0.1488,0.1405,-5.62,111.0
+461,453,2026-11-23,NBA,paper,parlay,2,2,DraftKings,0.0,loss,0.325,0.3247,-0.1,81.0
+462,454,2026-11-23,NBA,paper,parlay,3,3,DraftKings,0.0,void,0.1954,0.172,-12.0,21.0
+475,467,2026-11-23,NBA,bet,parlay,3,2,DraftKings,3.46,L,,,,
+476,468,2026-11-23,NBA,paper,parlay,3,2,DraftKings,0.0,loss,,,,
+483,475,2026-11-24,NBA,paper,parlay,2,1,DraftKings,0.0,loss,,,,
+486,478,2026-11-24,NBA,paper,parlay,3,1,DraftKings,0.0,,,,,
+492,484,2026-11-24,NBA,bet,pick6,2,0,DK Pick6,4.0,L,,,,
+493,485,2026-11-24,NBA,bet,pick6,2,0,DK Pick6,4.0,L,,,,
+494,486,2026-11-24,NBA,bet,parlay,3,3,DraftKings,3.0,cashout,0.1126,0.1022,-9.23,42.0
+495,487,2026-11-24,NBA,bet,single,1,1,DraftKings,5.0,win,0.467,0.4786,2.49,213.0
+507,499,2026-11-25,NBA,paper,parlay,2,1,DraftKings,0.0,loss,,,,
+508,500,2026-11-25,NBA,paper,parlay,2,2,DraftKings,0.0,win,0.3322,0.3342,0.62,6.0
+510,502,2026-11-26,NFL,paper,parlay,2,2,DraftKings,0.0,win,0.3812,0.3799,-0.34,12.0
+518,510,2026-11-26,NFL,paper,single,1,1,DraftKings,0.0,win,0.5953,0.594,-0.22,12.0
+519,511,2026-11-27,NBA,paper,parlay,2,2,DraftKings,0.0,win,0.3415,0.3425,0.3,13.0
+521,513,2026-11-27,NBA,paper,single,1,1,DraftKings,0.0,win,0.5788,0.5627,-2.78,43.0
+522,514,2026-11-27,NBA,paper,parlay,3,2,DraftKings,0.0,loss,,,,
+523,515,2026-11-27,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5829,0.5868,0.66,43.0
+525,517,2026-11-27,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5636,0.5636,0.0,201.0
+535,527,2026-11-27,NBA,paper,single,1,1,DraftKings,0.0,win,0.59,0.6087,3.17,13.0
+536,528,2026-11-27,NBA,paper,single,1,1,DraftKings,0.0,void,0.5989,0.5989,0.0,171.0
+558,550,2026-11-30,NBA,paper,parlay,2,2,DraftKings,0.0,win,0.338,0.338,0.0,51.0
+560,552,2026-11-30,NBA,paper,single,1,1,DraftKings,0.0,win,0.5868,0.5868,0.0,111.0
+561,553,2026-11-30,NBA,paper,parlay,3,2,DraftKings,0.0,win,,,,
+563,555,2026-11-30,NBA,paper,single,1,0,DraftKings,0.0,win,,,,
+564,556,2026-11-30,NBA,paper,single,1,1,DraftKings,0.0,win,0.5643,0.5643,0.0,51.0
+570,562,2026-11-30,NBA,paper,single,1,1,DraftKings,0.0,win,0.576,0.576,0.0,51.0
+571,563,2026-11-30,NBA,paper,single,1,1,DraftKings,0.0,win,0.5907,0.5907,0.0,111.0
+576,568,2026-12-01,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5769,0.5785,0.28,141.0
+585,577,2026-12-01,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5861,0.5861,0.0,81.0
+586,578,2026-12-01,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5785,0.5785,0.0,141.0
+588,580,2026-12-01,NBA,paper,single,1,1,DraftKings,0.0,win,0.5573,0.5573,0.0,111.0
+589,581,2026-12-01,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5843,0.5843,0.0,291.0
+590,582,2026-12-01,NBA,paper,single,1,1,DraftKings,0.0,win,0.6,0.6,0.0,231.0
+604,596,2026-12-02,NBA,paper,single,1,1,DraftKings,0.0,win,0.6004,0.6004,0.0,51.0
+605,597,2026-12-02,NBA,paper,single,1,1,DraftKings,0.0,win,0.5962,0.5962,0.0,81.0
+607,599,2026-12-02,NBA,paper,single,1,1,DraftKings,0.0,win,0.6156,0.6156,0.0,111.0
+615,607,2026-12-03,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5558,0.5326,-4.17,112.0
+617,609,2026-12-03,NBA,paper,single,1,1,DraftKings,0.0,win,0.6069,0.6069,0.0,112.0
+618,610,2026-12-03,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5599,0.5599,0.0,82.0
+620,612,2026-12-03,NBA,paper,single,1,1,DraftKings,0.0,win,0.5712,0.5712,0.0,232.0
+622,614,2026-12-04,NBA,paper,single,1,0,DraftKings,0.0,win,,,,
+623,615,2026-12-04,NBA,paper,single,1,1,DraftKings,0.0,win,0.5683,0.5782,1.74,52.0
+625,617,2026-12-04,NBA,paper,single,1,1,DraftKings,0.0,win,0.5788,0.5788,-0.0,52.0
+626,618,2026-12-04,NBA,paper,single,1,1,DraftKings,0.0,loss,0.552,0.5641,2.2,52.0
+627,619,2026-12-04,NBA,paper,single,1,1,DraftKings,0.0,win,0.5853,0.5847,-0.11,202.0
+628,620,2026-12-04,NBA,paper,single,1,1,DraftKings,0.0,win,0.5723,0.5677,-0.8,52.0
+631,623,2026-12-04,NBA,paper,single,1,1,DraftKings,0.0,win,0.5923,0.5923,0.0,202.0
+632,624,2026-12-04,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5577,0.5577,0.0,202.0
+635,627,2026-12-05,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5947,0.5965,0.29,232.0
+636,628,2026-12-05,NBA,paper,single,1,1,DraftKings,0.0,win,0.6215,0.6152,-1.01,82.0
+637,629,2026-12-05,NBA,paper,single,1,1,DraftKings,0.0,win,0.5737,0.5509,-3.98,232.0
+639,631,2026-12-05,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5881,0.5881,0.0,232.0
+640,632,2026-12-05,NBA,paper,single,1,1,DraftKings,0.0,win,0.587,0.587,0.0,82.0
+647,639,2026-12-06,NBA,paper,single,1,1,DraftKings,0.0,win,0.6247,0.6273,0.43,172.0
+648,640,2026-12-06,NBA,paper,single,1,1,DraftKings,0.0,,0.5794,0.5802,0.14,52.0
+650,642,2026-12-06,NBA,paper,single,1,1,DraftKings,0.0,win,0.6474,0.6428,-0.72,9.0
+651,643,2026-12-06,NBA,paper,single,1,1,DraftKings,0.0,win,0.562,0.566,0.72,28.0
+652,644,2026-12-06,NBA,paper,single,1,1,DraftKings,0.0,loss,0.591,0.588,-0.5,28.0
+656,648,2026-12-06,NBA,paper,single,1,1,DraftKings,0.0,win,0.6303,0.6273,-0.47,172.0
+659,651,2026-12-07,NBA,paper,single,1,0,DraftKings,0.0,win,,,,
+663,655,2026-12-07,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5756,0.5741,-0.27,112.0
+664,656,2026-12-07,NFL,paper,single,1,1,DraftKings,0.0,loss,0.5965,0.5959,-0.1,117.0
+665,657,2026-12-07,NBA,paper,single,1,1,DraftKings,0.0,win,0.5854,0.5827,-0.45,112.0
+675,667,2026-12-08,NBA,paper,single,1,1,DraftKings,0.0,win,0.5995,0.605,0.92,52.0
+676,668,2026-12-08,NBA,paper,single,1,1,DraftKings,0.0,win,0.5858,0.5885,0.47,55.0
+686,678,2026-12-08,NBA,bet,"SGPx (NBA Cup 50% boost, +415 base)",3,3,DraftKings,0.5,loss,0.186,0.1657,-10.9,52.0
+687,679,2026-12-08,NBA,paper,single (boost-only),1,1,DraftKings,0.0,win,0.5888,0.5885,-0.05,55.0
+692,684,2026-12-10,NFL,bet,pick6 2-pick,2,1,DK Pick6,1.0,loss,,,,
+693,685,2026-12-10,NFL,bet,pick6 2-pick,2,0,DK Pick6,1.0,win,,,,
+696,688,2026-12-10,NBA,paper,single,1,1,DraftKings,0.0,loss,0.556,0.5543,-0.3,80.0
+698,690,2026-12-10,NBA,paper,single,1,0,DraftKings,0.0,loss,,,,
+700,692,2026-12-10,NBA,paper,single,1,1,DraftKings,0.0,win,0.5903,0.5821,-1.39,230.0
+701,693,2026-12-10,NBA,paper,single,1,1,DraftKings,0.0,win,0.5561,0.5783,3.98,110.0
+702,694,2026-12-10,NBA,paper,single,1,1,DraftKings,0.0,win,0.578,0.5768,-0.2,230.0
+703,695,2026-12-10,NBA,paper,single,1,1,DraftKings,0.0,loss,0.6437,0.6386,-0.8,110.0
+711,703,2026-12-10,NBA,paper,single,1,1,DraftKings,0.0,win,0.5626,0.5626,0.0,50.0
+713,705,2026-12-10,NBA,paper,single,1,1,DraftKings,0.0,win,0.569,0.569,0.0,50.0
+714,706,2026-12-11,NBA,bet,single (NBA Cup Final 50% boost),1,0,DraftKings,1.7,win,,,,
+715,707,2026-12-11,NBA,bet,pick6 2-pick,2,1,DK Pick6,1.0,loss,,,,
+716,708,2026-12-11,NBA,paper,single,1,1,DraftKings,0.0,win,0.5957,0.5761,-3.29,111.0
+723,715,2026-12-12,NBA,paper,single,1,1,DraftKings,0.0,loss,0.5758,0.5758,0.0,115.0
+725,717,2026-12-12,NBA,paper,parlay leg (#727),1,1,DraftKings,0.0,,0.6379,0.6504,1.95,25.0
+734,726,2026-12-12,NBA,paper,parlay leg (#727),1,1,DraftKings,0.0,loss,0.5896,0.5852,-0.76,85.0
+737,729,2026-12-12,NBA,bet,pick6,3,0,DK Pick6,2.0,L,,,,
+738,730,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,W,,,,
+739,731,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,push,,,,
+740,732,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,L,,,,
+741,733,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,L,,,,
+742,734,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,L,,,,
+743,735,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,L,,,,
+744,736,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,W,,,,
+745,737,2026-12-12,NBA,bet,pick6,3,2,DK Pick6,1.0,W,,,,
+747,739,2026-12-13,NFL,paper,pick6,1,1,DK Pick6,0.0,win,0.5274,0.5253,-0.41,108.0
+749,741,2026-12-13,NBA,paper,single boosted (boost-only),1,1,DraftKings,0.0,win,0.5712,0.5712,0.0,194.0
+750,742,2026-12-13,NBA,paper,parlay leg,1,1,DraftKings,0.0,loss,0.6248,0.6234,-0.22,172.0
+751,743,2026-12-13,NBA,paper,parlay leg,1,1,DraftKings,0.0,loss,0.5551,0.5496,-0.99,52.0
+752,744,2026-12-13,NBA,paper,"parlay boosted (boost-only, >=25%)",2,2,DraftKings,0.0,loss,0.3468,0.3426,-1.2,52.0
+758,750,2026-12-13,NBA,bet,SGPx boosted 25%,3,3,DraftKings,0.25,L,0.1144,0.1129,-1.27,14.0
+759,751,2026-12-13,NFL,bet,SGP boosted 30%,1,1,DraftKings,0.17,L,0.5918,0.5889,-0.48,122.0
+763,755,2026-12-14,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.6061,0.6106,0.74,20.0
+775,767,2026-12-14,NBA,paper,single boosted (boost-only),1,1,DraftKings,0.0,win,0.6072,0.6106,0.57,20.0
+776,768,2026-12-14,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.6413,0.6418,0.07,60.0
+777,769,2026-12-14,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5966,0.5935,-0.53,120.0
+778,770,2026-12-14,NBA,paper,"parlay boosted (boost-only, >=25%)",2,2,DraftKings,0.0,win,0.3826,0.3809,-0.45,60.0
+779,771,2026-12-14,NBA,bet,SGPx boosted 25%,3,3,DraftKings,0.24,L,0.1225,0.1221,-0.34,5.0
+780,772,2026-12-15,NBA,paper,single boosted (boost-only),1,1,DraftKings,0.0,win,0.5808,0.5792,-0.27,79.0
+782,774,2026-12-15,NBA,paper,"single boosted (boost-only, >=50%)",1,1,DraftKings,0.0,win,0.5994,0.5961,-0.56,258.0
+799,792,2026-12-15,NBA,bet,single + King of the Court token,1,1,DraftKings,5.0,L,0.4976,0.4926,-1.0,79.0
+800,793,2026-12-15,NBA,bet,SGPx boosted 50%,3,3,DraftKings,0.15,L,0.1083,0.1083,0.0,79.0
+811,804,2026-12-16,NBA,paper,"single boosted (boost-only, >=30%)",1,1,DraftKings,0.0,loss,0.5909,0.5909,0.0,28.0
+812,805,2026-12-16,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5851,0.5877,0.46,88.0
+813,806,2026-12-16,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5716,0.5813,1.69,118.0
+814,807,2026-12-16,NBA,paper,"parlay boosted (boost-only, >=25%)",2,2,DraftKings,0.0,win,0.3344,0.3416,2.15,88.0
+815,808,2026-12-16,NBA,bet,props parlay boosted 30%,2,1,DraftKings,0.79,L,,,,
+816,809,2026-12-16,NBA,bet,SGPx boosted 50%,3,2,DraftKings,0.31,L,,,,
+817,810,2026-12-16,NBA,bet,single (bonus bet $37 KOTC),1,1,DraftKings,0.0,W,0.4837,0.489,1.11,118.0
 818,811,2026-12-17,NFL,bet,pick6,2,0,DK Pick6,1.0,W,,,,
 819,812,2026-12-17,NFL,bet,pick6,1,0,DK Pick6,1.0,L,,,,
 820,813,2026-12-17,NFL,bet,pick6,3,0,DK Pick6,1.0,W,,,,
@@ -86,20 +291,20 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 951,941,2026-12-24,NFL,bet,pick6 promo 3-pick,3,0,Pick6,1.0,L,,,,
 952,942,2026-12-24,NFL,bet,pick6 promo 3-pick,3,0,Pick6,1.0,L,,,,
 953,943,2026-12-24,NFL,bet,pick6 promo 3-pick,3,0,Pick6,1.0,L,,,,
-971,961,2026-12-25,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5367,0.5361,-0.11,-9.0
+971,961,2026-12-25,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5367,0.5361,-0.11,1.0
 972,962,2026-12-25,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.4832,0.4887,1.15,100.0
 973,963,2026-12-25,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5525,0.5505,-0.36,100.0
 974,964,2026-12-25,NBA,paper,steam tracker,1,1,DraftKings,0.0,loss,0.4899,0.4949,1.02,10.0
 975,965,2026-12-25,NFL,paper,near miss,1,1,DraftKings,0.0,loss,0.4711,0.4646,-1.39,2.0
-976,966,2026-12-25,NBA,paper,sgpx boosted 50%,3,3,DraftKings,0.0,,0.2002,0.2094,4.56,-9.0
+976,966,2026-12-25,NBA,paper,sgpx boosted 50%,3,3,DraftKings,0.0,,0.2002,0.2094,4.56,1.0
 977,967,2026-12-25,NBA,paper,sgpx leg,1,1,DraftKings,0.0,win,0.5846,0.5846,0.0,100.0
 978,968,2026-12-25,NBA,paper,sgpx leg,1,1,DraftKings,0.0,,0.5802,0.6009,3.57,1.0
-979,969,2026-12-25,NBA,paper,sgpx leg,1,1,DraftKings,0.0,,0.5903,0.596,0.96,-9.0
+979,969,2026-12-25,NBA,paper,sgpx leg,1,1,DraftKings,0.0,,0.5903,0.596,0.96,1.0
 980,970,2026-12-25,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.4887,0.4887,0.0,100.0
-981,971,2026-12-25,NBA,bet,parlay boost 50% (Swishmas),3,3,DraftKings,1.8,L,0.1227,0.1219,-0.69,-9.0
+981,971,2026-12-25,NBA,bet,parlay boost 50% (Swishmas),3,3,DraftKings,1.8,L,0.1227,0.1219,-0.69,1.0
 982,972,2026-12-25,NBA,bet,SGPx boost 50%,3,3,DraftKings,1.0,W,0.11,0.11,0.0,10.0
 983,973,2026-12-25,NBA,bet,bonus bet $10,2,1,DraftKings,0.0,L,,,,
-984,974,2026-12-25,NBA,bet,super boost single,1,1,DraftKings,10.0,L,0.4709,0.4709,0.0,-9.0
+984,974,2026-12-25,NBA,bet,super boost single,1,1,DraftKings,10.0,L,0.4709,0.4709,0.0,1.0
 985,975,2026-12-26,NBA,paper,pick6 2-pick,2,1,DraftKings Pick6,0.0,W,,,,
 986,976,2026-12-26,NBA,paper,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
 987,977,2026-12-26,NBA,paper,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5047,0.5047,0.0,135.0
@@ -111,68 +316,68 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 993,983,2026-12-26,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5905,0.588,-0.42,110.0
 994,984,2026-12-26,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.6301,0.6308,0.11,110.0
 995,985,2026-12-26,NBA,paper,near miss,1,1,DraftKings,0.0,loss,0.5936,0.5936,0.0,135.0
-996,986,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,2.0,W,,,,
-997,987,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-998,988,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5139,0.5107,-0.63,41.0
-999,989,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.51,0.5146,0.91,135.0
-1000,990,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,2.0,L,,,,
-1001,991,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1002,992,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,loss,0.5225,0.5086,-2.65,110.0
-1003,993,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.51,0.5146,0.91,135.0
-1004,994,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
-1005,995,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.52,0.5229,0.55,110.0
-1006,996,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5152,0.5108,-0.85,195.0
-1007,997,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1008,998,2026-12-26,NBA,bet,pick6 3-pick,3,1,DraftKings Pick6,1.0,W,,,,
-1009,999,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1010,1000,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
-1011,1001,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1012,1002,2026-12-26,NBA,bet,pick6 3-pick,3,3,DraftKings Pick6,1.0,W,0.141,0.1469,4.2,5.0
-1013,1003,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.52,0.5229,0.55,110.0
-1014,1004,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5137,0.5324,3.63,5.0
-1015,1005,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5277,0.5277,0.0,195.0
-1016,1006,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
-1017,1007,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1018,1008,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.514,0.5134,-0.12,5.0
-1019,1009,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
-1020,1010,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
-1021,1011,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1022,1012,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5137,0.5324,3.63,5.0
-1023,1013,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5152,0.5108,-0.85,195.0
-1024,1014,2026-12-26,NBA,bet,pick6 3-pick,3,1,DraftKings Pick6,1.0,L,,,,
-1025,1015,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1026,1016,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,loss,,,,
-1027,1017,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5139,0.5107,-0.63,41.0
-1028,1018,2026-12-26,NBA,bet,pick6 3-pick,3,3,DraftKings Pick6,1.0,W,0.1392,0.1446,3.91,110.0
-1029,1019,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.527,0.5288,0.34,195.0
-1030,1020,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5161,0.5142,-0.37,110.0
-1031,1021,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5117,0.5319,3.95,110.0
-1032,1022,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,1.0,L,,,,
-1033,1023,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.52,0.5229,0.55,110.0
-1034,1024,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,loss,,,,
-1035,1025,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,loss,0.5106,0.5106,0.0,135.0
-1036,1026,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,1.0,L,,,,
-1037,1027,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1038,1028,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,loss,0.5106,0.5106,0.0,135.0
-1039,1029,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5165,0.5184,0.37,110.0
-1040,1030,2026-12-26,NBA,bet,pick6 3-pick,3,1,DraftKings Pick6,1.0,W,,,,
-1041,1031,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1042,1032,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
-1043,1033,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1044,1034,2026-12-26,NBA,bet,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
-1045,1035,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1046,1036,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.514,0.5134,-0.12,5.0
-1047,1037,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5161,0.5142,-0.37,110.0
-1048,1038,2026-12-26,NBA,bet,pick6 2-pick,2,1,DraftKings Pick6,1.0,W,,,,
-1049,1039,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1050,1040,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
-1051,1041,2026-12-26,NBA,bet,pick6 2-pick,2,1,DraftKings Pick6,1.0,W,,,,
-1052,1042,2026-12-26,NBA,bet,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
-1053,1043,2026-12-26,NBA,bet,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.514,0.5134,-0.12,5.0
-1054,1044,2026-12-26,NBA,bet,sgpx boost 25%,3,3,DraftKings,0.73,W,0.1364,0.1379,1.08,5.0
-1055,1045,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.5144,0.5009,-2.62,41.0
-1056,1046,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.4829,0.4848,0.39,41.0
-1057,1047,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.5493,0.568,3.4,5.0
+996,986,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,2.0,W,,,,
+997,987,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+998,988,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5139,0.5107,-0.63,41.0
+999,989,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.51,0.5146,0.91,135.0
+1000,990,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,2.0,L,,,,
+1001,991,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1002,992,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,loss,0.5225,0.5086,-2.65,110.0
+1003,993,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.51,0.5146,0.91,135.0
+1004,994,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
+1005,995,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.52,0.5229,0.55,110.0
+1006,996,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5152,0.5108,-0.85,195.0
+1007,997,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1008,998,2026-12-26,NBA,placed,pick6 3-pick,3,1,DraftKings Pick6,1.0,W,,,,
+1009,999,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1010,1000,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
+1011,1001,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1012,1002,2026-12-26,NBA,placed,pick6 3-pick,3,3,DraftKings Pick6,1.0,W,0.141,0.1469,4.2,5.0
+1013,1003,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.52,0.5229,0.55,110.0
+1014,1004,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5137,0.5324,3.63,5.0
+1015,1005,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5277,0.5277,0.0,195.0
+1016,1006,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
+1017,1007,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1018,1008,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.514,0.5134,-0.12,5.0
+1019,1009,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
+1020,1010,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
+1021,1011,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1022,1012,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5137,0.5324,3.63,5.0
+1023,1013,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5152,0.5108,-0.85,195.0
+1024,1014,2026-12-26,NBA,placed,pick6 3-pick,3,1,DraftKings Pick6,1.0,L,,,,
+1025,1015,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1026,1016,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,loss,,,,
+1027,1017,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5139,0.5107,-0.63,41.0
+1028,1018,2026-12-26,NBA,placed,pick6 3-pick,3,3,DraftKings Pick6,1.0,W,0.1392,0.1446,3.91,110.0
+1029,1019,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.527,0.5288,0.34,195.0
+1030,1020,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5161,0.5142,-0.37,110.0
+1031,1021,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5117,0.5319,3.95,110.0
+1032,1022,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,1.0,L,,,,
+1033,1023,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.52,0.5229,0.55,110.0
+1034,1024,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,loss,,,,
+1035,1025,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,loss,0.5106,0.5106,0.0,135.0
+1036,1026,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,1.0,L,,,,
+1037,1027,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1038,1028,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,loss,0.5106,0.5106,0.0,135.0
+1039,1029,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5165,0.5184,0.37,110.0
+1040,1030,2026-12-26,NBA,placed,pick6 3-pick,3,1,DraftKings Pick6,1.0,W,,,,
+1041,1031,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1042,1032,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
+1043,1033,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1044,1034,2026-12-26,NBA,placed,pick6 3-pick,3,2,DraftKings Pick6,1.0,W,,,,
+1045,1035,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1046,1036,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.514,0.5134,-0.12,5.0
+1047,1037,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5161,0.5142,-0.37,110.0
+1048,1038,2026-12-26,NBA,placed,pick6 2-pick,2,1,DraftKings Pick6,1.0,W,,,,
+1049,1039,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1050,1040,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.5169,0.5092,-1.5,110.0
+1051,1041,2026-12-26,NBA,placed,pick6 2-pick,2,1,DraftKings Pick6,1.0,W,,,,
+1052,1042,2026-12-26,NBA,placed,pick6 leg,1,0,DraftKings Pick6,0.0,win,,,,
+1053,1043,2026-12-26,NBA,placed,pick6 leg,1,1,DraftKings Pick6,0.0,win,0.514,0.5134,-0.12,5.0
+1054,1044,2026-12-26,NBA,placed,sgpx boost 25%,3,3,DraftKings,0.73,W,0.1364,0.1379,1.08,5.0
+1055,1045,2026-12-26,NBA,placed,sgpx leg,1,1,DraftKings,0.0,win,0.5144,0.5009,-2.62,41.0
+1056,1046,2026-12-26,NBA,placed,sgpx leg,1,1,DraftKings,0.0,win,0.4829,0.4848,0.39,41.0
+1057,1047,2026-12-26,NBA,placed,sgpx leg,1,1,DraftKings,0.0,win,0.5493,0.568,3.4,5.0
 1058,1048,2026-12-27,NFL,paper,parlay leg,1,1,DraftKings,0.0,loss,0.4406,0.4417,0.25,16.0
 1060,1050,2026-12-27,NFL,paper,parlay (boost >= 25% only),2,1,DraftKings,0.0,L,,,,
 1061,1051,2026-12-27,NFL,placed,parlay boost 30%,4,4,DraftKings,1.0,L,0.0826,0.0826,0.0,16.0
@@ -186,3 +391,14 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 1070,1060,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5616,0.5641,0.44,60.0
 1071,1061,2026-12-27,NBA,paper,parlay (boost >= 25% only),3,3,DraftKings,0.0,L,0.219,0.2169,-0.96,-0.0
 1072,1062,2026-12-27,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,L,0.333,0.3301,-0.86,-0.0
+1073,1063,2026-12-28,NBA,placed,sgpx boost 25%,3,3,DraftKings,2.37,,0.1391,0.1401,0.7,285.0
+1074,1064,2026-12-28,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5949,0.5962,0.23,465.0
+1075,1065,2026-12-28,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.6191,0.6191,0.0,285.0
+1076,1066,2026-12-28,NFL,paper,parlay leg,1,1,DraftKings,0.0,,0.5755,0.5755,0.0,320.0
+1078,1068,2026-12-28,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,,0.3683,0.3691,0.23,285.0
+1079,1069,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5271,0.5271,0.0,315.0
+1080,1070,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5752,0.5752,0.0,315.0
+1081,1071,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5739,0.5739,0.0,375.0
+1082,1072,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5801,0.5843,0.71,465.0
+1083,1073,2026-12-28,NFL,paper,near miss,1,1,DraftKings,0.0,,0.573,0.573,0.0,320.0
+1084,1074,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.3743,0.3743,0.0,315.0

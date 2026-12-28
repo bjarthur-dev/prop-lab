@@ -10,7 +10,8 @@ Anchor = a balance the user showed (it already has every bet placed before it de
            + returns of those that have settled.
 Re-anchor after any deposit, withdrawal or bonus (just send a balance screenshot). Auto-run by results.yml after autosettle.
 """
-import argparse, csv, os
+import argparse, csv, os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ledger
 import pandas as pd
 
 A = "Record/balance_anchors.csv"
@@ -23,7 +24,7 @@ if x.anchor is not None:
         w.writerow([x.at, x.anchor, x.note])
 an = pd.read_csv(A).iloc[-1]
 t0 = pd.Timestamp(an.at_et); t0 = t0.tz_localize("America/New_York") if t0.tzinfo is None else t0.tz_convert("America/New_York")
-b = pd.read_csv("Record/bets.csv"); b = b[(b.decision == "bet") & (b.stake > 0)].copy()
+b = pd.read_csv("Record/bets.csv"); b = b[ledger.is_real(b.decision) & (b.stake > 0)].copy()
 b["placed"] = pd.to_datetime(b.logged_at, utc=True, errors="coerce").dt.tz_convert("America/New_York")
 b["res"] = b.result.astype(str).str.strip().str.upper().str[0]
 b["settled"] = b.res.isin(["W", "L", "V", "P"])

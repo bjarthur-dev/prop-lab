@@ -1,6 +1,8 @@
 ---
 description: How a betting day runs end to end (what is automatic, what the user sends, what Claude does). Read at the start of any new chat.
 ---
+> **12/28:** current rules live in [[DraftKings/START HERE]]. The consistency rules and review panel below still apply.
+
 # Daily workflow
 
 ## Automatic (no one has to do anything)

@@ -3,6 +3,8 @@
 Reads Record/bets.csv (decision == live, settled) and Record/expenses.csv (date,item,amount,notes).
 Tiers by payout multiple: safe (<= 3x or singles), mid (3-8x), long shot (>= 8x), hedge (type live_hedge)."""
 import os
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ledger
 import pandas as pd
 
 def tier(r):
@@ -12,8 +14,7 @@ def tier(r):
     return "long shot" if m >= 8 else "mid"
 
 def main():
-    b = pd.read_csv("Record/bets.csv")
-    b = b[(b.decision == "live") & b.result.isin(["win", "loss", "push", "refund"])].copy()
+    b = ledger.load_real(); b = b[b.result.isin(["win", "loss", "push", "refund"])].copy()
     b["profit"] = b.profit.fillna(0); b["tier"] = b.apply(tier, axis=1)
     b["boosted"] = b.notes.fillna("").str.contains("boost", case=False)
     ex = pd.read_csv("Record/expenses.csv") if os.path.exists("Record/expenses.csv") else pd.DataFrame(columns=["date", "item", "amount"])

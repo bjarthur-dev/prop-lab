@@ -91,7 +91,7 @@ def grade_leg(df, leg, t_bet):
 def main():
     full = pd.read_csv("Record/bets.csv"); b = full
     dates = sys.argv[1:] or sorted(b.date.dropna().astype(str).unique())
-    b = b[(b.date.astype(str).isin(dates)) & (b.decision.isin(["bet", "paper"])) & (b.sport.isin(list(SPORT_DIR)))]
+    b = b[(b.date.astype(str).isin(dates)) & (b.decision.isin(["bet", "placed", "paper"])) & (b.sport.isin(list(SPORT_DIR)))]
     rows, fills = [], {}
     for r in b.itertuples():
         legs = legs_of(r.selection)

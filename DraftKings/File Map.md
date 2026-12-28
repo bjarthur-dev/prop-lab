@@ -1,0 +1,216 @@
+# File map
+
+Every note and tool in the vault, by section. Built by `engine/sections.py` every morning. Nothing here was moved or deleted.
+
+## Sportsbook
+
+| file | what it is |
+|---|---|
+| `Record/Combo Correlations.md` | Combo Correlations (NBA, 2025-26 + 2026-27) |
+| `Record/Favorites Study.md` | Favorites study (NBA props, DK prices vs our fair) |
+| `Record/Promo Ledger.md` | Promo Ledger |
+| `Record/Shadow/Price Edge Report.md` | Price-edge method: every qualifying leg, graded |
+| `System/Boost Playbook.md` | Boost Playbook (from 159 real bets, Oct 26 – Nov 27, 2026) |
+| `engine/alt_scan.py` | Alt-ladder scan: price every DraftKings alternate rung (points/rebounds/assists/threes) from the sharp main line + |
+| `engine/cbb_alt.py` | College basketball: price every DraftKings moneyline / alt spread / alt total against the other books. |
+| `engine/combo.py` | NBA same-game combos: true joint chance of 2+ legs vs DK's SGP price, using real correlations. |
+| `engine/edge_grade.py` | Grade the PRICE-EDGE method on every qualifying leg the scans found, not only the ones placed. |
+| `engine/edge_scan.py` | Price-edge scan: DraftKings prices that beat the sharp books' fair odds (no model needed). |
+| `engine/game_grade.py` | Grade GAME LINES (spreads, totals, moneylines) for college basketball, NFL and college football against final scores. |
+| `engine/game_scan.py` | Game-line edge scan (spreads, totals, moneylines) for any sport with bulk games files. |
+| `engine/ledger.py` | One reader for Record/bets.csv, so no report can silently skip real bets again (12/28: 'placed' rows were invisible). |
+| `engine/live_leaders.py` | Live "Game Leader" pricer (DK Most Points / Threes / Rebounds / Assists / PRA), any time during a game. |
+| `engine/nba/price_slate.py` | Price an NBA slate with Playbook v2 rules. Usage: |
+| `engine/nfl/moonshot.py` | DraftKings Football Moonshot backtest on real play-by-play (nflverse 2026 pbp). |
+| `engine/nfl/moonshot_sim.py` | Simulate DraftKings Football Moonshot on nflverse play-by-play. |
+| `engine/nfl/price_slate_nfl.py` | NFL slate CSV in the price_slate format, so engine/parlay_builder.py works for NFL boosts. |
+| `engine/nfl/rec_combo.py` | Receptions x receiving-yards combos (e.g. UNDER receptions + OVER yards): true joint chance vs DK's SGP price. |
+| `engine/nfl/slate.py` | Price every game in an NFL nflx file with Playbook leans + context (multi-game version of tonight.py). |
+| `engine/nfl/tonight.py` | Price an NFL nflx odds file with Playbook leans + context. Usage: python engine/nfl/tonight.py FILE HOME_FAV_PTS |
+| `engine/parlay_builder.py` | Deterministic boosted-parlay builder: the same inputs always give the same card (consistency rules 3, 4, 7). |
+| `engine/promo_ledger.py` | Promo ledger: boosted/promo bets vs plain bets, expected profit (stake x EV) vs actual, predicted vs actual hit rate. |
+| `engine/study_favorites.py` | Where are we most accurate? Calibration of OUR fair price vs DK price buckets, NBA, from the raw odds archive. |
+| `engine/teammate_corr.py` | How NBA stats move together across players in the same game (teammates and opponents). |
+
+## Pick6
+
+| file | what it is |
+|---|---|
+| `Record/Pick6 Line Study.md` | Pick6 line study (NBA, 1839 Pick6 lines with outcomes, 2026-10-26–2026-12-12) |
+| `System/Pick6 Plan.md` | Pick6 Plan — $30 → $60 |
+| `engine/pick6_line_study.py` | Pick6 vs sportsbooks: when Pick6's line differs from the books' line (or offers only one side), how do MORE/LESS hit? |
+| `engine/pick6_mults.py` | Pick6 multiplier model: learn how Pick6 maps fair P(MORE) to its multiplier pair, then price every side. |
+| `engine/pick6_nfl_scan.py` | Price every Pick6 line in an NFL (or any yardage-type) slate at its EXACT Pick6 line. |
+| `engine/pick6_promo_nba.py` | Deterministic Pick6 promo-slip builder (NBA). Same inputs -> same card, in every chat. |
+| `engine/pick6_ring.py` | Build a Pick6 gimme ring (user rule 12/16) from a priced slate, validated by promo_check before it is shown. |
+| `engine/pick6_scan.py` | Pick6 scan: price every DraftKings Pick6 standard (x1) line against the sharp sportsbook market. |
+
+## Predictions
+
+| file | what it is |
+|---|---|
+| `Record/predictions.csv` |  |
+| `Record/predictions_anchors.csv` |  |
+| `engine/predictions_boost.py` | DraftKings Predictions: price a two-sided contract (crypto, sports, anything) with or without a profit boost. |
+
+## Shared
+
+| file | what it is |
+|---|---|
+| `Home.md` | Prop Lab — Home |
+| `Markets/Market Intel.md` | Market Intel |
+| `Record/Audit.md` | Audit (real money) |
+| `Record/Balance.md` | Balance |
+| `Record/Bankroll.md` | Bankroll (live pilot, Rules §9) |
+| `Record/Bet Log.md` | Bet Log |
+| `Record/CLV.csv` |  |
+| `Record/CLV.md` | Closing-line value |
+| `Record/Calibration.md` | Calibration (settled real-money bets) |
+| `Record/Hypotheses.md` | Hypotheses: every idea, graded daily |
+| `Record/Ideas Today.md` | Lines matching the lead ideas, 2026-11-09 |
+| `Record/Line Calibration.md` | Line Calibration |
+| `Record/Line Movement.md` | Line Movement |
+| `Record/Live Report.md` | Live results by method (real money) |
+| `Record/Live.md` | Live slips, 2026-11-15 |
+| `Record/Market Backtest.md` | Market backtest (NBA props) |
+| `Record/NBA Context Residuals.md` | NBA context residuals (market miss = over hit − books' over price, pts) |
+| `Record/NFL Calibration v2.md` | NFL Calibration v2 (void-exact via snap counts) |
+| `Record/NFL Context Residuals.md` | NFL context residuals (market miss = over hit − books' over price, in pts) |
+| `Record/NFL Prop Calibration.md` | NFL Prop Calibration |
+| `Record/Promos.md` | Promos |
+| `Record/Research 2026-12-17.md` | Research 2026-12-17 — which edges are real (time-split tests) |
+| `Record/Research Log.md` | Research Log — what we tested, how, and what survived |
+| `Record/Review Template.md` | Review — {{slate}} |
+| `Record/Shadow/Game Lines Report.md` | Game lines (college basketball, NFL, college football), graded |
+| `Record/Shadow/Shadow Report.md` | Shadow grading: every priced prop vs result and market |
+| `Record/Shadow/Steam Report.md` | Steam method (sharp move >= 2 pts), graded |
+| `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
+| `Record/System Health.md` | System health (2026-12-28 16:27 ET) |
+| `Record/balance_anchors.csv` |  |
+| `Record/bets.csv` |  |
+| `Record/expenses.csv` |  |
+| `Record/mechanism_tracker.csv` |  |
+| `Record/promo_legs.csv` |  |
+| `System/Afternoon Card Task.md` | Afternoon Card Task: the daily bet card |
+| `System/Bankroll Growth Plan.md` | Bankroll Growth Plan ($30, DraftKings + Pick6) |
+| `System/Cloud Pipeline.md` | Cloud Pipeline: what runs with the laptop off |
+| `System/Daily Workflow.md` | How a betting day runs end to end (what is automatic, what the user sends, what Claude does). Read at the start of any new chat. |
+| `System/Laptop Refresh Task.md` | Laptop NBA refresh: keep NBA data current without thinking about it |
+| `System/Lessons.md` | Lessons from the data (study of 2026-11-02, covers 10-24 → 11-01) |
+| `System/MLB Module.md` | MLB Module |
+| `System/Master Prompt - NBA.md` | OKC vs DEN — Game-Prep Research File (Oct 22, 2026, tip 10:30 PM ET, ESPN) |
+| `System/Master Prompt - NFL.md` | MASTER PROMPT — TNF: Patriots (4-2) at Bears (4-2), Week 7 |
+| `System/Matchup Engine.md` | Matchup Engine v1: the "why" layer |
+| `System/Math Engine.md` | prop-engine — the Section 11 probability engine |
+| `System/Mechanism Tracker.md` | Mechanism Tracker v2 — how we test prop theories with zero money |
+| `System/Morning Settlement Task.md` | Morning Settlement Task |
+| `System/NBA Engine.md` | NBA Engine v1 |
+| `System/NFL Engine.md` | NFL Engine v1.1 |
+| `System/NFL Matchup.md` | NFL matchup layer v1 |
+| `System/Perplexity Prompt.md` | Perplexity Prompt — the Scout |
+| `System/Promo Rules.md` | Every promo rule we have learned (often the hard way). Read before building any promo slip; engine/promo_check.py enforces these. |
+| `System/Research - Advanced NBA mechanisms.md` | Rebuild NBA props around volume, opportunity and minutes |
+| `System/Research - Advanced NFL and MLB mechanisms.md` | Project volume first, then price the tails |
+| `System/Research - Upgrade Report.md` | Rebuild Prop-Lab around enforcement, not more doctrine |
+| `System/Researcher Prompt.md` | Researcher Prompt (reusable, any slate) |
+| `System/Roles & Automation.md` | Roles & Automation — who does what |
+| `System/Rules.md` | Betting Rules v2 (2026-11-16) |
+| `System/Slate Playbook.md` | Slate Playbook — how the day changes the plan |
+| `System/The Guide.md` | Beating the Books on Player Props: A Complete Research & Modeling Guide (NBA / MLB / NFL) |
+| `System/Upgrade Roadmap.md` | Upgrade Roadmap |
+| `Tests/2026-12-26/GRADE.md` | consistency-1226 grade (02:10 ET) |
+| `Tests/2026-12-26/chat-A.md` |  |
+| `Tests/2026-12-26/chat-B.md` |  |
+| `Tests/2026-12-26/chat-C.md` |  |
+| `Tests/2026-12-26/round2-chat-A.md` |  |
+| `Tests/2026-12-26/round2-chat-B.md` |  |
+| `Tests/2026-12-26/round2-chat-C.md` |  |
+| `Tests/panel-1226/card_v1.md` | 12/26 card v1 (built 13:52 ET, odds 13:43, alts 13:41, pick6 13:42, injuries 13:30) |
+| `Tests/panel-1226/card_v2.md` | 12/26 card v2 (odds 13:58, injuries 13:45) after round-1 panel fixes |
+| `Tests/panel-1226/news.md` | NEWS review: 12/26 card v1 (checked about 13:45-14:05 ET) |
+| `Tests/panel-1226/quant.md` | Quant audit, card_v1 (12/26 NBA): independent re-price |
+| `Tests/panel-1226/round2.md` | 12/26 panel ROUND 2: were the round-1 fixes too strict? |
+| `Tests/panel-1226/rules.md` | 12/26 panel: RULES review of card_v1.md |
+| `Tests/panel-1226/skeptic.md` | Skeptic / correlation review of card_v1 (12/26 NBA) |
+| `engine/audit.py` | Honest scoreboard of the real money. Writes Record/Audit.md (runs every morning in results.yml). |
+| `engine/balance.py` | Running DK + Pick6 balance from the bet log, anchored to the last balance the user confirmed. |
+| `engine/calibration.py` | Predicted vs actual hit rate for settled real-money bets -> Record/Calibration.md. |
+| `engine/cloud/autosettle.py` | Fill actual/hit in Record/mechanism_tracker.csv from data/results (official box scores pulled by results.py). |
+| `engine/cloud/live_track.py` | Live slip tracker (GitHub Actions, every ~15 min on game nights). Reads Record/slips/<date>.json, pulls live box |
+| `engine/cloud/nba_box.py` | Cloud NBA box scores from API-NBA (api-sports.io, free plan: 100 requests/day). Replaces the laptop nba_api refresh. |
+| `engine/cloud/nba_injuries.py` | Official NBA injury report -> data/injuries/nba/<date>/<HHMM>.csv + alerts for open bet legs. |
+| `engine/cloud/nhl_box.py` | NHL box scores from the official NHL web API (api-web.nhle.com). Prints skater/goalie lines; changes nothing. |
+| `engine/cloud/odds_snapshot.py` | Prop-odds snapshots from The Odds API (the-odds-api.com; NOT theoddsapi.com). Runs in GitHub Actions. |
+| `engine/cloud/results.py` | Cloud results puller (runs in GitHub Actions; laptop not needed). |
+| `engine/clv_study.py` |  |
+| `engine/clv_tickets.py` | Leg-level closing-line value for every logged bet (singles, parlays, SGP/SGPx, Pick6). |
+| `engine/consensus_scan.py` | The only pick-based edge the backtest supports: one book priced 6%+ away from every other book at the SAME line. |
+| `engine/daily_board.py` | Daily pre-slate board -> Inbox/Claude/<date> board.md (read this first in a new chat). |
+| `engine/fair.py` | One pricer for every slip (sportsbook parlay, Pick6, Betr). Replaces the ad-hoc Poisson scripts. |
+| `engine/health.py` | System health check: is every data feed fresh, and will the free odds credits last the month? |
+| `engine/hypotheses.py` | Every betting idea, graded the same way against every NBA prop line we have, every morning. |
+| `engine/k_model_v0.py` |  |
+| `engine/leans.py` | Playbook v2 rule 4 as code. adjust(p_over, sport, stat, line, ctx) -> lean-adjusted p_over. |
+| `engine/line_calibration.py` | Are the books' prices right? Joins every saved game-line snapshot (latest before kickoff) to final scores. |
+| `engine/line_movement.py` | Line movement: does the side a line moves toward win more than the opening price said? |
+| `engine/live_report.py` | Real-money results by method, after tool costs, plus the next-upgrade gate. |
+| `engine/market_backtest.py` | Backtest the price-based strategy on every NBA prop we have snapshotted (not only the ones we bet). |
+| `engine/mlb/k_model_v1.py` | MLB strikeout + outs model v1: plate-appearance-by-plate-appearance simulation with a pitch-count hook. |
+| `engine/movers.py` | Today's NBA prop movers: implied mean (consensus, no-vig, normal approx) at the first vs latest snapshot. |
+| `engine/nba/append_box.py` | Fill gaps in the NBA game logs from box scores Claude reads on the web (cloud, laptop off). |
+| `engine/nba/backtest.py` | Walk-forward backtest on real logs (run on your PC after fetch.py):  python engine/nba/backtest.py |
+| `engine/nba/common.py` |  |
+| `engine/nba/config.py` | NBA engine v1 — every tunable in one place. Values marked (H) are heuristics to refit from the record. |
+| `engine/nba/fetch.py` | Pull NBA player + team game logs for last and current season (run on your PC; needs: pip install nba_api pandas). |
+| `engine/nba/fetch_context.py` | Matchup-context data from stats.nba.com (runs on the LAPTOP: stats.nba.com blocks cloud runners). |
+| `engine/nba/matchup.py` | NBA matchup breakdown: the WHY behind a stat, then a context projection, then (last) the line. |
+| `engine/nba/model.py` | NBA projection engine v1: minutes -> shrunk per-minute rates -> market-anchored team scaling -> joint simulation. |
+| `engine/nba/price.py` | Price a props board against the projections and apply System/Rules.md (pass rule, blend, caps). |
+| `engine/nba/run_slate.py` | Run the NBA engine for one date. From the vault root: |
+| `engine/nba/scout_to_csv.py` | Turn the Scout's Job B (slate) and Job C (board) markdown files into CSVs the engine reads. |
+| `engine/nba_context_residuals.py` | NBA context residual study. Market miss = over_hit - books' no-vig over price (data/market_bt.csv), |
+| `engine/nba_move_study.py` | NBA: does intraday line movement (earliest vs latest pre-tip consensus at the SAME line) predict the market miss |
+| `engine/nba_teammate_out.py` | NBA: when a regular teammate (avg >= 28 min over prior 5 games) is missing from today's box score, does the market |
+| `engine/nfl/backtest.py` | Walk-forward NFL player-prop backtest (engine v1). Run from vault root: python engine/nfl/backtest.py [--sims 4000] |
+| `engine/nfl/build_shares.py` | Build engine/out/DATE/nfl_shares.csv for a slate from nflverse pbp (v1.1 fitted weights). |
+| `engine/nfl/calib_v2.py` | NFL prop calibration v2 — exact void handling via nflverse snap counts. |
+| `engine/nfl/calibrate.py` | Fit NFL engine v1 team-level constants from nflverse pbp (regular season). Run from vault root: |
+| `engine/nfl/config.py` | NFL engine v1 tunables. (H) = heuristic to refit on 2023-25 nflverse data; [S] = sourced (see Research - Advanced NFL and MLB mechanisms). |
+| `engine/nfl/context2.py` | NFL context round 2: opponent defense vs stat, usage-share trend, wind. Strict test: effect beyond the stat's base miss, |
+| `engine/nfl/context_residuals.py` | Context residual study: does game context explain where NFL prop prices miss? |
+| `engine/nfl/fetch_context.py` | NFL matchup-context data from nflverse (works in the cloud; GitHub releases). Run after fetch_nfl.py. |
+| `engine/nfl/fetch_nfl.py` | Download nflverse play-by-play (2023-2026) and save slim copies the engine/backtest needs. |
+| `engine/nfl/matchup.py` | NFL matchup breakdown: the WHY behind a receiving / rushing line, line last. |
+| `engine/nfl/model.py` | NFL engine v1: line -> plays -> script-aware pass rate -> dropbacks/rushes -> player shares -> simulated tails. |
+| `engine/nfl/prop_calibration.py` | NFL prop calibration: are the books' no-vig prices right for NFL player props? |
+| `engine/nfl/run_nfl.py` | Run NFL engine v1 for a date. From the vault root: |
+| `engine/nfl/shares.py` | Player shares from nflverse pbp (shared by backtest.py and build_shares.py). Defaults fitted in the v1.1 backtest: |
+| `engine/opportunity.py` | Opportunity report: WHY a stat should happen, per leg, for every sport. Stats come from opportunity: |
+| `engine/price_v0.py` |  |
+| `engine/promo_check.py` | Promo-rule checker: validate slips against a promo's rules BEFORE sending them to the user. |
+| `engine/prop_movement.py` | NBA prop line movement using implied means, so line changes count too. |
+| `engine/sections.py` | Keeps the DraftKings/ hub current. Runs every morning in results.yml and after any logging. |
+| `engine/settle_legs.py` | Settle multi-leg tickets (Pick6 entries, parlays, SGP/SGPx) leg by leg from official box scores. |
+| `engine/shadow.py` | Shadow grading: score EVERY priced prop (not just bets) against the result and the market. |
+| `engine/sims/p6more.py` |  |
+| `engine/sims/p6robust.py` |  |
+| `engine/sims/p6sim.py` |  |
+| `engine/stake.py` | Penny-level stake sizing.  python engine/stake.py --bank 18.75 --p 0.1507 --odds 525 --boost 0.30 |
+| `engine/stat_sheet.py` | Our own stat sheet: every real-money bet since the system started (2026-10-26), by venue, sport, type, boost and month, |
+| `engine/steam_scan.py` | Steam scan: which side did the sharp books (Pinnacle/FanDuel devig) move toward between the day's first and latest snapshot, |
+| `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
+
+## Dated notes and data (kept in full)
+
+| where | files |
+|---|---:|
+| Slates/ (every card, promo night and price sheet) | 100 |
+| Record/ daily reviews | 67 |
+| Inbox/Claude/ (daily boards, scout notes) | 72 |
+| Tests/ (chat consistency tests, review panel) | 28 |
+| data/odds/ (every odds snapshot) | 2,321 |
+| data/box/ (official box scores) | 130 |
+| data/shadow/ (graded study data) | 146 |
+| data/injuries/ (official reports) | 359 |
+| data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 4 |
+| data/predictions/ (quotes) | 1 |

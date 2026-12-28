@@ -2,6 +2,8 @@
 tags: [system, plan, pick6]
 updated: 2026-10-26
 ---
+> **12/28:** current rules live in [[DraftKings/START HERE]]. This page is history, except the multiplier tiers. Discount (tag) picks pay the normal payout, not 0.7x.
+
 
 # Pick6 Plan — $30 → $60
 

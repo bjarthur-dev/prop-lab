@@ -1,6 +1,8 @@
 ---
 tags: [system, lessons]
 ---
+> **12/28:** current rules live in [[DraftKings/START HERE]]. If a lesson here disagrees with a section playbook, the playbook wins. Pick6: no entry without a promo pick; discount (tag) picks pay the normal payout, not 0.7x.
+
 
 # Lessons from the data (study of 2026-11-02, covers 10-24 → 11-01)
 
@@ -351,3 +353,14 @@ Rules from this (they override earlier notes where they conflict):
 - Placed: Bo Nix U8.5 rush 50% boost W (+14.20; 1 carry 0 yds), Swishmas 50% parlay L (-1.80; LeBron 12 reb), SGPx 50% W (+10.23; LaMelo 3 threes), $10 bonus 2-leg L (Corum 3 catches), Curry 5+ threes super boost L (-10; 4 threes). Net about +$12.63.
 - Missed: Allen 0.5 gimme ring never entered (locked at 4:30 kickoff). Graded hypothetically: DEN legs 4/10, SEA legs 2/4 -> 2 wins x $6 = +$2 on $10. Lesson: enter gimme rings FIRST, before any DK bets, right after inactives.
 - Multi-chat drift (12/24-12/25): parallel chats gave different slips from (1) different odds snapshots (lines moved 1-6 units within hours), (2) ad-hoc model choices (Collins 37.5 at 68% normal fit vs 64% skewed), (3) unequal news checks (one chat caught Tank Dell questionable + weather), (4) stake-rule interpretation (0.5 vs 0.75 Kelly). See Daily Workflow "Consistency rules".
+
+## 2026-12-26 to 12-28 (one chat, saved here so it isn't lost)
+- **12/26: 12 of 16 won, +$69.38.** Luck helped: four legs won by half a point, and Powell (21 vs LESS 22.5) carried seven Pick6 entries. Practice cards that night: tiered +$38.60, Powell-heavy +$34.80, even spread +$18.00.
+- **Four independent reviewers beat one chat** on finding mistakes: a pulled Pick6 line, partners on the 1x/0.9x edge, a double-counted injury bump. They don't improve prices; the tools do that.
+- **12/27: both boosts lost, one leg short each** (Omar Cooper 4 catches; Anthony Black 7 rebounds).
+- **12/27, all-in bet:** the user put $164.76 on Dosunmu U2.5 threes (-158) and cashed out at full value. It would have won. That doesn't make the size right: about 1 in 3 to lose everything.
+- **Claude's mistake 12/27:** suggested unboosted $3 to $10 singles from the favorites study. That broke our own no-unboosted rule on a pattern found by slicing. Paper only until a fresh sample confirms it.
+- **"Due" and chasing, tested on 36,000+ props:** a player who missed 1 to 6+ straight is no more likely to hit next. Raising stakes until a hit went bust 36% of the time in simulation.
+- **Logging bug fixed 12/28:** real bets were labelled live, bet or placed, and several reports read only one label. All reports now use `engine/ledger.py`. Always log `bet`.
+- **Double count fixed 12/28:** a $39.22 bonus-bet win (12/16) was also sitting on a Pick6 row (#786, id collision). Pick6 is $35.72 lower than earlier reports said. Notes are on rows 784 to 786.
+- **Hot streaks don't raise the odds:** the calibration report wanted to scale Pick6 chances up 1.5x after 12/26. Slips that share a player count as one night now.

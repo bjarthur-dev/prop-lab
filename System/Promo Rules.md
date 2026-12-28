@@ -18,6 +18,9 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 
 - **NBA 25% SGP(X) boost (ID W5WKRZ, 12/26 terms):** one token, 12/26/2026 NBA SGP or SGPx only, 3+ legs, total odds +100 or longer, max $10, profit only, select token before placing, expires at the end of the last 12/26 game.
 
+- **NBA 25% SGP(X), daily repeats:** 1PWXQ7 (12/27) and 65VE35 (12/28). Same terms as W5WKRZ: one token, 3+ legs, total +100 or longer, max $10, that day's NBA only.
+- **NFL 30% parlay (ID 65K8K1, 12/27):** Parlay / SGP / SGPx, 4+ legs, total +300 or longer, max $10, that day's NFL only.
+
 ## Live and time-window boosts (DK)
 - **NBA Live Game Leader 30% (12/23 terms):** live "Game Leaders" markets only (Most Points / Threes / Rebounds / Assists / PRA), **singles only**, odds **-200 or longer**, max $10 wager, profit boost. Ties settle by **dead heat** (split payout). Price with `engine/live_leaders.py` using **live** lines (`nbalive:` tag), never pregame stats alone. Best timing: halftime.
 - **NBA After Dark 20% (12/23 terms):** singles / parlays / SGP / SGPx on games tipping **after 8 PM ET**, every leg -200 or longer, max $10, prematch or live.
@@ -42,9 +45,14 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - Entries need 2+ teams, one prop per player, at most one promo pick. **Promo picks = everything on the Promos tab**: tag icon = discounted line (e.g. Stroud 215.5 -> 197.5, MORE only), lightning icon = 1.3x multiplier pick (both sides). One per entry.
 - Contest Fill Rate screen = how much room is left per pick level (Standard vs Promo contests). Does not change payouts or odds; ignore unless a contest nears 100% before kickoff.
 - 3-pick promo entries capped at $10 total (12/18).
+- 12/26: after five 3-pick entries on one promo player ($6), the app allowed only 2-picks with him. Exact limit unknown; screenshot the message.
 - **Gimme nights (user rule 12/16):** every entry = gimme + exactly 2 picks, $1 each, entries = min(10, floor(cash)); the two picks from different games; no other prop on the gimme player; picks 1x or 0.9x only (never 0.8x or >= 1.1x) with mult x p >= 0.50; each pick used once across the ring; no other promo (e.g. a 30% winnings boost) on a gimme entry; single sport (corrected 12/23).
 - **Pick6 30% winnings boost (ID YWJR81-type, 12/23 terms):** NBA entry, **4- to 8-pick entries only** (no 2/3-pick), max $25 entry, max $150 reward, 1 redemption per token, boost calculated on the **base payout**. Goes on a separate non-gimme entry. Break-even: the 4-pick's all-1x base payout B must satisfy q x 1.3B >= 1 (q = product of fair p x mult); with picks at ~0.53 that needs B >= ~10x. Check the base payout the app shows before entering.
 
 ## Tools
 - `python engine/pick6_ring.py SLATE.csv --gimme "Name" --cash X` builds the gimme ring (value = shrunk p x predicted multiplier, 2/game cap, optimal pairing) and runs promo_check on it.
 - `python engine/pick6_mults.py scan ODDS.csv` predicts every Pick6 multiplier from the books and ranks sides by value; `fit` retrains from data/pick6_mults/*.csv (add every screenshot batch there: player,game,stat,line,more_mult,less_mult).
+
+## Predictions (separate wallet)
+- 30% Crypto Profit Boost (78Y00V, 12/28): any crypto single, no combos, $25 max, ends 11:59 PM ET.
+- 12 Days of Crypto Sweepstakes (5X6JWE, 12/21/2026 9 AM to 1/1/2027 11:59 PM ET): $5+ crypto trade per day = one entry, max 12; no purchase necessary, see Official Rules.

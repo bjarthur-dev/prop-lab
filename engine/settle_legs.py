@@ -39,7 +39,7 @@ def main():
     raw = open("Record/bets.csv", newline="").read(); rows = list(csv.reader(io.StringIO(raw))); h = rows[0]; I = {k: i for i, k in enumerate(h)}
     boxes = {}; changed = 0
     for r in rows[1:]:
-        if len(r) < len(h) or r[I["date"]] != date or r[I["result"]] or r[I["decision"]] != "bet" or "+" not in r[I["selection"]]: continue
+        if len(r) < len(h) or r[I["date"]] != date or r[I["result"]] or r[I["decision"]] not in ("bet", "placed") or "+" not in r[I["selection"]]: continue
         sport = r[I["sport"]].lower(); box = boxes.setdefault(sport, load_box(date, sport))
         if not box: print(f"#{r[0]}: no box file for {sport} {date}"); continue
         legs = re.sub(r"\([^)]*\)", "", r[I["selection"]]).split("+"); res = [grade_leg(l, box) for l in legs]
