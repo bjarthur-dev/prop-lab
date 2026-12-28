@@ -173,10 +173,16 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 1055,1045,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.5144,0.5009,-2.62,41.0
 1056,1046,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.4829,0.4848,0.39,41.0
 1057,1047,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.5493,0.568,3.4,5.0
-1058,1048,2026-12-27,NFL,paper,parlay leg,1,1,DraftKings,0.0,,0.4406,0.4417,0.25,16.0
-1060,1050,2026-12-27,NFL,paper,parlay (boost >= 25% only),2,1,DraftKings,0.0,,,,,
-1066,1056,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.6557,0.6572,0.23,129.0
-1069,1059,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5929,0.5852,-1.29,-0.0
-1070,1060,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5616,0.5641,0.44,60.0
-1071,1061,2026-12-27,NBA,paper,parlay (boost >= 25% only),3,3,DraftKings,0.0,,0.219,0.2169,-0.96,-0.0
-1072,1062,2026-12-27,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,,0.333,0.3301,-0.86,-0.0
+1058,1048,2026-12-27,NFL,paper,parlay leg,1,1,DraftKings,0.0,loss,0.4406,0.4417,0.25,16.0
+1060,1050,2026-12-27,NFL,paper,parlay (boost >= 25% only),2,1,DraftKings,0.0,L,,,,
+1061,1051,2026-12-27,NFL,placed,parlay boost 30%,4,4,DraftKings,1.0,L,0.0826,0.0826,0.0,16.0
+1062,1052,2026-12-27,NBA,placed,sgpx boost 25%,4,4,DraftKings,0.76,L,0.0619,0.0613,-1.03,11.0
+1064,1054,2026-12-27,NBA,dropped,parlay leg,1,1,DraftKings,0.0,win,0.5832,0.579,-0.72,196.0
+1065,1055,2026-12-27,NBA,dropped,parlay leg,1,1,DraftKings,0.0,loss,0.5834,0.5811,-0.38,196.0
+1066,1056,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.6557,0.6572,0.23,129.0
+1067,1057,2026-12-27,NBA,dropped,parlay (boost >= 25% only),3,3,DraftKings,0.0,L,0.2231,0.2211,-0.88,129.0
+1068,1058,2026-12-27,NBA,dropped,parlay leg (alt 4th),1,1,DraftKings,0.0,win,0.6033,0.5923,-1.83,-0.0
+1069,1059,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,loss,0.5929,0.5852,-1.29,-0.0
+1070,1060,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5616,0.5641,0.44,60.0
+1071,1061,2026-12-27,NBA,paper,parlay (boost >= 25% only),3,3,DraftKings,0.0,L,0.219,0.2169,-0.96,-0.0
+1072,1062,2026-12-27,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,L,0.333,0.3301,-0.86,-0.0
