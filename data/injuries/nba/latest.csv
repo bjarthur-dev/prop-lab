@@ -1,29 +1,106 @@
 report_et,matchup,team,player,status,reason
-2026-12-28T14:15-05:00,NOP@TOR,New Orleans Pelicans,Malik Dia,Out,GLeague-Two-Way
-2026-12-28T14:15-05:00,NOP@TOR,New Orleans Pelicans,AJ Johnson,Out,GLeague-OnAssignment
-2026-12-28T14:15-05:00,NOP@TOR,New Orleans Pelicans,Jaron Pierre Jr.,Out,GLeague-Two-Way
-2026-12-28T14:15-05:00,NOP@TOR,New Orleans Pelicans,Julian Reese,Out,GLeague-Two-Way
-2026-12-28T14:15-05:00,NOP@TOR,Toronto Raptors,Scottie Barnes,Out,Injury/Illness-RightKneeStrain
-2026-12-28T14:15-05:00,NOP@TOR,Toronto Raptors,Jamison Battle,Questionable,Injury/Illness-LeftAnkleSprain
-2026-12-28T14:15-05:00,NOP@TOR,Toronto Raptors,Nate Bittle,Probable,
-2026-12-28T14:15-05:00,NOP@TOR,Toronto Raptors,Trayce Jackson-Davis,Out,Injury/Illness-LeftAnkleSprain
-2026-12-28T14:15-05:00,NOP@TOR,Toronto Raptors,Tyreke Key,Out,GLeague-Two-Way
-2026-12-28T14:15-05:00,NOP@TOR,Toronto Raptors,Kawhi Leonard,Out,Injury/Illness-LeftKneeSurgery
-2026-12-28T14:15-05:00,CLE@BOS,Cleveland Cavaliers,Zack Austin,Out,GLeague-Two-Way
-2026-12-28T14:15-05:00,CLE@BOS,Cleveland Cavaliers,Norchad Omier,Out,GLeague-Two-Way
-2026-12-28T14:15-05:00,CLE@BOS,Cleveland Cavaliers,Nae'Qwan Tomlin,Out,
-2026-12-28T14:15-05:00,CLE@BOS,Cleveland Cavaliers,Jaylon Tyson,Out,
-2026-12-28T14:15-05:00,CLE@BOS,Cleveland Cavaliers,Ernest Udeh Jr.,Out,GLeague-Two-Way
-2026-12-28T14:15-05:00,CLE@BOS,Boston Celtics,Christopher Cenac Jr.,Questionable,GLeague-OnAssignment
-2026-12-28T14:15-05:00,CLE@BOS,Boston Celtics,Dillon Mitchell,Questionable,GLeague-Two-Way
-2026-12-28T14:15-05:00,CLE@BOS,Boston Celtics,Amari Williams,Questionable,GLeague-Two-Way
-2026-12-28T14:15-05:00,GSW@PHX,Phoenix Suns,Dillon Brooks,Out,
-2026-12-28T14:15-05:00,GSW@PHX,Phoenix Suns,Koa Peat,Out,
-2026-12-28T14:15-05:00,GSW@PHX,Phoenix Suns,Mark Williams,Out,Injury/Illness-LeftShoulderSurgery
-2026-12-28T14:15-05:00,ORL@CHA,Orlando Magic,Paolo Banchero,Out,
-2026-12-28T14:15-05:00,ORL@CHA,Orlando Magic,Goga Bitadze,Out,
-2026-12-28T14:15-05:00,ORL@CHA,Orlando Magic,Jonathan Isaac,Out,
-2026-12-28T14:15-05:00,ORL@CHA,Orlando Magic,Izaiyah Nelson,Out,Injury/Illness-LeftAnkleinjury
-2026-12-28T14:15-05:00,ORL@CHA,Orlando Magic,Noah Penda,Out,
-2026-12-28T14:15-05:00,ORL@CHA,Orlando Magic,Jase Richardson,Questionable,Injury/Illness-ConcussionProtocol
-2026-12-28T14:15-05:00,ORL@CHA,Orlando Magic,Franz Wagner,Out,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,NOP@TOR,New Orleans Pelicans,Malik Dia,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,NOP@TOR,New Orleans Pelicans,AJ Johnson,Out,GLeague-OnAssignment
+2026-12-28T18:15-05:00,NOP@TOR,New Orleans Pelicans,Jaron Pierre Jr.,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,NOP@TOR,New Orleans Pelicans,Julian Reese,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,NOP@TOR,Toronto Raptors,Scottie Barnes,Out,Injury/Illness-RightKneeStrain
+2026-12-28T18:15-05:00,NOP@TOR,Toronto Raptors,Jamison Battle,Available,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,NOP@TOR,Toronto Raptors,Nate Bittle,Available,
+2026-12-28T18:15-05:00,NOP@TOR,Toronto Raptors,Trayce Jackson-Davis,Out,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,NOP@TOR,Toronto Raptors,Tyreke Key,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,NOP@TOR,Toronto Raptors,Kawhi Leonard,Out,Injury/Illness-LeftKneeSurgery
+2026-12-28T18:15-05:00,CLE@BOS,Cleveland Cavaliers,Zack Austin,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,CLE@BOS,Cleveland Cavaliers,Norchad Omier,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,CLE@BOS,Cleveland Cavaliers,Nae'Qwan Tomlin,Out,
+2026-12-28T18:15-05:00,CLE@BOS,Cleveland Cavaliers,Jaylon Tyson,Out,
+2026-12-28T18:15-05:00,CLE@BOS,Cleveland Cavaliers,Ernest Udeh Jr.,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,CLE@BOS,Boston Celtics,Christopher Cenac Jr.,Available,GLeague-OnAssignment
+2026-12-28T18:15-05:00,CLE@BOS,Boston Celtics,Dillon Mitchell,Available,GLeague-Two-Way
+2026-12-28T18:15-05:00,CLE@BOS,Boston Celtics,Amari Williams,Available,GLeague-Two-Way
+2026-12-28T18:15-05:00,GSW@PHX,Golden State Warriors,Jimmy Butler III,Out,
+2026-12-28T18:15-05:00,GSW@PHX,Golden State Warriors,Stephen Curry,Out,Injury/Illness-RightKneeSoreness
+2026-12-28T18:15-05:00,GSW@PHX,Golden State Warriors,Draymond Green,Out,
+2026-12-28T18:15-05:00,GSW@PHX,Golden State Warriors,Al Horford,Out,
+2026-12-28T18:15-05:00,GSW@PHX,Golden State Warriors,De'Anthony Melton,Out,
+2026-12-28T18:15-05:00,GSW@PHX,Golden State Warriors,Moses Moody,Out,
+2026-12-28T18:15-05:00,GSW@PHX,Golden State Warriors,Kristaps Porzingis,Out,NotWithTeam
+2026-12-28T18:15-05:00,GSW@PHX,Phoenix Suns,Dillon Brooks,Out,
+2026-12-28T18:15-05:00,GSW@PHX,Phoenix Suns,Koa Peat,Out,
+2026-12-28T18:15-05:00,GSW@PHX,Phoenix Suns,Mark Williams,Out,Injury/Illness-LeftShoulderSurgery
+2026-12-28T18:15-05:00,MIN@DEN,Minnesota Timberwolves,Joan Beringer,Out,Injury/Illness-LeftKneeSprain
+2026-12-28T18:15-05:00,MIN@DEN,Minnesota Timberwolves,Jaylen Clark,Out,Injury/Illness-RightHamstringStrain
+2026-12-28T18:15-05:00,MIN@DEN,Minnesota Timberwolves,Anthony Edwards,Out,Injury/Illness-RightKnee
+2026-12-28T18:15-05:00,MIN@DEN,Minnesota Timberwolves,Bones Hyland,Out,Injury/Illness-RightAnkleSprain
+2026-12-28T18:15-05:00,MIN@DEN,Minnesota Timberwolves,Jonathan Kuminga,Out,Injury/Illness-RightShoulderSprain
+2026-12-28T18:15-05:00,MIN@DEN,Minnesota Timberwolves,Terrence ShannonJr,Out,Injury/Illness-LeftWristContusion
+2026-12-28T18:15-05:00,MIN@DEN,Denver Nuggets,Trevon Brazile,Out,Injury/Illness-RightThumbSprain
+2026-12-28T18:15-05:00,MIN@DEN,Denver Nuggets,DeMar DeRozan,Out,PersonalReasons
+2026-12-28T18:15-05:00,MIN@DEN,Denver Nuggets,Rui Hachimura,Doubtful,Injury/Illness-Illness
+2026-12-28T18:15-05:00,MIN@DEN,Denver Nuggets,Spencer Jones,Out,Injury/Illness-LeftThumbSprain
+2026-12-28T18:15-05:00,CHI@ATL,Chicago Bulls,Tobe Awaka,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,CHI@ATL,Chicago Bulls,Nic Claxton,Questionable,Injury/Illness-LeftMidfootSprain
+2026-12-28T18:15-05:00,CHI@ATL,Chicago Bulls,Jaylin Sellers,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,CHI@ATL,Chicago Bulls,Jalen Smith,Out,Injury/Illness-LeftCalfStrain
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,Rafael Castro,Questionable,GLeague-Two-Way
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,Mouhamed Gueye,Out,Injury/Illness-LeftFootFracture
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,Jalen Johnson,Out,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,Corey Kispert,Questionable,PersonalReasons
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,CJ McCollum,Questionable,Injury/Illness-LeftCalfStrain
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,Asa Newell,Out,Injury/Illness-LeftGreatToeSurgery
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,Henri Veesaar,Out,
+2026-12-28T18:15-05:00,CHI@ATL,Atlanta Hawks,Aaron Wiggins,Out,
+2026-12-28T18:15-05:00,LAC@IND,LA Clippers,Bradley Beal,Out,
+2026-12-28T18:15-05:00,LAC@IND,LA Clippers,Darius Garland,Questionable,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,LAC@IND,LA Clippers,Isaiah Jackson,Questionable,Injury/Illness-Illness
+2026-12-28T18:15-05:00,LAC@IND,LA Clippers,Nick Martinelli,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,LAC@IND,LA Clippers,Baba Miller,Questionable,
+2026-12-28T18:15-05:00,LAC@IND,LA Clippers,Jordan Miller,Out,
+2026-12-28T18:15-05:00,LAC@IND,Indiana Pacers,Tyrese Haliburton,Out,Injury/Illness-LeftHamstringStrain
+2026-12-28T18:15-05:00,LAC@IND,Indiana Pacers,Quenton Jackson,Out,
+2026-12-28T18:15-05:00,LAC@IND,Indiana Pacers,Ben Sheppard,Out,Injury/Illness-LeftMeniscusSurgery
+2026-12-28T18:15-05:00,LAC@IND,Indiana Pacers,Pascal Siakam,Questionable,PersonalReasons
+2026-12-28T18:15-05:00,LAC@IND,Indiana Pacers,Jarace Walker,Questionable,Injury/Illness-Illness
+2026-12-28T18:15-05:00,ORL@CHA,Orlando Magic,Paolo Banchero,Out,
+2026-12-28T18:15-05:00,ORL@CHA,Orlando Magic,Goga Bitadze,Out,
+2026-12-28T18:15-05:00,ORL@CHA,Orlando Magic,Jonathan Isaac,Out,Injury/Illness-LeftKneeInjury
+2026-12-28T18:15-05:00,ORL@CHA,Orlando Magic,Izaiyah Nelson,Out,
+2026-12-28T18:15-05:00,ORL@CHA,Orlando Magic,Noah Penda,Out,
+2026-12-28T18:15-05:00,ORL@CHA,Orlando Magic,Jase Richardson,Questionable,Injury/Illness-ConcussionProtocol
+2026-12-28T18:15-05:00,ORL@CHA,Orlando Magic,Franz Wagner,Out,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,ORL@CHA,Charlotte Hornets,Moussa Diabate,Probable,
+2026-12-28T18:15-05:00,ORL@CHA,Charlotte Hornets,Kon Knueppel,Out,Injury/Illness-LeftHamstringStrain
+2026-12-28T18:15-05:00,ORL@CHA,Charlotte Hornets,Naz Reid,Probable,
+2026-12-28T18:15-05:00,ORL@CHA,Charlotte Hornets,Coby White,Out,Injury/Illness-LeftGroinStrain
+2026-12-28T18:15-05:00,MIA@DAL,Miami Heat,Tre Donaldson,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,MIA@DAL,Miami Heat,Vladislav Goldin,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,MIA@DAL,Dallas Mavericks,Jett Howard,Out,Injury/Illness-RightKneeSprain
+2026-12-28T18:15-05:00,MIA@DAL,Dallas Mavericks,Kyrie Irving,Out,
+2026-12-28T18:15-05:00,MIA@DAL,Dallas Mavericks,Tobi Lawal,Out,
+2026-12-28T18:15-05:00,MIA@DAL,Dallas Mavericks,Dereck Lively II,Out,Injury/Illness-RightFootSurgery
+2026-12-28T18:15-05:00,MIA@DAL,Dallas Mavericks,Caleb Martin,Available,Injury/Illness-RightThumbSplint
+2026-12-28T18:15-05:00,MIA@DAL,Dallas Mavericks,P.J. Washington,Out,
+2026-12-28T18:15-05:00,MIL@OKC,Milwaukee Bucks,Jaime Jaquez Jr.,Out,Injury/Illness-LeftAnkleSynovitis
+2026-12-28T18:15-05:00,MIL@OKC,Milwaukee Bucks,Kam Jones,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,MIL@OKC,Milwaukee Bucks,Kyle Kuzma,Out,
+2026-12-28T18:15-05:00,MIL@OKC,Milwaukee Bucks,Myles Turner,Out,Injury/Illness-RightMCLSprain
+2026-12-28T18:15-05:00,MIL@OKC,Oklahoma City Thunder,Chet Holmgren,Out,
+2026-12-28T18:15-05:00,MIL@OKC,Oklahoma City Thunder,Ajay Mitchell,Out,
+2026-12-28T18:15-05:00,MIL@OKC,Oklahoma City Thunder,Thomas Sorber,Out,Injury/Illness-RightKneeSurgery
+2026-12-28T18:15-05:00,MIL@OKC,Oklahoma City Thunder,Cason Wallace,Out,Injury/Illness-LeftShoulderSurgery
+2026-12-28T18:15-05:00,MIL@OKC,Oklahoma City Thunder,Jalen Williams,Out,Injury/Illness-LeftAnkleSurgery
+2026-12-28T18:15-05:00,MIL@OKC,Oklahoma City Thunder,Jaylin Williams,Out,Injury/Illness-Illness/Reconditioning
+2026-12-28T18:15-05:00,SAS@MEM,San Antonio Spurs,De'Aaron Fox,Out,Injury/Illness-RightHamstringStrain
+2026-12-28T18:15-05:00,SAS@MEM,San Antonio Spurs,Keldon Johnson,Out,Injury/Illness-RightHamstringStrain
+2026-12-28T18:15-05:00,SAS@MEM,San Antonio Spurs,Jordan McLaughlin,Questionable,Injury/Illness-Illness
+2026-12-28T18:15-05:00,SAS@MEM,San Antonio Spurs,Jayden Quaintance,Out,Injury/Illness-RightKneeSurgery
+2026-12-28T18:15-05:00,SAS@MEM,San Antonio Spurs,Victor Wembanyama,Questionable,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,SAS@MEM,Memphis Grizzlies,GG Jackson,Out,Injury/Illness-Left5thMetatarsal
+2026-12-28T18:15-05:00,SAS@MEM,Memphis Grizzlies,Ty Jerome,Out,Injury/Illness-RightHamstringStrain
+2026-12-28T18:15-05:00,SAS@MEM,Memphis Grizzlies,Karim Lopez,Out,Injury/Illness-RightHamstringStrain
+2026-12-28T18:15-05:00,SAS@MEM,Memphis Grizzlies,Kris Murray,Questionable,Injury/Illness-LowBackSoreness
+2026-12-28T18:15-05:00,SAS@MEM,Memphis Grizzlies,Quinten Post,Out,Injury/Illness-LeftAnkleSprain
+2026-12-28T18:15-05:00,SAS@MEM,Memphis Grizzlies,Richie Saunders,Out,Injury/Illness-RightKneeSurgery
+2026-12-28T18:15-05:00,BKN@POR,Brooklyn Nets,Chaney Johnson,Out,GLeague-Two-Way
+2026-12-28T18:15-05:00,BKN@POR,Brooklyn Nets,Drake Powell,Out,GLeague-OnAssignment
+2026-12-28T18:15-05:00,BKN@POR,Brooklyn Nets,Ben Saraf,Out,GLeague-OnAssignment
+2026-12-28T18:15-05:00,BKN@POR,Brooklyn Nets,Nolan Traore,Out,Injury/Illness-RightHamstringStrain
