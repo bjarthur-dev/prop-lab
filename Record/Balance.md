@@ -1,8 +1,8 @@
 # Balance
 
-Anchor: $164.76 at 2026-12-27T14:08 (DK header after Dosunmu cash-out (NFL 4-leg $1 open))
+Anchor: $161.63 at 2026-12-28T14:26 (DK header after SGPx $2.37 (12/27 boosts settled L/L))
 
-**Estimated balance: $164.76**
+**Estimated balance: $161.63**
 
 Pending: 0 bets, $0.00 staked, up to $0.00 back if all win
 

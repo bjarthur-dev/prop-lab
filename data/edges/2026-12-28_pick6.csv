@@ -1,0 +1,161 @@
+sport,game,start,player,market,pick6_line,side,p,sharp_line,sharp_p_over,n_books,how,pick6_price,pick_mult
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jared Goff,player_rush_yds,3.5,LESS,0.762,2.5,0.505,2,fit from 2.5 (sd 1.4),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jalin Hyatt,player_reception_yds,3.5,MORE,0.617,4.5,0.476,1,fit from 4.5 (sd 2.8),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Cam Skattebo,player_reception_yds,8.5,LESS,0.585,7.5,0.5,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,J.J. McCarthy,player_rush_yds,13.5,LESS,0.554,12.5,0.504,1,fit from 12.5 (sd 6.9),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Cam Skattebo,player_rush_attempts,12.5,MORE,0.543,12.5,0.543,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Mitchell Robinson,player_rebounds,6.5,MORE,0.541,6.5,0.541,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Cameron Johnson,player_points,11.5,LESS,0.54,11.5,0.46,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Jordan Goodwin,player_threes,1.5,MORE,0.538,1.5,0.538,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Tyrone Tracy Jr.,player_reception_yds,8.5,LESS,0.536,7.5,0.55,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Rudy Gobert,player_rebounds,10.5,MORE,0.532,10.5,0.532,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Tyrone Tracy Jr.,player_rush_yds,23.5,LESS,0.532,22.5,0.5,2,fit from 22.5 (sd 12.4),-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,LaMelo Ball,player_points,21.5,LESS,0.531,20.5,0.524,1,fit from 20.5 (sd 7.2),-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jeremiah Fears,player_points,14.5,LESS,0.53,14.5,0.47,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Collin Gillespie,player_points,10.5,MORE,0.53,10.5,0.53,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jarrett Allen,player_rebounds,7.5,MORE,0.529,7.5,0.529,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Miles Bridges,player_assists,2.5,LESS,0.528,2.5,0.472,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Rudy Gobert,player_points_rebounds_assists,24.5,LESS,0.528,24.5,0.472,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Donovan Mitchell,player_points,22.5,MORE,0.528,22.5,0.528,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Immanuel Quickley,player_points,20.5,LESS,0.528,20.5,0.472,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jalen Green,player_points,14.5,MORE,0.528,14.5,0.528,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,James Harden,player_threes,2.5,LESS,0.528,2.5,0.472,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Donovan Mitchell,player_threes,2.5,MORE,0.527,2.5,0.527,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Michael Porter Jr.,player_points,18.5,LESS,0.526,18.5,0.474,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Yaxel Lendeborg,player_points,19.5,LESS,0.523,19.5,0.477,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jahmyr Gibbs,player_rush_attempts,20.5,LESS,0.522,20.5,0.478,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,R.J. Barrett,player_points_rebounds_assists,32.5,MORE,0.522,32.5,0.522,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Ayo Dosunmu,player_points,18.5,LESS,0.519,18.5,0.481,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Brandin Podziemski,player_points_rebounds_assists,27.5,MORE,0.519,27.5,0.519,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Christian Braun,player_points_rebounds_assists,16.5,LESS,0.519,16.5,0.481,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Neemias Queta,player_points,11.5,LESS,0.518,11.5,0.482,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jayson Tatum,player_points,27.5,LESS,0.517,27.5,0.483,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,R.J. Barrett,player_points,22.5,LESS,0.517,22.5,0.483,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jayson Tatum,player_points_rebounds_assists,41.5,MORE,0.517,41.5,0.517,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Collin Murray-Boyles,player_assists,2.5,MORE,0.517,2.5,0.517,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,J.J. McCarthy,player_pass_yds,224.5,MORE,0.516,223.5,0.524,2,fit from 223.5 (sd 53.6),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Sam LaPorta,player_reception_yds,42.5,LESS,0.516,41.5,0.5,1,fit from 41.5 (sd 25.7),-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Devin Booker,player_points,29.5,LESS,0.515,29.5,0.485,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Jamal Murray,player_points_rebounds_assists,35.5,MORE,0.514,35.5,0.514,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Paul George,player_points_rebounds_assists,26.5,MORE,0.514,26.5,0.514,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Derrick White,player_points_rebounds_assists,23.5,MORE,0.514,23.5,0.514,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Brandon Williams,player_points_rebounds_assists,17.5,LESS,0.514,17.5,0.486,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Derik Queen,player_points_rebounds_assists,16.5,LESS,0.514,16.5,0.486,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jeremiah Fears,player_points_rebounds_assists,23.5,LESS,0.514,23.5,0.486,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Malik Nabers,player_reception_yds,73.5,MORE,0.514,74.5,0.505,2,fit from 74.5 (sd 46.2),-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Yves Missi,player_rebounds,5.5,MORE,0.513,5.5,0.513,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,James Harden,player_points,17.5,LESS,0.513,17.5,0.487,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Yaxel Lendeborg,player_threes,1.5,LESS,0.512,1.5,0.488,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Sam Hauser,player_threes,1.5,LESS,0.511,1.5,0.489,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Nikola Jokic,player_points,24.5,MORE,0.511,24.5,0.511,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Paul George,player_points,18.5,MORE,0.51,18.5,0.51,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Payton Pritchard,player_points_rebounds_assists,21.5,MORE,0.51,21.5,0.51,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jameson Williams,player_reception_yds,64.5,LESS,0.51,63.5,0.5,1,fit from 63.5 (sd 39.4),-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Peyton Watson,player_points,9.5,MORE,0.509,10.5,0.456,2,fit from 10.5 (sd 7.5),-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Gui Santos,player_rebounds,4.5,LESS,0.508,4.5,0.492,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jahmyr Gibbs,player_reception_yds,36.5,LESS,0.507,35.5,0.511,2,fit from 35.5 (sd 22.0),-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Jaden McDaniels,player_points_rebounds_assists,27.5,MORE,0.507,27.5,0.507,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Jamal Murray,player_points,25.5,MORE,0.507,26.5,0.468,2,fit from 26.5 (sd 10.2),-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Collin Murray-Boyles,player_points,14.5,LESS,0.507,14.5,0.493,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jahmyr Gibbs,player_rush_yds,104.5,LESS,0.507,103.5,0.5,2,fit from 103.5 (sd 56.9),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Amon-Ra St. Brown,player_reception_yds,67.5,LESS,0.506,67.5,0.494,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Michael Porter Jr.,player_points_rebounds_assists,26.5,MORE,0.506,26.5,0.506,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Ja'Kobe Walter,player_points,11.5,LESS,0.506,11.5,0.494,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Yaxel Lendeborg,player_points_rebounds_assists,31.5,MORE,0.504,31.5,0.504,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Michael Porter Jr.,player_threes,2.5,LESS,0.504,2.5,0.496,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Gui Santos,player_points_rebounds_assists,18.5,LESS,0.504,18.5,0.496,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Brandin Podziemski,player_threes,2.5,LESS,0.503,2.5,0.497,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jalen Green,player_threes,1.5,LESS,0.503,1.5,0.497,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Miles Bridges,player_points,17.5,LESS,0.502,17.5,0.498,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Zion Williamson,player_points_rebounds_assists,30.5,MORE,0.501,30.5,0.501,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jayson Tatum,player_rebounds,7.5,LESS,0.501,7.5,0.499,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,LaMelo Ball,player_points_rebounds_assists,33.5,LESS,0.5,33.5,0.5,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Dejounte Murray,player_points,12.5,LESS,0.5,12.5,0.5,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jared Goff,player_pass_yds,257.5,MORE,0.5,257.5,0.5,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Dejounte Murray,player_points,12.5,MORE,0.5,12.5,0.5,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Dejounte Murray,player_points_rebounds_assists,20.5,MORE,0.5,20.5,0.5,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Collin Gillespie,player_points_rebounds_assists,18.5,LESS,0.5,18.5,0.5,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Collin Gillespie,player_points_rebounds_assists,18.5,MORE,0.5,18.5,0.5,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,LaMelo Ball,player_points_rebounds_assists,33.5,MORE,0.5,33.5,0.5,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Dejounte Murray,player_points_rebounds_assists,20.5,LESS,0.5,20.5,0.5,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Immanuel Quickley,player_points_rebounds_assists,31.5,LESS,0.5,31.5,0.5,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jared Goff,player_pass_yds,257.5,LESS,0.5,257.5,0.5,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Immanuel Quickley,player_points_rebounds_assists,31.5,MORE,0.5,31.5,0.5,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Isaiah Likely,player_reception_yds,52.5,MORE,0.5,52.5,0.5,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Isaiah Likely,player_reception_yds,52.5,LESS,0.5,52.5,0.5,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jalen Green,player_points_rebounds_assists,21.5,LESS,0.5,21.5,0.5,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jalen Green,player_points_rebounds_assists,21.5,MORE,0.5,21.5,0.5,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Malachi Fields,player_reception_yds,37.5,MORE,0.5,37.5,0.5,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Malachi Fields,player_reception_yds,37.5,LESS,0.5,37.5,0.5,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Cam Skattebo,player_rush_yds,44.5,MORE,0.5,44.5,0.5,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Cam Skattebo,player_rush_yds,44.5,LESS,0.5,44.5,0.5,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Zion Williamson,player_points_rebounds_assists,30.5,LESS,0.499,30.5,0.501,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jayson Tatum,player_rebounds,7.5,MORE,0.499,7.5,0.499,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Miles Bridges,player_points,17.5,MORE,0.498,17.5,0.498,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Brandin Podziemski,player_threes,2.5,MORE,0.497,2.5,0.497,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jalen Green,player_threes,1.5,MORE,0.497,1.5,0.497,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Gui Santos,player_points_rebounds_assists,18.5,MORE,0.496,18.5,0.496,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Michael Porter Jr.,player_threes,2.5,MORE,0.496,2.5,0.496,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Yaxel Lendeborg,player_points_rebounds_assists,31.5,LESS,0.496,31.5,0.504,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Amon-Ra St. Brown,player_reception_yds,67.5,MORE,0.494,67.5,0.494,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Michael Porter Jr.,player_points_rebounds_assists,26.5,LESS,0.494,26.5,0.506,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Ja'Kobe Walter,player_points,11.5,MORE,0.494,11.5,0.494,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jahmyr Gibbs,player_reception_yds,36.5,MORE,0.493,35.5,0.511,2,fit from 35.5 (sd 22.0),-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Collin Murray-Boyles,player_points,14.5,MORE,0.493,14.5,0.493,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Jamal Murray,player_points,25.5,LESS,0.493,26.5,0.468,2,fit from 26.5 (sd 10.2),-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Jaden McDaniels,player_points_rebounds_assists,27.5,LESS,0.493,27.5,0.507,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jahmyr Gibbs,player_rush_yds,104.5,MORE,0.493,103.5,0.5,2,fit from 103.5 (sd 56.9),-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Gui Santos,player_rebounds,4.5,MORE,0.492,4.5,0.492,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Peyton Watson,player_points,9.5,LESS,0.491,10.5,0.456,2,fit from 10.5 (sd 7.5),-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Paul George,player_points,18.5,LESS,0.49,18.5,0.51,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Payton Pritchard,player_points_rebounds_assists,21.5,LESS,0.49,21.5,0.51,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jameson Williams,player_reception_yds,64.5,MORE,0.49,63.5,0.5,1,fit from 63.5 (sd 39.4),-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Nikola Jokic,player_points,24.5,LESS,0.489,24.5,0.511,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Sam Hauser,player_threes,1.5,MORE,0.489,1.5,0.489,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Yaxel Lendeborg,player_threes,1.5,MORE,0.488,1.5,0.488,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,James Harden,player_points,17.5,MORE,0.487,17.5,0.487,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Yves Missi,player_rebounds,5.5,LESS,0.487,5.5,0.513,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Brandon Williams,player_points_rebounds_assists,17.5,MORE,0.486,17.5,0.486,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Jamal Murray,player_points_rebounds_assists,35.5,LESS,0.486,35.5,0.514,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jeremiah Fears,player_points_rebounds_assists,23.5,MORE,0.486,23.5,0.486,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Malik Nabers,player_reception_yds,73.5,LESS,0.486,74.5,0.505,2,fit from 74.5 (sd 46.2),-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Paul George,player_points_rebounds_assists,26.5,LESS,0.486,26.5,0.514,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Derik Queen,player_points_rebounds_assists,16.5,MORE,0.486,16.5,0.486,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Derrick White,player_points_rebounds_assists,23.5,LESS,0.486,23.5,0.514,1,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Devin Booker,player_points,29.5,MORE,0.485,29.5,0.485,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Sam LaPorta,player_reception_yds,42.5,MORE,0.484,41.5,0.5,1,fit from 41.5 (sd 25.7),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,J.J. McCarthy,player_pass_yds,224.5,LESS,0.484,223.5,0.524,2,fit from 223.5 (sd 53.6),-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jayson Tatum,player_points_rebounds_assists,41.5,LESS,0.483,41.5,0.517,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jayson Tatum,player_points,27.5,MORE,0.483,27.5,0.483,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,R.J. Barrett,player_points,22.5,MORE,0.483,22.5,0.483,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Collin Murray-Boyles,player_assists,2.5,LESS,0.483,2.5,0.517,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Neemias Queta,player_points,11.5,MORE,0.482,11.5,0.482,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Brandin Podziemski,player_points_rebounds_assists,27.5,LESS,0.481,27.5,0.519,1,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Ayo Dosunmu,player_points,18.5,MORE,0.481,18.5,0.481,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Christian Braun,player_points_rebounds_assists,16.5,MORE,0.481,16.5,0.481,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jahmyr Gibbs,player_rush_attempts,20.5,MORE,0.478,20.5,0.478,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,R.J. Barrett,player_points_rebounds_assists,32.5,LESS,0.478,32.5,0.522,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Yaxel Lendeborg,player_points,19.5,MORE,0.477,19.5,0.477,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Michael Porter Jr.,player_points,18.5,MORE,0.474,18.5,0.474,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Donovan Mitchell,player_threes,2.5,LESS,0.473,2.5,0.527,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Immanuel Quickley,player_points,20.5,MORE,0.472,20.5,0.472,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Rudy Gobert,player_points_rebounds_assists,24.5,MORE,0.472,24.5,0.472,1,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jalen Green,player_points,14.5,LESS,0.472,14.5,0.528,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,James Harden,player_threes,2.5,MORE,0.472,2.5,0.472,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Miles Bridges,player_assists,2.5,MORE,0.472,2.5,0.472,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Donovan Mitchell,player_points,22.5,LESS,0.472,22.5,0.528,1,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Jarrett Allen,player_rebounds,7.5,LESS,0.471,7.5,0.529,2,same line,-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Collin Gillespie,player_points,10.5,LESS,0.47,10.5,0.53,2,same line,-137.0,1.0
+nba,New Orleans Pelicans@Toronto Raptors,2026-12-28T19:40-05:00,Jeremiah Fears,player_points,14.5,MORE,0.47,14.5,0.47,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,LaMelo Ball,player_points,21.5,MORE,0.469,20.5,0.524,1,fit from 20.5 (sd 7.2),-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Rudy Gobert,player_rebounds,10.5,LESS,0.468,10.5,0.532,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Tyrone Tracy Jr.,player_rush_yds,23.5,MORE,0.468,22.5,0.5,2,fit from 22.5 (sd 12.4),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Tyrone Tracy Jr.,player_reception_yds,8.5,MORE,0.464,7.5,0.55,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nba,Golden State Warriors@Phoenix Suns,2026-12-28T21:10-05:00,Jordan Goodwin,player_threes,1.5,LESS,0.462,1.5,0.538,2,same line,-137.0,1.0
+nba,Minnesota Timberwolves@Denver Nuggets,2026-12-28T22:40-05:00,Cameron Johnson,player_points,11.5,MORE,0.46,11.5,0.46,2,same line,-137.0,1.0
+nba,Cleveland Cavaliers@Boston Celtics,2026-12-28T20:10-05:00,Mitchell Robinson,player_rebounds,6.5,LESS,0.459,6.5,0.541,2,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Cam Skattebo,player_rush_attempts,12.5,LESS,0.457,12.5,0.543,1,same line,-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,J.J. McCarthy,player_rush_yds,13.5,MORE,0.446,12.5,0.504,1,fit from 12.5 (sd 6.9),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Cam Skattebo,player_reception_yds,8.5,MORE,0.415,7.5,0.5,1,fit from 7.5 (sd 4.7),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jalin Hyatt,player_reception_yds,3.5,LESS,0.383,4.5,0.476,1,fit from 4.5 (sd 2.8),-137.0,1.0
+nfl,New York Giants@Detroit Lions,2026-12-28T20:15-05:00,Jared Goff,player_rush_yds,3.5,MORE,0.238,2.5,0.505,2,fit from 2.5 (sd 1.4),-137.0,1.0
