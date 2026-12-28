@@ -173,3 +173,10 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 1055,1045,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.5144,0.5009,-2.62,41.0
 1056,1046,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.4829,0.4848,0.39,41.0
 1057,1047,2026-12-26,NBA,bet,sgpx leg,1,1,DraftKings,0.0,win,0.5493,0.568,3.4,5.0
+1058,1048,2026-12-27,NFL,paper,parlay leg,1,1,DraftKings,0.0,,0.4406,0.4417,0.25,16.0
+1060,1050,2026-12-27,NFL,paper,parlay (boost >= 25% only),2,1,DraftKings,0.0,,,,,
+1066,1056,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.6557,0.6572,0.23,129.0
+1069,1059,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5929,0.5852,-1.29,-0.0
+1070,1060,2026-12-27,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5616,0.5641,0.44,60.0
+1071,1061,2026-12-27,NBA,paper,parlay (boost >= 25% only),3,3,DraftKings,0.0,,0.219,0.2169,-0.96,-0.0
+1072,1062,2026-12-27,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,,0.333,0.3301,-0.86,-0.0
