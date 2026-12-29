@@ -10,7 +10,7 @@ def roi(x, cut, boost, lo=.45, hi=.60):
     R = []
     for sd in (1, -1):
         c = np.where(sd > 0, x.mid, 1 - x.mid) + cut / 2; w = np.where(sd > 0, x.yes, 1 - x.yes); ok = (c >= lo) & (c < hi)
-        R.append(pd.DataFrame(dict(day=x.day[ok], r=np.where(w == 1, ((1 - c) * (1 + boost) - FEE) / (c + FEE), -1.0)[ok])))
+        R.append(pd.DataFrame(dict(day=x.day[ok], r=np.where(w == 1, ((1 - c - FEE) * (1 + boost)) / (c + FEE), -1.0)[ok])))
     return pd.concat(R)
 def rng(d, n=3000):
     g = d.groupby("day").r.agg(["sum", "size"]).values

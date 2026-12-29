@@ -30,7 +30,7 @@ def load(series, asset, lefts):
 def roi(x, side, boost=0.0):
     """side: +1 buy yes, -1 buy no. Returns profit per $1 risked at DK-like cost."""
     c = np.where(side > 0, x.mid, 1 - x.mid) + CUT; cost = c + FEE; win = np.where(side > 0, x.yes, 1 - x.yes)
-    ok = cost < 0.99; return pd.Series(np.where(win == 1, ((1 - c) * (1 + boost) - FEE) / cost, -1.0), x.index)[ok]
+    ok = cost < 0.99; return pd.Series(np.where(win == 1, ((1 - c - FEE) * (1 + boost)) / cost, -1.0), x.index)[ok]
 
 def rng(r, day, n=4000):
     g = pd.DataFrame(dict(r=r, d=day.loc[r.index])).groupby("d").r.agg(["sum", "size"]).values

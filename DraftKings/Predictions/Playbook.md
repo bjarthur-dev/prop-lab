@@ -3,7 +3,7 @@ description: DraftKings Predictions (crypto and other event contracts) rules and
 ---
 # Predictions playbook
 
-**Separate wallet from Sportsbook and Pick6.** $0.21 on 12/28/2026. Size only from this wallet and never move the main balance here to chase.
+**Separate wallet from Sportsbook and Pick6.** See `Record/predictions_anchors.csv`. User decision 12/28: size from the total bankroll (half Kelly, about 3%), counting this wallet as part of it. Never refill to chase a loss.
 
 ## What we know (researched 12/28)
 - **Fee: about 2 cents per contract from 20c to 96c, 1 cent or less outside that,** charged on top of the price shown and not listed on the ticket (published schedule plus a reviewer's test trade: 81% shown, 83c charged). Holding to the end costs nothing more; selling early pays the fee again plus the spread.
@@ -35,7 +35,7 @@ Updated 12/28 evening after splitting results by coin, time frame, time left and
 3. Each market has up to 15 targets: swipe to the one nearest the live price, where both sides are close to 50.
 4. `python engine/predictions_boost.py --yes A --no B --boost 0.30 --max 25 --bank WALLET --label "BTC 1h" --log` must show +5% or better (2c fee included).
 5. Compare with Kalshi: `predictions` workflow, job `board` (all coins, next 30 hours) or `compare`. Skip if DK is 4+ points worse. If both sides fit, take the one Kalshi says is cheaper; otherwise it doesn't matter.
-6. Send the ticket before confirming. Not yet confirmed on a real ticket: the 2c fee, and whether a boosted trade may close after the boost expires.
+6. Send the ticket before confirming. Confirmed on a real ticket 12/28 (11 at 44c, bought $5.06, pays $12.78): fee is 2c per contract and included in Bought; the boost multiplies profit after the fee; the slip accepted a contract that closes after the boost expires; DK sells whole contracts.
 
 A single trade is still about a coin flip; the edge is an average over many boosts.
 

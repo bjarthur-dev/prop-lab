@@ -17,7 +17,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 def price(c, p, boost, fee):
-    cost = c + fee; win = (1 - c) * (1 + boost) - fee     # per contract: risk cost, profit if right
+    cost = c + fee; win = (1 - c - fee) * (1 + boost)     # DK boosts profit AFTER the fee (real ticket 12/28: 11 at 44c, $5.06 pays $12.78)
     ev = (p * win - (1 - p) * cost) / cost; b = win / cost
     return ev, b, max(0.0, (p * b - (1 - p)) / b) if b > 0 else 0.0
 
