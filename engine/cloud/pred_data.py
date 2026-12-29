@@ -6,6 +6,7 @@
                                                            Kalshi quote at that minute -> data/predictions/compare.csv
 Kalshi's crypto contracts settle on the average of the last 60 seconds of the CF Benchmarks index, same as DKeX.
 """
+from concurrent.futures import ThreadPoolExecutor
 import argparse, csv, gzip, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 import pandas as pd
@@ -71,16 +72,18 @@ def history(days):
                 for c, L in by.items():
                     s0 = px.get(ts(c) - 3600)
                     if s0: ms += sorted(L, key=lambda m: abs(num(m["floor_strike"]) - s0))[:near]
-            for m in ms:
+            def one(m):
                 c = ts(m["close_time"])
-                try: q = candles(series, m["ticker"], c - mins * 60, c)
-                except RuntimeError as e:
-                    bad += 1
-                    if bad < 4: print("skip", e)
-                    if bad > 200: raise
-                    continue
-                M.append((day, m["ticker"], c, num(m["floor_strike"]), int(m["result"] == "yes"), num(m.get("expiration_value")), num(m.get("volume_fp"))))
-                Q += [(m["ticker"], t, b, a, v) for t, b, a, v in q]; time.sleep(0.03)
+                try: return m, c, candles(series, m["ticker"], c - mins * 60, c)
+                except RuntimeError as e: return m, c, str(e)
+            with ThreadPoolExecutor(6) as ex:
+                for m, c, q in ex.map(one, ms):
+                    if isinstance(q, str):
+                        bad += 1
+                        if bad < 4: print("skip", q)
+                        continue
+                    M.append((day, m["ticker"], c, num(m["floor_strike"]), int(m["result"] == "yes"), num(m.get("expiration_value")), num(m.get("volume_fp"))))
+                    Q += [(m["ticker"], t, b, a, v) for t, b, a, v in q]
             print(series, day, len(ms), flush=True)
             if len(M) > 300 or d + 86400 >= end:
                 om = pd.concat([om, pd.DataFrame(M, columns=["day", "ticker", "close", "strike", "yes", "final", "volume"])]); oq = pd.concat([oq, pd.DataFrame(Q, columns=["ticker", "t", "bid", "ask", "vol"])])
