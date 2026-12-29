@@ -1,9 +1,11 @@
 # Public prediction-market prices (Kalshi, Polymarket) + spot Bitcoin/Ethereum, read-only, no keys, never trades.
 name: predictions
 on:
+  schedule:
+    - cron: "40 10 * * 1"   # Monday mornings: add the past week (Kalshi only keeps recent history public)
   workflow_dispatch:
     inputs:
-      job: { description: "explore | history | compare", required: false, default: "compare" }
+      job: { description: "explore | history | compare | events", required: false, default: "compare" }
       args: { description: "extra arguments", required: false, default: "" }
 permissions: { contents: write }
 concurrency: { group: predictions, cancel-in-progress: false }
@@ -17,9 +19,9 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install pandas==2.2.3 numpy==2.1.3
       - name: Run
-        env: { JOB: "${{ inputs.job || 'compare' }}", ARGS: "${{ inputs.args }}" }
+        env: { JOB: "${{ inputs.job || 'history' }}", ARGS: "${{ inputs.args }}" }
         run: |
-          case "$JOB" in explore) python engine/cloud/pred_explore.py;; history|compare) python engine/cloud/pred_data.py "$JOB" $ARGS;; *) echo "unknown job"; exit 1;; esac
+          case "$JOB" in explore) python engine/cloud/pred_explore.py;; history|compare|events) python engine/cloud/pred_data.py "$JOB" $ARGS;; *) echo "unknown job"; exit 1;; esac
       - name: Commit
         if: always()
         env: { COMMIT_MSG: "bot: prediction-market data" }

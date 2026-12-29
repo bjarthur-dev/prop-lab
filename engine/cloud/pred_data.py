@@ -111,7 +111,37 @@ def history(days):
             om = pd.concat([om, pd.DataFrame(M, columns=["day", "ticker", "close", "strike", "yes", "final", "volume"])]); oq = pd.concat([oq, pd.DataFrame(Q, columns=["ticker", "t", "bid", "ask", "vol"])]); om.to_csv(fm, index=False); oq.to_csv(fq, index=False)
         print("==", series, "markets", len(om), "quotes", len(oq), "skipped", bad, flush=True)
 
-def compare(): print("compare: built after the backtest")
+def compare(o):
+    """What Kalshi said for the same coin, close time and target, at the minute of the DK screenshot. Reads the ladder and interpolates."""
+    from statistics import NormalDist
+    from zoneinfo import ZoneInfo
+    N = NormalDist(); et = lambda x: int(datetime.fromisoformat(x).replace(tzinfo=ZoneInfo("America/New_York")).timestamp())
+    c = et(o.close); at = et(o.at) if o.at else int(time.time()); at = min(at, int(time.time())) // 60 * 60
+    ev = f"KX{o.asset}D-" + datetime.fromtimestamp(c, ZoneInfo("America/New_York")).strftime("%y%b%d%H").upper()
+    ms = [m for m in get(K + "/markets", event_ticker=ev, limit=1000).get("markets") or [] if num(m.get("floor_strike"))]
+    ms = sorted(sorted(ms, key=lambda m: abs(num(m["floor_strike"]) - o.target))[:4], key=lambda m: num(m["floor_strike"])); L = [f"{o.asset} above {o.target} at {o.close} ET, as of {o.at or 'now'} ({ev}, {len(ms)} strikes)"]; pts = []
+    for m in ms:
+        q = [x for x in candles(f"KX{o.asset}D", m["ticker"], at - 300, at + 60) if x[1] is not None and x[2] is not None]
+        if q: x = min(q, key=lambda x: abs(x[0] - at)); k = num(m["floor_strike"]); pts.append((k, (x[1] + x[2]) / 2)); L.append(f"  Kalshi {k:.0f}: {100*x[1]:.0f}/{100*x[2]:.0f}")
+    lo = [p for p in pts if p[0] <= o.target]; hi = [p for p in pts if p[0] > o.target]
+    if lo and hi and all(0.01 < p[1] < 0.99 for p in (lo[-1], hi[0])):
+        (a, pa), (b, pb) = lo[-1], hi[0]; z = N.inv_cdf(pa) + (o.target - a) / (b - a) * (N.inv_cdf(pb) - N.inv_cdf(pa)); L.append(f"  KALSHI FAIR ABOVE = {N.cdf(z):.1%}")
+    else: L.append("  no Kalshi strikes on both sides of the target: cannot compare")
+    t = "\n".join(L); print(t); open("data/predictions/compare.txt", "a").write(t + "\n")
+
+def events(words):
+    """Slow markets (Oscars etc.): Kalshi and Polymarket prices side by side -> data/predictions/events.txt"""
+    L = [f"as of {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC"]
+    for st in ("KXOSCARPIC", "KXOSCARACTO"):
+        for m in sorted(get(K + "/markets", series_ticker=st, status="open", limit=200).get("markets") or [], key=lambda m: -(num(m.get("yes_ask_dollars")) or 0) if num(m.get("yes_bid_dollars")) else 0)[:9]:
+            L.append(f"Kalshi {st} | {m.get('yes_sub_title')} | bid {m.get('yes_bid_dollars')} ask {m.get('yes_ask_dollars')} | volume {m.get('volume_fp')}")
+    for w in ("oscars 2027 best picture winner", "oscars 2027 best actor winner"):
+        for e in (get("https://gamma-api.polymarket.com/public-search", q=w).get("events") or [])[:2]:
+            if e.get("closed"): continue
+            for m in sorted(e.get("markets") or [], key=lambda m: -(num(m.get("bestBid")) or 0))[:7]: L.append(f"Poly {e.get('title')} | {m.get('groupItemTitle')} | bid {m.get('bestBid')} ask {m.get('bestAsk')} | volume {str(m.get('volume'))[:9]}")
+    t = "\n".join(L); print(t); open("data/predictions/events.txt", "w").write(t)
+
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("job", choices=["history", "compare"]); a.add_argument("--days", type=int, default=38); o = a.parse_args()
-    history(o.days) if o.job == "history" else compare()
+    a = argparse.ArgumentParser(); a.add_argument("job", choices=["history", "compare", "events"]); a.add_argument("--days", type=int, default=38)
+    a.add_argument("--asset", default="BTC"); a.add_argument("--close"); a.add_argument("--target", type=float); a.add_argument("--at"); o = a.parse_args()
+    history(o.days) if o.job == "history" else events(None) if o.job == "events" else compare(o)
