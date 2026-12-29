@@ -49,9 +49,11 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 
 | file | what it is |
 |---|---|
+| `Record/Predictions Study.md` | Predictions study (crypto) |
 | `Record/predictions.csv` |  |
 | `Record/predictions_anchors.csv` |  |
 | `engine/predictions_boost.py` | DraftKings Predictions: price a two-sided contract (crypto, sports, anything) with or without a profit boost. |
+| `engine/study_predictions.py` | Can anything beat crypto prediction prices? Backtest on settled Kalshi contracts (same 60-second settlement as DraftKings). |
 
 ## Shared
 
@@ -141,6 +143,8 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/cloud/nba_injuries.py` | Official NBA injury report -> data/injuries/nba/<date>/<HHMM>.csv + alerts for open bet legs. |
 | `engine/cloud/nhl_box.py` | NHL box scores from the official NHL web API (api-web.nhle.com). Prints skater/goalie lines; changes nothing. |
 | `engine/cloud/odds_snapshot.py` | Prop-odds snapshots from The Odds API (the-odds-api.com; NOT theoddsapi.com). Runs in GitHub Actions. |
+| `engine/cloud/pred_data.py` | Public prediction-market data (read-only, no keys, never trades). Runs in GitHub Actions (predictions.yml). |
+| `engine/cloud/pred_explore.py` | One-off look at what public prediction-market data is available (read-only, no keys). Writes data/predictions/explore.txt. |
 | `engine/cloud/results.py` | Cloud results puller (runs in GitHub Actions; laptop not needed). |
 | `engine/clv_study.py` |  |
 | `engine/clv_tickets.py` | Leg-level closing-line value for every logged bet (singles, parlays, SGP/SGPx, Pick6). |
@@ -208,9 +212,9 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | Record/ daily reviews | 67 |
 | Inbox/Claude/ (daily boards, scout notes) | 72 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,331 |
+| data/odds/ (every odds snapshot) | 2,333 |
 | data/box/ (official box scores) | 130 |
 | data/shadow/ (graded study data) | 146 |
-| data/injuries/ (official reports) | 361 |
+| data/injuries/ (official reports) | 363 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 4 |
-| data/predictions/ (quotes) | 1 |
+| data/predictions/ (quotes) | 4 |

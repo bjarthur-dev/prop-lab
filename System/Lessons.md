@@ -365,3 +365,5 @@ Rules from this (they override earlier notes where they conflict):
 - **Double count fixed 12/28:** a $39.22 bonus-bet win (12/16) was also sitting on a Pick6 row (#786, id collision). Pick6 is $35.72 lower than earlier reports said. Notes are on rows 784 to 786.
 - **Hot streaks don't raise the odds:** the calibration report wanted to scale Pick6 chances up 1.5x after 12/26. Slips that share a player count as one night now.
 - **Correction 12/28, Predictions:** the first boost numbers left out the fee. With it, the 42c side is about +8% (not +13%) and the 17c side at most +17% (not +24%).
+- **Predictions tested 12/28 on 10,439 settled contracts:** nothing beats crypto prices without a boost (0 of 16 tests). Claude's first boost rule (take the 25 to 45c side) was wrong; the 45 to 75c side is where a boost pays. See `Record/Predictions Study.md`.
+- **A first run of that study covered only 3 days because of a download bug** and made favorites look profitable. Always check the date range before believing a result.

@@ -13,23 +13,27 @@ description: DraftKings Predictions (crypto and other event contracts) rules and
 - DK gives a quote you accept, so we are always on the losing side of that split unless a boost pays for it.
 - Indiana: no sports contracts as of 11/2026. Crypto shows in the user's app.
 
-## The only bet: a boost that beats the fee
-1. `python engine/predictions_boost.py --yes 62 --no 42 --boost 0.30 --max 25 --bank WALLET --label "BTC 1h" --spot S --target T --secs LEFT --log` (fee is included automatically).
-2. Take the side priced **25c to 45c**. Under 20c the math looks better but those contracts underperform.
-3. Pass under +5% EV. With a 30% boost that means the two prices adding to about 104 or less.
-4. 15+ minutes left. No view on direction; it doesn't matter which side.
-5. Send the ticket before confirming: cost, payout, boost on. Fair chance x boosted payout must be at least 1.05 x cost.
+## Tested 12/28 on real results ([[Predictions Study]])
+10,439 settled Kalshi Bitcoin and Ethereum contracts, 38 days, same 60-second settlement as DraftKings, priced at what DK would charge. Rules were written before the results.
+- **Market prices were accurate:** things priced 50 to 60% happened 54.8% of the time against 54.8% expected.
+- **0 of 16 no-boost tests made money.** Favorites came closest (-2%). Long shots lost 36 to 38%, following the last 5 minutes 6 to 10%, our own volatility model 19 to 25%.
+- **Boosts work only in the middle.** A 30% boost on the side priced 45 to 75c made about +4% to +7%. Under 45c it was about +2 to +3% at best, and under 30c it lost.
 
-| 30% boost, after fee | 25c | 30c | 40c | 50c | 60c | 70c |
-|---|---|---|---|---|---|---|
-| prices add to 102 | +11% | +11% | +10% | +8% | +6% | +4% |
-| prices add to 104 | +9% | +9% | +8% | +6% | +4% | +2% |
+## The one bet: a 30%+ boost on the side priced 45c to 75c
+1. `python engine/predictions_boost.py --yes A --no B --boost 0.30 --max 25 --bank WALLET --label "BTC 1h" --log` (fee included).
+2. The two prices must add to 104 or less. 25% boosts are only about +3 to +4%: pass unless they add to 102 or less.
+3. Check against Kalshi: run the `predictions` workflow, job `compare`, args `--asset BTC --close 2026-12-28T18:00 --target 48624.55` (add `--at` for a past minute). Skip if DK's price is 4+ points worse than Kalshi's fair.
+4. 15+ minutes left. Direction doesn't matter; if both sides fit, take the one Kalshi says is cheaper.
+5. Send the ticket before confirming.
 
-## No boost
-No trade. At 42c you need to be right 44% of the time on something the market calls 40%.
+A 50% boost is worth about +11% to +16% in that range. Small samples of five weeks; recheck monthly.
 
-## What could prove an edge without a boost
-Compare DK's price with Kalshi and Polymarket on the same contract at the same second, the way we compare DK props with other books. Needs a data collector (proposed 12/28, waiting on the user's OK). Rule: paper only until 200+ graded contracts beat the price after fees.
+## Oscars, S&P, gold
+- Oscars: compare with Kalshi and Polymarket (workflow job `events`). On 12/28 nothing was cheap on DK: The Odyssey 59 vs 54, You Can See Everything 44 vs 36, John Malkovich 67 vs 57. DK's "Yes" on favorites runs 5 to 10 points high.
+- S&P and gold: DK uses futures prices at set hours and we have no matching free source. No bets.
+
+## Automatic
+Every Monday the workflow adds the past week of contracts, then re-run `engine/study_predictions.py`.
 
 ## Logging
 Trades go in `Record/predictions.csv`, wallet balances in `Record/predictions_anchors.csv`, prices in `data/predictions/quotes.csv`.

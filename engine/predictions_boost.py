@@ -44,7 +44,7 @@ def main():
     for nm, c in (("YES/ABOVE", y), ("NO/BELOW", n)):
         fee = std_fee(c) if o.fee is None else o.fee
         p = c / tot; e0, _, _ = price(c, p, 0, fee); e, b, k = price(c, p, o.boost, fee); st = min(o.max, k / 2 * o.bank)
-        print(f"  {nm:9} {100*c:.0f}c +{100*fee:.1f}c fee, fair {p:.1%} | EV no boost {e0:+.1%} | EV with {o.boost:.0%} boost {e:+.1%} | half Kelly ${st:.2f}{'' if e >= 0.05 else '  PASS (<+5%)'}")
+        print(f"  {nm:9} {100*c:.0f}c +{100*fee:.1f}c fee, fair {p:.1%} | EV no boost {e0:+.1%} | EV with {o.boost:.0%} boost {e:+.1%} | half Kelly ${st:.2f}{'' if e >= 0.05 else '  PASS (<+5%)'}{'  PASS: under 45c lost value in the 38-day test, even boosted' if o.boost and c < 0.45 else ''}{'  <- tested range' if o.boost >= 0.30 and 0.45 <= c <= 0.75 else ''}")
     if o.spot and o.target and o.secs:
         v = implied_vol(y / tot, o.spot, o.target, o.secs); print(f"  Price assumes Bitcoin volatility of {v:.1%} a year" if v else "  Volatility check not possible this close to the target")
     if o.boost == 0: print("  No boost = no bet. We have no model that beats this price.")
