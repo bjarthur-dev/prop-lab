@@ -1,0 +1,6 @@
+{"promo": {"kind": "sgp_boost", "min_legs": 3, "min_odds": 100, "max_stake": 10, "sport": "NBA"}, "cash": 121.63,
+ "slips": [{"type": "SGPx", "stake": 2.0, "odds": 355,
+  "legs": [
+   {"player": "Aaron Gordon", "team": "LAC", "game": "LAC@IND", "stat": "threes", "line": 1.5, "side": "under", "odds": -181, "mult": 1.0, "p": 0.646, "promo": false, "sport": "NBA"},
+   {"player": "Keaton Wagler", "team": "LAC", "game": "LAC@IND", "stat": "rebounds", "line": 4.5, "side": "under", "odds": -135, "mult": 1.0, "p": 0.555, "promo": false, "sport": "NBA"},
+   {"player": "Dylan Harper", "team": "SAS", "game": "SAS@MEM", "stat": "rebounds", "line": 5.5, "side": "under", "odds": -146, "mult": 1.0, "p": 0.595, "promo": false, "sport": "NBA"}]}]}
