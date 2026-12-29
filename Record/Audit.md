@@ -1,10 +1,10 @@
 # Audit (real money)
 
-Updated 2026-12-28 18:16 ET. Built by engine/audit.py.
+Updated 2026-12-29 08:19 ET. Built by engine/audit.py.
 
-- Settled bets: **265**, staked **$1134.88**, profit **$+306.80** (+27%).
-- Without the single biggest win ($105.67): **$+201.13**. That is the number to judge the method by.
-- Open bets: 1.
+- Settled bets: **266**, staked **$1137.25**, profit **$+304.43** (+27%).
+- Without the single biggest win ($105.67): **$+198.76**. That is the number to judge the method by.
+- Open bets: 0.
 
 ## By bet type
 
@@ -26,6 +26,7 @@ Updated 2026-12-28 18:16 ET. Built by engine/audit.py.
 | pick6 2-pick                                |      5 |     5    |     5.8  |      3 |       116 |
 | single + King of the Court token            |      1 |     5    |    -5    |      0 |      -100 |
 | single (King of the Court token)            |      1 |     5    |    -5    |      0 |      -100 |
+| sgpx boost 25%                              |      3 |     3.86 |     1.05 |      1 |        27 |
 | single boosted 30% (Climb the Threes token) |      1 |     3.86 |    -3.86 |      0 |      -100 |
 | single boosted 30% (Clash on the Court)     |      1 |     3.48 |    -3.48 |      0 |      -100 |
 | pick6 promo 3-pick                          |      3 |     3    |    -3    |      0 |      -100 |
@@ -35,7 +36,6 @@ Updated 2026-12-28 18:16 ET. Built by engine/audit.py.
 | single boosted 25%                          |      1 |     2.05 |     4.2  |      1 |       205 |
 | parlay boost 50% (Swishmas)                 |      1 |     1.8  |    -1.8  |      0 |      -100 |
 | single (NBA Cup Final 50% boost)            |      1 |     1.7  |     1.93 |      1 |       114 |
-| sgpx boost 25%                              |      2 |     1.49 |     3.42 |      1 |       230 |
 | SGPx boosted 25%                            |      3 |     1.48 |    -1.48 |      0 |      -100 |
 | SGPx boosted 50% (+1063)                    |      1 |     1.18 |    -1.18 |      0 |      -100 |
 | single boosted 30% (COTC)                   |      1 |     1    |     1.14 |      1 |       114 |
@@ -104,9 +104,10 @@ Updated 2026-12-28 18:16 ET. Built by engine/audit.py.
 | 2026-12-25 |      4 |    22.8  |    12.63 |
 | 2026-12-26 |     16 |    17.73 |    69.38 |
 | 2026-12-27 |      2 |     1.76 |    -1.76 |
+| 2026-12-28 |      1 |     2.37 |    -2.37 |
 
 ## Did our stated hit chances come true?
 
-- 223 bets carried a stated chance. They added up to **62.0 expected wins**; **69 won**.
+- 224 bets carried a stated chance. They added up to **62.1 expected wins**; **69 won**.
 - Chance of doing this badly by luck alone if the numbers were right: **88%**.
 - Under ~10% means the stated chances were too high, not that we were unlucky.

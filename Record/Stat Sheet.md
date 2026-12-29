@@ -6,9 +6,9 @@ tags: [record, stat-sheet]
 
 Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/expenses.csv. DraftKings' own 'Stat Sheet' also counts older play and Predictions; this one is only what we've bet together.
 
-- **Bets:** 257 settled, 80 won (31%).
-- **Staked:** $1041.28. **Profit:** $+294.25 (ROI +28.3%).
-- **Tools paid from winnings:** $60.00. **Net after tools:** $+234.25.
+- **Bets:** 258 settled, 80 won (31%).
+- **Staked:** $1043.65. **Profit:** $+291.88 (ROI +28.0%).
+- **Tools paid from winnings:** $60.00. **Net after tools:** $+231.88.
 - **Bankroll now:** $153.30 (DraftKings).
 
 ### By venue
@@ -16,7 +16,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
 | Pick6 | 110 | 34 | $206.00 | $+105.83 | +51% |
-| Sportsbook | 147 | 46 | $835.28 | $+188.42 | +23% |
+| Sportsbook | 148 | 46 | $837.65 | $+186.05 | +22% |
 
 ### By sport
 
@@ -27,7 +27,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 | CFB | 4 | 3 | $6.33 | $+8.06 | +127% |
 | MMA | 1 | 0 | $3.77 | $-3.77 | -100% |
 | MULTI | 1 | 0 | $10.00 | $-10.00 | -100% |
-| NBA | 153 | 50 | $476.44 | $+246.84 | +52% |
+| NBA | 154 | 50 | $478.81 | $+244.47 | +51% |
 | NBA/NFL | 1 | 0 | $10.00 | $+0.00 | +0% |
 | NCAAB | 13 | 3 | $60.71 | $-46.98 | -77% |
 | NCAAF | 13 | 5 | $67.67 | $+56.70 | +84% |
@@ -69,7 +69,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 | pick6 promo 3-pick | 3 | 0 | $3.00 | $-3.00 | -100% |
 | props parlay boosted 30% | 1 | 0 | $0.79 | $-0.79 | -100% |
 | sgpx | 1 | 1 | $3.00 | $+22.17 | +739% |
-| sgpx boost 25% | 2 | 1 | $1.49 | $+3.42 | +230% |
+| sgpx boost 25% | 3 | 1 | $3.86 | $+1.05 | +27% |
 | single | 43 | 18 | $268.40 | $-18.49 | -7% |
 | single (CFB 50% boost, -149 base) | 1 | 1 | $10.00 | $+10.10 | +101% |
 | single (COTC 30% boost) | 1 | 1 | $1.00 | $+1.19 | +119% |
@@ -88,7 +88,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
-| False | 148 | 46 | $645.16 | $+53.81 | +8% |
+| False | 149 | 46 | $647.53 | $+51.44 | +8% |
 | True | 109 | 34 | $396.12 | $+240.44 | +61% |
 
 ### By month
@@ -97,7 +97,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 |---|---:|---:|---:|---:|---:|
 | 2026-10 | 9 | 4 | $31.00 | $-9.86 | -32% |
 | 2026-11 | 141 | 41 | $869.06 | $+162.15 | +19% |
-| 2026-12 | 107 | 35 | $141.22 | $+141.96 | +101% |
+| 2026-12 | 108 | 35 | $143.59 | $+139.59 | +97% |
 
 ### Biggest wins
 
