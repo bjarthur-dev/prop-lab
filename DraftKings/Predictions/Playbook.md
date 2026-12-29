@@ -39,6 +39,9 @@ Updated 12/28 evening after splitting results by coin, time frame, time left and
 
 A single trade is still about a coin flip; the edge is an average over many boosts.
 
+## Trade match (reward paid win or lose)
+Different from a boost: the reward doesn't depend on winning, so buy the LEAST risky contract. Tested cost without the match (`engine/study_match.py`): 45-55c -6.8%, 65-75c -2.4%, 90-93c -1.9%, 93-96c -2.7%. Use a side priced 88-93c, prices adding to 104 or less, one single trade for the whole amount (only the first counts). Never the exact opposite side of a contract we already hold.
+
 ## Oscars, S&P, gold
 - Oscars: compare with Kalshi and Polymarket (workflow job `events`). On 12/28 nothing was cheap on DK: The Odyssey 59 vs 54, You Can See Everything 44 vs 36, John Malkovich 67 vs 57. DK's "Yes" on favorites runs 5 to 10 points high.
 - S&P and gold: DK uses futures prices at set hours and we have no matching free source. No bets.
