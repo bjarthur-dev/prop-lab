@@ -161,7 +161,7 @@ def board(o):
             L.append(f"{se}: {len(ms)} open")
             for m in sorted(ms, key=lambda m: (m["close_time"], num(m.get("floor_strike")) or 0)):
                 b, a = num(m.get("yes_bid_dollars")), num(m.get("yes_ask_dollars"))
-                if b and a and .28 <= (a + b) / 2 <= .72: L.append(f"  {m['close_time']} above {m.get('floor_strike')}: {100*b:.0f}/{100*a:.0f} vol {m.get('volume_fp')}")
+                if b and a and .03 <= (a + b) / 2 <= .97: L.append(f"  {m['close_time']} above {m.get('floor_strike')}: {100*b:.0f}/{100*a:.0f} vol {m.get('volume_fp')}")
     t = "\n".join(L); print(t); open("data/predictions/board.txt", "w").write(t + "\n")
 
 def horizons(days):
