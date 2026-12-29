@@ -23,6 +23,7 @@ description: DraftKings Predictions (crypto and other event contracts) rules and
 1. `python engine/predictions_boost.py --yes A --no B --boost 0.30 --max 25 --bank WALLET --label "BTC 1h" --log` (fee included).
 2. The two prices must add to 104 or less. 25% boosts are only about +3 to +4%: pass unless they add to 102 or less.
 3. Check against Kalshi: run the `predictions` workflow, job `compare`, args `--asset BTC --close 2026-12-28T18:00 --target 48624.55` (add `--at` for a past minute). Skip if DK's price is 4+ points worse than Kalshi's fair.
+   The tool must also show +5% or better. With a 30% boost that usually means the 45 to 60c side.
 4. 15+ minutes left. Direction doesn't matter; if both sides fit, take the one Kalshi says is cheaper.
 5. Send the ticket before confirming.
 
