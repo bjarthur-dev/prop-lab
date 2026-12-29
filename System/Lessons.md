@@ -367,3 +367,7 @@ Rules from this (they override earlier notes where they conflict):
 - **Correction 12/28, Predictions:** the first boost numbers left out the fee. With it, the 42c side is about +8% (not +13%) and the 17c side at most +17% (not +24%).
 - **Predictions tested 12/28 on 10,439 settled contracts:** nothing beats crypto prices without a boost (0 of 16 tests). Claude's first boost rule (take the 25 to 45c side) was wrong; the 45 to 75c side is where a boost pays. See `Record/Predictions Study.md`.
 - **A first run of that study covered only 3 days because of a download bug** and made favorites look profitable. Always check the date range before believing a result.
+
+## 12/29 (morning)
+- College alternate spreads: removing the vig in proportion makes long shots look far too good (Miami -21.5 showed +37% boosted; a method that puts more vig on long shots makes it negative). For one-sided or lopsided ladders, quote a range and only trust the middle rungs (about +200 to +350).
+- Pick6 NFL promo QB LESS pairs with his own receiver LESS (they move together) plus one opponent to meet the 2-team rule. Check that the app doesn't cut the payout for it.

@@ -23,6 +23,9 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **Miami FL @ Utah 20% (ID N5X09W):** one token, Single or SGP on the 12/30 7:30 PM ET game, total -200 or longer, max $10. Rule 6 (funding source) was cut off in the screenshot.
 - **NFL 30% parlay (ID 65K8K1, 12/27):** Parlay / SGP / SGPx, 4+ legs, total +300 or longer, max $10, that day's NFL only.
 
+- **NBA 30% SGP(X) (ID YW4E88, 12/29):** one token, 12/29 NBA SGP/SGPx only, 3+ legs, total +100 or longer, max $10, ends after the last 12/29 game.
+- **Miami FL @ Utah 20% (ID N5X09W):** one token, 12/30 7:30 PM ET game only, single or SGP, total -200 or longer, max $10. Usable any time before the game ends.
+
 ## Live and time-window boosts (DK)
 - **NBA Live Game Leader 30% (12/23 terms):** live "Game Leaders" markets only (Most Points / Threes / Rebounds / Assists / PRA), **singles only**, odds **-200 or longer**, max $10 wager, profit boost. Ties settle by **dead heat** (split payout). Price with `engine/live_leaders.py` using **live** lines (`nbalive:` tag), never pregame stats alone. Best timing: halftime.
 - **NBA After Dark 20% (12/23 terms):** singles / parlays / SGP / SGPx on games tipping **after 8 PM ET**, every leg -200 or longer, max $10, prematch or live.
@@ -41,7 +44,7 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - Price the package (forced -EV qualifier + token) jointly; skip it when the package's log-growth is negative.
 
 ## King of the Court
-- NBA single player prop or same-player parlay, every leg -200 or longer, $5 minimum. The bet does not need to win; the share pays if that player leads the night in P+R+A. Shares are split by how many bettors picked the winner (popular winners pay ~$30-90, unpopular ones hundreds).
+- NBA single player prop or same-player parlay, every leg -200 or longer, $5 minimum. The bet does not need to win; the share pays if that player leads the night in P+R+A. 12/29 = ID GNXPR4, pre-game props only, one token, ties split the pool. Shares are split by how many bettors picked the winner (popular winners pay ~$30-90, unpopular ones hundreds).
 
 - 12/29 terms (ID GNXPR4): opt in, one token, pre-game only, headers Points / Threes / Rebounds / Assists / Combos / Defense / Game Leaders, $5 min, share of $1M in bonus bets; ties split the pool.
 
