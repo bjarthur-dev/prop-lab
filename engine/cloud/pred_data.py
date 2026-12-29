@@ -42,6 +42,22 @@ def candles(series, tick, a, b):
     g = lambda x, k: num((x.get(k) or {}).get("close_dollars", (x.get(k) or {}).get("close")))
     return [(int(x["end_period_ts"]), g(x, "yes_bid"), g(x, "yes_ask"), num(x.get("volume_fp", x.get("volume")))) for x in c]
 
+def bulk(ms, mins):
+    """Candles for many markets at once, grouped by close time. {ticker: rows}; missing tickers fall back to one-by-one."""
+    out, by = {}, {}
+    for m in ms: by.setdefault(ts(m["close_time"]), []).append(m["ticker"])
+    def one(it):
+        c, t = it
+        try: return get(K + "/markets/candlesticks", market_tickers=",".join(t), start_ts=c - mins * 60, end_ts=c, period_interval=1)
+        except RuntimeError as e: return {"err": str(e)}
+    g = lambda x, k: num((x.get(k) or {}).get("close_dollars", (x.get(k) or {}).get("close")))
+    with ThreadPoolExecutor(6) as ex:
+        for d in ex.map(one, by.items()):
+            if "err" in d and not SAMPLE: SAMPLE.append(1); print("bulk failed:", d["err"][:300])
+            for m in d.get("markets") or []:
+                out[m.get("market_ticker") or m.get("ticker")] = [(int(x["end_period_ts"]), g(x, "yes_bid"), g(x, "yes_ask"), num(x.get("volume_fp", x.get("volume")))) for x in m.get("candlesticks") or []]
+    return out
+
 def spot(prod, a, b):
     rows, t = {}, a
     while t < b:
@@ -55,8 +71,9 @@ def history(days):
     S = {}
     for p in ("BTC-USD", "ETH-USD"):
         f = f"{H}/spot_{p[:3]}.csv.gz"; old = pd.read_csv(f) if os.path.exists(f) else pd.DataFrame(columns=["t"])
-        a = int(old.t.max()) + 60 if len(old) else start - 86400
-        S[p[:3]] = pd.concat([old, spot(p, a, end)]) if a < end else old; S[p[:3]].to_csv(f, index=False); print(p, len(S[p[:3]]))
+        need = start - 86400                                # back-fill older minutes too, not only newer ones
+        parts = [old] + ([spot(p, need, int(old.t.min()) if len(old) else end)] if not len(old) or old.t.min() > need + 600 else []) + ([spot(p, int(old.t.max()) + 60, end)] if len(old) and old.t.max() + 60 < end else [])
+        S[p[:3]] = pd.concat([x for x in parts if len(x)]).drop_duplicates("t").sort_values("t"); S[p[:3]].to_csv(f, index=False); print(p, len(S[p[:3]]))
     for series, asset, mins, near in (("KXBTC15M", "BTC", 15, 0), ("KXETH15M", "ETH", 15, 0), ("KXBTC5M", "BTC", 5, 0), ("KXBTCD", "BTC", 60, 5), ("KXETHD", "ETH", 60, 5)):
         fm, fq = f"{H}/{series}_markets.csv.gz", f"{H}/{series}_quotes.csv.gz"
         om = pd.read_csv(fm) if os.path.exists(fm) else pd.DataFrame(); oq = pd.read_csv(fq) if os.path.exists(fq) else pd.DataFrame(); done = set(om.day) if len(om) else set()
@@ -72,8 +89,10 @@ def history(days):
                 for c, L in by.items():
                     s0 = px.get(ts(c) - 3600)
                     if s0: ms += sorted(L, key=lambda m: abs(num(m["floor_strike"]) - s0))[:near]
+            B = bulk(ms, mins) if near else {}
             def one(m):
                 c = ts(m["close_time"])
+                if B.get(m["ticker"]): return m, c, B[m["ticker"]]
                 try: return m, c, candles(series, m["ticker"], c - mins * 60, c)
                 except RuntimeError as e: return m, c, str(e)
             with ThreadPoolExecutor(6) as ex:
