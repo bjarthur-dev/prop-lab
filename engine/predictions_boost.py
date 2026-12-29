@@ -21,7 +21,7 @@ def price(c, p, boost, fee):
     ev = (p * win - (1 - p) * cost) / cost; b = win / cost
     return ev, b, max(0.0, (p * b - (1 - p)) / b) if b > 0 else 0.0
 
-def std_fee(c): return 0.02 if 0.20 <= c <= 0.96 else 0.01
+def std_fee(c): return 0.02 if 0.20 <= c < 0.96 else 0.01
 
 def implied_vol(p_above, spot, target, secs):
     """Yearly vol implied by P(final-60s average > target). None when price is too close to 50% or on the wrong side."""

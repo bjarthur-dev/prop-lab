@@ -44,6 +44,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/pick6_promo_nba.py` | Deterministic Pick6 promo-slip builder (NBA). Same inputs -> same card, in every chat. |
 | `engine/pick6_ring.py` | Build a Pick6 gimme ring (user rule 12/16) from a priced slate, validated by promo_check before it is shown. |
 | `engine/pick6_scan.py` | Pick6 scan: price every DraftKings Pick6 standard (x1) line against the sharp sportsbook market. |
+| `engine/pick6_true.py` | True over/under chance of every Pick6 line, from sportsbooks only. python engine/pick6_true.py NBA_pick6.csv NFL_nflx.csv [--csv OUT] |
 
 ## Predictions
 
@@ -88,7 +89,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Shadow/Shadow Report.md` | Shadow grading: every priced prop vs result and market |
 | `Record/Shadow/Steam Report.md` | Steam method (sharp move >= 2 pts), graded |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2026-12-28 18:16 ET) |
+| `Record/System Health.md` | System health (2026-12-29 08:31 ET) |
 | `Record/balance_anchors.csv` |  |
 | `Record/bets.csv` |  |
 | `Record/expenses.csv` |  |
@@ -204,19 +205,20 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/stat_sheet.py` | Our own stat sheet: every real-money bet since the system started (2026-10-26), by venue, sport, type, boost and month, |
 | `engine/steam_scan.py` | Steam scan: which side did the sharp books (Pinnacle/FanDuel devig) move toward between the day's first and latest snapshot, |
 | `engine/study_horizons.py` | Do boosted crypto contracts hold up on longer time frames (2h, 4h, 20h) and on SOL/XRP/DOGE? -> "Record/Predictions Horizons.md" |
+| `engine/study_match.py` | Which contract is best for a trade match (reward paid win or lose)? Cost without the match by price, on settled Kalshi contracts at DraftKings-like co |
 | `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
 
 ## Dated notes and data (kept in full)
 
 | where | files |
 |---|---:|
-| Slates/ (every card, promo night and price sheet) | 100 |
-| Record/ daily reviews | 67 |
+| Slates/ (every card, promo night and price sheet) | 101 |
+| Record/ daily reviews | 68 |
 | Inbox/Claude/ (daily boards, scout notes) | 72 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,333 |
-| data/box/ (official box scores) | 132 |
+| data/odds/ (every odds snapshot) | 2,365 |
+| data/box/ (official box scores) | 133 |
 | data/shadow/ (graded study data) | 146 |
-| data/injuries/ (official reports) | 403 |
-| data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 4 |
+| data/injuries/ (official reports) | 413 |
+| data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 5 |
 | data/predictions/ (quotes) | 4 |

@@ -62,6 +62,6 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 
 ## Predictions (separate wallet)
 - 30% Crypto Profit Boost (78Y00V, 12/28): any crypto single, no combos, $25 max, ends 11:59 PM ET.
-- **25% Crypto Trade Match (PW6KJ8, 12/29):** 25% of the FIRST crypto single after opt-in, paid in Predictions Dollars win or lose, max $10 on a $40 trade, one per customer, ends 11:59 PM ET. Full terms not seen (minimum price? selling early?).
+- **25% Crypto Trade Match (PW6KJ8, 12/29):** 25% of the FIRST crypto single after opt-in, paid in Predictions Dollars win or lose, max $10 on a $40 trade, one per customer, ends 11:59 PM ET. Paid $10 instantly on a $44.65 trade at 96c (12/29), so no low price cap. Not known: whether selling early takes it back.
 - **Predictions Dollars** (draftkings.com/predictions-terms, earlier promo): single-use, can't be withdrawn, expire in a year, but the full payout of a trade made with them goes to cash. Worth about 95c per $1.
 - 12 Days of Crypto Sweepstakes (5X6JWE, 12/21/2026 9 AM to 1/1/2027 11:59 PM ET): $5+ crypto trade per day = one entry, max 12; no purchase necessary, see Official Rules.
