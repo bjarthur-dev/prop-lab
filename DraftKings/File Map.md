@@ -49,6 +49,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 
 | file | what it is |
 |---|---|
+| `Record/Predictions Horizons.md` | Boosted crypto by time frame and coin |
 | `Record/Predictions Study.md` | Predictions study (crypto) |
 | `Record/predictions.csv` |  |
 | `Record/predictions_anchors.csv` |  |
@@ -202,6 +203,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/stake.py` | Penny-level stake sizing.  python engine/stake.py --bank 18.75 --p 0.1507 --odds 525 --boost 0.30 |
 | `engine/stat_sheet.py` | Our own stat sheet: every real-money bet since the system started (2026-10-26), by venue, sport, type, boost and month, |
 | `engine/steam_scan.py` | Steam scan: which side did the sharp books (Pinnacle/FanDuel devig) move toward between the day's first and latest snapshot, |
+| `engine/study_horizons.py` | Do boosted crypto contracts hold up on longer time frames (2h, 4h, 20h) and on SOL/XRP/DOGE? -> "Record/Predictions Horizons.md" |
 | `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
 
 ## Dated notes and data (kept in full)
