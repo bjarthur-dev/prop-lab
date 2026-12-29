@@ -371,3 +371,4 @@ Rules from this (they override earlier notes where they conflict):
 ## 12/29 (morning)
 - College alternate spreads: removing the vig in proportion makes long shots look far too good (Miami -21.5 showed +37% boosted; a method that puts more vig on long shots makes it negative). For one-sided or lopsided ladders, quote a range and only trust the middle rungs (about +200 to +350).
 - Pick6 NFL promo QB LESS pairs with his own receiver LESS (they move together) plus one opponent to meet the 2-team rule. Check that the app doesn't cut the payout for it.
+- 12/29 08:57: three chats built three SGPx slips. Repriced on one 08:55 pull: Herro/Stirtz/Achiuwa +14.7%, Ware/Caruso/Achiuwa +14.0%, Green/Caruso/Achiuwa +12.9%. Final: Herro O2.5 threes, Stirtz O8.5 pts, Achiuwa O11.5 pts, pass below +490. King of the Court (Flagg U30.5 pts, $5) after the Luka/Wembanyama news, before the 8:10 tip. Miami-Utah token held to 12/30. This chat makes the final card.
