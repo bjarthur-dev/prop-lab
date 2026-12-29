@@ -141,7 +141,73 @@ def events(words):
             for m in sorted(e.get("markets") or [], key=lambda m: -(num(m.get("bestBid")) or 0))[:7]: L.append(f"Poly {e.get('title')} | {m.get('groupItemTitle')} | bid {m.get('bestBid')} ask {m.get('bestAsk')} | volume {str(m.get('volume'))[:9]}")
     t = "\n".join(L); print(t); open("data/predictions/events.txt", "w").write(t)
 
+COINS = {"BTC": "KXBTCD", "ETH": "KXETHD", "SOL": "KXSOLD", "XRP": "KXXRPD", "DOGE": "KXDOGED"}
+def board(o):
+    """Every open Kalshi crypto contract priced 30-70 that closes within 30 hours -> data/predictions/board.txt"""
+    now = int(time.time()); L = [f"as of {datetime.now(timezone.utc):%Y-%m-%d %H:%M} UTC"]
+    for c, base in COINS.items():
+        try: s0 = float(get(f"{CB}/products/{c}-USD/ticker")["price"]); L.append(f"{c} spot {s0}")
+        except RuntimeError as e: L.append(f"{c} spot failed {str(e)[:80]}")
+        for se in (base, f"KX{c}15M"):
+            try: ms, cur = [], ""
+            except Exception: continue
+            while True:
+                q = dict(series_ticker=se, status="open", limit=1000, max_close_ts=now + 30 * 3600, min_close_ts=now)
+                if cur: q["cursor"] = cur
+                try: d = get(K + "/markets", **q)
+                except RuntimeError as e: L.append(f"{se} {str(e)[:80]}"); break
+                ms += d.get("markets") or []; cur = d.get("cursor")
+                if not cur: break
+            L.append(f"{se}: {len(ms)} open")
+            for m in sorted(ms, key=lambda m: (m["close_time"], num(m.get("floor_strike")) or 0)):
+                b, a = num(m.get("yes_bid_dollars")), num(m.get("yes_ask_dollars"))
+                if b and a and .28 <= (a + b) / 2 <= .72: L.append(f"  {m['close_time']} above {m.get('floor_strike')}: {100*b:.0f}/{100*a:.0f} vol {m.get('volume_fp')}")
+    t = "\n".join(L); print(t); open("data/predictions/board.txt", "w").write(t + "\n")
+
+def horizons(days):
+    """Longer contracts and other coins. For each settled event: the 3 strikes nearest spot at 4h and 20h before close (no peeking), quoted then.
+    Plus 15-minute SOL/XRP/DOGE at 10 minutes left. -> hist/horizons.csv.gz, hist/alt15.csv.gz"""
+    now = int(time.time()); cutoff = ts(get(K + "/historical/cutoff")["market_settled_ts"]); start = max(cutoff + 86400, now - days * 86400) // 86400 * 86400; end = now // 86400 * 86400; R, R15 = [], []
+    for c, se in COINS.items():
+        px = spot(f"{c}-USD", start - 2 * 86400, end).set_index("t").close; n0 = len(R)
+        for d in range(start, end, 86400):
+            try: ms = [m for m in settled(se, d, d + 86399) if m.get("result") in ("yes", "no") and num(m.get("floor_strike")) and m.get("strike_type", "greater").startswith("greater")]
+            except RuntimeError as e: print(se, str(e)[:120]); break
+            by = {}
+            for m in ms: by.setdefault(ts(m["close_time"]), []).append(m)
+            jobs = []
+            for cl, X in by.items():
+                for left in (60, 120, 240, 1200):
+                    t = cl - left * 60; s0 = px.get(t - 60); Y = [m for m in X if ts(m["open_time"]) <= t - 300]
+                    if s0 and Y: jobs.append((cl, left, t, sorted(Y, key=lambda m: abs(num(m["floor_strike"]) - s0))[:3], s0))
+            def one(j):
+                cl, left, t, Y, s0 = j
+                try: dd = get(K + "/markets/candlesticks", market_tickers=",".join(m["ticker"] for m in Y), start_ts=t - 1800, end_ts=t, period_interval=1)
+                except RuntimeError: return []
+                g = lambda x, k: num((x.get(k) or {}).get("close_dollars", (x.get(k) or {}).get("close"))); mm = {m["ticker"]: m for m in Y}; out = []
+                for z in dd.get("markets") or []:
+                    tk = z.get("market_ticker") or z.get("ticker"); q = [(int(x["end_period_ts"]), g(x, "yes_bid"), g(x, "yes_ask")) for x in z.get("candlesticks") or []]; q = [x for x in q if x[1] is not None and x[2] is not None]
+                    if q and tk in mm: x = q[-1]; out.append((c, cl, left, tk, num(mm[tk]["floor_strike"]), s0, x[1], x[2], x[0], int(mm[tk]["result"] == "yes")))
+                return out
+            with ThreadPoolExecutor(6) as ex:
+                for r in ex.map(one, jobs): R += r
+        print(c, "horizon rows", len(R) - n0, flush=True)
+        pd.DataFrame(R, columns=["coin", "close", "left", "ticker", "strike", "spot", "bid", "ask", "qt", "yes"]).to_csv(f"{H}/horizons.csv.gz", index=False)
+        if c in ("BTC", "ETH"): continue
+        s15 = f"KX{c}15M"
+        for d in range(max(start, end - 21 * 86400), end, 86400):
+            try: ms = [m for m in settled(s15, d, d + 86399) if m.get("result") in ("yes", "no")]
+            except RuntimeError as e: print(s15, str(e)[:120]); break
+            def two(m):
+                cl = ts(m["close_time"])
+                try: q = [x for x in candles(s15, m["ticker"], cl - 780, cl - 600) if x[1] is not None and x[2] is not None]
+                except RuntimeError: return None
+                return (c, cl, 10, m["ticker"], num(m.get("floor_strike")), None, q[-1][1], q[-1][2], q[-1][0], int(m["result"] == "yes")) if q else None
+            with ThreadPoolExecutor(6) as ex: R15 += [r for r in ex.map(two, ms) if r]
+        print(c, "15m rows", len(R15), flush=True)
+        pd.DataFrame(R15, columns=["coin", "close", "left", "ticker", "strike", "spot", "bid", "ask", "qt", "yes"]).to_csv(f"{H}/alt15.csv.gz", index=False)
+
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("job", choices=["history", "compare", "events"]); a.add_argument("--days", type=int, default=38)
+    a = argparse.ArgumentParser(); a.add_argument("job", choices=["history", "compare", "events", "board", "horizons"]); a.add_argument("--days", type=int, default=38)
     a.add_argument("--asset", default="BTC"); a.add_argument("--close"); a.add_argument("--target", type=float); a.add_argument("--at"); o = a.parse_args()
-    history(o.days) if o.job == "history" else events(None) if o.job == "events" else compare(o)
+    history(o.days) if o.job == "history" else board(o) if o.job == "board" else horizons(o.days) if o.job == "horizons" else events(None) if o.job == "events" else compare(o)
