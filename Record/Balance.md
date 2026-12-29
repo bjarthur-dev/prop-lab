@@ -1,8 +1,8 @@
 # Balance
 
-Anchor: $161.63 at 2026-12-29T08:39 (user: DK header in screenshot)
+Anchor: $121.63 at 2026-12-29T10:09 (user: moved 40.00 from Sportsbook to Predictions (161.63-40.00); not a loss, confirm on next screenshot)
 
-**Estimated balance: $161.63**
+**Estimated balance: $121.63**
 
 Pending: 0 bets, $0.00 staked, up to $0.00 back if all win
 
