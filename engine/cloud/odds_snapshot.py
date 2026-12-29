@@ -167,11 +167,11 @@ def main():
             if week:
                 if t < now or t - now > dt.timedelta(days=3): continue
             elif t.date().isoformat() != today or (t < now and not (live and now - t < dt.timedelta(hours=4))): continue
-            o = get(f"sports/{key}/events/{e['id']}/odds", bookmakers=BOOKS.replace(",pick6", ""), markets=mk, oddsFormat="american")
+            o = get(f"sports/{key}/events/{e['id']}/odds", bookmakers=BOOKS if week else BOOKS.replace(",pick6", ""), markets=mk, oddsFormat="american", **({"includeMultipliers": "true"} if week else {}))
             for b in (o or {}).get("bookmakers", []):
                 for m in b.get("markets", []):
                     for oc in m.get("outcomes", []):
-                        rows.append(dict(snap_et=now.isoformat(timespec="seconds"), game=f"{e['away_team']}@{e['home_team']}", start_et=t.isoformat(timespec="minutes"), book=b["key"], market=m["key"], player=oc.get("description"), side=oc.get("name"), line=oc.get("point"), price=oc.get("price")))
+                        rows.append(dict(snap_et=now.isoformat(timespec="seconds"), game=f"{e['away_team']}@{e['home_team']}", start_et=t.isoformat(timespec="minutes"), book=b["key"], market=m["key"], player=oc.get("description"), side=oc.get("name"), line=oc.get("point"), price=oc.get("price"), mult=oc.get("multiplier")))
         if rows:
             os.makedirs(f"data/odds/{lg}/{today}", exist_ok=True)
             pd.DataFrame(rows).to_csv(f"data/odds/{lg}/{today}/{'live' if live else 'nflx'}_{now:%H%M}.csv", index=False)
