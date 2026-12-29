@@ -19,6 +19,8 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **NBA 25% SGP(X) boost (ID W5WKRZ, 12/26 terms):** one token, 12/26/2026 NBA SGP or SGPx only, 3+ legs, total odds +100 or longer, max $10, profit only, select token before placing, expires at the end of the last 12/26 game.
 
 - **NBA 25% SGP(X), daily repeats:** 1PWXQ7 (12/27) and 65VE35 (12/28). Same terms as W5WKRZ: one token, 3+ legs, total +100 or longer, max $10, that day's NBA only.
+- **NBA 30% SGP(X) (ID YW4E88, 12/29):** one token, 3+ legs, total +100 or longer, max $10, profit only, 12/29 NBA only, select token before placing.
+- **Miami FL @ Utah 20% (ID N5X09W):** one token, Single or SGP on the 12/30 7:30 PM ET game, total -200 or longer, max $10. Rule 6 (funding source) was cut off in the screenshot.
 - **NFL 30% parlay (ID 65K8K1, 12/27):** Parlay / SGP / SGPx, 4+ legs, total +300 or longer, max $10, that day's NFL only.
 
 ## Live and time-window boosts (DK)
@@ -40,6 +42,8 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 
 ## King of the Court
 - NBA single player prop or same-player parlay, every leg -200 or longer, $5 minimum. The bet does not need to win; the share pays if that player leads the night in P+R+A. Shares are split by how many bettors picked the winner (popular winners pay ~$30-90, unpopular ones hundreds).
+
+- 12/29 terms (ID GNXPR4): opt in, one token, pre-game only, headers Points / Threes / Rebounds / Assists / Combos / Defense / Game Leaders, $5 min, share of $1M in bonus bets; ties split the pool.
 
 ## Pick6
 - Entries need 2+ teams, one prop per player, at most one promo pick. **Promo picks = everything on the Promos tab**: tag icon = discounted line (e.g. Stroud 215.5 -> 197.5, MORE only), lightning icon = 1.3x multiplier pick (both sides). One per entry.

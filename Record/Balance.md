@@ -1,6 +1,6 @@
 # Balance
 
-Anchor: $161.63 at 2026-12-29T08:39 (user screenshot DK header; #1063 already lost)
+Anchor: $161.63 at 2026-12-29T08:39 (user: DK header in screenshot)
 
 **Estimated balance: $161.63**
 
