@@ -216,9 +216,9 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | Record/ daily reviews | 68 |
 | Inbox/Claude/ (daily boards, scout notes) | 72 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,365 |
+| data/odds/ (every odds snapshot) | 2,367 |
 | data/box/ (official box scores) | 133 |
 | data/shadow/ (graded study data) | 146 |
-| data/injuries/ (official reports) | 413 |
-| data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 5 |
+| data/injuries/ (official reports) | 415 |
+| data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
 | data/predictions/ (quotes) | 4 |

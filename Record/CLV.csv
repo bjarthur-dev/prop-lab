@@ -392,13 +392,13 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 1071,1061,2026-12-27,NBA,paper,parlay (boost >= 25% only),3,3,DraftKings,0.0,L,0.219,0.2169,-0.96,-0.0
 1072,1062,2026-12-27,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,L,0.333,0.3301,-0.86,-0.0
 1073,1063,2026-12-28,NBA,placed,sgpx boost 25%,3,3,DraftKings,2.37,L,0.1391,0.1317,-5.35,7.0
-1074,1064,2026-12-28,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5962,0.5799,-2.74,225.0
-1075,1065,2026-12-28,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.6191,0.619,-0.02,7.0
-1076,1066,2026-12-28,NFL,paper,parlay leg,1,1,DraftKings,0.0,,0.5755,0.5733,-0.38,42.0
-1078,1068,2026-12-28,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,,0.3691,0.359,-2.76,7.0
-1079,1069,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5271,0.5199,-1.38,37.0
-1080,1070,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5752,0.5722,-0.51,37.0
-1081,1071,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5739,0.5633,-1.83,135.0
-1082,1072,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5801,0.5843,0.71,465.0
-1083,1073,2026-12-28,NFL,paper,near miss,1,1,DraftKings,0.0,,0.573,0.5829,1.72,42.0
-1084,1074,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,,0.3743,0.3729,-0.39,37.0
+1074,1064,2026-12-28,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5962,0.5799,-2.74,225.0
+1075,1065,2026-12-28,NBA,paper,parlay leg,1,1,DraftKings,0.0,loss,0.6191,0.619,-0.02,7.0
+1076,1066,2026-12-28,NFL,paper,parlay leg,1,1,DraftKings,0.0,win,0.5755,0.5733,-0.38,42.0
+1078,1068,2026-12-28,NBA,paper,parlay (boost >= 25% only),2,2,DraftKings,0.0,L,0.3691,0.359,-2.76,7.0
+1079,1069,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5271,0.5199,-1.38,37.0
+1080,1070,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5752,0.5722,-0.51,37.0
+1081,1071,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5739,0.5633,-1.83,135.0
+1082,1072,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,void,0.5801,0.5843,0.71,465.0
+1083,1073,2026-12-28,NFL,paper,near miss,1,1,DraftKings,0.0,loss,0.573,0.5829,1.72,42.0
+1084,1074,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.3743,0.3729,-0.39,37.0
