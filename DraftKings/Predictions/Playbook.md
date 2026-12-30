@@ -43,6 +43,8 @@ A single trade is still about a coin flip; the edge is an average over many boos
 - Trained on 3 years of BTC and ETH charts: right about 52% on days it never saw. Break-even without a boost is about 54%.
 - On 5,575 real near-50/50 contracts the model's side made +9.6% with a 40% boost; picking either side made +9.2%. No measurable gain: the price already includes what the chart shows.
 - Its most confident 20% did better (+14.0% vs +8.8%), but the range includes zero. Re-test with `engine/study_ai_side.py` after about 2 more months of contracts. Do not use it to pick sides until the gain's 90% range is above zero.
+- **Opening price adds nothing** ([[Predictions Opening Test]], 16,116 contracts): best mix puts 1.03 on the price now and 0.00 on the open. After a 10+ point move it neither keeps going nor comes back. Boosted return is about the same at any time left.
+- **Side check on a screenshot:** run the `board` job, then `python engine/crypto_side.py --spot --target --left --yes --no --boost`. It compares DK with Kalshi's current swing size. Below a 3.5-point gap (5 with under 45 minutes left) it is noise: take the cheaper side at 45-50. A bigger gap is a tie-breaker only: 485 past cases averaged about +3 points but were uneven (from +10 to -5 by group). Log the lean with every trade.
 - Moving-price method: total 101-103 go (104 okay), buy the cheaper side at 45-50, about 15 contracts, back out if the slip moves 2+ points.
 
 ## Trade match (reward paid win or lose)
