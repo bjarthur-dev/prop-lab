@@ -39,6 +39,12 @@ Updated 12/28 evening after splitting results by coin, time frame, time left and
 
 A single trade is still about a coin flip; the edge is an average over many boosts.
 
+## Can we predict the direction? Tested 12/30, no ([[Predictions AI Test]])
+- Trained on 3 years of BTC and ETH charts: right about 52% on days it never saw. Break-even without a boost is about 54%.
+- On 5,575 real near-50/50 contracts the model's side made +9.6% with a 40% boost; picking either side made +9.2%. No measurable gain: the price already includes what the chart shows.
+- Its most confident 20% did better (+14.0% vs +8.8%), but the range includes zero. Re-test with `engine/study_ai_side.py` after about 2 more months of contracts. Do not use it to pick sides until the gain's 90% range is above zero.
+- Moving-price method: total 101-103 go (104 okay), buy the cheaper side at 45-50, about 15 contracts, back out if the slip moves 2+ points.
+
 ## Trade match (reward paid win or lose)
 Different from a boost: the reward doesn't depend on winning, so buy the LEAST risky contract. Tested cost without the match (`engine/study_match.py`): 45-55c -6.8%, 65-75c -2.4%, 90-93c -1.9%, 93-96c -2.7%. Use a side priced 88-93c, prices adding to 104 or less, one single trade for the whole amount (only the first counts). Never the exact opposite side of a contract we already hold.
 
