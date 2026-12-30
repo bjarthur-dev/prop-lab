@@ -39,3 +39,5 @@ Built by `engine/sections.py` from Record/bets.csv. 117 settled bets through 202
 - #1095 2026-12-31 pick6 promo: $1.00 at nan | Joe Burrow LESS 286.5-287.5 pass yds (1.3x) + Tee Higgins LESS 67.5 rec yds + Jacoby Brissett LESS 238.5 pass yds
 - #1096 2026-12-31 pick6 promo: $1.00 at nan | Joe Burrow LESS 286.5-287.5 pass yds (1.3x) + Ja'Marr Chase LESS 89.5 rec yds + Ja'Kobi Lane LESS 43.5 rec yds
 - #1097 2026-12-31 pick6 promo: $1.00 at nan | Joe Burrow LESS 286.5-287.5 pass yds (1.3x) + Tee Higgins LESS 67.5 rec yds + Mark Andrews LESS 25.5 rec yds
+- #1110 2026-12-31 pick6 promo: $1.00 at nan | Zay Flowers MORE 56.5 rec yds (discount) + Jacoby Brissett MORE 233.5 pass yds + Tee Higgins MORE 4.5 receptions
+- #1111 2026-12-31 pick6 promo: $1.00 at nan | Zay Flowers MORE 56.5 rec yds (discount) + Jacoby Brissett MORE 233.5 pass yds + Andrei Iosivas LESS 11.5 rec yds

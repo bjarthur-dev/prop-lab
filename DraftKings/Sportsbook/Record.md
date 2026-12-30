@@ -41,4 +41,5 @@ Built by `engine/sections.py` from Record/bets.csv. 151 settled bets through 202
 
 ## Open now
 
-- none
+- #1108 2026-12-30 sgpx boost 50%: $3.97 at +474 (boosted +713) | Payton Pritchard U15.5 pts + Norman Powell U2.5 threes (BOS@CHI) + Jaylen Brown U3.5 ast (PHI@PHX)
+- #1109 2026-12-30 single boost 20%: $4.43 at -107 (approx, boosted +112) | Miami FL moneyline (@ Utah, Fiesta Bowl)

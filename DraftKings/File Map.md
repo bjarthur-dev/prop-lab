@@ -50,7 +50,9 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 
 | file | what it is |
 |---|---|
+| `Record/Predictions AI Test.md` | Can a trained model predict crypto? |
 | `Record/Predictions Horizons.md` | Boosted crypto by time frame and coin |
+| `Record/Predictions Opening Test.md` | Does the opening price help? |
 | `Record/Predictions Study.md` | Predictions study (crypto) |
 | `Record/predictions.csv` |  |
 | `Record/predictions_anchors.csv` |  |
@@ -89,7 +91,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Shadow/Shadow Report.md` | Shadow grading: every priced prop vs result and market |
 | `Record/Shadow/Steam Report.md` | Steam method (sharp move >= 2 pts), graded |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2026-12-30 08:35 ET) |
+| `Record/System Health.md` | System health (2026-12-30 13:23 ET) |
 | `Record/balance_anchors.csv` |  |
 | `Record/bets.csv` |  |
 | `Record/expenses.csv` |  |
@@ -151,6 +153,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/clv_study.py` |  |
 | `engine/clv_tickets.py` | Leg-level closing-line value for every logged bet (singles, parlays, SGP/SGPx, Pick6). |
 | `engine/consensus_scan.py` | The only pick-based edge the backtest supports: one book priced 6%+ away from every other book at the SAME line. |
+| `engine/crypto_side.py` | Which side of a DraftKings Bitcoin/Ethereum contract is priced better RIGHT NOW? Uses only numbers on the screenshot plus Kalshi's latest ladder. |
 | `engine/daily_board.py` | Daily pre-slate board -> Inbox/Claude/<date> board.md (read this first in a new chat). |
 | `engine/fair.py` | One pricer for every slip (sportsbook parlay, Pick6, Betr). Replaces the ad-hoc Poisson scripts. |
 | `engine/health.py` | System health check: is every data feed fresh, and will the free odds credits last the month? |
@@ -204,21 +207,24 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/stake.py` | Penny-level stake sizing.  python engine/stake.py --bank 18.75 --p 0.1507 --odds 525 --boost 0.30 |
 | `engine/stat_sheet.py` | Our own stat sheet: every real-money bet since the system started (2026-10-26), by venue, sport, type, boost and month, |
 | `engine/steam_scan.py` | Steam scan: which side did the sharp books (Pinnacle/FanDuel devig) move toward between the day's first and latest snapshot, |
+| `engine/study_ai_predict.py` | Can a trained model call Bitcoin better than a coin flip, or better than the market price? -> "Record/Predictions AI Test.md" |
+| `engine/study_ai_side.py` |  |
 | `engine/study_horizons.py` | Do boosted crypto contracts hold up on longer time frames (2h, 4h, 20h) and on SOL/XRP/DOGE? -> "Record/Predictions Horizons.md" |
 | `engine/study_match.py` | Which contract is best for a trade match (reward paid win or lose)? Cost without the match by price, on settled Kalshi contracts at DraftKings-like co |
+| `engine/study_opening.py` | Does the OPENING price help once you know the CURRENT price? (12/30) -> "Record/Predictions Opening Test.md" |
 | `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
 
 ## Dated notes and data (kept in full)
 
 | where | files |
 |---|---:|
-| Slates/ (every card, promo night and price sheet) | 102 |
+| Slates/ (every card, promo night and price sheet) | 103 |
 | Record/ daily reviews | 69 |
-| Inbox/Claude/ (daily boards, scout notes) | 75 |
+| Inbox/Claude/ (daily boards, scout notes) | 78 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,400 |
+| data/odds/ (every odds snapshot) | 2,417 |
 | data/box/ (official box scores) | 136 |
-| data/shadow/ (graded study data) | 148 |
-| data/injuries/ (official reports) | 477 |
+| data/shadow/ (graded study data) | 150 |
+| data/injuries/ (official reports) | 479 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
 | data/predictions/ (quotes) | 4 |
