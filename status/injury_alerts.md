@@ -1,6 +1,6 @@
 # Injury alerts for open bets
 
-Report: 2026-12-29 05:15 PM ET (https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_15PM.pdf)
+Report: 2026-12-29 10:00 PM ET (https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_10_00PM.pdf)
 
 | Player | Team | Status | Reason | Bets |
 |---|---|---|---|---|
