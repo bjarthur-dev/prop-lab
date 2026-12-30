@@ -1,0 +1,779 @@
+snap_et,sport,event_id,home,away,start,book,market,name,point,price
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanduel,h2h,Kentucky Wildcats,,154
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanduel,h2h,Penn State Nittany Lions,,-200
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanduel,spreads,Kentucky Wildcats,3.5,124
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanduel,spreads,Penn State Nittany Lions,-3.5,-166
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanduel,totals,Over,50.5,-136
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanduel,totals,Under,50.5,102
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,williamhill_us,h2h,Kentucky Wildcats,,159
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,williamhill_us,h2h,Penn State Nittany Lions,,-209
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,williamhill_us,spreads,Kentucky Wildcats,3.5,133
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,williamhill_us,spreads,Penn State Nittany Lions,-3.5,-173
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,williamhill_us,totals,Over,50.5,-118
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,williamhill_us,totals,Under,50.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,espnbet,h2h,Kentucky Wildcats,,170
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,espnbet,h2h,Penn State Nittany Lions,,-220
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,espnbet,spreads,Kentucky Wildcats,3.5,125
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,espnbet,spreads,Penn State Nittany Lions,-3.5,-175
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,espnbet,totals,Over,50.5,-130
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,espnbet,totals,Under,50.5,100
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,draftkings,h2h,Kentucky Wildcats,,186
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,draftkings,h2h,Penn State Nittany Lions,,-255
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,draftkings,spreads,Kentucky Wildcats,3.5,132
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,draftkings,spreads,Penn State Nittany Lions,-3.5,-177
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,draftkings,totals,Over,50.5,-122
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,draftkings,totals,Under,50.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,betmgm,h2h,Kentucky Wildcats,,185
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,betmgm,h2h,Penn State Nittany Lions,,-235
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,betmgm,spreads,Kentucky Wildcats,3.5,150
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,betmgm,spreads,Penn State Nittany Lions,-3.5,-185
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,betmgm,totals,Over,50.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,betmgm,totals,Under,50.5,-118
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanatics,h2h,Kentucky Wildcats,,190
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanatics,h2h,Penn State Nittany Lions,,-255
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanatics,spreads,Kentucky Wildcats,3.5,140
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanatics,spreads,Penn State Nittany Lions,-3.5,-195
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanatics,totals,Over,50.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,2e4a59a16f781cbe48729602229c826b,Kentucky Wildcats,Penn State Nittany Lions,2026-12-30T20:03:14Z,fanatics,totals,Under,50.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,draftkings,h2h,Miami Hurricanes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,draftkings,h2h,Utah Utes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,draftkings,spreads,Miami Hurricanes,1.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,draftkings,spreads,Utah Utes,-1.5,100
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,draftkings,totals,Over,60.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,draftkings,totals,Under,60.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betonlineag,spreads,Miami Hurricanes,-1.0,-107
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betonlineag,spreads,Utah Utes,1.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betonlineag,totals,Over,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betonlineag,totals,Under,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanduel,h2h,Miami Hurricanes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanduel,h2h,Utah Utes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanduel,spreads,Miami Hurricanes,-1.5,100
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanduel,spreads,Utah Utes,1.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanduel,totals,Over,60.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanduel,totals,Under,60.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betrivers,h2h,Miami Hurricanes,,-114
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betrivers,h2h,Utah Utes,,-108
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betrivers,spreads,Miami Hurricanes,-1.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betrivers,spreads,Utah Utes,1.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betrivers,totals,Over,60.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betrivers,totals,Under,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betmgm,h2h,Miami Hurricanes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betmgm,h2h,Utah Utes,,-108
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betmgm,spreads,Miami Hurricanes,-1.0,-108
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betmgm,spreads,Utah Utes,1.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betmgm,totals,Over,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,betmgm,totals,Under,60.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,williamhill_us,h2h,Miami Hurricanes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,williamhill_us,h2h,Utah Utes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,williamhill_us,spreads,Miami Hurricanes,-1.0,-106
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,williamhill_us,spreads,Utah Utes,1.0,-114
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,williamhill_us,totals,Over,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,williamhill_us,totals,Under,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,espnbet,h2h,Miami Hurricanes,,-106
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,espnbet,h2h,Utah Utes,,-106
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,espnbet,spreads,Miami Hurricanes,-1.5,100
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,espnbet,spreads,Utah Utes,1.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,espnbet,totals,Over,60.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,espnbet,totals,Under,60.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,pinnacle,h2h,Miami Hurricanes,,-102
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,pinnacle,h2h,Utah Utes,,-106
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,pinnacle,spreads,Miami Hurricanes,1.0,-111
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,pinnacle,spreads,Utah Utes,-1.0,101
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,pinnacle,totals,Over,60.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,pinnacle,totals,Under,60.5,-107
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanatics,h2h,Miami Hurricanes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanatics,h2h,Utah Utes,,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanatics,spreads,Miami Hurricanes,1.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanatics,spreads,Utah Utes,-1.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanatics,totals,Over,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,3a6f1aa778073678bf480e7ea6a4f2a5,Utah Utes,Miami Hurricanes,2026-12-31T00:30:00Z,fanatics,totals,Under,60.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanduel,h2h,Florida Gators,,-134
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanduel,h2h,Nebraska Cornhuskers,,112
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanduel,spreads,Florida Gators,-2.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanduel,spreads,Nebraska Cornhuskers,2.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanduel,totals,Over,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanduel,totals,Under,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,williamhill_us,h2h,Florida Gators,,-139
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,williamhill_us,h2h,Nebraska Cornhuskers,,113
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,williamhill_us,spreads,Florida Gators,-2.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,williamhill_us,spreads,Nebraska Cornhuskers,2.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,williamhill_us,totals,Over,47.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,williamhill_us,totals,Under,47.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,espnbet,h2h,Florida Gators,,-130
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,espnbet,h2h,Nebraska Cornhuskers,,110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,espnbet,spreads,Florida Gators,-2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,espnbet,spreads,Nebraska Cornhuskers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,espnbet,totals,Over,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,espnbet,totals,Under,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betonlineag,h2h,Florida Gators,,-130
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betonlineag,h2h,Nebraska Cornhuskers,,110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betonlineag,spreads,Florida Gators,-2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betonlineag,spreads,Nebraska Cornhuskers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betonlineag,totals,Over,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betonlineag,totals,Under,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,pinnacle,h2h,Florida Gators,,-127
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,pinnacle,h2h,Nebraska Cornhuskers,,112
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,pinnacle,spreads,Florida Gators,-2.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,pinnacle,spreads,Nebraska Cornhuskers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,pinnacle,totals,Over,47.0,-106
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,pinnacle,totals,Under,47.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betrivers,h2h,Florida Gators,,-141
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betrivers,h2h,Nebraska Cornhuskers,,115
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betrivers,spreads,Florida Gators,-2.5,-117
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betrivers,spreads,Nebraska Cornhuskers,2.5,-107
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betrivers,totals,Over,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betrivers,totals,Under,47.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,draftkings,h2h,Florida Gators,,-135
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,draftkings,h2h,Nebraska Cornhuskers,,114
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,draftkings,spreads,Florida Gators,-2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,draftkings,spreads,Nebraska Cornhuskers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,draftkings,totals,Over,47.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,draftkings,totals,Under,47.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betmgm,h2h,Florida Gators,,-130
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betmgm,h2h,Nebraska Cornhuskers,,110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betmgm,spreads,Florida Gators,-2.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betmgm,spreads,Nebraska Cornhuskers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betmgm,totals,Over,47.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,betmgm,totals,Under,47.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanatics,h2h,Florida Gators,,-130
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanatics,h2h,Nebraska Cornhuskers,,110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanatics,spreads,Florida Gators,-2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanatics,spreads,Nebraska Cornhuskers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanatics,totals,Over,47.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,74d55d760fa01449a948b2394e5f9b75,Nebraska Cornhuskers,Florida Gators,2026-12-31T17:00:00Z,fanatics,totals,Under,47.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanduel,h2h,SMU Mustangs,,265
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanduel,h2h,UCLA Bruins,,-335
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanduel,spreads,SMU Mustangs,8.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanduel,spreads,UCLA Bruins,-8.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanduel,totals,Over,49.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanduel,totals,Under,49.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,williamhill_us,h2h,SMU Mustangs,,235
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,williamhill_us,h2h,UCLA Bruins,,-290
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,williamhill_us,spreads,SMU Mustangs,8.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,williamhill_us,spreads,UCLA Bruins,-8.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,williamhill_us,totals,Over,49.0,-108
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,williamhill_us,totals,Under,49.0,-112
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,espnbet,h2h,SMU Mustangs,,260
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,espnbet,h2h,UCLA Bruins,,-320
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,espnbet,spreads,SMU Mustangs,8.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,espnbet,spreads,UCLA Bruins,-8.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,espnbet,totals,Over,49.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,espnbet,totals,Under,49.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betonlineag,h2h,SMU Mustangs,,245
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betonlineag,h2h,UCLA Bruins,,-300
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betonlineag,spreads,SMU Mustangs,8.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betonlineag,spreads,UCLA Bruins,-8.5,-107
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betonlineag,totals,Over,49.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betonlineag,totals,Under,49.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,pinnacle,h2h,SMU Mustangs,,244
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,pinnacle,h2h,UCLA Bruins,,-300
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,pinnacle,spreads,SMU Mustangs,7.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,pinnacle,spreads,UCLA Bruins,-7.5,-111
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,pinnacle,totals,Over,49.0,-108
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,pinnacle,totals,Under,49.0,-111
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,draftkings,h2h,SMU Mustangs,,240
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,draftkings,h2h,UCLA Bruins,,-298
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,draftkings,spreads,SMU Mustangs,8.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,draftkings,spreads,UCLA Bruins,-8.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,draftkings,totals,Over,49.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,draftkings,totals,Under,49.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betrivers,h2h,SMU Mustangs,,230
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betrivers,h2h,UCLA Bruins,,-305
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betrivers,spreads,SMU Mustangs,7.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betrivers,spreads,UCLA Bruins,-7.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betrivers,totals,Over,49.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betrivers,totals,Under,49.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betmgm,h2h,SMU Mustangs,,250
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betmgm,h2h,UCLA Bruins,,-300
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betmgm,spreads,SMU Mustangs,8.0,-108
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betmgm,spreads,UCLA Bruins,-8.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betmgm,totals,Over,48.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,betmgm,totals,Under,48.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanatics,h2h,SMU Mustangs,,240
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanatics,h2h,UCLA Bruins,,-300
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanatics,spreads,SMU Mustangs,8.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanatics,spreads,UCLA Bruins,-8.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanatics,totals,Over,49.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,4ccfae94cd012a831b8e7b9fbcbe8b02,UCLA Bruins,SMU Mustangs,2026-12-31T19:00:00Z,fanatics,totals,Under,49.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanduel,h2h,Ole Miss Rebels,,-166
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanduel,h2h,USC Trojans,,138
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanduel,spreads,Ole Miss Rebels,-3.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanduel,spreads,USC Trojans,3.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanduel,totals,Over,68.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanduel,totals,Under,68.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,espnbet,h2h,Ole Miss Rebels,,-170
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,espnbet,h2h,USC Trojans,,145
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,espnbet,spreads,Ole Miss Rebels,-3.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,espnbet,spreads,USC Trojans,3.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,espnbet,totals,Over,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,espnbet,totals,Under,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,williamhill_us,h2h,Ole Miss Rebels,,-164
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,williamhill_us,h2h,USC Trojans,,140
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,williamhill_us,spreads,Ole Miss Rebels,-3.5,-102
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,williamhill_us,spreads,USC Trojans,3.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,williamhill_us,totals,Over,68.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,williamhill_us,totals,Under,68.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betonlineag,h2h,Ole Miss Rebels,,-165
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betonlineag,h2h,USC Trojans,,145
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betonlineag,spreads,Ole Miss Rebels,-3.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betonlineag,spreads,USC Trojans,3.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betonlineag,totals,Over,69.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betonlineag,totals,Under,69.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,pinnacle,h2h,Ole Miss Rebels,,-177
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,pinnacle,h2h,USC Trojans,,155
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,pinnacle,spreads,Ole Miss Rebels,-3.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,pinnacle,spreads,USC Trojans,3.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,pinnacle,totals,Over,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,pinnacle,totals,Under,68.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betrivers,h2h,Ole Miss Rebels,,-186
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betrivers,h2h,USC Trojans,,148
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betrivers,spreads,Ole Miss Rebels,-3.5,-103
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betrivers,spreads,USC Trojans,3.5,-122
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betrivers,totals,Over,68.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betrivers,totals,Under,68.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,draftkings,h2h,Ole Miss Rebels,,-175
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,draftkings,h2h,USC Trojans,,145
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,draftkings,spreads,Ole Miss Rebels,-3.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,draftkings,spreads,USC Trojans,3.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,draftkings,totals,Over,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,draftkings,totals,Under,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betmgm,h2h,Ole Miss Rebels,,-175
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betmgm,h2h,USC Trojans,,145
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betmgm,spreads,Ole Miss Rebels,-3.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betmgm,spreads,USC Trojans,3.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betmgm,totals,Over,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,betmgm,totals,Under,68.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanatics,h2h,Ole Miss Rebels,,-175
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanatics,h2h,USC Trojans,,145
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanatics,spreads,Ole Miss Rebels,-3.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanatics,spreads,USC Trojans,3.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanatics,totals,Over,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6fb5560b2b032d7240a494cbc5000df2,Ole Miss Rebels,USC Trojans,2026-12-31T20:45:00Z,fanatics,totals,Under,68.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanduel,h2h,Baylor Bears,,125
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanduel,h2h,Missouri Tigers,,-150
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanduel,spreads,Baylor Bears,2.5,100
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanduel,spreads,Missouri Tigers,-2.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanduel,totals,Over,43.5,100
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanduel,totals,Under,43.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,williamhill_us,h2h,Baylor Bears,,125
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,williamhill_us,h2h,Missouri Tigers,,-148
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,williamhill_us,spreads,Baylor Bears,2.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,williamhill_us,spreads,Missouri Tigers,-2.5,-117
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,williamhill_us,totals,Over,42.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,williamhill_us,totals,Under,42.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,espnbet,h2h,Baylor Bears,,130
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,espnbet,h2h,Missouri Tigers,,-150
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,espnbet,spreads,Baylor Bears,2.5,100
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,espnbet,spreads,Missouri Tigers,-2.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,espnbet,totals,Over,43.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,espnbet,totals,Under,43.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betonlineag,h2h,Baylor Bears,,125
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betonlineag,h2h,Missouri Tigers,,-145
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betonlineag,spreads,Baylor Bears,2.5,100
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betonlineag,spreads,Missouri Tigers,-2.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betonlineag,totals,Over,42.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betonlineag,totals,Under,42.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,pinnacle,h2h,Baylor Bears,,125
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,pinnacle,h2h,Missouri Tigers,,-141
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,pinnacle,spreads,Baylor Bears,3.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,pinnacle,spreads,Missouri Tigers,-3.0,100
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,pinnacle,totals,Over,42.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,pinnacle,totals,Under,42.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,draftkings,h2h,Baylor Bears,,120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,draftkings,h2h,Missouri Tigers,,-142
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,draftkings,spreads,Baylor Bears,2.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,draftkings,spreads,Missouri Tigers,-2.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,draftkings,totals,Over,43.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,draftkings,totals,Under,43.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betrivers,h2h,Baylor Bears,,130
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betrivers,h2h,Missouri Tigers,,-162
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betrivers,spreads,Baylor Bears,2.5,100
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betrivers,spreads,Missouri Tigers,-2.5,-122
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betrivers,totals,Over,42.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betrivers,totals,Under,42.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betmgm,h2h,Baylor Bears,,120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betmgm,h2h,Missouri Tigers,,-145
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betmgm,spreads,Baylor Bears,3.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betmgm,spreads,Missouri Tigers,-3.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betmgm,totals,Over,43.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,betmgm,totals,Under,43.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanatics,h2h,Baylor Bears,,120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanatics,h2h,Missouri Tigers,,-145
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanatics,spreads,Baylor Bears,2.5,100
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanatics,spreads,Missouri Tigers,-2.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanatics,totals,Over,42.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,ed40f38985b21820efafde652ce12530,Missouri Tigers,Baylor Bears,2027-01-01T00:30:00Z,fanatics,totals,Under,42.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,draftkings,h2h,Iowa Hawkeyes,,310
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,draftkings,h2h,Notre Dame Fighting Irish,,-395
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,draftkings,spreads,Iowa Hawkeyes,10.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,draftkings,spreads,Notre Dame Fighting Irish,-10.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,draftkings,totals,Over,43.5,-118
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,draftkings,totals,Under,43.5,-102
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betonlineag,h2h,Iowa Hawkeyes,,313
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betonlineag,h2h,Notre Dame Fighting Irish,,-395
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betonlineag,spreads,Iowa Hawkeyes,10.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betonlineag,spreads,Notre Dame Fighting Irish,-10.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betonlineag,totals,Over,44.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betonlineag,totals,Under,44.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanduel,h2h,Iowa Hawkeyes,,330
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanduel,h2h,Notre Dame Fighting Irish,,-430
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanduel,spreads,Iowa Hawkeyes,10.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanduel,spreads,Notre Dame Fighting Irish,-10.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanduel,totals,Over,44.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanduel,totals,Under,44.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betrivers,h2h,Iowa Hawkeyes,,325
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betrivers,h2h,Notre Dame Fighting Irish,,-455
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betrivers,spreads,Iowa Hawkeyes,10.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betrivers,spreads,Notre Dame Fighting Irish,-10.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betrivers,totals,Over,44.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betrivers,totals,Under,44.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,williamhill_us,h2h,Iowa Hawkeyes,,290
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,williamhill_us,h2h,Notre Dame Fighting Irish,,-380
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,williamhill_us,spreads,Iowa Hawkeyes,10.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,williamhill_us,spreads,Notre Dame Fighting Irish,-10.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,williamhill_us,totals,Over,44.0,-107
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,williamhill_us,totals,Under,44.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betmgm,h2h,Iowa Hawkeyes,,320
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betmgm,h2h,Notre Dame Fighting Irish,,-425
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betmgm,spreads,Iowa Hawkeyes,10.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betmgm,spreads,Notre Dame Fighting Irish,-10.0,-112
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betmgm,totals,Over,44.5,-102
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,betmgm,totals,Under,44.5,-118
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,espnbet,h2h,Iowa Hawkeyes,,320
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,espnbet,h2h,Notre Dame Fighting Irish,,-425
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,espnbet,spreads,Iowa Hawkeyes,10.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,espnbet,spreads,Notre Dame Fighting Irish,-10.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,espnbet,totals,Over,43.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,espnbet,totals,Under,43.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,pinnacle,h2h,Iowa Hawkeyes,,317
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,pinnacle,h2h,Notre Dame Fighting Irish,,-393
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,pinnacle,spreads,Iowa Hawkeyes,10.0,100
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,pinnacle,spreads,Notre Dame Fighting Irish,-10.0,-114
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,pinnacle,totals,Over,43.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,pinnacle,totals,Under,43.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanatics,h2h,Iowa Hawkeyes,,310
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanatics,h2h,Notre Dame Fighting Irish,,-400
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanatics,spreads,Iowa Hawkeyes,10.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanatics,spreads,Notre Dame Fighting Irish,-10.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanatics,totals,Over,43.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,366e07cb355b054b5747aa173e789f93,Notre Dame Fighting Irish,Iowa Hawkeyes,2027-01-01T17:00:00Z,fanatics,totals,Under,43.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,draftkings,h2h,BYU Cougars,,600
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,draftkings,h2h,Georgia Bulldogs,,-900
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,draftkings,spreads,BYU Cougars,17.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,draftkings,spreads,Georgia Bulldogs,-17.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,draftkings,totals,Over,49.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,draftkings,totals,Under,49.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betonlineag,h2h,BYU Cougars,,598
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betonlineag,h2h,Georgia Bulldogs,,-875
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betonlineag,spreads,BYU Cougars,17.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betonlineag,spreads,Georgia Bulldogs,-17.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betonlineag,totals,Over,49.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betonlineag,totals,Under,49.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanduel,h2h,BYU Cougars,,660
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanduel,h2h,Georgia Bulldogs,,-1050
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanduel,spreads,BYU Cougars,17.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanduel,spreads,Georgia Bulldogs,-17.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanduel,totals,Over,49.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanduel,totals,Under,49.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betrivers,h2h,BYU Cougars,,650
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betrivers,h2h,Georgia Bulldogs,,-1115
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betrivers,spreads,BYU Cougars,17.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betrivers,spreads,Georgia Bulldogs,-17.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betrivers,totals,Over,49.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betrivers,totals,Under,49.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,williamhill_us,h2h,BYU Cougars,,600
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,williamhill_us,h2h,Georgia Bulldogs,,-950
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,williamhill_us,spreads,BYU Cougars,17.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,williamhill_us,spreads,Georgia Bulldogs,-17.5,-107
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,williamhill_us,totals,Over,50.5,-107
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,williamhill_us,totals,Under,50.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betmgm,h2h,BYU Cougars,,650
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betmgm,h2h,Georgia Bulldogs,,-900
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betmgm,spreads,BYU Cougars,17.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betmgm,spreads,Georgia Bulldogs,-17.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betmgm,totals,Over,49.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,betmgm,totals,Under,49.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,espnbet,h2h,BYU Cougars,,550
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,espnbet,h2h,Georgia Bulldogs,,-900
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,espnbet,spreads,BYU Cougars,17.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,espnbet,spreads,Georgia Bulldogs,-17.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,espnbet,totals,Over,50.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,espnbet,totals,Under,50.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,pinnacle,h2h,BYU Cougars,,607
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,pinnacle,h2h,Georgia Bulldogs,,-868
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,pinnacle,spreads,BYU Cougars,17.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,pinnacle,spreads,Georgia Bulldogs,-17.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,pinnacle,totals,Over,49.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,pinnacle,totals,Under,49.5,-102
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanatics,h2h,BYU Cougars,,600
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanatics,h2h,Georgia Bulldogs,,-900
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanatics,spreads,BYU Cougars,17.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanatics,spreads,Georgia Bulldogs,-17.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanatics,totals,Over,50.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,876cebe00ff18f156e21963b04d2db57,Georgia Bulldogs,BYU Cougars,2027-01-01T21:00:00Z,fanatics,totals,Under,50.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,draftkings,h2h,Texas Longhorns,,-175
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,draftkings,h2h,Wake Forest Demon Deacons,,145
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,draftkings,spreads,Texas Longhorns,-3.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,draftkings,spreads,Wake Forest Demon Deacons,3.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,draftkings,totals,Over,43.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,draftkings,totals,Under,43.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betonlineag,h2h,Texas Longhorns,,-168
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betonlineag,h2h,Wake Forest Demon Deacons,,148
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betonlineag,spreads,Texas Longhorns,-3.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betonlineag,spreads,Wake Forest Demon Deacons,3.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betonlineag,totals,Over,44.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betonlineag,totals,Under,44.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanduel,h2h,Texas Longhorns,,-162
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanduel,h2h,Wake Forest Demon Deacons,,134
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanduel,spreads,Texas Longhorns,-3.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanduel,spreads,Wake Forest Demon Deacons,3.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanduel,totals,Over,43.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanduel,totals,Under,43.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betrivers,h2h,Texas Longhorns,,-190
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betrivers,h2h,Wake Forest Demon Deacons,,150
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betrivers,spreads,Texas Longhorns,-3.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betrivers,spreads,Wake Forest Demon Deacons,3.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betrivers,totals,Over,43.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betrivers,totals,Under,43.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,williamhill_us,h2h,Texas Longhorns,,-170
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,williamhill_us,h2h,Wake Forest Demon Deacons,,143
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,williamhill_us,spreads,Texas Longhorns,-3.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,williamhill_us,spreads,Wake Forest Demon Deacons,3.5,-117
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,williamhill_us,totals,Over,43.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,williamhill_us,totals,Under,43.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betmgm,h2h,Texas Longhorns,,-165
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betmgm,h2h,Wake Forest Demon Deacons,,140
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betmgm,spreads,Texas Longhorns,-3.5,-102
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betmgm,spreads,Wake Forest Demon Deacons,3.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betmgm,totals,Over,43.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,betmgm,totals,Under,43.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,pinnacle,h2h,Texas Longhorns,,-166
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,pinnacle,h2h,Wake Forest Demon Deacons,,146
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,pinnacle,spreads,Texas Longhorns,-3.5,-103
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,pinnacle,spreads,Wake Forest Demon Deacons,3.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,pinnacle,totals,Over,44.5,101
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,pinnacle,totals,Under,44.5,-118
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,espnbet,h2h,Texas Longhorns,,-165
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,espnbet,h2h,Wake Forest Demon Deacons,,140
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,espnbet,spreads,Texas Longhorns,-3.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,espnbet,spreads,Wake Forest Demon Deacons,3.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,espnbet,totals,Over,43.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,espnbet,totals,Under,43.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanatics,h2h,Texas Longhorns,,-170
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanatics,h2h,Wake Forest Demon Deacons,,140
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanatics,spreads,Texas Longhorns,-3.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanatics,spreads,Wake Forest Demon Deacons,3.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanatics,totals,Over,44.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,5baeead62b33b3045724e68cfa228992,Wake Forest Demon Deacons,Texas Longhorns,2027-01-02T01:00:00Z,fanatics,totals,Under,44.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,h2h,Oklahoma Sooners,,-140
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,h2h,Wisconsin Badgers,,116
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,spreads,Oklahoma Sooners,-2.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,spreads,Wisconsin Badgers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,totals,Over,38.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanduel,totals,Under,38.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,williamhill_us,h2h,Oklahoma Sooners,,-141
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,williamhill_us,h2h,Wisconsin Badgers,,119
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,williamhill_us,spreads,Oklahoma Sooners,-2.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,williamhill_us,spreads,Wisconsin Badgers,2.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,williamhill_us,totals,Over,38.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,williamhill_us,totals,Under,38.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,espnbet,h2h,Oklahoma Sooners,,-140
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,espnbet,h2h,Wisconsin Badgers,,120
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,espnbet,spreads,Oklahoma Sooners,-2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,espnbet,spreads,Wisconsin Badgers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,espnbet,totals,Over,38.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,espnbet,totals,Under,38.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,h2h,Oklahoma Sooners,,-140
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,h2h,Wisconsin Badgers,,120
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,spreads,Oklahoma Sooners,-2.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,spreads,Wisconsin Badgers,2.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,totals,Over,38.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betonlineag,totals,Under,38.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,pinnacle,h2h,Oklahoma Sooners,,-142
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,pinnacle,h2h,Wisconsin Badgers,,125
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,pinnacle,spreads,Oklahoma Sooners,-2.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,pinnacle,spreads,Wisconsin Badgers,2.5,-101
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,pinnacle,totals,Over,38.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,pinnacle,totals,Under,38.5,-111
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,h2h,Oklahoma Sooners,,-142
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,h2h,Wisconsin Badgers,,120
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,spreads,Oklahoma Sooners,-2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,spreads,Wisconsin Badgers,2.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,totals,Over,38.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,draftkings,totals,Under,38.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,h2h,Oklahoma Sooners,,-155
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,h2h,Wisconsin Badgers,,125
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,spreads,Oklahoma Sooners,-3.0,-106
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,spreads,Wisconsin Badgers,3.0,-118
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,totals,Over,37.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betrivers,totals,Under,37.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,h2h,Oklahoma Sooners,,-140
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,h2h,Wisconsin Badgers,,115
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,spreads,Oklahoma Sooners,-2.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,spreads,Wisconsin Badgers,2.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,totals,Over,38.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,betmgm,totals,Under,38.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanatics,h2h,Oklahoma Sooners,,-145
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanatics,h2h,Wisconsin Badgers,,120
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanatics,spreads,Oklahoma Sooners,-2.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanatics,spreads,Wisconsin Badgers,2.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanatics,totals,Over,38.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,497a309c88d6879588346836f8b74c4f,Wisconsin Badgers,Oklahoma Sooners,2027-01-02T17:00:00Z,fanatics,totals,Under,38.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanduel,h2h,Louisiana Tech Bulldogs,,340
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanduel,h2h,Memphis Tigers,,-450
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanduel,spreads,Louisiana Tech Bulldogs,10.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanduel,spreads,Memphis Tigers,-10.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanduel,totals,Over,55.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanduel,totals,Under,55.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,espnbet,h2h,Louisiana Tech Bulldogs,,340
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,espnbet,h2h,Memphis Tigers,,-450
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,espnbet,spreads,Louisiana Tech Bulldogs,10.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,espnbet,spreads,Memphis Tigers,-10.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,espnbet,totals,Over,56.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,espnbet,totals,Under,56.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,williamhill_us,h2h,Louisiana Tech Bulldogs,,305
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,williamhill_us,h2h,Memphis Tigers,,-390
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,williamhill_us,spreads,Louisiana Tech Bulldogs,10.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,williamhill_us,spreads,Memphis Tigers,-10.5,-107
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,williamhill_us,totals,Over,55.5,-107
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,williamhill_us,totals,Under,55.5,-113
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betonlineag,h2h,Louisiana Tech Bulldogs,,320
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betonlineag,h2h,Memphis Tigers,,-405
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betonlineag,spreads,Louisiana Tech Bulldogs,10.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betonlineag,spreads,Memphis Tigers,-10.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betonlineag,totals,Over,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betonlineag,totals,Under,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,pinnacle,h2h,Louisiana Tech Bulldogs,,322
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,pinnacle,h2h,Memphis Tigers,,-415
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,pinnacle,spreads,Louisiana Tech Bulldogs,10.0,-102
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,pinnacle,spreads,Memphis Tigers,-10.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,pinnacle,totals,Over,56.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,pinnacle,totals,Under,56.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,draftkings,h2h,Louisiana Tech Bulldogs,,320
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,draftkings,h2h,Memphis Tigers,,-410
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,draftkings,spreads,Louisiana Tech Bulldogs,10.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,draftkings,spreads,Memphis Tigers,-10.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,draftkings,totals,Over,55.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,draftkings,totals,Under,55.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betrivers,h2h,Louisiana Tech Bulldogs,,290
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betrivers,h2h,Memphis Tigers,,-385
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betrivers,spreads,Louisiana Tech Bulldogs,10.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betrivers,spreads,Memphis Tigers,-10.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betrivers,totals,Over,55.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betrivers,totals,Under,55.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betmgm,h2h,Louisiana Tech Bulldogs,,333
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betmgm,h2h,Memphis Tigers,,-425
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betmgm,spreads,Louisiana Tech Bulldogs,11.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betmgm,spreads,Memphis Tigers,-11.0,-108
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betmgm,totals,Over,55.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,betmgm,totals,Under,55.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanatics,h2h,Louisiana Tech Bulldogs,,325
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanatics,h2h,Memphis Tigers,,-425
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanatics,spreads,Louisiana Tech Bulldogs,10.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanatics,spreads,Memphis Tigers,-10.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanatics,totals,Over,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,500a7e732e1d2743b1e412c987f7a7be,Louisiana Tech Bulldogs,Memphis Tigers,2027-01-02T20:30:00Z,fanatics,totals,Under,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,h2h,North Dakota State Bison,,-375
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,h2h,Ohio Bobcats,,290
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,spreads,North Dakota State Bison,-10.5,100
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,spreads,Ohio Bobcats,10.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,totals,Over,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanduel,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,williamhill_us,h2h,North Dakota State Bison,,-400
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,williamhill_us,h2h,Ohio Bobcats,,305
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,williamhill_us,spreads,North Dakota State Bison,-10.0,-112
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,williamhill_us,spreads,Ohio Bobcats,10.0,-108
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,williamhill_us,totals,Over,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,williamhill_us,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,espnbet,h2h,North Dakota State Bison,,-400
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,espnbet,h2h,Ohio Bobcats,,300
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,espnbet,spreads,North Dakota State Bison,-10.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,espnbet,spreads,Ohio Bobcats,10.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,espnbet,totals,Over,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,espnbet,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,h2h,North Dakota State Bison,,-400
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,h2h,Ohio Bobcats,,316
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,spreads,North Dakota State Bison,-10.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,spreads,Ohio Bobcats,10.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,totals,Over,44.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betonlineag,totals,Under,44.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,pinnacle,h2h,North Dakota State Bison,,-406
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,pinnacle,h2h,Ohio Bobcats,,315
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,pinnacle,spreads,North Dakota State Bison,-10.5,100
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,pinnacle,spreads,Ohio Bobcats,10.5,-117
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,pinnacle,totals,Over,44.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,pinnacle,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,h2h,North Dakota State Bison,,-395
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,h2h,Ohio Bobcats,,310
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,spreads,North Dakota State Bison,-10.0,-108
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,spreads,Ohio Bobcats,10.0,-112
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,totals,Over,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,draftkings,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,h2h,North Dakota State Bison,,-420
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,h2h,Ohio Bobcats,,310
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,spreads,North Dakota State Bison,-10.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,spreads,Ohio Bobcats,10.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,totals,Over,44.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betrivers,totals,Under,44.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,h2h,North Dakota State Bison,,-375
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,h2h,Ohio Bobcats,,300
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,spreads,North Dakota State Bison,-9.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,spreads,Ohio Bobcats,9.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,totals,Over,44.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,betmgm,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanatics,h2h,North Dakota State Bison,,-400
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanatics,h2h,Ohio Bobcats,,310
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanatics,spreads,North Dakota State Bison,-10.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanatics,spreads,Ohio Bobcats,10.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanatics,totals,Over,44.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,93abbd32f55bb5a1000a9fb5cb0081dd,North Dakota State Bison,Ohio Bobcats,2027-01-02T21:30:00Z,fanatics,totals,Under,44.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanduel,h2h,Iowa State Cyclones,,198
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanduel,h2h,LSU Tigers,,-245
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanduel,spreads,Iowa State Cyclones,6.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanduel,spreads,LSU Tigers,-6.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanduel,totals,Over,52.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanduel,totals,Under,52.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,williamhill_us,h2h,Iowa State Cyclones,,220
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,williamhill_us,h2h,LSU Tigers,,-275
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,williamhill_us,spreads,Iowa State Cyclones,7.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,williamhill_us,spreads,LSU Tigers,-7.0,-106
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,williamhill_us,totals,Over,52.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,williamhill_us,totals,Under,52.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,espnbet,h2h,Iowa State Cyclones,,210
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,espnbet,h2h,LSU Tigers,,-250
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,espnbet,spreads,Iowa State Cyclones,6.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,espnbet,spreads,LSU Tigers,-6.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,espnbet,totals,Over,53.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,espnbet,totals,Under,53.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betonlineag,h2h,Iowa State Cyclones,,230
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betonlineag,h2h,LSU Tigers,,-280
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betonlineag,spreads,Iowa State Cyclones,7.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betonlineag,spreads,LSU Tigers,-7.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betonlineag,totals,Over,52.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betonlineag,totals,Under,52.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,pinnacle,h2h,Iowa State Cyclones,,217
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,pinnacle,h2h,LSU Tigers,,-262
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,pinnacle,spreads,Iowa State Cyclones,7.0,-113
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,pinnacle,spreads,LSU Tigers,-7.0,-104
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,pinnacle,totals,Over,52.0,-116
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,pinnacle,totals,Under,52.0,-103
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,draftkings,h2h,Iowa State Cyclones,,225
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,draftkings,h2h,LSU Tigers,,-278
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,draftkings,spreads,Iowa State Cyclones,7.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,draftkings,spreads,LSU Tigers,-7.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,draftkings,totals,Over,52.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,draftkings,totals,Under,52.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betrivers,h2h,Iowa State Cyclones,,205
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betrivers,h2h,LSU Tigers,,-265
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betrivers,spreads,Iowa State Cyclones,6.5,100
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betrivers,spreads,LSU Tigers,-6.5,-122
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betrivers,totals,Over,52.5,-109
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betrivers,totals,Under,52.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betmgm,h2h,Iowa State Cyclones,,220
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betmgm,h2h,LSU Tigers,,-275
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betmgm,spreads,Iowa State Cyclones,7.0,-112
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betmgm,spreads,LSU Tigers,-7.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betmgm,totals,Over,52.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,betmgm,totals,Under,52.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanatics,h2h,Iowa State Cyclones,,220
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanatics,h2h,LSU Tigers,,-275
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanatics,spreads,Iowa State Cyclones,7.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanatics,spreads,LSU Tigers,-7.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanatics,totals,Over,52.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,6e7f804bac7b9e6f87abf27f6a6c065f,LSU Tigers,Iowa State Cyclones,2027-01-03T00:30:00Z,fanatics,totals,Under,52.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,draftkings,h2h,BYU Cougars,,200
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,draftkings,h2h,Texas Longhorns,,-245
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,draftkings,spreads,BYU Cougars,6.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,draftkings,spreads,Texas Longhorns,-6.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,draftkings,totals,Over,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,draftkings,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,fanduel,h2h,BYU Cougars,,210
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,fanduel,h2h,Texas Longhorns,,-260
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,fanduel,spreads,BYU Cougars,6.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,fanduel,spreads,Texas Longhorns,-6.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,fanduel,totals,Over,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,7ceb6c8ea561e231bbe6ea39b5259f7d,Texas Longhorns,BYU Cougars,2027-01-15T00:30:00Z,fanduel,totals,Under,44.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,draftkings,h2h,BYU Cougars,,130
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,draftkings,h2h,Wake Forest Demon Deacons,,-155
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,draftkings,spreads,BYU Cougars,3.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,draftkings,spreads,Wake Forest Demon Deacons,-3.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,draftkings,totals,Over,53.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,draftkings,totals,Under,53.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,fanduel,h2h,BYU Cougars,,134
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,fanduel,h2h,Wake Forest Demon Deacons,,-162
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,fanduel,spreads,BYU Cougars,3.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,fanduel,spreads,Wake Forest Demon Deacons,-3.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,fanduel,totals,Over,52.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,0a6f35ed622c81bbdbe44f5cb7e40082,Wake Forest Demon Deacons,BYU Cougars,2027-01-15T00:30:00Z,fanduel,totals,Under,52.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,h2h,Georgia Bulldogs,,-395
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,h2h,Texas Longhorns,,310
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,spreads,Georgia Bulldogs,-10.0,-115
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,spreads,Texas Longhorns,10.0,-105
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,totals,Over,45.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,draftkings,totals,Under,45.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,h2h,Georgia Bulldogs,,-385
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,h2h,Texas Longhorns,,300
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,spreads,Georgia Bulldogs,-9.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,spreads,Texas Longhorns,9.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,totals,Over,44.5,-116
+2026-12-30T18:19:09-05:00,NCAAF,962916610bbe937795f6f29a51d87d11,Georgia Bulldogs,Texas Longhorns,2027-01-15T00:30:00Z,fanduel,totals,Under,44.5,-104
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,draftkings,h2h,Georgia Bulldogs,,-440
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,draftkings,h2h,Wake Forest Demon Deacons,,340
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,draftkings,spreads,Georgia Bulldogs,-12.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,draftkings,spreads,Wake Forest Demon Deacons,12.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,draftkings,totals,Over,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,draftkings,totals,Under,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,fanduel,h2h,Georgia Bulldogs,,-450
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,fanduel,h2h,Wake Forest Demon Deacons,,340
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,fanduel,spreads,Georgia Bulldogs,-11.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,fanduel,spreads,Wake Forest Demon Deacons,11.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,fanduel,totals,Over,54.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,e3fbd4373e1cad4764c4b085cf0edcd4,Georgia Bulldogs,Wake Forest Demon Deacons,2027-01-15T00:30:00Z,fanduel,totals,Under,54.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,h2h,Iowa Hawkeyes,,140
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,h2h,Miami Hurricanes,,-166
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,spreads,Iowa Hawkeyes,3.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,spreads,Miami Hurricanes,-3.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,totals,Over,49.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,totals,Under,49.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,h2h,Iowa Hawkeyes,,130
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,h2h,Miami Hurricanes,,-156
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,spreads,Iowa Hawkeyes,3.5,-120
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,spreads,Miami Hurricanes,-3.5,100
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,totals,Over,50.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,f91ac5fb290d73ae6de4db4e66d2a3ce,Miami Hurricanes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,totals,Under,50.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,h2h,Iowa Hawkeyes,,105
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,h2h,Utah Utes,,-125
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,spreads,Iowa Hawkeyes,1.5,-105
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,spreads,Utah Utes,-1.5,-115
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,totals,Over,48.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,draftkings,totals,Under,48.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,h2h,Iowa Hawkeyes,,-105
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,h2h,Utah Utes,,-114
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,spreads,Iowa Hawkeyes,1.5,-112
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,spreads,Utah Utes,-1.5,-108
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,totals,Over,48.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,2491806f3e9381c078782e5b73d34c28,Utah Utes,Iowa Hawkeyes,2027-01-16T00:30:00Z,fanduel,totals,Under,48.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,draftkings,h2h,Miami Hurricanes,,160
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,draftkings,h2h,Notre Dame Fighting Irish,,-192
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,draftkings,spreads,Miami Hurricanes,4.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,draftkings,spreads,Notre Dame Fighting Irish,-4.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,draftkings,totals,Over,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,draftkings,totals,Under,55.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,fanduel,h2h,Miami Hurricanes,,140
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,fanduel,h2h,Notre Dame Fighting Irish,,-170
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,fanduel,spreads,Miami Hurricanes,3.5,-106
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,fanduel,spreads,Notre Dame Fighting Irish,-3.5,-114
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,fanduel,totals,Over,56.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,350ae1d590df02749e999ccbbfc20b74,Notre Dame Fighting Irish,Miami Hurricanes,2027-01-16T00:30:00Z,fanduel,totals,Under,56.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,h2h,Notre Dame Fighting Irish,,-258
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,h2h,Utah Utes,,210
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,spreads,Notre Dame Fighting Irish,-7.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,spreads,Utah Utes,7.0,-110
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,totals,Over,56.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,draftkings,totals,Under,56.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,h2h,Notre Dame Fighting Irish,,-260
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,h2h,Utah Utes,,215
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,spreads,Notre Dame Fighting Irish,-7.5,102
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,spreads,Utah Utes,7.5,-122
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,totals,Over,56.5,-110
+2026-12-30T18:19:09-05:00,NCAAF,a9323f3671761db3d8268f78f341cfd1,Utah Utes,Notre Dame Fighting Irish,2027-01-16T00:30:00Z,fanduel,totals,Under,56.5,-110
