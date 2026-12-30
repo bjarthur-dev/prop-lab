@@ -207,7 +207,18 @@ def horizons(days):
         print(c, "15m rows", len(R15), flush=True)
         pd.DataFrame(R15, columns=["coin", "close", "left", "ticker", "strike", "spot", "bid", "ask", "qt", "yes"]).to_csv(f"{H}/alt15.csv.gz", index=False)
 
+def longspot(o):
+    """Three years of 5-minute BTC and ETH candles from Coinbase -> hist/long_BTC.csv.gz, hist/long_ETH.csv.gz (t, open, high, low, close, vol)"""
+    end = int(time.time()) // 300 * 300; start = end - 3 * 365 * 86400; iso = lambda t: datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for c in ("BTC", "ETH"):
+        def one(a):
+            try: return get(f"{CB}/products/{c}-USD/candles", granularity=300, start=iso(a), end=iso(min(a + 299 * 300, end)))
+            except RuntimeError as e: print(c, a, str(e)[:80]); return []
+        with ThreadPoolExecutor(4) as ex: R = [r for x in ex.map(one, range(start, end, 300 * 300)) for r in (x or [])]
+        d = pd.DataFrame(R, columns=["t", "low", "high", "open", "close", "vol"]).drop_duplicates("t").sort_values("t"); d["vol"] = d.vol.round(2)
+        d.to_csv(f"{H}/long_{c}.csv.gz", index=False); print(c, len(d), flush=True)
+
 if __name__ == "__main__":
-    a = argparse.ArgumentParser(); a.add_argument("job", choices=["history", "compare", "events", "board", "horizons"]); a.add_argument("--days", type=int, default=38)
+    a = argparse.ArgumentParser(); a.add_argument("job", choices=["history", "compare", "events", "board", "horizons", "longspot"]); a.add_argument("--days", type=int, default=38)
     a.add_argument("--asset", default="BTC"); a.add_argument("--close"); a.add_argument("--target", type=float); a.add_argument("--at"); o = a.parse_args()
-    history(o.days) if o.job == "history" else board(o) if o.job == "board" else horizons(o.days) if o.job == "horizons" else events(None) if o.job == "events" else compare(o)
+    history(o.days) if o.job == "history" else board(o) if o.job == "board" else horizons(o.days) if o.job == "horizons" else longspot(o) if o.job == "longspot" else events(None) if o.job == "events" else compare(o)
