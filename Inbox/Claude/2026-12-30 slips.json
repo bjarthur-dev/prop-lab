@@ -1,0 +1,6 @@
+{"promo": {"kind": "sgp_boost", "min_legs": 3, "min_odds": 100, "max_stake": 10, "sport": "NBA"}, "cash": 112.38,
+ "slips": [{"type": "SGPx", "stake": 2.24, "odds": 340,
+  "legs": [
+   {"player": "Tre Jones", "team": "CHI", "game": "BOS@CHI", "stat": "assists", "line": 4.5, "side": "under", "odds": -131, "mult": 1.0, "p": 0.572, "promo": false, "sport": "NBA"},
+   {"player": "Norman Powell", "team": "CHI", "game": "BOS@CHI", "stat": "threes", "line": 2.5, "side": "under", "odds": -150, "mult": 1.0, "p": 0.590, "promo": false, "sport": "NBA"},
+   {"player": "Jaylen Brown", "team": "PHI", "game": "PHI@PHX", "stat": "threes", "line": 1.5, "side": "under", "odds": -171, "mult": 1.0, "p": 0.625, "promo": false, "sport": "NBA"}]}]}
