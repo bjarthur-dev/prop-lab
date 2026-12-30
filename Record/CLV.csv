@@ -402,16 +402,16 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 1082,1072,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,void,0.5801,0.5843,0.71,465.0
 1083,1073,2026-12-28,NFL,paper,near miss,1,1,DraftKings,0.0,loss,0.573,0.5829,1.72,42.0
 1084,1074,2026-12-28,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.3743,0.3729,-0.39,37.0
-1085,1075,2026-12-29,NBA,paper,sgpx boost 30%,3,3,DraftKings,0.0,,0.1838,0.1903,3.53,51.0
-1086,1076,2026-12-29,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.6216,0.6222,0.1,51.0
-1087,1077,2026-12-29,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5552,0.5606,0.98,51.0
-1089,1079,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,,0.4517,0.4269,-5.5,10.0
+1085,1075,2026-12-29,NBA,paper,sgpx boost 30%,3,3,DraftKings,0.0,W,0.1838,0.1903,3.53,51.0
+1086,1076,2026-12-29,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.6216,0.6222,0.1,51.0
+1087,1077,2026-12-29,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5552,0.5606,0.98,51.0
+1089,1079,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,loss,0.4517,0.4269,-5.5,10.0
 1090,1080,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,,0.583,0.5726,-1.8,51.0
-1091,1081,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5538,0.5594,1.0,111.0
-1092,1082,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5853,0.5679,-2.98,51.0
-1093,1083,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,,0.6222,0.6264,0.67,51.0
-1094,1084,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5898,0.5809,-1.52,1.0
-1095,1085,2026-12-29,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5326,0.5455,2.43,51.0
+1091,1081,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5538,0.5594,1.0,111.0
+1092,1082,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,loss,0.5853,0.5679,-2.98,51.0
+1093,1083,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.6222,0.6264,0.67,51.0
+1094,1084,2026-12-29,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5898,0.5809,-1.52,1.0
+1095,1085,2026-12-29,NBA,paper,parlay leg,1,1,DraftKings,0.0,win,0.5326,0.5455,2.43,51.0
 1096,1086,2026-12-29,NBA,bet,single (King of the Court),1,0,DraftKings,5.0,L,,,,
 1097,1087,2026-12-29,NBA,bet,sgpx boost 30%,3,3,DraftKings,2.05,L,0.1432,0.1346,-6.0,2.0
 1098,1088,2026-12-29,NBA,bet,pick6 promo,3,1,DraftKings Pick6,1.0,L,,,,
