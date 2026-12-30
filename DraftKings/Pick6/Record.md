@@ -1,24 +1,24 @@
 # Pick6 record (real money)
 
-Built by `engine/sections.py` from Record/bets.csv. 111 settled bets through 2026-12-26. Do not edit by hand.
+Built by `engine/sections.py` from Record/bets.csv. 117 settled bets through 2026-12-29. Do not edit by hand.
 
 ## Current rules (2026-12-10 on)
 
 | | bets | won | staked | profit | ROI | profit without best win | ROI 90% range (by day) |
 |---|---:|---:|---:|---:|---:|---:|---|
-| promo pick / discount | 39 | 14 | $42.00 | $+59.20 | +141% | $+45.60 | -100% to +317% |
+| promo pick / discount | 45 | 15 | $48.00 | $+61.00 | +127% | $+47.40 | -66% to +282% |
 | no promo | 10 | 5 | $10.00 | $+18.74 | +187% | $+11.94 | too few days |
 | gimme | 21 | 6 | $22.00 | $+13.40 | +61% | $+8.40 | too few days |
-| **Total** | 70 | 25 | $74.00 | $+91.34 | +123% | $+77.74 | -7% to +243% |
+| **Total** | 76 | 26 | $80.00 | $+93.14 | +116% | $+79.54 | -3% to +227% |
 
 ## All time
 
 | | bets | won | staked | profit | ROI | profit without best win | ROI 90% range (by day) |
 |---|---:|---:|---:|---:|---:|---:|---|
-| promo pick / discount | 51 | 17 | $89.00 | $+106.99 | +120% | $+65.58 | -50% to +267% |
+| promo pick / discount | 57 | 18 | $95.00 | $+108.79 | +115% | $+67.38 | -44% to +253% |
 | no promo | 33 | 10 | $56.00 | $+13.96 | +25% | $-0.54 | -53% to +121% |
 | gimme | 27 | 7 | $62.00 | $-15.80 | -25% | $-21.60 | -88% to +51% |
-| **Total** | 111 | 34 | $207.00 | $+105.15 | +51% | $+63.74 | -25% to +129% |
+| **Total** | 117 | 35 | $213.00 | $+106.95 | +50% | $+65.54 | -23% to +125% |
 
 ## By month
 
@@ -26,7 +26,7 @@ Built by `engine/sections.py` from Record/bets.csv. 111 settled bets through 202
 |---|---:|---:|---:|---:|---:|---:|---|
 | 2026-10 | 2 | 0 | $10.00 | $-5.00 | -50% | $-5.00 | too few days |
 | 2026-11 | 39 | 9 | $123.00 | $+18.81 | +15% | $-22.60 | -66% to +118% |
-| 2026-12 | 70 | 25 | $74.00 | $+91.34 | +123% | $+77.74 | -7% to +243% |
+| 2026-12 | 76 | 26 | $80.00 | $+93.14 | +116% | $+79.54 | -3% to +227% |
 
 ## Do our stated chances hold up? (current rules)
 
@@ -35,4 +35,7 @@ Built by `engine/sections.py` from Record/bets.csv. 111 settled bets through 202
 
 ## Open now
 
-- none
+- #1094 2026-12-31 pick6 promo: $1.00 at nan | Joe Burrow LESS 286.5-287.5 pass yds (1.3x) + Ja'Marr Chase LESS 89.5 rec yds + Jacoby Brissett LESS 238.5 pass yds
+- #1095 2026-12-31 pick6 promo: $1.00 at nan | Joe Burrow LESS 286.5-287.5 pass yds (1.3x) + Tee Higgins LESS 67.5 rec yds + Jacoby Brissett LESS 238.5 pass yds
+- #1096 2026-12-31 pick6 promo: $1.00 at nan | Joe Burrow LESS 286.5-287.5 pass yds (1.3x) + Ja'Marr Chase LESS 89.5 rec yds + Ja'Kobi Lane LESS 43.5 rec yds
+- #1097 2026-12-31 pick6 promo: $1.00 at nan | Joe Burrow LESS 286.5-287.5 pass yds (1.3x) + Tee Higgins LESS 67.5 rec yds + Mark Andrews LESS 25.5 rec yds

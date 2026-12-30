@@ -26,6 +26,11 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **NBA 30% SGP(X) (ID YW4E88, 12/29):** one token, 12/29 NBA SGP/SGPx only, 3+ legs, total +100 or longer, max $10, ends after the last 12/29 game.
 - **Miami FL @ Utah 20% (ID N5X09W):** one token, 12/30 7:30 PM ET game only, single or SGP, total -200 or longer, max $10. Usable any time before the game ends.
 
+- **NBA bet $10, get 40% boost (ID QRXOXZ, 12/30):** qualifier = $10 on an NBA parlay/SGP/SGPx, 2+ legs, +400 or longer, token selected first, placed AND settled by 12/30 11:59 PM ET. Reward = one 40% boost for an NBA parlay/SGP/SGPx, 2+ legs, +400 or longer, max $10, also gone at 12/30 11:59 PM ET. Cash or DK Dollars only.
+- **50% NBA SGP(x) (12/30):** 3+ legs, +100 or longer, max $10, 12/30 games only.
+- **TNF Week 17 No Sweat (ID 3V49PZ):** BAL@CIN 12/31 single or SGP, -200 or longer, cash or DK Dollars, loss back as a bonus bet up to $10, bonus lasts 7 days.
+- **King of the Court 12/29 (GNXPR4):** Flagg led with 60; user reports a $46 bonus bet. Rules and expiry not seen yet.
+
 ## Live and time-window boosts (DK)
 - **NBA Live Game Leader 30% (12/23 terms):** live "Game Leaders" markets only (Most Points / Threes / Rebounds / Assists / PRA), **singles only**, odds **-200 or longer**, max $10 wager, profit boost. Ties settle by **dead heat** (split payout). Price with `engine/live_leaders.py` using **live** lines (`nbalive:` tag), never pregame stats alone. Best timing: halftime.
 - **NBA After Dark 20% (12/23 terms):** singles / parlays / SGP / SGPx on games tipping **after 8 PM ET**, every leg -200 or longer, max $10, prematch or live.
