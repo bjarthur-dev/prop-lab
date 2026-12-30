@@ -53,6 +53,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Predictions AI Test.md` | Can a trained model predict crypto? |
 | `Record/Predictions Horizons.md` | Boosted crypto by time frame and coin |
 | `Record/Predictions Opening Test.md` | Does the opening price help? |
+| `Record/Predictions Price Zones.md` | Price zones with a 40% boost |
 | `Record/Predictions Study.md` | Predictions study (crypto) |
 | `Record/predictions.csv` |  |
 | `Record/predictions_anchors.csv` |  |
@@ -212,6 +213,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/study_horizons.py` | Do boosted crypto contracts hold up on longer time frames (2h, 4h, 20h) and on SOL/XRP/DOGE? -> "Record/Predictions Horizons.md" |
 | `engine/study_match.py` | Which contract is best for a trade match (reward paid win or lose)? Cost without the match by price, on settled Kalshi contracts at DraftKings-like co |
 | `engine/study_opening.py` | Does the OPENING price help once you know the CURRENT price? (12/30) -> "Record/Predictions Opening Test.md" |
+| `engine/study_price_zone.py` | Which price zone is best with a 40% boost, at totals of 102 vs 104, by coin? -> "Record/Predictions Price Zones.md" (12/30) |
 | `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
 
 ## Dated notes and data (kept in full)
@@ -222,7 +224,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | Record/ daily reviews | 69 |
 | Inbox/Claude/ (daily boards, scout notes) | 78 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,417 |
+| data/odds/ (every odds snapshot) | 2,420 |
 | data/box/ (official box scores) | 136 |
 | data/shadow/ (graded study data) | 150 |
 | data/injuries/ (official reports) | 479 |
