@@ -29,7 +29,7 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **NBA bet $10, get 40% boost (ID QRXOXZ, 12/30):** qualifier = $10 on an NBA parlay/SGP/SGPx, 2+ legs, +400 or longer, token selected first, placed AND settled by 12/30 11:59 PM ET. Reward = one 40% boost for an NBA parlay/SGP/SGPx, 2+ legs, +400 or longer, max $10, also gone at 12/30 11:59 PM ET. Cash or DK Dollars only.
 - **50% NBA SGP(x) (12/30):** 3+ legs, +100 or longer, max $10, 12/30 games only.
 - **TNF Week 17 No Sweat (ID 3V49PZ):** BAL@CIN 12/31 single or SGP, -200 or longer, cash or DK Dollars, loss back as a bonus bet up to $10, bonus lasts 7 days.
-- **King of the Court 12/29 (GNXPR4):** Flagg led with 60; user reports a $46 bonus bet. Rules and expiry not seen yet.
+- **King of the Court 12/29 (GNXPR4):** Flagg led with 60; $47 bonus bet; singles, parlays, SGP, SGPx, all sports, no minimum odds shown, expires about 1/5, one toggle (looks like one bet for the whole amount).
 
 ## Live and time-window boosts (DK)
 - **NBA Live Game Leader 30% (12/23 terms):** live "Game Leaders" markets only (Most Points / Threes / Rebounds / Assists / PRA), **singles only**, odds **-200 or longer**, max $10 wager, profit boost. Ties settle by **dead heat** (split payout). Price with `engine/live_leaders.py` using **live** lines (`nbalive:` tag), never pregame stats alone. Best timing: halftime.
@@ -68,5 +68,6 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 ## Predictions (separate wallet)
 - 30% Crypto Profit Boost (78Y00V, 12/28): any crypto single, no combos, $25 max, ends 11:59 PM ET.
 - **25% Crypto Trade Match (PW6KJ8, 12/29):** 25% of the FIRST crypto single after opt-in, paid in Predictions Dollars win or lose, max $10 on a $40 trade, one per customer, ends 11:59 PM ET. Paid $10 instantly on a $44.65 trade at 96c (12/29), so no low price cap. Not known: whether selling early takes it back.
+- **40% Crypto Profit Boost (8W2Q5O, 12/30):** one crypto single, max $25, no combos, ends 11:59 PM ET. Whether Predictions Dollars work with it is not known.
 - **Predictions Dollars** (draftkings.com/predictions-terms, earlier promo): single-use, can't be withdrawn, expire in a year, but the full payout of a trade made with them goes to cash. Worth about 95c per $1.
 - 12 Days of Crypto Sweepstakes (5X6JWE, 12/21/2026 9 AM to 1/1/2027 11:59 PM ET): $5+ crypto trade per day = one entry, max 12; no purchase necessary, see Official Rules.
