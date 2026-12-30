@@ -2,7 +2,7 @@
 
 Anchor: $101.98 at 2026-12-30T15:27 (user screenshot; matches 112.38 less 3.97, 4.43 and two 1.00 Pick6)
 
-**Estimated balance: $99.98**
+**Estimated balance: $101.98**
 
 Pending: 8 bets, $14.40 staked, up to $84.87 back if all win
 
