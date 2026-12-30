@@ -89,7 +89,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Shadow/Shadow Report.md` | Shadow grading: every priced prop vs result and market |
 | `Record/Shadow/Steam Report.md` | Steam method (sharp move >= 2 pts), graded |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2026-12-29 08:31 ET) |
+| `Record/System Health.md` | System health (2026-12-29 13:44 ET) |
 | `Record/balance_anchors.csv` |  |
 | `Record/bets.csv` |  |
 | `Record/expenses.csv` |  |
@@ -212,13 +212,13 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 
 | where | files |
 |---|---:|
-| Slates/ (every card, promo night and price sheet) | 101 |
+| Slates/ (every card, promo night and price sheet) | 102 |
 | Record/ daily reviews | 68 |
-| Inbox/Claude/ (daily boards, scout notes) | 72 |
+| Inbox/Claude/ (daily boards, scout notes) | 75 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,367 |
+| data/odds/ (every odds snapshot) | 2,392 |
 | data/box/ (official box scores) | 133 |
-| data/shadow/ (graded study data) | 146 |
-| data/injuries/ (official reports) | 415 |
+| data/shadow/ (graded study data) | 148 |
+| data/injuries/ (official reports) | 425 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
 | data/predictions/ (quotes) | 4 |
