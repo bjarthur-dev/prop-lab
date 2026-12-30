@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bitcoin boost sizing</title>
+<meta name="claude:search" content="A phone calculator and chart for sizing boosted Bitcoin prediction trades. Pick the boost, time left, both prices and bankroll, and it shows a whole-dollar amount to type in or says skip. Below it, a full chart lists the amount for every price and total. Black, white and mint. Also: bet size calculator, stake chart, Kelly sizing.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--field:light-dark(#b8f5d0,#12352a);--fink:light-dark(#000,#b8f5d0);--soft:light-dark(#f0f0f0,#1b1b1b);--mut:light-dark(#555,#aaa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,output b{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;margin:0}
+.band{padding:24px max(5vw,16px)}.in{max-width:680px;margin:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--field);color:var(--fink)}h1{font-size:22px}
+output{display:block;min-height:150px;padding-top:14px}output b{display:block;font-size:clamp(52px,17vw,88px)}output span{display:block;max-width:34em}
+</style>
+<section class="band top"><div class="in"><h1>Bitcoin boost sizing</h1><output id="out" aria-live="polite"></output></div></section>
+<style>
+fieldset{border:0;padding:0;margin:0 0 18px}legend,label{font-weight:600;padding:0;margin-bottom:6px;display:block}
+.seg{display:flex;gap:6px}.seg button{flex:1;min-height:46px;border:0;border-radius:8px;background:var(--soft);color:var(--ink);font:600 16px Inter,sans-serif;padding:4px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+input{width:100%;height:50px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);font:600 20px Inter,sans-serif;padding:0 10px}
+:focus-visible{outline:3px solid #1f9d63;outline-offset:2px}
+</style>
+<section class="band"><div class="in">
+<fieldset><legend>Boost</legend><div class="seg" id="boost"></div></fieldset>
+<fieldset><legend>Time left</legend><div class="seg" id="time"></div></fieldset>
+<div class="three"><div><label for="above">Above %</label><input id="above" inputmode="numeric" value="45"></div><div><label for="below">Below %</label><input id="below" inputmode="numeric" value="58"></div><div><label for="bank">Bankroll $</label><input id="bank" inputmode="numeric" value="170"></div></div>
+</div></section>
+<style>
+h2{font-size:26px}table{width:100%;border-collapse:collapse;margin-top:14px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 4px;text-align:center;border-bottom:1px solid var(--soft)}th:first-child{text-align:left}thead th{font-size:14px}
+td.y{background:var(--field);color:var(--fink);font-weight:600}td.n{color:var(--mut);font-size:14px}td.on{outline:3px solid var(--ink);outline-offset:-3px}
+ul{padding-left:20px;margin:14px 0 0}li{margin-bottom:8px}.m{color:var(--mut);margin:6px 0 0}
+</style>
+<section class="band"><div class="in"><h2 id="ct"></h2><p class="m">Dollars to type in. Rows are the price of the side you buy, columns are Above plus Below.</p><table><thead id="hd"></thead><tbody id="tb"></tbody></table></div></section>
+<section class="band"><div class="in"><h2>Before you confirm</h2><ul>
+<li>The boost shows on the slip. With no boost, the amount is always $0.</li>
+<li>The price is within 1 point of what you tapped. If it jumped 2 or more, back out.</li>
+<li>Time left doesn't change the size. Under 30 minutes the price moves too fast, so skip.</li>
+<li>If both sides show an amount, buy the cheaper one.</li>
+<li>One trade per boost, and don't tap Sell.</li></ul>
+<p class="m">Sizes use half Kelly with a 2¢ fee per contract, rounded to a whole dollar. 23–29% is skipped because it did poorly in five weeks of past contracts. Each trade is still close to a coin flip or worse, and this is math, not financial advice.</p></div></section>
+<script>{
+const $=i=>document.getElementById(i),T=[101,102,103,104],B=[25,30,40,50],M=['Under 30 min','30 min or more'];
+const P=[18,19,20,21,22,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60];
+let s={b:40,t:1};try{s={...s,...JSON.parse(localStorage.getItem('btc')||'{}')}}catch(e){}
+if(!B.includes(s.b))s.b=40;if(s.t!==0)s.t=1;
+if(s.a!=null)$('above').value=s.a;if(s.w!=null)$('below').value=s.w;if(s.k!=null)$('bank').value=s.k;
+const ok=(c,b)=>b>=40?(c>=18&&c<=22)||(c>=30&&c<=60):c>=40&&c<=57;
+const calc=(c,t,b,k)=>{const cost=c/100+.02,w=(1-cost)*(1+b/100),p=c/t,ev=p*(1+w/cost)-1;
+ if(!ok(c,b)||t>104||t<100||ev<.05)return{d:0,ev,p};return{d:Math.min(25,Math.max(1,Math.round(ev/(w/cost)/2*k))),ev,p,cost,w}};
+const num=i=>{const v=parseFloat($(i).value);return isFinite(v)?v:0};
+const seg=(id,arr,val,lab,set)=>{$(id).innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${x===val}">${lab(x)}</button>`).join('');$(id).onclick=e=>{const q=e.target.closest('button');if(q){set(arr[q.dataset.i]);draw()}}};
+const say=(big,small)=>{$('out').innerHTML='<b></b><span></span>';$('out').firstChild.textContent=big;$('out').lastChild.textContent=small};
+function draw(){
+ seg('boost',B,s.b,x=>x+'%',x=>s.b=x);seg('time',[0,1],s.t,x=>M[x],x=>s.t=x);
+ const a=num('above'),w=num('below'),k=num('bank'),t=a+w;s.a=$('above').value;s.w=$('below').value;s.k=$('bank').value;
+ try{localStorage.setItem('btc',JSON.stringify(s))}catch(e){}
+ const o=[['Above',a],['Below',w]].sort((x,y)=>x[1]-y[1]).map(([n,c])=>({n,c,...calc(c,t,s.b,k)})),g=o.find(x=>x.d);
+ if(!a||!w||!k)say('–','Enter both prices and your bankroll.');
+ else if(t<100)say('Check','Above plus Below should be 100 or more. Look at the prices again.');
+ else if(!s.t)say('Skip','Too little time left. Wait for the next market.');
+ else if(t>104)say('Skip',`The prices add to ${t}. Wait for 104 or less.`);
+ else if(!g)say('Skip',`The prices add to ${t}, but neither side is in a good range for a ${s.b}% boost.`);
+ else{const n=Math.floor(g.d/g.cost+1e-9);say('$'+g.d,n?`Buy ${g.n} at ${g.c}%. That's ${n} contract${n>1?'s':''}, and a win makes about $${(n*g.w).toFixed(2)}. It wins about ${Math.round(g.p*100)}% of the time. The prices add to ${t}.`:'Too small to buy one contract.')}
+ $('ct').textContent=`Every size with a ${s.b}% boost`;
+ $('hd').innerHTML='<tr><th>Price</th>'+T.map(x=>`<th>${x}</th>`).join('')+'</tr>';
+ $('tb').innerHTML=P.filter(c=>ok(c,s.b)).map(c=>`<tr><th>${c}%</th>`+T.map(x=>{const r=calc(c,x,s.b,k);return`<td class="${r.d?'y':'n'}${g&&s.t&&g.c===c&&t===x?' on':''}">${r.d?'$'+r.d:'skip'}</td>`}).join('')+'</tr>').join('');
+}
+['above','below','bank'].forEach(i=>$(i).addEventListener('input',draw));
+const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({...s}));
+draw();if(hot&&hot.ready)hot.ready(d=>{if(d&&d.b){s={...s,...d};$('above').value=s.a??'';$('below').value=s.w??'';$('bank').value=s.k??'';draw()}});
+}</script></body></html>
