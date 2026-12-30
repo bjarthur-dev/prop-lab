@@ -9,7 +9,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 - **Bets:** 266 settled, 81 won (30%).
 - **Staked:** $1056.70. **Profit:** $+286.63 (ROI +27.1%).
 - **Tools paid from winnings:** $60.00. **Net after tools:** $+226.63.
-- **Bankroll now:** $150.93 (DraftKings).
+- **Bankroll now:** $105.68 (DraftKings).
 
 ### By venue
 

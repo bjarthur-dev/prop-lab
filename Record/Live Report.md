@@ -6,7 +6,7 @@ tags: [record, live]
 
 Written by `engine/live_report.py` each morning. Tool costs come from `Record/expenses.csv`.
 
-**266 settled bets, staked $1056.70, profit $+286.63 (ROI +27.1%). Tool costs $60.00. Net after tools $+226.63.** Bankroll now $150.93.
+**266 settled bets, staked $1056.70, profit $+286.63 (ROI +27.1%). Tool costs $60.00. Net after tools $+226.63.** Bankroll now $105.68.
 
 | method | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
