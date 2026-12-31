@@ -86,3 +86,8 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - Opt in, spend at least $50 in crypto trades by 11:59 PM ET, get $5 in Predictions Dollars. The bar reads "$0 / $50 TRADED", so it adds up across trades.
 - Best use: about $10 at a time on sides priced 88 to 95% where the two prices add to 104 or less, on different closing times. Costs about $1.25 on average for about $4.75 of value.
 - Not stated on the screenshot: whether Predictions Dollars, boosted trades or selling early count. Check the bar after the first trade.
+
+## Bonus bets: the guaranteed way (12/31)
+- Bonus bet on an underdog moneyline at DraftKings (+200 to +350), cash on the favorite at a **different** legal sportsbook. Keeps about 60 to 66 cents per bonus dollar, whoever wins. Cash needed: bonus x (DK decimal - 1) / favorite decimal.
+- Never both sides at DraftKings. Its promo terms have said betting both sides of a market voids the promotion, and "abuse" is its own call.
+- With the user's ~$173, growth math rates a sure ~$30 about the same as the best gamble (average ~$38, wins ~23 to 28%). Ask which he wants.
