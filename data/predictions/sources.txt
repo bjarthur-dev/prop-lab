@@ -1,0 +1,145 @@
+
+NO https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1798688988000&end_timestamp=1798696188000&resolution=3600 <HTTPError 400: 'Bad Request'>
+
+OK 0.23 s 514311 bytes https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option
+946 options {'29JAN27': 152, '26MAR27': 132, '25JUN27': 128, '26FEB27': 100, '15JAN27': 36, '31DEC27': 52, '2JAN27': 42, '24SEP27': 134, '31DEC26': 36, '8JAN27': 36, '1JAN27': 56, '3JAN27': 42}
+31DEC26 [{"high": null, "low": null, "last": null, "instrument_name": "BTC-31DEC26-45000-C", "bid_price": 0.118, "ask_price": 0.1215, "open_interest": 0.0, "mark_price": 0.12001629, "interest_rate": 0.0, "creation_timestamp": 1798696187513, "underlying_index": "BTC-31DEC26", "volume": 0.0, "estimated_delivery_price": 51173.13, "underlying_price": 51137.26, "mark_iv": 118.14, "price_change": null, "base_currency": "BTC", "quote_currency": "BTC", "volume_delayed": 0.0, "volume_realtime": 0.0, "volume_delayed_usd": 0.0, "volume_realtime_usd": 0.0, "volume_usd": 0.0, "mid_price": 0.11975}, {"high": 0.037, "low": 0.0014, "last": 0.037, "instrument_name": "BTC-31DEC26-49000-C", "bid_price": 0.04, "ask_price": 0.0435, "open_interest": 459.8, "mark_price": 0.04184558, "interest_rate": 0.0, "creation_timestamp": 1798696187514, "underlying_index": "BTC-31DEC26", "volume": 676.5, "estimated_delivery_price"
+
+OK 1.03 s 54124 bytes https://gamma-api.polymarket.com/public-search?limit_per_type=8&q=bitcoin%20up%20or%20down
+   btc-updown-5m-1775181000 2026-04-03T01:55:00Z [('Bitcoin Up or Down - April 2, 9:50PM-9:55PM ET', '["0", "1"]')]
+   btc-updown-5m-1773976200 2026-03-20T03:15:00Z [('Bitcoin Up or Down - March 19, 11:10PM-11:15PM ET', '["0", "1"]')]
+   btc-updown-5m-1771863900 2026-02-23T16:30:00Z [('Bitcoin Up or Down - February 23, 11:25AM-11:30AM ET', '["1", "0"]')]
+   btc-updown-5m-1798657500 2026-12-30T19:10:00Z [('Bitcoin Up or Down - December 30, 2:05PM-2:10PM ET', '["1", "0"]')]
+   btc-updown-5m-1798645800 2026-12-30T15:55:00Z [('Bitcoin Up or Down - December 30, 10:50AM-10:55AM ET', '["0", "1"]')]
+   btc-updown-15m-1771868700 2026-02-23T18:00:00Z [('Bitcoin Up or Down - February 23, 12:45PM-1:00PM ET', '["1", "0"]')]
+   btc-updown-15m-1771867800 2026-02-23T17:45:00Z [('Bitcoin Up or Down - February 23, 12:30PM-12:45PM ET', '["0", "1"]')]
+   btc-updown-5m-1798635300 2026-12-30T13:00:00Z [('Bitcoin Up or Down - December 30, 7:55AM-8:00AM ET', '["0", "1"]')]
+
+OK 0.48 s 373951 bytes https://gamma-api.polymarket.com/public-search?limit_per_type=8&q=bitcoin%20above
+   bitcoin-above-on-february-23 2026-02-23T17:00:00Z [('Will the price of Bitcoin be above $58,000 on February 23?', '["1", "0"]'), ('Will the price of Bitcoin be above $60,000 on February 23?', '["1", "0"]')]
+   bitcoin-above-on-december-30-2026 2026-12-30T17:00:00Z [('Will the price of Bitcoin be above $36,000 on December 30?', '["1", "0"]'), ('Will the price of Bitcoin be above $38,000 on December 30?', '["1", "0"]')]
+   bitcoin-above-on-december-31-2026 2026-12-31T17:00:00Z [('Will the price of Bitcoin be above $40,000 on December 31?', '["0.9995", "0.0005"]'), ('Will the price of Bitcoin be above $42,000 on December 31?', '["0.998", "0.002"]')]
+   bitcoin-above-on-january-1-2027 2027-01-01T17:00:00Z [('Will the price of Bitcoin be above $40,000 on January 1?', '["0.9985", "0.0015"]'), ('Will the price of Bitcoin be above $42,000 on January 1?', '["0.998", "0.002"]')]
+   bitcoin-above-on-january-6-2027 2027-01-06T17:00:00Z [('Will the price of Bitcoin be above $38,000 on January 6?', '["0.9895", "0.0105"]'), ('Will the price of Bitcoin be above $40,000 on January 6?', '["0.9775", "0.0225"]')]
+   bitcoin-above-on-january-2-2027 2027-01-02T17:00:00Z [('Will the price of Bitcoin be above $40,000 on January 2?', '["0.9885", "0.0115"]'), ('Will the price of Bitcoin be above $42,000 on January 2?', '["0.996", "0.004"]')]
+   bitcoin-above-on-january-3-2027 2027-01-03T17:00:00Z [('Will the price of Bitcoin be above $40,000 on January 3?', '["0.9865", "0.0135"]'), ('Will the price of Bitcoin be above $42,000 on January 3?', '["0.9925", "0.0075"]')]
+   bitcoin-above-on-december-30-2026-5pm-et 2026-12-30T22:00:00Z [('Bitcoin above 50,400 on December 30, 5PM ET?', '["0", "1"]'), ('Bitcoin above 50,200 on December 30, 5PM ET?', '["0", "1"]')]
+
+OK 0.28 s 254939 bytes https://gamma-api.polymarket.com/public-search?limit_per_type=8&q=bitcoin%20hourly
+   will-at-least-2-of-the-next-3-bitcoin-hourly-candles-be-up None [('Will at least 2 of the next 3 Bitcoin hourly candles be up?', '["1", "0"]')]
+   number-of-bitcoin-green-hourly-candles-on-march-24 2026-03-25T04:00:00Z [('Less than 7 green Bitcoin hourly candles on March 24?', '["0", "1"]'), ('7 green Bitcoin hourly candles on March 24?', '["0", "1"]')]
+   number-of-bitcoin-green-hourly-candles-on-march-23 2026-03-24T04:00:00Z [('Less than 7 green Bitcoin hourly candles on March 23?', '["0", "1"]'), ('7 green Bitcoin hourly candles on March 23?', '["0", "1"]')]
+   bitcoin-best-hourly-candle-on-march-24 2026-03-25T04:00:00Z [('Will 12AM-1AM ET be the best hourly candle on March 24?', '["0", "1"]'), ('Will 1AM-2AM ET be the best hourly candle on March 24?', '["0", "1"]')]
+   bitcoin-best-hourly-candle-on-march-23 2026-03-24T04:00:00Z [('Will 12AM-1AM ET be the best hourly candle on March 23?', '["0", "1"]'), ('Will 1AM-2AM ET be the best hourly candle on March 23?', '["0", "1"]')]
+
+OK 0.27 s 144347 bytes https://gamma-api.polymarket.com/events?limit=20&closed=false&tag_slug=crypto&order=endDate&ascending=true&end_date_min=2026-12-31T05:49:48Z
+
+NO https://gamma-api.polymarket.com/events?limit=60&closed=false&tag_slug=bitcoin&order=endDate&ascending=true&end_date_min=2026-12-31T05:49:48Z <HTTPError 406: 'Not Acceptable'>
+
+NO https://fapi.binance.com/fapi/v1/premiumIndex?symbol=BTCUSDT <HTTPError 451: ''>
+
+OK 0.14 s 7057 bytes https://api.kraken.com/0/public/Depth?pair=XBTUSD&count=100
+
+OK 0.13 s 310543 bytes https://api.elections.kalshi.com/trade-api/v2/series?category=Crypto
+   KXSNSBTC Steak n' Shake Bitcoin custom
+   KXSATOSHIBTCYEAR Satoshi move bitcoin by year?  one_off
+   KXPRCBTC Bitcoin legalization in PRC custom
+   KXMSTRSELL Will MicroStrategy sell any Bitcoin before date one_off
+   KXMAG7BTC Mag 7 BTC custom
+   KXHARDFORKBTC BTC hard fork custom
+   KXELSALVADORBTC El Salvador bitcoin custom
+   KXDJTBTC Trump Media buys custom
+   KXDJBTC Trump Media buys custom
+   KXCOUNTRYBTC Country buying BTC custom
+   KXBTXMINW How low will Bitcoin get this week? weekly
+   KXBTCYEAR BTC Reach price by year one_off
+   KXBTCY BTC price range EOY annual
+   KXBTCVSSOL BTC vs. SOL weekly
+   KXBTCVSHYPE BTC vs. HYPE weekly
+   KXBTCVSETH BTC vs. ETH weekly
+   KXBTCTHRESHOLD Bitcoin daily thresholds daily
+   KXBTCRESERVECOUNTRY # of countries with Bitcoin reserves custom
+   KXBTCRALLY5 Bitcoin daily breakout above +5% daily
+   KXBTCRALLY2 Bitcoin daily breakout above +2% daily
+   KXBTCRALLY10 Bitcoin daily breakout above +10% daily
+   KXBTCQ What will BTC's price be end of Q2 2026? custom
+   KXBTCPRICE will Bitcoin hit price target by date one_off
+   KXBTCMINY How low will Bitcoin fall this year? annual
+   KXBTCMINMON BTC one touch minimum monthly
+   KXBTCMINMAXY Bitcoin min/max annual
+   KXBTCMINH How low will BTC get this hour? hourly
+   KXBTCMAXY How high will Bitcoin get this year? annual
+   KXBTCMAXWEEK KXBTCMAXW one_off
+   KXBTCMAXW How high will Bitcoin get this week? weekly
+   KXBTCMAXQ BTC Max Quarterly custom
+   KXBTCMAXMON Bitcoin monthly one touch monthly
+   KXBTCMAXM How high will Bitcoin get this month? monthly
+   KXBTCMAXH How high will BTC get this hour? hourly
+   KXBTCMAXD BTC max daily daily
+   KXBTCMAX90 When will bitcoin hit 90k? one_off
+   KXBTCMAX150 When will bitcoin hit 150k? custom
+   KXBTCMAX130 When will bitcoin hit 100k? annual
+   KXBTCMAX125 When will bitcoin hit 125k? custom
+   KXBTCMAX100INAUG Will Bitcoin hit 100k before Trump Inauguration? custom
+   KXBTCMAX100 When will bitcoin hit 100k? annual
+   KXBTCHITBY Bitcoin above a price by a date custom
+   KXBTCHIT95K Bitcoin above $95,000 by a date custom
+   KXBTCHIT90K Bitcoin above $90,000 by a date custom
+   KXBTCHIT85K Bitcoin above $85,000 by a date custom
+   KXBTCHIT60K Bitcoin above $60,000 by a date custom
+   KXBTCHALF BTC halving custom
+   KXBTCEVENT Bitcoin after economic events custom
+   KXBTCEU Election day up BTC custom
+   KXBTCETHRETURN BTC vs. ETH performance custom
+   KXBTCETHATH BTC vs. ETH ATH custom
+   KXBTCE Election day BTC custom
+   KXBTCDOM BTC dominance ending custom
+   KXBTCDIFFICULTY Bitcoin mining difficulty annual
+   KXBTCDIFFEOY Bitcoin mining difficulty at year-end annual
+   KXBTCD-B Bitcoin on election day custom
+   KXBTCD Bitcoin price Above/below hourly
+   KXBTCATH BTC ATH one_off
+   KXBTCABOVEBY Bitcoin above a threshold by a date custom
+   KXBTCABOVE95BY Bitcoin above $95,000 by a date custom
+   KXBTCABOVE90BY Bitcoin above $90,000 by a date custom
+   KXBTCABOVE85BY Bitcoin above $85,000 by a date custom
+   KXBTCABOVE100BY Bitcoin above $100,000 by a date custom
+   KXBTC75VS100 Will BTC fall below 75k before hitting 100k? custom
+   KXBTC70VS100 Will BTC fall below 70k before hitting 100k? custom
+   KXBTC60VS100 Will BTC fall below 60k before hitting 100k? custom
+   KXBTC5M BTC 5 min five_min
+   KXBTC50VS60 Will BTC hit $50,000 before $60,000? one_off
+   KXBTC50VS55 Will BTC hit $50,000 before $55,000? one_off
+   KXBTC50VS100 Will BTC fall below 50k before hitting 100k? one_off
+   KXBTC45VS55 Will BTC hit $45,000 before $55,000? one_off
+   KXBTC45VS50 Will BTC hit $45,000 before $50,000? one_off
+   KXBTC40VS60 Will BTC hit $40,000 before $60,000? one_off
+   KXBTC40VS50 Will BTC hit $40,000 before $50,000? one_off
+   KXBTC401K Fortune 500 Bitcoin 401(k) option one_off
+   KXBTC35VS65 Will BTC hit $35,000 before $65,000? one_off
+   KXBTC30VS60 Will BTC hit $30,000 before $60,000? one_off
+   KXBTC25VS100 Will BTC hit $25,000 before $100,000? one_off
+   KXBTC25ATTEND BTC 2025 one_off
+   KXBTC2026250 Will Bitcoin hit 250k in 2026?  one_off
+   KXBTC2026200 Will Bitcoin hit 200k in 2026?  one_off
+   KXBTC2025100 Will Bitcoin reach 100k again this year?  one_off
+   KXBTC15M BTC 15 min fifteen_min
+   KXBTC100 BTC hitting $100k custom
+   KXBTC Bitcoin range hourly
+   KXBITCOINMAXY Bitcoin min/max custom
+   KXBITCOIN25 Bitcoin 25 world record custom
+   KXBCHD Bitcoin Cash price Above/below daily
+   KXBCH15M Bitcoin Cash 15 Minute fifteen_min
+   KXBCH Bitcoin cash range daily
+   BTCMINY How low will Bitcoin fall this year? one_off
+   BTCMINMAXY Bitcoin min/max annual
+   BTCMAXY How high will Bitcoin get this year? annual
+   BTCMAXM How high will Bitcoin get this month? monthly
+   BTCMAX100 When will bitcoin hit 100k? annual
+   BTCETHRETURN BTC vs. ETH performance custom
+   BTCETHATH BTC vs. ETH ATH custom
+   BTCD-B Above/below daily
+   BTCD Bitcoin price Above/below daily
+   BTCATH BTC ATH one_off
+   BTC Bitcoin range daily
+   BITCOINMAXY Bitcoin min/max custom
