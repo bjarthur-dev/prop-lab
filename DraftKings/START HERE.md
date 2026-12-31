@@ -10,6 +10,11 @@ Set up 12/28/2026. Everything older is still in the vault: see [[File Map]]. Res
 
 **One new chat per day.** Keep that day's follow-ups (prices, placed slips, live questions) in the same chat, then start fresh tomorrow. Long chats lose old details; these files don't.
 
+## The two apps (built 12/30)
+- **Prop desk** (source `DraftKings/desk/`): user types a boost's rules, it builds slips from every DK prop. Data: `engine/app_board.py` writes `data/app/board.json` after every odds pull; the laptop app downloads it from GitHub. It is a first look. The card still comes from the steps below, with fresh odds, injuries and the promo's own terms.
+- **Bitcoin boost sizing** (source `DraftKings/Predictions/chart/`): live DK Bitcoin price and trade size.
+- A message starting "Check this ... slip" was copied from Prop desk: re-price those exact legs with a fresh pull.
+
 ## Which section
 | Screenshot shows | Section | Playbook |
 |---|---|---|

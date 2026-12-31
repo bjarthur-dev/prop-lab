@@ -376,3 +376,10 @@ Rules from this (they override earlier notes where they conflict):
 ## 12/30
 - `pick6_nfl_scan.fair` overstates discounted receiver lines (Flowers MORE 56.5 showed 78%, Chase MORE 73.5 showed 75%). Alternate lines with the vig removed say about 69% and 64%, and past games 67% and 63%. For any line 10+ yards from the books' number, use the alternate ladder, not the curve.
 - Pick6 paid the full 7.8x on 12/29 NBA slip 3 (Giannis/Black/Brown).
+
+## 12/30 (night): where DraftKings is asleep (engine/study_dk_sleep.py, Record/DK Sleeping Study.md)
+- 44,840 DK NBA prices, 62 days, priced from the other books in the same snapshot. The fair price is accurate: groups priced 8%, 5% and 3% short returned -8%, -5% and -3%.
+- **DK is rarely asleep:** 2%+ over fair about 2 times a day. The 2-4% group returned +10.9% on 94 props (90% range -8 to +27) and was still +2.1% against the last price. Promising, not proven. 0-2% over fair returned -9% (n=533).
+- **Strict rules checked:** needing 4+ other books is worth keeping (kept -3%, thrown away -18%). Needing Pinnacle made no difference (-6% both ways), so it is no longer required, only double weight. Fair chance 50%+ made little difference.
+- **Picks at the top of the list are overstated.** Best 3 a day at a 30% boost looked like +15 to +17% and returned about +7%. DK's own no-vig price now gets 30% of the fair price in the app (fitted 0.76 others / 0.36 DK), and app stakes use a third of Kelly.
+- NBA only. NFL, NHL and college are not tested this way yet.

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prop desk</title>
+<meta name="claude:search" content="A sports prop pricing desk. Set a boost and its rules, and it builds the best DraftKings slips with a stake and a worst price to accept. Also lists every DraftKings prop beside the other sportsbooks with a fair chance, search and filters, and a page of tested findings. Black, white and yellow. Also: odds comparison, parlay builder, prop finder, bet sizing.">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--field:light-dark(#ffd84a,#3a2f05);--fink:light-dark(#000,#ffe37a);--soft:light-dark(#f0f0f0,#1b1b1b);--mut:light-dark(#555,#aaa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+h1,h2,h3,.big{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.1;margin:0}h1{font-size:34px}h2{font-size:24px}h3{font-size:20px}
+.band{padding:22px max(4vw,16px)}.in{max-width:1080px;margin:auto}.m{color:var(--mut);margin:6px 0 0}p{max-width:68ch}
+button{border:0;border-radius:8px;background:var(--soft);color:var(--ink);font:600 15px Inter,sans-serif;min-height:44px;padding:4px 12px;cursor:pointer}
+button[aria-pressed=true],button[aria-current=page],.go{background:var(--ink);color:var(--bg)}
+input,select{width:100%;height:46px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);font:600 17px Inter,sans-serif;padding:0 10px}
+label,legend{font-weight:600;display:block;margin-bottom:6px;padding:0}fieldset{border:0;padding:0;margin:0 0 16px}
+:focus-visible{outline:3px solid #c98a00;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{background:var(--field);color:var(--fink)}.head{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:end;justify-content:space-between}#st{margin:6px 0 0}nav{display:flex;flex-wrap:wrap;gap:6px}
+#live{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center}#live p{margin:0;flex:1 1 260px}
+</style>
+<section class="band top"><div class="in"><div class="head"><div><h1>Prop desk</h1><p id="st">Loading the prices</p></div>
+<nav aria-label="Pages"><button type="button" data-v="build">Build a slip</button><button type="button" data-v="props">Every prop</button><button type="button" data-v="proof">What works</button></nav></div>
+<div id="live" hidden><p id="lt"></p><button type="button" id="on" class="go"></button></div></div></section>
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:32px}.seg{display:flex;flex-wrap:wrap;gap:6px}.seg button{flex:1 1 auto}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.slip{padding:18px 0;border-bottom:2px solid var(--ink)}.slip:first-child{background:var(--field);color:var(--fink);border:0;border-radius:8px;padding:18px}
+.sh{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}.sh .big{font-size:42px}.slip ul{list-style:none;padding:0;margin:10px 0}.slip li{padding:7px 0;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent)}
+.slip li b{display:block}.slip p{margin:6px 0 0}.chk{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}.chk label{margin:0}.chk input{width:110px}
+table{width:100%;border-collapse:collapse;margin-top:14px}th,td{padding:9px 6px;text-align:right;border-bottom:1px solid var(--soft);vertical-align:top}th:first-child,td:first-child{text-align:left}thead th{font-size:14px}
+td small{display:block;color:var(--mut);font-size:13px}.hi{background:var(--field);color:var(--fink);font-weight:600}td.hi small{color:inherit}.flt{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px}details{margin:0}summary{cursor:pointer;font-weight:600;min-height:28px}
+.bar{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr) 64px;gap:12px;align-items:center;padding:7px 0}.bar i{display:block;height:24px;background:var(--field);border-radius:3px}.bar b{text-align:right}
+#proof h2{margin-top:30px}#proof h2:first-child{margin-top:0}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}.flt{grid-template-columns:1fr 1fr}.bar{grid-template-columns:minmax(0,120px) minmax(0,1fr) 56px}th,td{padding:8px 3px;font-size:14px}}
+</style>
+<main>
+<section class="band" id="build"><div class="in cols"><div>
+<fieldset><legend>Boost</legend><div class="two" style="margin:0"><div><input id="boost" inputmode="numeric" aria-label="Boost percent" autocomplete="off"></div><div class="seg" id="bq"></div></div></fieldset>
+<fieldset><legend>Bet type</legend><div class="seg" id="type"></div></fieldset>
+<fieldset><legend>Sport</legend><div class="seg" id="sport"></div></fieldset>
+<div class="two"><div><label for="legs">Fewest legs</label><input id="legs" inputmode="numeric" autocomplete="off"></div><div><label for="min">Lowest odds</label><input id="min" placeholder="none" autocomplete="off"></div></div>
+<div class="two"><div><label for="max">Max bet $</label><input id="max" inputmode="decimal" autocomplete="off"></div><div><label for="bank">Total bankroll $</label><input id="bank" inputmode="decimal" autocomplete="off"></div></div>
+<p class="m">Copy these from the promo's Details screen. If it has a rule that isn't here, send the screenshot to Claude first.</p><p class="m">In our test, the best-looking picks earned about half of what they looked worth. The bet sizes already allow for that.</p>
+</div><div id="slips" aria-live="polite"></div></div></section>
+<section class="band" id="props" hidden><div class="in"><div class="flt"><div><label for="q">Player or team</label><input id="q" type="search" autocomplete="off"></div><div><label for="fs">Sport</label><select id="fs"></select></div><div><label for="fm">Stat</label><select id="fm"></select></div><div><label for="fo">Sort by</label><select id="fo"><option value="v">Best price</option><option value="p">Most likely</option><option value="n">Name</option></select></div></div>
+<p class="m" id="pc"></p><table><thead><tr><th>Prop</th><th>DK</th><th>Fair chance</th><th>Price vs fair</th></tr></thead><tbody id="pt"></tbody></table><button type="button" id="more" style="margin-top:14px" hidden>Show more</button></div></section>
+<section class="band" id="proof" hidden><div class="in">
+<h2>Our fair price is accurate. DraftKings is rarely asleep.</h2><p>Tested on 44,840 DraftKings NBA prices over 62 days, October 24 to December 29, 2026. Each one was compared with the other books at the same line, then graded from the box score. This is the return per $100 with no boost.</p><div id="b1"></div>
+<p class="m">The 2 to 4% group is only 94 props, about 1 or 2 a day. Its true return could be anywhere from about −8% to +27%, so it's promising, not proven.</p>
+<h2>Do our strict rules throw away good props?</h2><p>These props all looked at or above fair. The bars show how the ones each rule kept and threw away really did.</p><div id="b2"></div>
+<p>Needing 4 or more other books is worth keeping: the ones it threw away did much worse. Needing Pinnacle made no difference, so this desk no longer requires it. It just counts Pinnacle double.</p>
+<h2>Where the money comes from</h2><p>The boost. An ordinary DraftKings prop loses about 6 to 8%. A 30% boost on a near-fair leg returned about +10% in the same test. So the job is to put each boost on a near-fair price, size it small and skip weak ones.</p>
+<h2>What this desk can't do</h2><ul><li>It doesn't see your promos or place bets. You type the boost rules in.</li><li>Prices are only as fresh as the last pull, shown at the top. Over 30 minutes old, ask Claude for a fresh run before betting.</li><li>It leaves out props that fewer than 2 other books have at the same line.</li><li>Late injury news can make a price wrong. Check the lineup before you bet.</li><li>The value shown is optimistic. The top 3 picks a day looked worth about 15% with a 30% boost and returned about 7%.</li><li>The test covered NBA only. NFL, hockey and college use the same method but aren't tested yet.</li><li>A good slip still loses often. This is math, not financial advice.</li></ul></div></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),esc=x=>String(x).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`),VIEWS=['build','props','proof'],SN={nba:'NBA',nfl:'NFL',nhl:'NHL',ncaaf:'College football',ncaab:'College hoops',mlb:'MLB',mma:'MMA',ucl:'Soccer'};
+const MN={player_points:'points',player_rebounds:'rebounds',player_assists:'assists',player_threes:'threes',player_points_rebounds_assists:'pts+reb+ast',player_points_rebounds:'pts+reb',player_points_assists:'pts+ast',player_rebounds_assists:'reb+ast',player_reception_yds:'receiving yards',player_rush_yds:'rushing yards',player_receptions:'receptions',player_pass_yds:'passing yards',player_pass_tds:'passing TDs',player_rush_attempts:'carries',player_shots_on_goal:'shots on goal',player_total_saves:'saves',player_blocked_shots:'blocked shots'};
+const mn=m=>MN[m]||String(m).replace(/^player_/,'').replace(/_/g,' '),BN={espnbet:'ESPN Bet',williamhill_us:'Caesars',betonlineag:'BetOnline',betrivers:'BetRivers',betmgm:'BetMGM',fanduel:'FanDuel',pinnacle:'Pinnacle',fanatics:'Fanatics',bovada:'Bovada',hardrockbet:'Hard Rock'};
+const TY=['Single','Parlay','SGP','SGPx'],SAME=.92;
+let s={b:'30',ty:'Single',sp:'',legs:'',min:'',max:'10',bank:'170'};try{s={...s,...JSON.parse(localStorage.getItem('desk')||'{}')}}catch(e){}
+let D={built:0,pulled:{},rows:[]},R=[],shown=60,view='build',desk=null,src='';
+const num=v=>{v=parseFloat(String(v??'').replace(/[$,%\s]/g,''));return isFinite(v)?v:0},dec=o=>o<0?1+100/-o:1+o/100,am=d=>d>=2?'+'+Math.round((d-1)*100):'-'+Math.round(100/(d-1)),fa=o=>o>0?'+'+o:String(o),pc=x=>Math.round(x*100)+'%',sg=x=>(x>=0?'+':'−')+Math.abs(x*100).toFixed(1)+'%';
+const when=t=>new Date(t*1000).toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit'});
+function legs(){const now=Date.now()/1000,o=[];for(const r of D.rows){if(r.t<=now)continue;for(const side of['Over','Under']){const od=side==='Over'?r.o:r.u,p=r.f==null?null:side==='Over'?r.f:1-r.f;o.push({r,side,od,D:dec(od),p,v:p==null?null:p*dec(od)-1,id:[r.s,r.p,r.m,r.l,side].join('|')})}}return o}
+// slips
+const wins=(P,X,b)=>{const w=(1+b)*(X-1);return{w,ev:P*(1+w)-1}};
+const stake=(P,X,b,bank,max)=>{const{w,ev}=wins(P,X,b);if(ev<.05)return 0;const q=ev/w/3*bank;return Math.min(max||1e9,Math.max(1,Math.round(q*2)/2))};
+function options(){
+ const b=num(s.b)/100,mn=s.min?dec(num(s.min)||0):1,single=s.ty==='Single',n0=single?1:Math.max(s.ty==='SGPx'?3:2,Math.round(num(s.legs))||0),n1=single?1:Math.min(5,n0+(mn>1?2:0)),out=[];
+ const L=R.filter(l=>l.p!=null&&l.p>=.4&&l.v>-.08&&l.r.n>=4&&(!s.sp||l.r.s===s.sp)).sort((x,y)=>y.v-x.v);
+ const add=c=>{let P=1,X=1,same=0;const g={};for(const l of c){P*=l.p;X*=l.D;if(g[l.r.g])same++;g[l.r.g]=1}X*=SAME**same;if(X<mn-1e-9)return;const{w,ev}=wins(P,X,b);if(ev>0)out.push({c,P,X,ev,w,same,score:ev*ev/w})};
+ const walk=(pool,n,test)=>{const go=(i,c)=>{if(c.length===n){if(!test||test(c))add(c.slice());return}for(let j=i;j<=pool.length-(n-c.length);j++){const l=pool[j];if(c.some(k=>k.r.p===l.r.p||(s.ty==='Parlay'&&k.r.g===l.r.g)))continue;c.push(l);go(j+1,c);c.pop()}};go(0,[])};
+ for(let n=n0;n<=n1;n++){const cap=[0,400,60,30,20,16][n]||12;
+  if(s.ty==='SGP'){const g={};for(const l of L)(g[l.r.g]=g[l.r.g]||[]).push(l);for(const k in g)walk(g[k].slice(0,Math.min(cap,16)),n)}
+  else walk(L.slice(0,cap),n,s.ty==='SGPx'?c=>{const g=new Set(c.map(l=>l.r.g)).size;return g>1&&g<c.length}:null)}
+ out.sort((x,y)=>y.score-x.score);const pick=[];for(const o of out){if(pick.every(p=>p.c.filter(l=>o.c.some(k=>k.r.p===l.r.p)).length<=(o.c.length>2?1:0)))pick.push(o);if(pick.length>=5)break}return pick}
+const legTxt=l=>`${l.r.p} ${l.side} ${l.r.l} ${mn(l.r.m)}`;
+function build(){
+ const el=$('slips'),b=num(s.b)/100,bank=num(s.bank),max=num(s.max);
+ if(!D.rows.length){el.innerHTML='<h2>No prices yet</h2><p>Ask Claude for a full run, then open this again.</p>';return}
+ if(!R.length){el.innerHTML='<h2>Every game in the last pull has started</h2><p>The next prices come in at about 10:40 AM and 1:40 PM Eastern. Or ask Claude for a fresh run.</p>';return}
+ if(!b){el.innerHTML='<h2>No boost, no bet</h2><p>Without a boost, DraftKings props lost about 6 to 8% in our test. Enter the boost percent to see slips.</p>';return}
+ const o=options().map(x=>({...x,st:stake(x.P,x.X,b,bank,max)})),good=o.filter(x=>x.st);
+ if(!good.length){el.innerHTML=`<h2>Pass on this one</h2><p>${o.length?`The best slip that fits is only worth ${sg(o[0].ev)} with the boost. We want 5% or more.`:'No slip in the current prices fits these rules. Try other rules, or wait for more games to be priced.'}</p>`;return}
+ el.innerHTML=good.map((x,i)=>{const need=1+(1.05/x.P-1)/(1+b);return`<article class="slip" data-i="${i}"><div class="sh"><span class="big">$${x.st%1?x.st.toFixed(2):x.st}</span><h3>${i?'Backup '+i:'Best slip'}</h3></div><ul>${x.c.map(l=>`<li><b>${esc(legTxt(l))}</b>${esc(l.r.g)}, ${when(l.r.t)}. DK ${fa(l.od)}, fair chance ${pc(l.p)}, ${l.r.n} other books</li>`).join('')}</ul>
+ <p>Hits about <b>${pc(x.P)}</b> of the time. About <b>${am(x.X)}</b> before the boost and ${am(1+x.w)} after, worth ${sg(x.ev)}.${x.same?' Same-game odds are an estimate, so check what DraftKings shows.':''}</p><p>Only take it at <b>${am(need)}</b> or better before the boost.</p>
+ <div class="chk"><label for="od${i}">DK shows</label><input id="od${i}" data-o="${i}" placeholder="${am(x.X)}" autocomplete="off"><span data-r="${i}"></span><button type="button" data-c="${i}">Copy for Claude</button></div></article>`}).join('');
+ el.oninput=e=>{const i=e.target.dataset.o;if(i==null)return;const v=num(e.target.value),x=good[i],q=el.querySelector(`[data-r="${i}"]`);if(Math.abs(v)<100){q.textContent='';return}const X=dec(v),t=stake(x.P,X,b,bank,max);q.textContent=t?`Bet $${t%1?t.toFixed(2):t}, worth ${sg(wins(x.P,X,b).ev)}`:'Pass at that price'};
+ el.onclick=e=>{const k=e.target.closest('[data-c]');if(!k)return;const x=good[k.dataset.c],od=$('od'+k.dataset.c).value||am(x.X)+' (estimate)';navigator.clipboard.writeText(`/prop-lab-promo-night Check this ${s.b}% ${s.ty} slip with fresh odds and injuries before I bet it:\n${x.c.map(l=>`- ${legTxt(l)} (${l.r.g}), DK ${fa(l.od)}`).join('\n')}\nDK shows ${od} before the boost. Desk says $${x.st}, max bet $${s.max}, bankroll $${s.bank}. Prices from ${when(Math.min(...x.c.map(l=>l.r.at)))}.`).then(()=>{k.textContent='Copied'},()=>{k.textContent='Could not copy'})}}
+// list
+function list(){
+ const q=$('q').value.trim().toLowerCase(),fs=$('fs').value,fm=$('fm').value,by=$('fo').value;let L=R.filter(l=>(!fs||l.r.s===fs)&&(!fm||l.r.m===fm)&&(!q||(l.r.p+' '+l.r.g).toLowerCase().includes(q)));
+ const z=(a,b)=>(b??-9)-(a??-9);L.sort(by==='p'?(a,b)=>z(a.p,b.p):by==='n'?(a,b)=>a.r.p.localeCompare(b.r.p)||a.r.m.localeCompare(b.r.m):(a,b)=>z(a.v,b.v));
+ const good=L.filter(l=>l.v>=.02&&l.r.n>=4).length;$('pc').textContent=`${L.length/1} sides. ${good} where DraftKings pays 2% or more over fair with 4+ books to compare. Tap a prop to see every book.`;
+ $('pt').innerHTML=L.slice(0,shown).map(l=>`<tr><td><details><summary>${esc(legTxt(l))}</summary><small>${esc(l.r.g)}, ${when(l.r.t)}</small>${l.r.b.map(([b,o,u])=>`<small>${esc(BN[b]||b)} ${fa(l.side==='Over'?o:u)}</small>`).join('')||'<small>No other book has this line</small>'}</details></td><td>${fa(l.od)}</td><td>${l.p==null?'–':pc(l.p)}<small>${l.r.n} books</small></td><td class="${l.v>=.02&&l.r.n>=4?'hi':''}">${l.v==null?'–':sg(l.v)}</td></tr>`).join('');$('more').hidden=L.length<=shown}
+const seg=(id,arr,val,lab,set)=>{const el=$(id);el.innerHTML=arr.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${x===val}">${esc(lab(x))}</button>`).join('');el.onclick=e=>{const q=e.target.closest('button');if(q){set(arr[q.dataset.i]);draw()}}};
+const age=()=>{const v=[...new Set(R.map(l=>l.r.s))].map(k=>D.pulled[k]).filter(Boolean),a=v.length?Math.min(...v):Math.max(0,...Object.values(D.pulled||{}));return a?Math.round((Date.now()/1000-a)/60):null},ageTxt=m=>m<60?`${m} minutes`:m<2880?`${Math.round(m/60)} hour${Math.round(m/60)===1?'':'s'}`:`${Math.round(m/1440)} days`;
+function draw(){
+ R=legs();const sp=[...new Set(R.map(l=>l.r.s))],a=age(),games=new Set(R.map(l=>l.r.g)).size;if(s.sp&&!sp.includes(s.sp))s.sp='';
+ $('st').textContent=a==null?'No prices loaded':`${R.length/2} DraftKings props in ${games} game${games===1?'':'s'} still to start. The oldest prices are ${ageTxt(a)} old${a>30?', so get a fresh run before betting':''}.`;
+ seg('bq',['25','30','50'],s.b,x=>x+'%',x=>{s.b=x;$('boost').value=x});seg('type',TY,s.ty,x=>x,x=>{s.ty=x});seg('sport',['',...sp],s.sp,x=>x?SN[x]||x:'All',x=>s.sp=x);$('legs').disabled=s.ty==='Single';
+ const opt=(id,arr,f)=>{const v=$(id).value;$(id).innerHTML='<option value="">All</option>'+arr.map(x=>`<option value="${esc(x)}">${esc(f(x))}</option>`).join('');$(id).value=arr.includes(v)?v:''};opt('fs',sp,x=>SN[x]||x);opt('fm',[...new Set(R.map(l=>l.r.m))],mn);
+ if(view==='build')build();if(view==='props')list();try{localStorage.setItem('desk',JSON.stringify(s))}catch(e){}}
+const FK={boost:'b',legs:'legs',min:'min',max:'max',bank:'bank'},fill=()=>{for(const i in FK)$(i).value=s[FK[i]]};fill();for(const i in FK)$(i).addEventListener('input',()=>{s[FK[i]]=$(i).value;draw()});
+for(const i of['q','fs','fm','fo'])$(i).addEventListener('input',()=>{shown=60;list()});$('more').onclick=()=>{shown+=100;list()};
+const show=()=>{const h=location.hash.slice(1);view=VIEWS.includes(h)?h:'build';VIEWS.forEach(v=>$(v).hidden=v!==view);document.querySelectorAll('nav button').forEach(b=>b.dataset.v===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));draw()};document.querySelector('nav').onclick=e=>{const b=e.target.closest('button');if(b)location.hash=b.dataset.v};addEventListener('hashchange',show);
+const bars=(id,L,mx)=>$(id).innerHTML=L.map(([n,v])=>`<div class="bar"><span>${n}</span><i style="width:${Math.abs(v)/mx*100}%;${v<0?'background:var(--soft)':''}"></i><b>${v>0?'+':'−'}$${Math.abs(v).toFixed(0)}</b></div>`).join('');
+bars('b1',[['6%+ worse than fair',-8],['4 to 6% worse',-5],['2 to 4% worse',-3],['0 to 2% worse',-3.3],['0 to 2% better',-9],['2 to 4% better',10.9]],12);bars('b2',[['4+ other books: kept',-3.4],['4+ other books: thrown away',-17.5],['Pinnacle has it: kept',-6.4],['Pinnacle has it: thrown away',-6.1]],18);
+// prices: the copy saved with the page, then the newest one from GitHub in the laptop app
+const take=(d,w)=>{if(d&&Array.isArray(d.rows)&&(d.built||0)>=(D.built||0)){D=d;src=w;draw()}};
+const pull=u=>new Promise((yes,no)=>{let o='',er='',f=0;const p=desk.childProcess.spawn('curl',['-sS','-f','-m','20','-A','prop-lab-desk',u]);p.stdout.on('data',c=>o+=c);p.stderr.on('data',c=>er+=c);p.on('error',e=>{f=1;no(e)});p.on('close',c=>{if(f)return;if(c)return no(new Error(er.trim()||'curl '+c));try{yes(JSON.parse(o))}catch(e){no(e)}})});
+const ask=(txt,btn,fn)=>{$('live').hidden=false;$('lt').textContent=txt;$('on').hidden=!btn;$('on').textContent=btn||'';$('on').onclick=()=>Promise.resolve(fn()).catch(e=>{$('lt').textContent='That didn\'t work: '+e.message})};
+let on=0;async function start(){if(on)return;on=1;$('live').hidden=true;const go=async()=>{try{take(await pull('https://raw.githubusercontent.com/bjarthur-dev/prop-lab/main/data/app/board.json'),'live');$('live').hidden=true}catch(e){ask('Couldn\'t get the newest prices: '+e.message,'Try again',go)}};await go();setInterval(()=>{if(!document.hidden)go()},3e5)}
+async function boot(n=0){const st=await desk.permissions.state('full-access');if(st==='granted')return start();if(st==='unavailable'&&n<5){setTimeout(()=>boot(n+1).catch(console.error),2e3);return}
+ if(st==='prompt')return ask('Turn on automatic prices. Your laptop will ask for full access, because the app uses it to run a small download command. It only downloads your price file from GitHub.','Turn on',()=>desk.permissions.request(['full-access']).then(()=>boot(5)));
+ if(st==='denied')return ask('Automatic prices are off for this app.','Open permissions',()=>desk.permissions.manage().then(()=>boot(5)));ask('Automatic prices aren\'t available on this computer. The saved prices still work.')}
+const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({...s}));if(hot&&hot.ready)hot.ready(d=>{if(d&&d.ty){s={...s,...d};fill();draw()}});
+show();fetch('board.json').then(r=>r.json()).then(d=>take(d,'saved')).catch(()=>{if(!D.rows.length)$('st').textContent='The saved prices didn\'t load.'});setInterval(()=>{if(!document.activeElement||!document.activeElement.dataset.o)draw()},6e4);
+(async()=>{const d=window.claude&&claude.use?await claude.use('desktop'):null;if(!d)return;
+ if(d.app){desk=d;const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');x.fillStyle='#ffd84a';x.beginPath();x.roundRect(8,8,240,240,54);x.fill();x.strokeStyle='#000';x.lineWidth=24;x.lineCap=x.lineJoin='round';x.beginPath();x.moveTo(66,136);x.lineTo(110,180);x.lineTo(192,82);x.stroke();d.app.dock.setIcon(c.toDataURL('image/png')).catch(console.error);d.window.setOptions({width:1080,height:880,minWidth:380,minHeight:520}).catch(console.error);return boot()}
+ if(!d.install)return;const offer=t=>{if(t==='opened'||t==='cancelled')return;const o=t==='installed'&&d.install.open;if(o||t==='available')ask('The laptop app gets new prices by itself.',o?'Open app':'Install as app',()=>d.install[o?'open':'request']().then(offer));else $('live').hidden=true};offer(await d.install.state())})().catch(console.error);
+}</script></body></html>
