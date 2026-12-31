@@ -5,19 +5,20 @@ on:
     inputs:
       what: { description: "scores | btc | both", required: false, default: "scores" }
       minutes: { description: "keep going this long (0 = once, up to 95)", required: false, default: "0" }
+      loops: { description: "older way to say it: times, 5 minutes apart", required: false, default: "1" }
       args: { description: "extra arguments", required: false, default: "" }
 permissions: { contents: write }
-concurrency: { group: "phone-${{ inputs.what }}-${{ inputs.minutes != '0' }}", cancel-in-progress: true }
+concurrency: { group: "phone-${{ inputs.what }}-${{ inputs.minutes != '0' || inputs.loops != '1' }}", cancel-in-progress: true }
 jobs:
   phone:
     runs-on: ubuntu-latest
     timeout-minutes: 100
-    env: { SPORTS_API_KEY_1: "${{ secrets.SPORTS_API_KEY_1 }}", SPORTS_API_KEY_2: "${{ secrets.SPORTS_API_KEY_2 }}", COMMIT_MSG: "bot: phone feed", WHAT: "${{ inputs.what }}", MINUTES: "${{ inputs.minutes }}", ARGS: "${{ inputs.args }}" }
+    env: { SPORTS_API_KEY_1: "${{ secrets.SPORTS_API_KEY_1 }}", SPORTS_API_KEY_2: "${{ secrets.SPORTS_API_KEY_2 }}", COMMIT_MSG: "bot: phone feed", WHAT: "${{ inputs.what }}", MINUTES: "${{ inputs.minutes }}", ARGS: "${{ inputs.args }}", LOOPS: "${{ inputs.loops }}" }
     steps:
       - uses: actions/checkout@v4
       - name: Pull
         run: |
-          m=$MINUTES; [[ "$m" =~ ^[0-9]+$ ]] || m=0; [ "$m" -gt 95 ] && m=95; end=$(( $(date +%s) + m * 60 ))
+          m=$MINUTES; [[ "$m" =~ ^[0-9]+$ ]] || m=0; [[ "$LOOPS" =~ ^[0-9]+$ ]] && [ "$m" = 0 ] && m=$(( (LOOPS - 1) * 5 )); [ "$m" -gt 95 ] && m=95; end=$(( $(date +%s) + m * 60 ))
           while :; do
             echo 60 > /tmp/nap
             [ "$WHAT" = btc ] || python3 engine/cloud/app_live.py scores $ARGS
