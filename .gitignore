@@ -18,3 +18,4 @@ data/market_bt.csv
 engine/out/*.db*
 engine/out/*.parquet
 engine/out/*.gz
+!engine/data/pick6_bands.json
