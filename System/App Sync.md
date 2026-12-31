@@ -60,3 +60,12 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - `prefs/track` {top3}: the "Track the strongest 3 every day" switch, off by default. Runs after 10:36 AM ET once prices are under 4 hours old.
 - The app settles tracked picks and bets from ESPN box scores in all five sports (hockey shots on goal, saves, blocks, points and assists; college props use the NBA and NFL stat names). Checked 12/31 against 10 real results from 12/30.
 - Tracker parlays use only tracked props that haven't started and pass the normal leg rule.
+
+## Pick breakdowns, tiers and the Stats page (12/31)
+- Sources: `DraftKings/desk/stats.html` and `stats.js`, joined in by `engine/build_desk.py`. Data: `data/app/stats_<sport>.json` (this season) and `stats_<sport>_old.json` (NBA and NHL last season, NFL last 3), built by `engine/app_stats.py`. The app needs all of them beside index.html; after a rebuild of the past seasons run it with `--old`.
+- `stats.yml` runs 7:52 AM ET: NHL box scores (official), college football play by play every 4 days, then every stat file. The laptop app pulls newer files from GitHub and shares them with the phone in `feed/st-<sport>-<n>` (compressed pieces).
+- Data: NBA and college hoops box scores from the published sportsdataverse set (NBA team totals match the final score in every game; points match official on 99.98% of rows, better than `players_2026-27.csv`, which misses shooting since Nov 1). NBA shot zones, shot types, quarters and assist pairs come from this season's play by play.
+- **ESPN refuses GitHub's servers (403).** Don't work around it; use the published sets.
+- **Stale:** `engine/data/context/2026-27` (NBA tracking, play types, matchups) stopped Nov 1 after 7 games. The app uses last season's full tables and says so. `engine/nba/matchup.py` still reads the stale ones, so don't lean on its context until the laptop job (`update_nba_context.bat`) runs again.
+- Stats never change the rating. Tested 14 of them on 17,249 NBA props (`Record/Stat Factors Study.md`): none beat DK's cut. Two small signals (last game against the line, season median against the line) are worth retesting on new days before using.
+- Tiers: Tracker and All props can group by rating in 5s or 10s. Breakdown: `bd(id, tracked)`.

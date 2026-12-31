@@ -11,6 +11,8 @@ root = re.search(r":root\{([^}]*)\}", B).group(1); v = ";".join(x for x in root.
 part = f"<style>\n#btc{{{v}}}\n#btc{{{css}}}\n</style>\n<div id=\"btc\" hidden>{body}</div>\n"
 M = json.load(open("data/live_bt/model.json")); LM = {k: dict(K=v["K"], a=v["a"], b=0, c=v["b"], v=v["v"], phi=v["phi"]) for k, v in M.items()}; LM.update(json.load(open("data/live_bt/model_nfl.json"))); LM["player_pass_yds"] = dict(K=5, a=1, b=.25, c=0, v=20, phi=20)   # passing: too few props to fit
 assert D.count("/*LIVE_MODEL*/{}") == 1; D = D.replace("/*LIVE_MODEL*/{}", json.dumps(LM, separators=(",", ":")))
+SJ = open("DraftKings/desk/stats.js").read(); FC = json.load(open("data/factors.json")); assert SJ.count("/*FACTORS*/{}") == 1 and D.count("/*STATS_JS*/") == 1 and D.count("<!--STATS-->") == 1   # Stats page: its own two source files
+D = D.replace("/*STATS_JS*/", SJ.replace("/*FACTORS*/{}", json.dumps(FC, separators=(",", ":")))).replace("<!--STATS-->", open("DraftKings/desk/stats.html").read())
 BM = json.load(open("data/predictions/btc_model.json")); BM = dict(s=BM["season"], h={k: dict(w=v["w"], k=v["k"], nu=v["nu"]) for k, v in BM["h"].items()}); assert js.count("/*BTC_MODEL*/{}") == 1; js = js.replace("/*BTC_MODEL*/{}", json.dumps(BM, separators=(",", ":")))
 assert D.count("<!--BTC-->") == 1 and D.count("</script></body>") == 1
 out = D.replace("<!--BTC-->", part).replace("<script>{", "<script>window.DESK_HOST=1</script>\n<script>{", 1).replace("</script></body>", "</script>\n<script>" + js + "</script></body>")

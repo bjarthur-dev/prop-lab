@@ -79,6 +79,10 @@ def main():
                 q = [(imp(a) / (imp(a) + imp(u)), W.get(b, 1)) for b, a, u in zip(y.book, y.over, y.under) if b not in ("draftkings", "pinnacle") and 1 <= imp(a) + imp(u) <= 1.2]
                 lv.append(dict(s=sp, p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), at=int(y.s.iloc[0].timestamp()), f=round(float(np.average([a for a, _ in q], weights=[b for _, b in q])), 4) if len(q) >= 2 else None, n=len(q)))
         for (g, m), x in o.groupby(["game", "market"]):
+            MV = {}   # how DK's line and price moved over the last day and a half
+            for (pp, sn), q0 in x[(x.book == "draftkings") & (x.t > now)].sort_values("s").groupby(["player", "s"], sort=True):
+                r0 = min(q0.itertuples(), key=lambda r: abs(imp(r.over) - imp(r.under))); v0 = [int(sn.timestamp()), float(r0.line), int(r0.over), int(r0.under)]; h0 = MV.setdefault(pp, [])
+                if not h0 or h0[-1][1:] != v0[1:]: h0.append(v0)
             x = x[x.s == x.s.max()].drop_duplicates(["player", "book", "line"])
             for (p, l), y in x.groupby(["player", "line"]):
                 dk = y[y.book == "draftkings"]
@@ -91,7 +95,7 @@ def main():
                 if f is None and y.t.iloc[0] > now - pd.Timedelta("10h"):   # nobody else has DK's exact line: move theirs to it (tested 12/30, Record/Oddball and Timing Study.md)
                     h = x[(x.player == p) & (x.book != "draftkings")].drop_duplicates("book"); z2 = moved(l, m, h); e = own - HAIR / 2
                     if z2: na = z2[1]; e = (1 - OWN) * z2[0] + OWN * own - HAIR
-                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), tr=round(tr, 2), **({} if y.t.iloc[0] <= now or not TM(sp, p) else dict(tm=TM(sp, p))), **({} if e is None else dict(e=round(float(e), 4), na=na)), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else [], **(dict(x=ox) if y.t.iloc[0] > now and (ox := [[z.book, float(z.line), int(z.over), int(z.under)] for z in oth.drop_duplicates('book').itertuples() if z.line != l and z.book not in {b for b, *_ in q}]) else {})))
+                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), tr=round(tr, 2), **({} if y.t.iloc[0] <= now or not TM(sp, p) else dict(tm=TM(sp, p))), **({} if e is None else dict(e=round(float(e), 4), na=na)), **(dict(mv=MV[p][-8:]) if len(MV.get(p, [])) > 1 else {}), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else [], **(dict(x=ox) if y.t.iloc[0] > now and (ox := [[z.book, float(z.line), int(z.over), int(z.under)] for z in oth.drop_duplicates('book').itertuples() if z.line != l and z.book not in {b for b, *_ in q}]) else {})))
                 if y.t.iloc[0] > now: seen[sp] = max(seen.get(sp, 0), rows[-1]["at"])
     G = {"nba": "nba", "nfl": "nfl", "ncaaf": "ncaaf", "ncaab": "ncaab", "nhl": "nhl"}; gl = []
     for sp in G:   # sides, totals, moneylines
