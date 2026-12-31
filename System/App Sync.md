@@ -48,3 +48,8 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - When the user asks for picks, rank by strength and say the score.
 ## Bitcoin engines (12/31)
 - Shown chance = 80% Kalshi + 20% our model; ours alone without a Kalshi target. `engine/study_btc_model.py` fits it (`data/predictions/btc_model.json`, put into the page by build_desk.py); refit about monthly after a fresh `longspot` pull. Polymarket and Deribit are shown, not counted. The app grades all of them once an hour while the laptop app is open (kept on that device). Revisit the weights at 100+ graded hours.
+
+## Boosts, Pick6 and legs (12/31, v9)
+- Quick slip: legs row (2+ to 6+, any number, or exactly), screenshot fill, and Pick6 (free, discounted, boosted, winnings boost, no promo). Promo types p6gimme, p6disc, p6mult, p6win, p6reg use `picks`, `np` (picks per slip), `each`, `pay`, `max`.
+- Slips follow Promo Rules: one promo pick, 2 teams (`tm` on board rows from NBA logs and NFL snap counts), partners at 1x, each partner once for a free pick.
+- **Bug fixed:** pass attempts, passing TDs, completions, interceptions and rush+rec yards used to be read as passing or receiving yards, so such bets could settle wrong. They now have their own stats. No open bet was affected.

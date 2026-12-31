@@ -25,6 +25,12 @@ def nv(a, u):   # no-vig chance by the power method: it takes more of the cut of
     for _ in range(40):
         k = (lo + hi) / 2; lo, hi = (k, hi) if p ** k + q ** k > 1 else (lo, k)
     return p ** ((lo + hi) / 2)
+def teams():   # player -> team, so a Pick6 slip can be checked for players from 2 teams
+    import re, unicodedata; k = lambda n: re.sub(r"[^a-z]", "", re.sub(r"\b(jr|sr|ii|iii|iv)\b\.?", "", unicodedata.normalize("NFD", str(n)).encode("ascii", "ignore").decode().lower())); T = {}
+    for sp, f, p, t, o in (("nba", "engine/data/players_2026-27.csv", "PLAYER_NAME", "TEAM_ABBREVIATION", "GAME_DATE"), ("nfl", "engine/data/nfl/snap_counts_2026.csv", "player", "team", "week")):
+        try: d = pd.read_csv(f, usecols=[p, t, o], low_memory=False).sort_values(o); T[sp] = dict(zip(d[p].map(k), d[t]))
+        except Exception as e: print("teams", sp, repr(e)[:80])
+    return lambda sp, n: T.get(sp, {}).get(k(n))
 def moved(l, m, h):   # other books' lines moved to line l: (chance of the over, books) or None
     q = [(c, imp(a) / (imp(a) + imp(u))) for c, a, u in zip(h.line, h.over, h.under) if 1 <= imp(a) + imp(u) <= 1.15]
     if len(q) < 2: return None
@@ -37,7 +43,7 @@ def mean_at(l, p, phi):   # full-game mean that makes P(over l) = p
     return m
 imp = lambda o: -o / (-o + 100) if o < 0 else 100 / (o + 100)
 def main():
-    now = pd.Timestamp(sys.argv[sys.argv.index("--at") + 1]) if "--at" in sys.argv else pd.Timestamp.now(tz="UTC"); now = now.tz_convert("UTC"); rows = []; seen = {}; lv = []; p6 = []
+    now = pd.Timestamp(sys.argv[sys.argv.index("--at") + 1]) if "--at" in sys.argv else pd.Timestamp.now(tz="UTC"); now = now.tz_convert("UTC"); rows = []; seen = {}; lv = []; p6 = []; TM = teams()
     for sp in sorted(os.listdir("data/odds")):
         fr = []
         for day in [x for x in sorted(os.listdir(f"data/odds/{sp}")) if x <= (now + pd.Timedelta("48h")).strftime("%Y-%m-%d")][-4:]:
@@ -63,7 +69,7 @@ def main():
                 z2 = moved(x.line, m, h[h.book != "draftkings"].drop_duplicates("book"))
                 if not z2: continue
                 f6, n6 = z2[0], 0
-            p6.append(dict(s=sp, g=x.game, t=int(x.t.timestamp()), at=int(x.s.timestamp()), p=p, m=m, l=float(x.line), f=round(f6 - .008, 4), n=n6))
+            p6.append(dict(s=sp, g=x.game, t=int(x.t.timestamp()), at=int(x.s.timestamp()), p=p, m=m, l=float(x.line), f=round(f6 - .008, 4), n=n6, tm=TM(sp, p)))
         L = o[(o.s > o.t) & (now - o.s < pd.Timedelta("4h"))]; o = o[o.s <= o.t]   # L = live prices of games in progress
         for (g, m), x in L.groupby(["game", "market"]):
             x = x[x.s == x.s.max()].drop_duplicates(["player", "book", "line"])
@@ -85,7 +91,7 @@ def main():
                 if f is None and y.t.iloc[0] > now - pd.Timedelta("10h"):   # nobody else has DK's exact line: move theirs to it (tested 12/30, Record/Oddball and Timing Study.md)
                     h = x[(x.player == p) & (x.book != "draftkings")].drop_duplicates("book"); z2 = moved(l, m, h); e = own - HAIR / 2
                     if z2: na = z2[1]; e = (1 - OWN) * z2[0] + OWN * own - HAIR
-                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), tr=round(tr, 2), **({} if e is None else dict(e=round(float(e), 4), na=na)), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else [], **(dict(x=ox) if y.t.iloc[0] > now and (ox := [[z.book, float(z.line), int(z.over), int(z.under)] for z in oth.drop_duplicates('book').itertuples() if z.line != l and z.book not in {b for b, *_ in q}]) else {})))
+                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), tr=round(tr, 2), **({} if y.t.iloc[0] <= now or not TM(sp, p) else dict(tm=TM(sp, p))), **({} if e is None else dict(e=round(float(e), 4), na=na)), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else [], **(dict(x=ox) if y.t.iloc[0] > now and (ox := [[z.book, float(z.line), int(z.over), int(z.under)] for z in oth.drop_duplicates('book').itertuples() if z.line != l and z.book not in {b for b, *_ in q}]) else {})))
                 if y.t.iloc[0] > now: seen[sp] = max(seen.get(sp, 0), rows[-1]["at"])
     G = {"nba": "nba", "nfl": "nfl", "ncaaf": "ncaaf", "ncaab": "ncaab", "nhl": "nhl"}; gl = []
     for sp in G:   # sides, totals, moneylines
