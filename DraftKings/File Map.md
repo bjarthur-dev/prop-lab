@@ -101,7 +101,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Shadow/Steam Report.md` | Steam method (sharp move >= 2 pts), graded |
 | `Record/Stat Factors Study.md` | Tested whether form, streaks, matchup, rest and head to head beat the price (they mostly don't). Read before leaning on a stat trend. |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2026-12-31 03:57 ET) |
+| `Record/System Health.md` | System health (2026-12-31 08:26 ET) |
 | `Record/Systems Check.md` | Daily automatic test of the whole system: bets, stats, prices, feeds, database, models. |
 | `Record/Training Report.md` | Do retrained models beat the ones in use, on days they never saw? Rebuilt weekly. |
 | `Record/balance_anchors.csv` |  |
@@ -162,6 +162,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/btc_past.py` | How often Bitcoin really closed above a target, three years of candles, grouped by what our model would have said. For the app's "past" check. |
 | `engine/build_desk.py` | Joins the two sources into the one app the user opens: DraftKings/desk/index.html (main) + DraftKings/Predictions/chart/index.html (Bitcoin page). |
 | `engine/calibration.py` | Predicted vs actual hit rate for settled real-money bets -> Record/Calibration.md. |
+| `engine/cloud/app_live.py` | Live scores and Bitcoin market prices for the phone when the laptop is off (GitHub Actions, workflow phone.yml). |
 | `engine/cloud/autosettle.py` | Fill actual/hit in Record/mechanism_tracker.csv from data/results (official box scores pulled by results.py). |
 | `engine/cloud/btc_deep.py` | Longer Bitcoin contracts, in depth, to test our model where it is used alone (1 to 20 hours out). |
 | `engine/cloud/btc_sources.py` | Probe public feeds the app might use -> data/predictions/sources.txt. Now: ESPN box scores for hockey and college. |
@@ -263,12 +264,12 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | where | files |
 |---|---:|
 | Slates/ (every card, promo night and price sheet) | 103 |
-| Record/ daily reviews | 69 |
+| Record/ daily reviews | 70 |
 | Inbox/Claude/ (daily boards, scout notes) | 78 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,446 |
+| data/odds/ (every odds snapshot) | 2,453 |
 | data/box/ (official box scores) | 137 |
 | data/shadow/ (graded study data) | 150 |
-| data/injuries/ (official reports) | 533 |
+| data/injuries/ (official reports) | 537 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
 | data/predictions/ (quotes) | 12 |
