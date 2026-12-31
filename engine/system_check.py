@@ -61,6 +61,21 @@ def _():
     return not bad, ", ".join(out) + f", {len(bad)} ranges clearly off", bad
 @check("Models", "Current models beat retrained ones")
 def _(): J = json.load(open("data/app/train.json")); d = (time.time() - J["at"]) / 86400; return not J["switch"] and d < 10 and not any(m.get("error") for m in J["models"]), f"Tested {d:.0f} days ago; {len(J['switch'])} retrained versions did better", J["switch"] + [m["error"] for m in J["models"] if m.get("error")]
+@check("Saving", "What you save in the app is backed up")
+def _(): E = json.load(open("data/app/app_export.json")); h = (time.time() - E["at"]) / 3600; return h < 20, f"Last copied {h:.0f} hours ago: " + ", ".join(f"{len(v)} {n}" for k, n in (("bets", "bets"), ("track", "tracked picks"), ("promos", "promos")) for v in [E["docs"].get(k, {})])
+@check("Saving", "No history has gone missing")
+def _():   # row counts against the copy from a week ago: records only grow
+    sha = os.popen("git rev-list -1 --before='7 days ago' HEAD").read().strip(); bad, n = [], 0
+    for f in ("Record/bets.csv", "Record/predictions.csv", "Record/promo_legs.csv", "engine/data/players_2026-27.csv"):
+        a = subprocess.run(["git", "show", f"{sha}:{f}"], capture_output=True).stdout.count(b"\n"); b = open(f, "rb").read().count(b"\n"); n += 1
+        if b < a: bad.append(f"{f}: {a} lines a week ago, {b} now")
+    p = int(os.popen(f"git ls-tree -r --name-only {sha} data/picks | wc -l").read() or 0); q = len(glob.glob("data/picks/*.csv.gz")); bad += [f"pick days: {p} a week ago, {q} now"] if q < p else []; return not bad, f"{n} record files and {q} days of picks checked against last week, {len(bad)} shrank", bad
+@check("Models", "New ideas can only get in by winning")
+def _(): p = subprocess.run([sys.executable, "-W", "ignore", "engine/lab_selftest.py"], capture_output=True, text=True); return p.returncode == 0, p.stdout.strip()[-160:] or "no output", p.stderr.splitlines()[-2:]
+@check("Models", "The lab ran, and what's switched on is safe")
+def _():
+    J = json.load(open("data/app/lab.json")); L = json.load(open("data/live_model.json")); S = json.load(open("data/lab_state.json")); d = (time.time() - J["at"]) / 86400; bad = [k for k, v in L.items() if S.get(k, {}).get(v["name"], {}).get("stage") != "live"]
+    F = json.load(open("data/over_fix.json"))["fix"]; big = [k for k, v in F.items() if abs(v) > .0151]; return d < 2 and not bad and not big, f"Ran {d:.0f} days ago, {sum(len(m['rows']) for m in J['markets'])} ideas tested, {len(L)} switched on", bad + big
 def main():
     bad = [r for r in R if r["ok"] is False]; json.dump(dict(at=int(time.time()), checks=R), open("data/app/check.json", "w"), separators=(",", ":"), default=str)
     O = ["---\ndescription: Daily automatic test of the whole system: bets, stats, prices, feeds, database, models.\n---\n# Systems check\n", f"`python engine/system_check.py`, {TODAY:%Y-%m-%d %H:%M} ET. **{len(R) - len(bad)} of {len(R)} passed.**\n", "| area | test | result | detail |\n|---|---|---|---|", *[f"| {r['area']} | {r['name']} | {'pass' if r['ok'] else '**PROBLEM**'} | {r['msg'].replace('|', '/')} |" for r in R], ""]

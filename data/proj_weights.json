@@ -1,0 +1,145 @@
+{
+"nba|assists": {
+"base": -0.303,
+"short": 0.601,
+"long": 0.478,
+"min": 0.761,
+"opp": 0.62,
+"score": 0.504,
+"home": 0.025,
+"b2b": 0.03,
+"out": 0.628
+},
+"nba|points": {
+"base": -0.277,
+"short": 0.572,
+"long": 0.466,
+"min": 0.689,
+"opp": 0.561,
+"score": 0.473,
+"home": 0.008,
+"b2b": 0.033,
+"out": 0.671
+},
+"nba|points_rebounds_assists": {
+"base": -0.254,
+"short": 0.577,
+"long": 0.452,
+"min": 0.692,
+"opp": 0.573,
+"score": 0.464,
+"home": 0.007,
+"b2b": 0.031,
+"out": 0.63
+},
+"nba|rebounds": {
+"base": -0.249,
+"short": 0.444,
+"long": 0.607,
+"min": 0.694,
+"opp": 0.576,
+"score": 0.422,
+"home": -0.008,
+"b2b": 0.024,
+"out": 0.556
+},
+"nba|threes": {
+"base": -0.353,
+"short": 0.623,
+"long": 0.572,
+"min": 0.622,
+"opp": 0.594,
+"score": 0.429,
+"home": 0.015,
+"b2b": 0.03,
+"out": 0.58
+},
+"nfl|pass_yds": {
+"base": -1.461,
+"short": 0.456,
+"long": 0.801,
+"min": 0.684,
+"opp": 0.55,
+"score": 0.045,
+"home": 0.0,
+"b2b": 0.0,
+"out": 0.525
+},
+"nfl|reception_yds": {
+"base": -0.415,
+"short": 0.348,
+"long": 0.731,
+"min": 0.631,
+"opp": 0.418,
+"score": 0.415,
+"home": -0.033,
+"b2b": 0.0,
+"out": 0.513
+},
+"nfl|receptions": {
+"base": -0.312,
+"short": 0.505,
+"long": 0.626,
+"min": 0.621,
+"opp": 0.559,
+"score": 0.272,
+"home": -0.027,
+"b2b": 0.0,
+"out": 0.462
+},
+"nfl|rush_attempts": {
+"base": -0.455,
+"short": 0.78,
+"long": 0.365,
+"min": 0.582,
+"opp": 0.639,
+"score": 0.073,
+"home": 0.038,
+"b2b": 0.0,
+"out": 0.511
+},
+"nfl|rush_yds": {
+"base": -0.853,
+"short": 0.591,
+"long": 0.59,
+"min": 0.759,
+"opp": 0.649,
+"score": 0.194,
+"home": 0.056,
+"b2b": 0.0,
+"out": 0.507
+},
+"nhl|assists": {
+"base": -0.159,
+"short": -0.09,
+"long": 1.508,
+"min": 0.864,
+"opp": 0.71,
+"score": 0.572,
+"home": 0.039,
+"b2b": -0.054,
+"out": 0.174
+},
+"nhl|points": {
+"base": -0.202,
+"short": -0.015,
+"long": 1.324,
+"min": 0.828,
+"opp": 0.714,
+"score": 0.576,
+"home": 0.036,
+"b2b": -0.059,
+"out": 0.145
+},
+"nhl|shots_on_goal": {
+"base": -0.225,
+"short": 0.205,
+"long": 0.917,
+"min": 0.648,
+"opp": 0.731,
+"score": 0.396,
+"home": 0.038,
+"b2b": -0.005,
+"out": 0.204
+}
+}

@@ -33,7 +33,7 @@ jobs:
         if: ${{ env.ODDS_API_KEY != '' }}
         with: { python-version: "3.12" }
       - if: ${{ env.ODDS_API_KEY != '' }}
-        run: pip install pandas==2.2.3
+        run: pip install pandas==2.2.3 scipy==1.14.1
       - name: Snapshot
         if: ${{ env.ODDS_API_KEY != '' }}
         run: |
@@ -41,6 +41,7 @@ jobs:
           if [ -z "$TAG" ]; then case "${{ github.event.schedule }}" in "37 14 * * *") TAG=open;; "37 17 * * *") TAG=board;; *) TAG=close;; esac; fi
           python engine/cloud/odds_snapshot.py "$TAG"
           python engine/app_record.py; (python engine/app_board.py && python engine/app_feed.py && python engine/pick_log.py) || echo "app board failed (odds are still saved)"
+          timeout 200 python -W ignore engine/project.py --live || echo "projections kept as they were"
       - name: Commit
         if: ${{ env.ODDS_API_KEY != '' && inputs.tag != 'check' }}
         env: { COMMIT_MSG: "bot: odds snapshot" }

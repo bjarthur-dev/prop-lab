@@ -3,7 +3,7 @@ description: Daily automatic test of the whole system: bets, stats, prices, feed
 ---
 # Systems check
 
-`python engine/system_check.py`, 2026-12-31 15:58 ET. **14 of 14 passed.**
+`python engine/system_check.py`, 2026-12-31 17:26 ET. **18 of 18 passed.**
 
 | area | test | result | detail |
 |---|---|---|---|
@@ -13,14 +13,18 @@ description: Daily automatic test of the whole system: bets, stats, prices, feed
 | Bets | Nothing left unsettled | pass | 6 open real bets, 0 from before yesterday |
 | Stats | Player points add up to the final score | pass | 2,882 games checked, 16 don't add up |
 | Stats | No box score line counted twice | pass | 0 repeats |
-| Prices | Prop board makes sense | pass | 1,073 props on the board, 979 with a fair chance, 0 impossible values |
+| Prices | Prop board makes sense | pass | 1,213 props on the board, 1,103 with a fair chance, 0 impossible values |
 | Feeds | Prices and stats are fresh | pass | 8 of 8 up to date |
-| Feeds | Cloud jobs are passing | pass | 99 jobs reporting, 0 failing |
-| Database | Nothing left out | pass | 4,284 files, 0 not stored |
+| Feeds | Cloud jobs are passing | pass | 100 jobs reporting, 0 failing |
+| Database | Nothing left out | pass | 4,412 files, 0 not stored |
 | Database | Row counts match the originals | pass | All counts match and the file is healthy |
 | Models | Promo rules calculator passes its own tests | pass | promo_check selftest: all rules OK |
 | Models | Fair chances come true | pass | 8,804 NBA props checks, 14,815 Bitcoin checks, 0 ranges clearly off |
-| Models | Current models beat retrained ones | pass | Tested 0 days ago; 0 retrained versions did better |
+| Models | Current models beat retrained ones | pass | Tested 1 days ago; 0 retrained versions did better |
+| Saving | What you save in the app is backed up | pass | Last copied 0 hours ago: 8 bets, 38 tracked picks, 9 promos |
+| Saving | No history has gone missing | pass | 4 record files and 116 days of picks checked against last week, 0 shrank |
+| Models | New ideas can only get in by winning | pass | a real edge gets in: True / nothing gets in without one: True / a broken one is switched off: True |
+| Models | The lab ran, and what's switched on is safe | pass | Ran 0 days ago, 26 ideas tested, 0 switched on |
 
 ## Player points add up to the final score
 

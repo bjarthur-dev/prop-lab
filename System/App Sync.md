@@ -177,3 +177,17 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 ## Tight lines (Props page, added 12/31/2026)
 `DraftKings/desk/tight.js`. Lists every DraftKings prop and game line by its cut (both sides' implied chances added, minus 100%) and rates it against the usual cut for that kind of bet from `data/cut_ref.json` (`engine/study_cut.py`, refreshed Mondays by database.yml). Within 0.3 points is Normal, 0.3 to 1 is Low or High, 1 or more is Very low or Very high.
 Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side, the rest 6.3% to 6.6%. The better priced side showed no steady link to the cut (-2.5% lowest, -5.0% middle, -1.6% highest). So a low cut saves a little and is not a reason to bet by itself.
+
+## Every way to use a promo (added 12/31/2026)
+`DraftKings/desk/ways.js`. Under every saved, quick or compared promo: one slip, both sides at two books, both sides at DraftKings (always a no), covering the last leg, splitting, paying with DK Dollars, holding, skipping, each with its money. "Best" is the highest average after taking off variance / (2 x bankroll). Hedges only count as best if "I have an account at another sportsbook" is ticked (`prefs/ways`). "Check my idea" asks the app's Claude with that promo's rules and prices.
+
+## Projections and the lab (added 12/31/2026)
+- `engine/project.py`: our own projection for every NBA, NFL and NHL prop from box scores only, refitted every 14 days on earlier games. `data/app/proj.json` is today's. The one small look-ahead: the starting average for players with few games uses the whole file. "Regulars missing" uses who really didn't play.
+- `engine/lab.py`: every morning in database.yml. Ideas go testing, trial (10 new days), live, and are switched off if they do worse. State in `data/lab_state.json`, what is on in `data/live_model.json`. `app_board.py` (`lab_use`) and the Bitcoin page (`labP`) are the only places that apply it. `engine/lab_selftest.py` proves the gates.
+- First run: nothing passed. NBA "Everything together" was closest (+0.22, range -0.14 to +0.61). 284 patterns tried, none passed.
+- Shown on What works, and the projection is in each prop's breakdown.
+
+## Bugs fixed 12/31/2026
+- `fit_over.py` took its own past fix out of chances that never had it, so each Monday would have added the fix again. Caught before the first Monday run.
+- `database.yml` never saved `over_fix.json` or `cut_ref.json`, so weekly refits were thrown away. Now saved.
+- App deletes of bets or promos are kept under `gone` in `data/app/app_export.json`.

@@ -41,6 +41,20 @@ def mean_at(l, p, phi):   # full-game mean that makes P(over l) = p
     m = max(l, 1.0)
     for _ in range(30): m = max(.5, l + ND.inv_cdf(min(.97, max(.03, p))) * (phi * m) ** .5)
     return m
+def over(mu, l, ph, m):   # chance a projection clears a line: the same curves as engine/project.py, without scipy (this also runs on the quick pull)
+    if m in ("player_pass_yds", "player_rush_yds", "player_reception_yds", "player_rush_reception_yds"): k = mu / ph; return 1 - ND.cdf(((l / mu) ** (1 / 3) - 1 + 1 / (9 * k)) * 3 * k ** .5)   # gamma, Wilson and Hilferty
+    v = max(ph, 1.01); up = sf(l, mu, v); return up / max(.05, 1 - (sf(l - 1, mu, v) - up if l % 1 == 0 else 0))
+def lab_use(rows, now):
+    P = json.load(open("data/app/proj.json")); L = json.load(open("data/live_model.json")) if os.path.exists("data/live_model.json") else {}; lg = lambda p: float(np.log(min(.99, max(.01, p)) / (1 - min(.99, max(.01, p)))))
+    if now - P["at"] > 72000: P = dict(rows={})
+    for r in rows:
+        z = P["rows"].get("|".join([r["s"], r["p"], r["m"]])); d = 0.
+        if z: q = min(.98, max(.02, over(z[0], r["l"], z[8], r["m"]))); r["pj"] = [z[0], round(q, 3)]
+        w = (L.get(r["s"]) or {}).get("w"); f = r.get("f")
+        if not w or f is None: continue
+        if z: d = max(-1.5, min(1.5, lg(q) - lg(f)))
+        elif any(k.split("@")[0] in ("proj", "out", "opp", "score") for k in w): continue   # no projection, no change
+        x = dict(one=1., slope=lg(f), proj=d, books=(r["n"] - 5) / 5, out=z[3] if z else 0., opp=z[4] if z else 0., score=z[5] if z else 0.); y = lg(f) + sum(b * x[k.split("@")[0]] for k, b in w.items() if "@" not in k or r["m"] == "player_" + k.split("@")[1]); r["f"] = round(min(.98, max(.02, 1 / (1 + float(np.exp(-y))))), 4)
 imp = lambda o: -o / (-o + 100) if o < 0 else 100 / (o + 100)
 def main():
     now = pd.Timestamp(sys.argv[sys.argv.index("--at") + 1]) if "--at" in sys.argv else pd.Timestamp.now(tz="UTC"); now = now.tz_convert("UTC"); rows = []; seen = {}; lv = []; p6 = []; TM = teams()
@@ -137,5 +151,10 @@ def main():
             for c in ("f", "e"):
                 if r.get(c) is not None: r[c] = round(min(.98, max(.02, r[c] + a)), 4)
     except Exception as e: print("over fix skipped:", repr(e)[:100])
-    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), inj=inj, inf=inf, pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
+    lab = None
+    try:   # our own projection next to each prop (engine/project.py), and any change that passed the lab (engine/lab.py)
+        lab_use(rows, now.timestamp())
+        J = json.load(open("data/app/lab.json")); lab = dict(at=J["at"], trial=J["trial"], live=J["live"], mk=[dict(title=m["title"], n=m["n"], live=m["live"], rows=[{k: r[k] for k in ("name", "gain", "lo", "hi", "stage")} for r in m["rows"]]) for m in J["markets"]], pat=dict(tried=J["patterns"]["tried"], rows=J["patterns"]["rows"][:12]), acc=J["acc"])
+    except Exception as e: print("lab skipped:", repr(e)[:150])
+    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), lab=lab, inj=inj, inf=inf, pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
 if __name__ == "__main__": main()

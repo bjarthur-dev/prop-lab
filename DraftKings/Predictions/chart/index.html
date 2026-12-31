@@ -146,7 +146,10 @@ const fair=(f,k,t)=>{const a=fair0(f,k,t),ms=t-Date.now(),o=ms>6e4?ours(k,t):nul
  const p4=Date.now()-L.kat<9e4&&L.kal.some(x=>x.t===t)?null:poly4(k,t);if(p4!=null)return{p:o==null?p4:(1-mix)*p4+mix*o,mk:p4,pp:p4,mix,src:'Polymarket and our model'};
  return o==null?a:{p:o,src:'our model'}};
 // the number to bet from: with no other market on this target, DraftKings' own price is the market, and our model only nudges it
-const best=(f,k,t,e)=>{const F0=fair(f,k,t),d=typed(e,k);if(!F0)return d==null?null:{p:d,src:'DraftKings\' price',only:1};if(F0.mk!=null||d==null)return F0;const mix=mixOf(t-Date.now());return{p:(1-mix)*d+mix*F0.p,mk:d,dk:1,mix,o:F0.p,src:'DraftKings\' price and our model'}};
+// a change that passed the lab (engine/lab.py). Empty until one does
+const labP=(z,t)=>{const w=window.btcAdj,m=(t-Date.now())/6e4;if(!w||!z||z.p==null||m<25)return z;const q=p=>{p=Math.min(.99,Math.max(.01,p));return Math.log(p/(1-p))},g=q(z.p),o=z.o??(z.mk!=null&&z.mix?(z.p-(1-z.mix)*z.mk)/z.mix:null),b=m<90?'1h':m<150?'2h':m<480?'4h':'day',d=o!=null&&z.mk!=null?Math.max(-1.5,Math.min(1.5,q(o)-q(z.mk))):0,y=g+(w.slope||0)*g+(w.far||0)*g*Math.abs(g)+((w.ours||0)+(w['ours@'+b]||0))*d;return{...z,p:1/(1+Math.exp(-y))}};
+const best=(f,k,t,e)=>labP(best0(f,k,t,e),t);
+const best0=(f,k,t,e)=>{const F0=fair(f,k,t),d=typed(e,k);if(!F0)return d==null?null:{p:d,src:'DraftKings\' price',only:1};if(F0.mk!=null||d==null)return F0;const mix=mixOf(t-Date.now());return{p:(1-mix)*d+mix*F0.p,mk:d,dk:1,mix,o:F0.p,src:'DraftKings\' price and our model'}};
 const worth=(p,c,b)=>{const q=c/100+(c<96?.02:.01);return p*(1+(1-q)*(1+b/100)/q)-1},even=(c,b)=>{const q=c/100+(c<96?.02:.01);return 1/(1+(1-q)*(1+b/100)/q)};
 const fair0=(f,k,t)=>{ // chance of closing above k
  if(!fresh()||!k)return null;

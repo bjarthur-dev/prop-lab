@@ -25,6 +25,8 @@ jobs:
         run: python -W ignore engine/train.py || echo "training comparison failed"; python -W ignore engine/study_cut.py || echo "cut study failed"; python -W ignore engine/fit_over.py || echo "over fix failed"; python -W ignore engine/study_ranges.py || echo "range study failed"
       - name: Build the database
         run: python engine/pick_log.py && python engine/study_picks.py || echo 'pick log failed'; python engine/db_build.py ${FULL:+--odds}
+      - name: Projections, then test new ideas against what is live
+        run: python engine/lab_selftest.py && python -W ignore engine/project.py && python -W ignore engine/lab.py || echo "lab failed, nothing was changed"
       - name: Test everything
         run: python engine/system_check.py
       - name: Files for the app
@@ -38,4 +40,4 @@ jobs:
       - name: Commit
         if: always()
         env: { COMMIT_MSG: "bot: database and system check" }
-        run: .github/scripts/commit.sh data/picks data/app data/pick6_mults engine/data/pick6_bands.json Record
+        run: .github/scripts/commit.sh data/picks data/app data/pick6_mults engine/data/pick6_bands.json data/over_fix.json data/cut_ref.json data/live_model.json data/lab_state.json data/proj_weights.json Record

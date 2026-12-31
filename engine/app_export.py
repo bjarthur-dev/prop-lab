@@ -19,8 +19,11 @@ def main():
         k, f = a.split("=", 1); assert k in OK, f"{k} is not copied"
         new = lines(f)
         if f and not new and os.path.getsize(f) > 400: print(f"{k}: couldn't read {f}, kept the old copy"); continue
+        if k in ("bets", "promos"):   # anything that disappears from the app stays here, so a wrong delete can be undone
+            for i, x in D.get(k, {}).items():
+                if i not in new: J.setdefault("gone", {}).setdefault(k, {})[i] = dict(x, gone=int(time.time()))
         D[k] = {**D.get(k, {}), **new} if k in ("track", "grade", "dkq", "p6m") else new   # history builds up even if it is cleared in the app
-    s = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "", json.dumps(D)); D = json.loads(s); json.dump(dict(at=int(time.time()), docs=D), open(F, "w"), separators=(",", ":"))
+    s = re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "", json.dumps(D)); D = json.loads(s); G = json.loads(re.sub(r"[\w.+-]+@[\w-]+\.[\w.]+", "", json.dumps(J.get("gone", {})))); json.dump(dict(at=int(time.time()), docs=D, gone=G), open(F, "w"), separators=(",", ":"))
     by = {}
     for x in D.get("p6m", {}).values():
         if re.fullmatch(r"\d{4}-\d\d-\d\d", str(x.get("day"))) and re.fullmatch(r"\d{4}", str(x.get("hm"))): by.setdefault((x["day"], x["hm"]), []).extend(x.get("cards", []))
