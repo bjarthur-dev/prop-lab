@@ -3,7 +3,7 @@
 import os, sys, time, urllib.request
 import pandas as pd
 y = next((a for a in sys.argv[1:] if a.isdigit()), "2026"); f, fg = f"engine/data/cfb/logs_{y}.csv", f"engine/data/cfb/games_{y}.csv"
-if os.path.exists(fg) and "--force" not in sys.argv and (pd.Timestamp.now() - pd.Timestamp(pd.read_csv(fg, usecols=["date"]).date.max())).days < 4: sys.exit("college football logs are fresh")
+if os.path.exists(fg) and "--force" not in sys.argv and (pd.Timestamp.now() - pd.Timestamp(pd.read_csv(fg, usecols=["date"]).date.dropna().max())).days < 4: sys.exit("college football logs are fresh")
 U = f"https://github.com/sportsdataverse/sportsdataverse-data/releases/download/cfbfastR_cfb_pbp/play_by_play_{y}"
 C = ["game_id", "week", "start_date", "home", "away", "pos_team", "def_pos_team", "spread", "over_under", "offense_score", "defense_score", "drive_is_home_offense", "play_type", "yards_gained", "rush_player_id", "rush_player", "rush_yds", "reception_player_id", "reception_player", "reception_yds", "completion_player_id", "completion_player", "completion_yds", "incompletion_player_id", "incompletion_player", "interception_thrown_player_id", "interception_thrown_player", "touchdown_player_id", "touchdown_player", "sack_player_id", "sack_player", "home_team_division", "away_team_division", "pos_team_score", "def_pos_team_score"]
 src = "/tmp/sdv/cfbfastR_cfb_pbp_play_by_play_2026.csv"
