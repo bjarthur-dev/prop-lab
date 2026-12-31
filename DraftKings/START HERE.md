@@ -10,10 +10,11 @@ Set up 12/28/2026. Everything older is still in the vault: see [[File Map]]. Res
 
 **One new chat per day.** Keep that day's follow-ups (prices, placed slips, live questions) in the same chat, then start fresh tomorrow. Long chats lose old details; these files don't.
 
-## The two apps (built 12/30)
-- **Prop desk** https://claude.ai/artifact/FHCenPgC4MV2SYoB2JTLzw (source `DraftKings/desk/`): user types a boost's rules, it builds slips from every DK prop. Data: `engine/app_board.py` writes `data/app/board.json` after every odds pull; the laptop app downloads it from GitHub. It is a first look. The card still comes from the steps below, with fresh odds, injuries and the promo's own terms.
-- **Bitcoin boost sizing** (source `DraftKings/Predictions/chart/`): live DK Bitcoin price and trade size.
-- A message starting "Check this ... slip" was copied from Prop desk: re-price those exact legs with a fresh pull.
+## The app (built 12/30)
+**Prop desk** https://claude.ai/artifact/FHCenPgC4MV2SYoB2JTLzw holds the user's open bets, balances, bonus bets, slip builder, every DK prop, the live Bitcoin page and an assistant. **Sync it first in every chat: [[App Sync]].**
+- A message starting "Check this ... slip" was copied from the app: re-price those exact legs with a fresh pull.
+- The app's slip builder is a first look. The card still comes from the steps below, with fresh odds, injuries and the promo's own terms.
+- The older Bitcoin-only app still works alone, but it doesn't share the bankroll.
 
 ## Which section
 | Screenshot shows | Section | Playbook |
@@ -23,7 +24,7 @@ Set up 12/28/2026. Everything older is still in the vault: see [[File Map]]. Res
 | Predictions tab: crypto, politics, sports contracts, Above/Below or Yes/No with % prices | Predictions | [[DraftKings/Predictions/Playbook]] |
 
 ## Every time, in this order
-1. `git pull`. Read this page, the section playbook and `System/Promo Rules.md`.
+1. `git pull`, then sync the app ([[App Sync]]). Read this page, the section playbook and `System/Promo Rules.md`.
 2. Settle anything open from official box scores. Re-anchor the balance with `engine/balance.py --anchor`. Sportsbook and Pick6 share one balance; Predictions has its own.
 3. Read the promo's terms. New terms go into `System/Promo Rules.md` before pricing.
 4. Pull fresh odds and the injury report. Nothing older than 30 minutes goes on a card.

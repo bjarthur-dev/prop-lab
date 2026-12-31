@@ -47,7 +47,7 @@ td.y{background:var(--field);color:var(--fink);font-weight:600}td.n{color:var(--
 <fieldset><legend>Boost</legend><div class="seg" id="boost"></div></fieldset>
 <div class="row"><div><label for="target">DraftKings target $</label><input id="target" inputmode="decimal" autocomplete="off"></div><div id="cw"><label for="close">Closes at</label><input id="close" type="time"></div></div>
 <div class="row"><div><label for="above">Above %</label><input id="above" inputmode="numeric" autocomplete="off"></div><div><label for="below">Below %</label><input id="below" inputmode="numeric" autocomplete="off"></div></div>
-<div id="ans" aria-live="polite"><div class="big"></div><p></p><p></p></div>
+<div id="ans" aria-live="polite"><div class="big"></div><p></p><p></p></div><button type="button" id="did" hidden style="margin-top:12px">I placed this</button>
 </div><div><h2 id="rt"></h2><dl id="read"></dl><h2>Targets near the price</h2><p class="m" id="ln"></p><table id="lad"><thead><tr><th>Target</th><th>Above</th><th>Below</th><th>Kalshi</th></tr></thead><tbody></tbody></table></div></div>
 </div></section>
 <section class="band" id="sizes" hidden><div class="in"><h2 id="ct"></h2><p class="m">Dollars to type in. Rows are the price of the side you buy, columns are Above plus Below.</p>
@@ -69,7 +69,7 @@ td.y{background:var(--field);color:var(--fink);font-weight:600}td.n{color:var(--
 <h2>What the app connects to</h2><p>In the laptop app, live prices come from public feeds: Coinbase, Kraken, Bitstamp, Gemini and Kalshi. It rebuilds DraftKings' live Bitcoin price from them. It can't see DraftKings' Above and Below prices, so you type those in. It never places a trade.</p><p class="m">Version 3, December 30, 2026</p></div></section>
 </main>
 <script>{
-const $=i=>document.getElementById(i),T=[101,102,103,104],B=[25,30,40,50],P=[18,19,20,21,22,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60];
+const HOST=!!window.DESK_HOST,$=i=>document.getElementById((HOST?'b-':'')+i),ROOT=HOST?document.getElementById('btc'):document,idle=()=>document.hidden||(HOST&&ROOT.hidden),T=[101,102,103,104],B=[25,30,40,50],P=[18,19,20,21,22,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60];
 const F=[['1m','1 min',1],['5m','5 min',5],['15m','15 min',15],['1h','1 hour',60],['4h','4 hour',240],['24h','24 hour',1440]].map(([k,n,m])=>({k,n,m,ms:m*6e4}));
 const VIEWS=['market','sizes','rules'],usd=(v,d=0)=>'$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 let s={b:40,k:'170',tf:'1h',x:{},at:{}};
@@ -148,7 +148,7 @@ function draw(full){
  seg('boost',B,s.b,x=>x+'%',x=>s.b=x);seg('boost2',B,s.b,x=>x+'%',x=>s.b=x);
  setv('target',e.k);$('target').placeholder=k?String(k):'48250';setv('above',e.a);setv('below',e.w);setv('bank',s.k);
  $('cw').hidden=f.m<=60;const d=new Date(e.t);setv('close',String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'));
- const v=verdict(f),A=$('ans').children;[v.big,v.txt,v.note||''].forEach((x,i)=>{if(A[i].textContent!==x)A[i].textContent=x});
+ const v=verdict(f),A=$('ans').children;[v.big,v.txt,v.note||''].forEach((x,i)=>{if(A[i].textContent!==x)A[i].textContent=x});$('did').hidden=!(HOST&&v.g);
  if(view==='market'){
   chart(f,e);const g=sigma(f),h=Math.max((e.t-Date.now())/36e5,0),r=fair(f,k,e.t),n1=swing(L.m1.slice(-61),60),us=swing(L.h1,1),q=us?n1/us:0;
   $('rt').textContent=`${f.n} market now`;
@@ -162,8 +162,10 @@ function draw(full){
   $('hd').innerHTML='<tr><th>Price</th>'+T.map(x=>`<th>${x}</th>`).join('')+'</tr>';
   $('tb').innerHTML=P.filter(c=>ok(c,s.b)).map(c=>`<tr><th>${c}%</th>`+T.map(x=>{const r=calc(c,x,s.b,bank);return`<td class="${r.d?'y':'n'}${v.g&&v.g.c===c&&v.t===x?' on':''}">${r.d?'$'+r.d:'skip'}</td>`}).join('')+'</tr>').join('');save()}
 }
-const show=()=>{view=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'market';VIEWS.forEach(v=>$(v).hidden=v!==view);document.querySelectorAll('nav button').forEach(b=>b.dataset.v===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));draw(1)};
-document.querySelector('nav').onclick=e=>{const b=e.target.closest('button');if(b)location.hash=b.dataset.v};addEventListener('hashchange',show);
+const show=v0=>{view=VIEWS.includes(v0)?v0:'market';VIEWS.forEach(v=>$(v).hidden=v!==view);ROOT.querySelectorAll('nav button').forEach(b=>b.dataset.v===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));draw(1)};
+ROOT.querySelector('nav').onclick=e=>{const b=e.target.closest('button');if(b)show(b.dataset.v)};
+if(HOST){addEventListener('bankroll',e=>{s.k=String(e.detail);draw(1)});addEventListener('btc-open',()=>{draw(1);if(desk&&!running)boot().catch(console.error)});$('bank').readOnly=true;
+ $('did').onclick=()=>{const f=cur(),e=entry(f),v=verdict(f);if(!v.g)return;const n=Math.floor(v.g.d/v.g.cost+1e-9),k=num(e.k)||autoTarget(f);dispatchEvent(new CustomEvent('placed',{detail:{section:'predictions',title:`Bitcoin ${f.n}, ${v.g.n}${k?' '+usd(k,k%1?2:0):''}`,legs:[`${v.g.n} ${k?usd(k,k%1?2:0):'target'} at ${v.g.c}%, closes ${new Date(e.t).toLocaleString('en-US',{weekday:'short',hour:'numeric',minute:'2-digit'})}`],stake:+(n*v.g.cost).toFixed(2),pays:+(n*(v.g.cost+v.g.w)).toFixed(2),boost:s.b}}))}}
 $('tl').onclick=e=>{const b=e.target.closest('button');if(b){s.tf=b.dataset.k;document.activeElement.blur();draw(1)}};
 $('lad').onclick=e=>{const b=e.target.closest('button');if(b){entry(cur()).k=b.dataset.t;draw(1)}};
 [['target','k'],['above','a'],['below','w']].forEach(([i,p])=>$(i).addEventListener('input',()=>{entry(cur())[p]=$(i).value;draw(1)}));
@@ -186,7 +188,7 @@ const jobs=[
   const one=async se=>{let c='';for(let i=0;i<4;i++){const d=await pull(`${KA}${se}&min_close_ts=${n}&max_close_ts=${n+108e3}${c?'&cursor='+encodeURIComponent(c):''}`);for(const m of d.markets||[]){const b=+m.yes_bid_dollars,a=+m.yes_ask_dollars,k=+m.floor_strike,t=Date.parse(m.close_time);if(m.event_ticker&&se==='KXBTC15M'&&t>Date.now())L.ev=m.event_ticker;if(b>0&&a>b&&a<1&&a-b<=.06&&k>0&&t)out.push({se,b,a,p:(a+b)/2,k,t})}c=d.cursor;if(!c)break}};
   const r=await Promise.allSettled(['KXBTCD','KXBTC15M'].map(one));if(r[0].status==='rejected')throw r[0].reason;L.kal=out;L.kpx=L.px||px;L.kat=Date.now()}]];
 function start(){if(running)return;running=true;$('live').hidden=true;
- jobs.forEach(([ms,job])=>{const go=async()=>{let w=ms;if(!document.hidden||!L.px){try{await job()}catch(e){console.error(e);w=Math.min(ms,8e3);if(/^EPERM|^ENOSYS/.test(e.message)){running=false;ask('Live prices are blocked. Turn them on in the app\'s permissions.','Open permissions',()=>desk.permissions.manage().then(boot));return}}draw()}if(running)setTimeout(go,document.hidden&&L.px?2e3:w)};go()})}
+ jobs.forEach(([ms,job])=>{const go=async()=>{let w=ms;if(!idle()||!L.px){try{await job()}catch(e){console.error(e);w=Math.min(ms,8e3);if(/^EPERM|^ENOSYS/.test(e.message)){running=false;ask('Live prices are blocked. Turn them on in the app\'s permissions.','Open permissions',()=>desk.permissions.manage().then(boot));return}}draw()}if(running)setTimeout(go,idle()&&L.px?2e3:w)};go()})}
 function ask(txt,btn,fn){$('live').hidden=false;$('lt').textContent=txt;$('on').hidden=!btn;$('on').textContent=btn||'';$('on').onclick=()=>Promise.resolve(fn()).catch(e=>{$('lt').textContent='That didn\'t work: '+e.message})}
 async function boot(n=0){const st=await desk.permissions.state('full-access');
  if(st==='granted')return start();
@@ -194,19 +196,19 @@ async function boot(n=0){const st=await desk.permissions.state('full-access');
  if(st==='prompt')return ask('Turn on live prices. Your laptop will ask for full access, because the app uses it to run a small download command. It only fetches prices from Coinbase, Kraken, Bitstamp, Gemini and Kalshi.','Turn on live prices',()=>desk.permissions.request(['full-access']).then(()=>boot(5)));
  if(st==='denied')return ask('Live prices are off for this app.','Open permissions',()=>desk.permissions.manage().then(()=>boot(5)));
  ask('Live prices aren\'t available on this computer. Sizing still works.')}
-const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({...s}));
+const hot=!HOST&&window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({...s}));
 if(hot&&hot.ready)hot.ready(d=>{if(d&&d.b){s={...s,...d};fix();draw(1)}});
 show();setInterval(draw,1e3);const ro=new ResizeObserver(()=>draw());ro.observe($('market'));
 (async()=>{
  const d=window.claude&&claude.use?await claude.use('desktop'):null;if(!d)return;
- if(d.app){desk=d;
+ if(d.app){desk=d;if(HOST)return boot();
   const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
   x.fillStyle='#b8f5d0';x.beginPath();x.roundRect(8,8,240,240,54);x.fill();
   x.fillStyle='#000';[[52,130,60],[106,96,94],[160,56,134]].forEach(([l,t,h])=>{x.beginPath();x.roundRect(l,t+6,42,h,10);x.fill()});
   d.app.dock.setIcon(c.toDataURL('image/png')).catch(console.error);
   d.window.setOptions({width:960,height:900,minWidth:380,minHeight:520}).catch(console.error);
   return boot()}
- if(!d.install)return;
+ if(!d.install||HOST)return;
  const offer=t=>{if(t==='opened'||t==='cancelled')return;const o=t==='installed'&&d.install.open;if(o||t==='available')ask('Live prices run in the laptop app.',o?'Open app':'Install as app',()=>d.install[o?'open':'request']().then(offer));else $('live').hidden=true};
  offer(await d.install.state());
 })().catch(console.error);
