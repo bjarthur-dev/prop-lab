@@ -16,8 +16,9 @@ h1,h2,output b{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.05;mar
 .top{background:var(--field);color:var(--fink)}h1{font-size:22px}
 output{display:block;min-height:150px;padding-top:14px}output b{display:block;font-size:clamp(52px,17vw,88px)}output span{display:block;max-width:34em}
 </style>
-<section class="band top"><div class="in"><h1>Bitcoin boost sizing</h1><output id="out" aria-live="polite"></output></div></section>
+<section class="band top"><div class="in"><h1>Bitcoin boost sizing</h1><output id="out" aria-live="polite"></output><button type="button" id="app" hidden>Install as app</button></div></section>
 <style>
+#app{margin-top:16px;min-height:46px;padding:0 18px;border:0;border-radius:8px;background:var(--fink);color:var(--field);font:600 16px Inter,sans-serif;cursor:pointer}#app[hidden]{display:none}
 fieldset{border:0;padding:0;margin:0 0 18px}legend,label{font-weight:600;padding:0;margin-bottom:6px;display:block}
 .seg{display:flex;gap:6px}.seg button{flex:1;min-height:46px;border:0;border-radius:8px;background:var(--soft);color:var(--ink);font:600 16px Inter,sans-serif;padding:4px}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -74,4 +75,16 @@ function draw(){
 ['above','below','bank'].forEach(i=>$(i).addEventListener('input',draw));
 const hot=window.claude&&window.claude.hot;if(hot&&hot.snapshot)hot.snapshot(()=>({...s}));
 draw();if(hot&&hot.ready)hot.ready(d=>{if(d&&d.b){s={...s,...d};$('above').value=s.a??'';$('below').value=s.w??'';$('bank').value=s.k??'';draw()}});
+(async()=>{
+ const d=window.claude&&claude.use?await claude.use('desktop'):null;if(!d)return;
+ if(d.app){
+  const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d');
+  x.fillStyle='#b8f5d0';x.beginPath();x.roundRect(8,8,240,240,54);x.fill();
+  x.fillStyle='#000';[[52,130,60],[106,96,94],[160,56,134]].forEach(([l,t,h])=>{x.beginPath();x.roundRect(l,t+6,42,h,10);x.fill()});
+  d.app.dock.setIcon(c.toDataURL('image/png')).catch(console.error);
+  d.window.setOptions({width:430,height:820,minWidth:340,minHeight:480}).catch(console.error);return}
+ if(!d.install)return;const b=$('app');
+ const offer=t=>{if(t==='opened'||t==='cancelled')return;const o=t==='installed'&&d.install.open;b.hidden=!(o||t==='available');b.textContent=o?'Open app':'Install as app';b.onclick=()=>d.install[o?'open':'request']().then(offer,console.error)};
+ offer(await d.install.state());
+})().catch(console.error);
 }</script></body></html>
