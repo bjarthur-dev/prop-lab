@@ -53,3 +53,10 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Quick slip: legs row (2+ to 6+, any number, or exactly), screenshot fill, and Pick6 (free, discounted, boosted, winnings boost, no promo). Promo types p6gimme, p6disc, p6mult, p6win, p6reg use `picks`, `np` (picks per slip), `each`, `pay`, `max`.
 - Slips follow Promo Rules: one promo pick, 2 teams (`tm` on board rows from NBA logs and NFL snap counts), partners at 1x, each partner once for a free pick.
 - **Bug fixed:** pass attempts, passing TDs, completions, interceptions and rush+rec yards used to be read as passing or receiving yards, so such bets could settle wrong. They now have their own stats. No open bet was affected.
+
+## Tracker (Props, Tracker tab)
+- `track/<id>`: props and slips followed without betting them. Fields: kind (prop or slip), ids, legs, lg [{g,t,s}], od, bt (boost %), sk, p, sc, pAt, status (open, won, lost, void), x (final stats), sAt, cp/co/cs (last pre-game chance, odds, strength), auto (date, when added by the daily top 3).
+- Never copy these to `Record/bets.csv` or wallets. No money is on them.
+- `prefs/track` {top3}: the "Track the strongest 3 every day" switch, off by default. Runs after 10:36 AM ET once prices are under 4 hours old.
+- The app settles tracked picks and bets from ESPN box scores in all five sports (hockey shots on goal, saves, blocks, points and assists; college props use the NBA and NFL stat names). Checked 12/31 against 10 real results from 12/30.
+- Tracker parlays use only tracked props that haven't started and pass the normal leg rule.
