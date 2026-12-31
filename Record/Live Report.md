@@ -6,15 +6,15 @@ tags: [record, live]
 
 Written by `engine/live_report.py` each morning. Tool costs come from `Record/expenses.csv`.
 
-**266 settled bets, staked $1056.70, profit $+286.63 (ROI +27.1%). Tool costs $60.00. Net after tools $+226.63.** Bankroll now $105.68.
+**268 settled bets, staked $1065.10, profit $+278.23 (ROI +26.1%). Tool costs $60.00. Net after tools $+218.23.** Bankroll now $105.68.
 
 | method | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
 | hedge | 1 | 0 | $16.38 | $-16.38 | -100% |
-| long shot | 31 | 6 | $78.34 | $+167.36 | +214% |
+| long shot | 32 | 6 | $82.31 | $+163.39 | +199% |
 | mid | 141 | 39 | $336.46 | $+95.00 | +28% |
-| safe | 93 | 36 | $625.52 | $+40.65 | +6% |
-| no boost (all tiers) | 161 | 47 | $676.58 | $+30.19 | +4% |
+| safe | 94 | 36 | $629.95 | $+36.22 | +6% |
+| no boost (all tiers) | 163 | 47 | $684.98 | $+21.79 | +3% |
 | boosted (all tiers) | 105 | 34 | $380.12 | $+256.44 | +67% |
 
 | date | bets | profit | running |
@@ -68,12 +68,13 @@ Written by `engine/live_report.py` each morning. Tool costs come from `Record/ex
 | 2026-12-27 | 2 | $-1.76 | $+294.25 |
 | 2026-12-28 | 1 | $-2.37 | $+291.88 |
 | 2026-12-29 | 8 | $-5.25 | $+286.63 |
+| 2026-12-30 | 2 | $-8.40 | $+278.23 |
 
-Without the single biggest win (2026-11-01, $+105.67) profit would be $+180.96: one long shot is carrying the record until the sample grows.
+Without the single biggest win (2026-11-01, $+105.67) profit would be $+172.56: one long shot is carrying the record until the sample grows.
 
 ## Next upgrade gate
 
-- Profit last 30 days $+134.34 vs tool costs this month $0.00.
+- Profit last 30 days $+125.94 vs tool costs this month $0.00.
 - Odds API paid tier (~$30/mo, confirm price): buy only when the price-edge report shows mean CLV > 0 over 50+ legs, 30-day profit excluding the biggest win >= $60, and bankroll >= $150 (cost <= 15%, bankroll stays >= $60).
 - Status: **not yet**
 
@@ -81,12 +82,12 @@ Without the single biggest win (2026-11-01, $+105.67) profit would be $+180.96: 
 
 | window | bets | profit | minus tools | target | status |
 |---|---:|---:|---:|---:|---|
-| last 7 days | 34 | $+69.63 | $+57.96 | $100 | behind |
-| last 14 days | 81 | $+97.64 | $+74.31 | $100 | behind |
+| last 7 days | 33 | $+64.23 | $+52.56 | $100 | behind |
+| last 14 days | 74 | $+72.83 | $+49.50 | $100 | behind |
 
 ## Tax tracker 2026 (not tax advice; confirm with a tax pro)
 
-- Gross winnings (sum of winning bets' profit): **$881.96**; losses: $595.33; net: $+286.63.
+- Gross winnings (sum of winning bets' profit): **$881.96**; losses: $603.73; net: $+278.23.
 - Indiana 2.95% + county tax applies to gross winnings (no loss deduction for casual bettors): about $39.69 at ~4.5% combined.
 - Federal: winnings are income; losses count only if you itemize (capped at 90% of winnings from 2026). Suggested set-aside: ~15-20% of gross winnings = $132.29-$176.39.
 - DraftKings issues a W-2G only for a single win of $2,000+ at 300-to-1 or longer; smaller wins are still taxable. Download DK's annual win/loss statement in January.

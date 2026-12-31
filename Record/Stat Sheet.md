@@ -6,9 +6,9 @@ tags: [record, stat-sheet]
 
 Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/expenses.csv. DraftKings' own 'Stat Sheet' also counts older play and Predictions; this one is only what we've bet together.
 
-- **Bets:** 266 settled, 81 won (30%).
-- **Staked:** $1056.70. **Profit:** $+286.63 (ROI +27.1%).
-- **Tools paid from winnings:** $60.00. **Net after tools:** $+226.63.
+- **Bets:** 268 settled, 81 won (30%).
+- **Staked:** $1065.10. **Profit:** $+278.23 (ROI +26.1%).
+- **Tools paid from winnings:** $60.00. **Net after tools:** $+218.23.
 - **Bankroll now:** $105.68 (DraftKings).
 
 ### By venue
@@ -16,7 +16,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
 | Pick6 | 116 | 35 | $212.00 | $+107.63 | +51% |
-| Sportsbook | 150 | 46 | $844.70 | $+179.00 | +21% |
+| Sportsbook | 152 | 46 | $853.10 | $+170.60 | +20% |
 
 ### By sport
 
@@ -27,10 +27,10 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 | CFB | 4 | 3 | $6.33 | $+8.06 | +127% |
 | MMA | 1 | 0 | $3.77 | $-3.77 | -100% |
 | MULTI | 1 | 0 | $10.00 | $-10.00 | -100% |
-| NBA | 162 | 51 | $491.86 | $+239.22 | +49% |
+| NBA | 163 | 51 | $495.83 | $+235.25 | +47% |
 | NBA/NFL | 1 | 0 | $10.00 | $+0.00 | +0% |
 | NCAAB | 13 | 3 | $60.71 | $-46.98 | -77% |
-| NCAAF | 13 | 5 | $67.67 | $+56.70 | +84% |
+| NCAAF | 14 | 5 | $72.10 | $+52.27 | +72% |
 | NFL | 48 | 15 | $340.76 | $+74.30 | +22% |
 | NFL+NBA | 4 | 1 | $20.00 | $-5.50 | -28% |
 | NHL | 14 | 2 | $33.00 | $-16.80 | -51% |
@@ -72,6 +72,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 | sgpx | 1 | 1 | $3.00 | $+22.17 | +739% |
 | sgpx boost 25% | 3 | 1 | $3.86 | $+1.05 | +27% |
 | sgpx boost 30% | 1 | 0 | $2.05 | $-2.05 | -100% |
+| sgpx boost 50% | 1 | 0 | $3.97 | $-3.97 | -100% |
 | single | 43 | 18 | $268.40 | $-18.49 | -7% |
 | single (CFB 50% boost, -149 base) | 1 | 1 | $10.00 | $+10.10 | +101% |
 | single (COTC 30% boost) | 1 | 1 | $1.00 | $+1.19 | +119% |
@@ -80,6 +81,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 | single (NBA Cup Final 50% boost) | 1 | 1 | $1.70 | $+1.93 | +114% |
 | single (bonus bet $37 KOTC) | 1 | 1 | $0.00 | $+39.22 | +392200% |
 | single + King of the Court token | 1 | 0 | $5.00 | $-5.00 | -100% |
+| single boost 20% | 1 | 0 | $4.43 | $-4.43 | -100% |
 | single boosted 25% | 1 | 1 | $2.05 | $+4.20 | +205% |
 | single boosted 30% (COTC) | 1 | 1 | $1.00 | $+1.14 | +114% |
 | single boosted 30% (Clash on the Court) | 1 | 0 | $3.48 | $-3.48 | -100% |
@@ -91,7 +93,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 
 | | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
-| False | 157 | 47 | $660.58 | $+46.19 | +7% |
+| False | 159 | 47 | $668.98 | $+37.79 | +6% |
 | True | 109 | 34 | $396.12 | $+240.44 | +61% |
 
 ### By month
@@ -100,7 +102,7 @@ Written by `engine/stat_sheet.py` every morning from Record/bets.csv and Record/
 |---|---:|---:|---:|---:|---:|
 | 2026-10 | 9 | 4 | $31.00 | $-9.86 | -32% |
 | 2026-11 | 141 | 41 | $869.06 | $+162.15 | +19% |
-| 2026-12 | 116 | 36 | $156.64 | $+134.34 | +86% |
+| 2026-12 | 118 | 36 | $165.04 | $+125.94 | +76% |
 
 ### Biggest wins
 
