@@ -29,3 +29,5 @@ Balance shown = bal, minus cash stakes placed after `at`, plus returns settled a
 
 ## Editing the app
 Sources: `DraftKings/desk/index.html` and `DraftKings/Predictions/chart/index.html` (Bitcoin page). Run `python engine/build_desk.py`, then update the artifact with `DraftKings/desk/build/index.html` as `index.html` `data/app/board.json` as `board.json` and `data/app/record.json` as `record.json` (`python engine/app_record.py`). On a full run, also refresh `board.json` so the phone has the new prices.
+
+Boosts page (v5): promo list on the left, one promo's slip on the right with versions (Best overall, Hits more, Pays more, Your version) and a swap for every leg. Same-game slips are ranked at 70% of their estimated value because DK's real price is unknown.
