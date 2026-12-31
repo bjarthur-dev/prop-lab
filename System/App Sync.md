@@ -161,3 +161,8 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Task prompt: `System/Live Feed Task.md`.
 - Header (12/31): "Get prices" is one tap; "More updates" opens the other runs. The age shown is the newest pull; a sport that is 30+ minutes behind is named. Prices, status and results are shared, so a tap on any device updates every open device.
 - `quick.yml` sets WIDE=1: NBA, NHL and every NFL market the app lists, about 64 credits a pull. The keeper's own pulls stay narrower.
+
+## Injuries and start times (12/31)
+- `engine/injury_flags.py` puts `iq` on NBA rows from the official report: ["p", status] for the player, ["q", name] when a doubtful 20+ minute teammate moves that stat (same rule as `parlay_builder.py --sgpx`). `board.inj` = {at, q}. `quick.yml` pulls a new report with every Get prices tap; other pulls use the newest saved one. NBA only: the app says so on football and hockey slips.
+- The app leaves flagged picks and games starting within 10 minutes out of slips, Pick6 and the top 3. A slip the user swaps or tracks can still hold one, and shows the reason.
+- NBA SGPx pairs come from opposing teams, and two teammates never go the same way on the same stat.
