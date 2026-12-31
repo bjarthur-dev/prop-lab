@@ -13,7 +13,9 @@ M = json.load(open("data/live_bt/model.json")); LM = {k: dict(K=v["K"], a=v["a"]
 assert D.count("/*LIVE_MODEL*/{}") == 1; D = D.replace("/*LIVE_MODEL*/{}", json.dumps(LM, separators=(",", ":")))
 SJ = open("DraftKings/desk/stats.js").read(); FC = json.load(open("data/factors.json")); assert SJ.count("/*FACTORS*/{}") == 1 and D.count("/*STATS_JS*/") == 1 and D.count("<!--STATS-->") == 1   # Stats page: its own two source files
 D = D.replace("/*STATS_JS*/", SJ.replace("/*FACTORS*/{}", json.dumps(FC, separators=(",", ":")))).replace("<!--STATS-->", open("DraftKings/desk/stats.html").read())
+PJ = open("DraftKings/desk/pick6.js").read(); BD = json.load(open("engine/data/pick6_bands.json")); assert PJ.count("/*P6_BANDS*/[]") == 1 and D.count("/*PICK6_JS*/") == 1; D = D.replace("/*PICK6_JS*/", PJ.replace("/*P6_BANDS*/[]", json.dumps(BD["cuts"], separators=(",", ":"))))
 BM = json.load(open("data/predictions/btc_model.json")); BM = dict(s=BM["season"], h={k: dict(w=v["w"], k=v["k"], nu=v["nu"]) for k, v in BM["h"].items()}); assert js.count("/*BTC_MODEL*/{}") == 1; js = js.replace("/*BTC_MODEL*/{}", json.dumps(BM, separators=(",", ":")))
+BT = json.load(open("data/predictions/btc_trust.json")); PA = open("data/predictions/btc_past.json").read(); assert js.count("/*BTC_TRUST*/{}") == 1 and js.count("/*BTC_PAST*/{}") == 1; js = js.replace("/*BTC_TRUST*/{}", json.dumps({k: BT[k] for k in ("mix", "say", "say2", "price", "days") if k in BT})).replace("/*BTC_PAST*/{}", PA)
 assert D.count("<!--BTC-->") == 1 and D.count("</script></body>") == 1
 out = D.replace("<!--BTC-->", part).replace("<script>{", "<script>window.DESK_HOST=1</script>\n<script>{", 1).replace("</script></body>", "</script>\n<script>" + js + "</script></body>")
 allids = re.findall(r'\bid="([\w-]+)"', out.split("<script>window.DESK_HOST")[0]); dup = {i for i in allids if allids.count(i) > 1}; assert not dup, dup

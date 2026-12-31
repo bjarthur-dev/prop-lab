@@ -69,3 +69,9 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - **Stale:** `engine/data/context/2026-27` (NBA tracking, play types, matchups) stopped Nov 1 after 7 games. The app uses last season's full tables and says so. `engine/nba/matchup.py` still reads the stale ones, so don't lean on its context until the laptop job (`update_nba_context.bat`) runs again.
 - Stats never change the rating. Tested 14 of them on 17,249 NBA props (`Record/Stat Factors Study.md`): none beat DK's cut. Two small signals (last game against the line, season median against the line) are worth retesting on new days before using.
 - Tiers: Tracker and All props can group by rating in 5s or 10s. Breakdown: `bd(id, tracked)`.
+
+## Pick6 tab and Bitcoin v6 (12/31)
+- Props has a **Pick6** tab (`DraftKings/desk/pick6.js`): every Pick6 line with its chance, expected multiplier (`engine/data/pick6_bands.json`, 64 NBA cards from 12/23, untested on NFL), value = chance x multiplier, the sportsbook line beside it, and a slip builder. Break-even value per pick on a normal 3-pick is 0.55.
+- Bitcoin: `best()` = market price (Kalshi at that close, else Polymarket's 4-hour market slid to the target, else DraftKings' typed price) moved 20 to 40% toward our model (`data/predictions/btc_trust.json`, `mix` by time left). It only buys sides costing 45 to 85%, needs 5%+, half Kelly (a quarter under 4.5 hours left), max 10% of bankroll or $25.
+- Evidence: `Record/Bitcoin Long Timeline Study.md` (38,741 real prices, 270 days). Refresh: predictions.yml job `deep` with args `poly kalshi` (about 35 minutes), then `engine/study_btc_long.py` and `engine/btc_past.py`.
+- `dkq/<id>`: DraftKings prices the user typed, with our numbers, graded after the close (`y` 1 = closed above). Read these before saying anything about beating DraftKings: at 50+ graded, retest the mix on them.
