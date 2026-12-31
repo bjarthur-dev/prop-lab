@@ -118,3 +118,13 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Not on the phone alone: Kalshi and Polymarket prices, one-second candles from before the page was opened, second-by-second live scores.
 - A Bitcoin bet carries `bt` = {side, k: target, c: price paid in cents, t: closing time}. Screenshots fill it in (`btc` in the reader's answer). Past the close, a trade settles by itself only if the laptop saw the official average. From a one-minute candle it only suggests the result.
 - A screenshot of a Bitcoin market that isn't a placed trade comes back in `quotes` and fills in the Trade page.
+
+## Promo limits, delete, and phone feeds (12/31)
+
+- `DraftKings/desk/limits.js`: every slip goes through `fitL()`. A promo can be limited by `games` (DraftKings' words), `gm` (exact games ticked), `mk` (bet types), `who` (players), `when` (pre or live), `from`/`to` (start times); Bitcoin promos by `tfs`, `pmin`, `pmax`. If the words match no priced game, the app asks instead of guessing. Named events (playoff rounds, bowls) are listed in `EVTS`: add new ones there.
+- Bug fixed: "College Football Playoff Quarterfinals" matched no team, so those boosts never got a slip.
+- Screenshots with promos or bets are read twice; the second pass checks the first against the image.
+- Promos have Delete with Undo, and "Saved twice?" when two are identical.
+- `phone.yml` + `engine/cloud/app_live.py`: scores and player stats (api-sports, NHL official) to `data/app/live_doc.json`, Kalshi, Polymarket and options to `btck_doc.json`. A task named "Prop desk live feed" copies them to `feed/live` and `feed/btck`; the app finds it by name. Checked 12/30: 107 of 107 NBA players matched official box scores.
+- Kalshi prices up to 15 minutes old are moved with Bitcoin's price using our curve, then dropped. They are never used for grading.
+- One of the two api-sports keys was suspended as of 12/31.
