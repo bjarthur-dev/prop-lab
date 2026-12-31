@@ -105,13 +105,18 @@
   "credits_remaining": "66"
  },
  "odds_open": {
-  "last_ok": "2026-12-30T15:51:37-05:00",
+  "last_ok": "2026-12-31T13:56:24-05:00",
   "tag": "open",
   "tier": "paid",
-  "nba": 2875,
-  "nfl": 0,
+  "all": {
+   "nhl": 8,
+   "ncaab": 3,
+   "ncaaf": 4
+  },
+  "nba": 3755,
+  "nfl": 538,
   "mlb": 0,
-  "credits_remaining": "6892"
+  "credits_remaining": "6411"
  },
  "odds_lines": {
   "last_ok": "2026-12-11T08:50:47-05:00",
