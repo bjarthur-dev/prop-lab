@@ -81,3 +81,16 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Sources: `DraftKings/desk/data.html` + `data.js`. Data: `data/app/lib.json` (checks, counts, training) and `lib_bets.json` every morning; `lib_props.json` and `lib_notes.json` on Mondays. Built by `engine/app_library.py`. The laptop app pulls newer copies from GitHub; the phone shows the copy from the last app update.
 - Views: Search everything, Bets, Past props, Notes, System check.
 - `data/app/app_export.json` is a copy of the app's own tracked picks, promos, grades and bets (no wallets). It is only as new as the last time a Claude session exported it.
+
+## Daily copy and phone refresh (12/31, user asked to automate)
+
+- The scheduled task "Prop-Lab app copy and phone refresh" (8:41 AM, 3:41 PM, 6:41 PM ET) copies `bets`, `track`, `promos`, `grade`, `dkq` and `p6m` with `python engine/app_export.py name=FILE ...`. Wallets are never copied, because this repo is public.
+- `p6m/<day>_<HHMM>_x`: multipliers read from Pick6 board screenshots, or typed on the Pick6 tab (both sides). `database.yml` runs `pick6_mults.py fit` on them daily (NBA and NFL; promo cards skipped). The new cut points reach the app inside `lib.json`, no app update needed.
+- Phone refresh: the same task puts the newest DATA files on the app with publish_files, so the phone isn't stuck on old prices. Data files only. Never `index.html`, never `lw.js`, never `mode: replace`, never a change to who can see it.
+
+## Navigation, Find, Display, Tools (12/31)
+
+- Sources: `DraftKings/desk/tools.html` + `tools.js`. Phone: bar at the bottom (Home, Boosts, Props, Live, More). Laptop: all pages at the top. Find opens with / or Ctrl+K.
+- Display settings are saved per device: theme, text size, blue and orange colors, contrast.
+- Money colors come from `tone5()`; the sign or word is always shown too.
+- Tools: 10 calculators in the `TOOLS` list. Add one by adding an entry.

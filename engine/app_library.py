@@ -14,7 +14,7 @@ def text(r):
 ST = dict(zip(b.decision, b.decision)); how = lambda r: "Leg" if leg[r.Index] else "Real" if r.real else "Practice" if str(r.decision).lower() in ("paper", "mock", "shadow") else "Passed"
 out("lib_bets", dict(built=AT, rows=[[int(r.id), r.date, T(r.sport), T(r.section), T(r.kind), how(r), text(r)[:300], T(r.odds) or (f"{T(r.payout_mult)}x" if T(r.payout_mult) else ""), N(r.stake_n), T(r.outcome), N(r.profit_n), N(r.model_prob_n, 4), T(r.notes)[:1100]] for r in b.itertuples()]))
 hist = q("select count(*) n, count(actual) g, min(date) a, max(date) z from props").iloc[0]
-out("lib", dict(built=AT, info=D, check=J("check"), train=J("train"), props=dict(n=int(hist.n), graded=int(hist.g), a=hist.a, z=hist.z)))
+out("lib", dict(built=AT, info=D, check=J("check"), train=J("train"), p6=json.load(open("engine/data/pick6_bands.json"))["cuts"], props=dict(n=int(hist.n), graded=int(hist.g), a=hist.a, z=hist.z)))
 if "--all" in sys.argv:
     p = q("select sport, date, player, market, line, over, under, l0, o0, actual from props where actual is not null order by date desc"); U = {k: sorted(p[k].unique()) for k in ("player", "market", "date")}; ix = {k: {v: i for i, v in enumerate(u)} for k, u in U.items()}; SP = ["nba", "nfl", "nhl"]; f = lambda s, d=1: [None if pd.isna(x) else round(float(x), d) for x in s]; i0 = lambda s: [None if pd.isna(x) else int(x) for x in s]
     out("lib_props", dict(built=AT, players=U["player"], markets=[m.replace("player_", "") for m in U["market"]], dates=U["date"], s=[SP.index(x) for x in p.sport], p=[ix["player"][x] for x in p.player], m=[ix["market"][x] for x in p.market], d=[ix["date"][x] for x in p.date], l=f(p.line), l0=f(p.l0), o=i0(p.over), u=i0(p.under), y=f(p.actual)))

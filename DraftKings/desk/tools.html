@@ -1,0 +1,33 @@
+<style>
+:root{--bad:light-dark(#b3372b,#f0998c);--info:light-dark(#2a5fa5,#9cc2f2)}
+:root[data-look=light]{color-scheme:light!important}:root[data-look=dark]{color-scheme:dark!important}
+:root[data-safe="1"]{--go:light-dark(#1d5fa8,#8cc0f5);--gink:light-dark(#fff,#06131f);--field:light-dark(#dfebf8,#1a3047);--fink:light-dark(#123a66,#cfe3f9);--bad:light-dark(#a84a00,#f5ab66);--fill:#4a86c5;--info:light-dark(#4a4a4a,#d0d0d0)}
+:root[data-hc="1"]{--mut:var(--ink);--line:var(--ink);--edge:var(--ink);--soft:light-dark(#e4eae9,#26363b)}
+:root[data-size=l] main{zoom:1.13}:root[data-size=xl] main{zoom:1.28}:root[data-size=l] dialog .bd2,:root[data-size=l] .sheet{zoom:1.1}:root[data-size=xl] dialog .bd2,:root[data-size=xl] .sheet{zoom:1.22}
+[data-tone=up]{color:var(--go)}[data-tone=dn]{color:var(--bad)}[data-tone=op]{color:var(--info)}.hi[data-tone]{color:inherit}
+.skip{position:absolute;left:-999px;top:0;z-index:20;background:var(--bg);color:var(--ink);padding:12px 16px}.skip:focus{left:8px;top:8px}
+.hb{display:flex;gap:6px;flex:none}.hb button{white-space:nowrap;min-width:max-content;background:rgb(255 255 255/.14);color:#fff}.hb kbd{font:600 12px Inter,sans-serif;opacity:.75;margin-left:8px}
+#dock{display:none}
+.sheet{border:0;padding:18px;width:min(620px,100vw);max-width:100vw;max-height:min(86dvh,760px);overflow:auto;border-radius:14px;background:var(--bg);color:var(--ink);margin:auto}.sheet::backdrop{background:rgb(8 22 27/.6)}.sheet .sht{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px}
+#fd{margin-top:9vh}#fq{font-size:19px;height:52px}#fr h3{font-size:15px;color:var(--mut);margin:18px 0 2px;font-family:Inter,sans-serif;font-weight:600}.fi{display:block;width:100%;text-align:left;background:none;border-radius:8px;padding:10px 8px;font-weight:600}.fi small{display:block;font-weight:400;color:var(--mut);font-size:14px}.fi:hover,.fi.on{background:var(--soft)}
+.mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mg button{min-height:62px;text-align:left;padding:10px 14px}.mg small{display:block;font-weight:400;color:var(--mut);font-size:13px}.mg [aria-current=page] small{color:inherit}
+.qa{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:0 0 22px}.qa button{min-height:52px;text-align:left;padding:8px 14px}
+.set{padding:12px 0;border-bottom:1px solid var(--soft)}.set>span{font-weight:600;display:block;margin-bottom:6px}
+.tg{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr);gap:28px;margin-top:16px}#tn{display:grid;gap:6px;align-content:start}#tn button{text-align:left;padding:8px 14px}.tf{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}.tf small{color:var(--mut)}
+.ans{background:var(--field);color:var(--fink);border-radius:10px;padding:16px 18px;margin-top:6px}.ans.no{background:var(--sand);color:var(--sink)}.ans b{display:block;font:700 30px/1.15 Figtree,Inter,sans-serif}.ans p{margin:6px 0 0}
+#sfT{display:none}#ptw{overflow-x:auto}#stats .tb .lk{padding:7px 0}
+@media(max-width:760px){
+ .top{position:static;padding-block:12px}.top nav{display:none!important}.head{flex-wrap:nowrap;align-items:start}.top h1{font-size:22px}.hb kbd{display:none}html{scroll-padding-top:16px;scroll-padding-bottom:90px}body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+ #dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;inset:auto 0 0;z-index:6;background:var(--bg);border-top:1.5px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}#dock button{background:none;color:var(--mut);padding:4px 2px;min-height:52px;font-size:13px;display:grid;justify-items:center;gap:2px}#dock svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#dock button[aria-current=page]{color:var(--acc);background:var(--soft)}
+ #md,#xt{display:flex;flex-wrap:wrap;gap:6px}#md button,#xt button{flex:1 1 auto;min-height:44px;padding:4px 12px}
+ .hero svg{height:auto;max-height:130px}#dock [data-v=more] svg{stroke-width:3.6}
+ .tg{grid-template-columns:minmax(0,1fr);gap:16px}#tn{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #sfT{display:block;margin:8px 0}#sfw:not(.open)>*:not(#sfT){display:none}
+ #more5{margin:auto 0 0;border-radius:16px 16px 0 0;width:100vw}#fd{margin:0;width:100vw;height:100dvh;max-height:100dvh;border-radius:0}
+}
+</style>
+<nav id="dock" aria-label="Main pages"></nav>
+<dialog id="more5" class="sheet" aria-labelledby="mrt"><div class="sht"><h2 id="mrt">All pages</h2><button type="button" data-close>Close</button></div><div class="mg" id="mrg"></div></dialog>
+<dialog id="fd" class="sheet" aria-label="Find anything"><div class="sht"><h2>Find anything</h2><button type="button" data-close>Close</button></div><label for="fq" class="m" style="margin:0 0 6px">A player, page, tool or bet</label><input id="fq" type="search" autocomplete="off" role="combobox" aria-expanded="true" aria-controls="fr"><div id="fr"></div></dialog>
+<dialog id="lk5" class="sheet" aria-labelledby="lkt"><div class="sht"><h2 id="lkt">Display</h2><button type="button" data-close>Close</button></div><div id="lkb"></div><p class="m">Saved on this device.</p></dialog>
+<section class="band" id="tools" hidden><div class="in"><h2>Tools</h2><p class="m">Type in the numbers and the answer updates. Nothing here places a bet or changes your bankroll.</p><div class="tg"><div id="tn" role="group" aria-label="Pick a tool"></div><div><h3 id="tt" tabindex="-1"></h3><p class="m" id="td"></p><div class="tf" id="tf"></div><div id="ta" aria-live="polite"></div></div></div></div></section>

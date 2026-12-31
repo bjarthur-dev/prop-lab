@@ -13,7 +13,7 @@ import glob, json, os, re, sys
 import numpy as np, pandas as pd
 
 W = {"pinnacle": 2.0, "fanduel": 1.5}
-MK = {"points": "player_points", "rebounds": "player_rebounds", "assists": "player_assists", "threes": "player_threes", "pra": "player_points_rebounds_assists"}
+MK = {"points": "player_points", "rebounds": "player_rebounds", "assists": "player_assists", "threes": "player_threes", "pra": "player_points_rebounds_assists", "reception_yds": "player_reception_yds", "rush_yds": "player_rush_yds", "pass_yds": "player_pass_yds", "receptions": "player_receptions"}
 BANDS = "engine/data/pick6_bands.json"
 DEFAULT = [(0.39, "1.3/0.7"), (0.41, "1.2/0.8"), (0.44, "1.1/0.8"), (0.485, "1.0/0.9"), (0.52, "1.0/1.0"), (0.555, "0.9/1.0"), (0.567, "0.8/1.1"), (1.01, "0.8/1.2")]
 
@@ -35,14 +35,17 @@ def fit():
     rows = []
     for f in sorted(glob.glob("data/pick6_mults/*_[0-9][0-9][0-9][0-9].csv")):
         date, hhmm = os.path.basename(f)[:10], os.path.basename(f)[11:15]
-        snaps = sorted(s for s in glob.glob(f"data/odds/nba/{date}/*.csv") if re.search(r"/(pregame|close)_\d{4}\.csv$", s))
-        before = [s for s in snaps if s[-8:-4] <= hhmm] or snaps
-        if not before: continue
-        d = pd.concat([book_rows(s) for s in before[-3:]]).sort_values("snap_et").drop_duplicates(["pk", "m", "line", "book"], keep="last")
-        for r in pd.read_csv(f).itertuples():
+        cards = pd.read_csv(f); cards["sport"] = cards.get("sport", "nba"); cards = cards.dropna(subset=["more_mult", "less_mult"]); D = {}
+        if "promo" in cards: cards = cards[~cards.promo.astype(str).str.lower().isin(["true", "1"])]   # promo cards don't follow the normal scale
+        for sp in cards.sport.unique():
+            snaps = sorted(s for s in glob.glob(f"data/odds/{sp}/{date}/*.csv") if re.search(r"/(pregame|close|board)_\d{4}\.csv$", s)); before = [s for s in snaps if s[-8:-4] <= hhmm] or snaps
+            if before: D[sp] = pd.concat([book_rows(s) for s in before[-3:]]).sort_values("snap_et").drop_duplicates(["pk", "m", "line", "book"], keep="last")
+        for r in cards.itertuples():
+            if r.sport not in D: continue
+            d = D[r.sport]
             x = d[(d.pk == key(r.player)) & (d.m == MK.get(r.stat, "")) & np.isclose(d.line, r.line)]
             p, n = fair(x)
-            rows.append(dict(date=date, player=r.player, stat=r.stat, line=r.line, more=r.more_mult, less=r.less_mult, p_more=p, books=n))
+            rows.append(dict(date=date, sport=r.sport, player=r.player, stat=r.stat, line=r.line, more=r.more_mult, less=r.less_mult, p_more=p, books=n))
     T = pd.DataFrame(rows).dropna(subset=["p_more"]).drop_duplicates(["date", "player", "stat", "line"], keep="last")
     T["pair"] = T.more.map(lambda v: f"{v:.1f}") + "/" + T.less.map(lambda v: f"{v:.1f}")
     T.to_csv("data/pick6_mults/training.csv", index=False)
@@ -62,6 +65,8 @@ def fit():
         elif hi and not lo: continue
         elif lo and hi: cuts.append((round(min(hi), 3), ORDER[c]))
     cuts.append((1.01, ORDER[max(cls)]))
+    days = sorted(T.date.unique()); test = T[T.date == days[-1]] if len(days) > 1 else T.iloc[:0]; old = bands()   # the numbers in use, scored on the newest day
+    if len(test): print(f"newest day {days[-1]}: numbers in use had {(test.p_more.map(lambda v: predict(v, old)) == test.pair).mean():.0%} of {len(test)} cards exactly right")
     json.dump(dict(cuts=cuts, n=len(T), fit_exact=float(best[n].max() / n)), open(BANDS, "w"), indent=1)
     pred = T.p_more.map(lambda v: predict(v, cuts)); exact = (pred == T.pair).mean()
     steps = (T.pair.map(lambda v: ORDER.index(v) if v in ORDER else 4) - pred.map(lambda v: ORDER.index(v))).abs()
