@@ -1,0 +1,634 @@
+gid,date,home,away,hname,aname,hs,as_,hsog,asog,end
+2026020009,2026-10-01,NJD,PHI,New Jersey Devils,Philadelphia Flyers,3,2,44,25,OT
+2026020010,2026-10-01,NYR,TBL,New York Rangers,Tampa Bay Lightning,5,1,25,24,REG
+2026020011,2026-10-01,CBJ,BUF,Columbus Blue Jackets,Buffalo Sabres,6,3,23,26,REG
+2026020012,2026-10-01,NSH,MIN,Nashville Predators,Minnesota Wild,1,3,20,30,REG
+2026020013,2026-10-01,UTA,CHI,Utah Mammoth,Chicago Blackhawks,6,0,32,15,REG
+2026020014,2026-10-01,CGY,SEA,Calgary Flames,Seattle Kraken,1,6,25,32,REG
+2026020015,2026-10-01,VAN,EDM,Vancouver Canucks,Edmonton Oilers,7,9,22,31,REG
+2026020016,2026-10-01,SJS,FLA,San Jose Sharks,Florida Panthers,4,3,32,26,OT
+2026020017,2026-10-02,DET,NYR,Detroit Red Wings,New York Rangers,0,2,22,21,REG
+2026020018,2026-10-02,CAR,WSH,Carolina Hurricanes,Washington Capitals,2,5,33,27,REG
+2026020019,2026-10-02,WPG,BOS,Winnipeg Jets,Boston Bruins,3,4,33,30,OT
+2026020020,2026-10-02,DAL,STL,Dallas Stars,St. Louis Blues,0,4,25,24,REG
+2026020021,2026-10-02,VGK,ANA,Vegas Golden Knights,Anaheim Ducks,3,4,30,20,REG
+2026020022,2026-10-03,BUF,CHI,Buffalo Sabres,Chicago Blackhawks,4,3,28,15,REG
+2026020023,2026-10-03,TOR,OTT,Toronto Maple Leafs,Ottawa Senators,2,3,29,29,REG
+2026020024,2026-10-03,TBL,WSH,Tampa Bay Lightning,Washington Capitals,3,1,30,21,REG
+2026020025,2026-10-03,PHI,CAR,Philadelphia Flyers,Carolina Hurricanes,2,3,18,40,OT
+2026020026,2026-10-03,PIT,MTL,Pittsburgh Penguins,Montréal Canadiens,6,5,30,25,OT
+2026020027,2026-10-03,CBJ,UTA,Columbus Blue Jackets,Utah Mammoth,1,4,19,31,REG
+2026020028,2026-10-03,EDM,SEA,Edmonton Oilers,Seattle Kraken,3,1,26,20,REG
+2026020029,2026-10-03,NYI,NJD,New York Islanders,New Jersey Devils,6,0,32,37,REG
+2026020030,2026-10-03,NSH,DAL,Nashville Predators,Dallas Stars,2,1,26,30,REG
+2026020031,2026-10-03,MIN,BOS,Minnesota Wild,Boston Bruins,4,1,30,27,REG
+2026020032,2026-10-03,COL,STL,Colorado Avalanche,St. Louis Blues,6,1,36,26,REG
+2026020033,2026-10-03,VAN,CGY,Vancouver Canucks,Calgary Flames,4,1,26,24,REG
+2026020034,2026-10-03,SJS,LAK,San Jose Sharks,Los Angeles Kings,5,4,25,35,OT
+2026020035,2026-10-04,DET,WPG,Detroit Red Wings,Winnipeg Jets,2,3,36,27,REG
+2026020036,2026-10-04,NYR,UTA,New York Rangers,Utah Mammoth,4,2,22,30,REG
+2026020037,2026-10-04,ANA,FLA,Anaheim Ducks,Florida Panthers,3,2,20,31,OT
+2026020038,2026-10-04,SEA,CGY,Seattle Kraken,Calgary Flames,6,1,27,33,REG
+2026020039,2026-10-04,VAN,VGK,Vancouver Canucks,Vegas Golden Knights,2,3,20,28,REG
+2026020040,2026-10-05,TBL,PHI,Tampa Bay Lightning,Philadelphia Flyers,4,1,36,15,REG
+2026020041,2026-10-05,BOS,OTT,Boston Bruins,Ottawa Senators,1,4,19,24,REG
+2026020042,2026-10-05,PIT,WPG,Pittsburgh Penguins,Winnipeg Jets,2,3,31,35,REG
+2026020043,2026-10-05,DAL,SJS,Dallas Stars,San Jose Sharks,5,0,26,13,REG
+2026020044,2026-10-06,TOR,NSH,Toronto Maple Leafs,Nashville Predators,5,4,37,25,OT
+2026020045,2026-10-06,MTL,CAR,Montréal Canadiens,Carolina Hurricanes,4,6,20,33,REG
+2026020046,2026-10-06,DET,OTT,Detroit Red Wings,Ottawa Senators,5,3,36,25,REG
+2026020047,2026-10-06,NJD,UTA,New Jersey Devils,Utah Mammoth,3,5,33,31,REG
+2026020048,2026-10-06,NYR,NYI,New York Rangers,New York Islanders,5,2,24,19,REG
+2026020049,2026-10-06,BUF,MIN,Buffalo Sabres,Minnesota Wild,3,2,28,20,OT
+2026020050,2026-10-06,CHI,STL,Chicago Blackhawks,St. Louis Blues,4,2,21,27,REG
+2026020051,2026-10-06,SEA,VGK,Seattle Kraken,Vegas Golden Knights,2,6,27,28,REG
+2026020052,2026-10-06,LAK,FLA,Los Angeles Kings,Florida Panthers,1,2,20,30,REG
+2026020053,2026-10-07,WSH,PIT,Washington Capitals,Pittsburgh Penguins,5,3,27,30,REG
+2026020054,2026-10-07,WPG,COL,Winnipeg Jets,Colorado Avalanche,3,2,19,34,REG
+2026020055,2026-10-07,ANA,EDM,Anaheim Ducks,Edmonton Oilers,2,5,31,19,REG
+2026020056,2026-10-08,BOS,UTA,Boston Bruins,Utah Mammoth,6,1,22,37,REG
+2026020057,2026-10-08,BUF,DAL,Buffalo Sabres,Dallas Stars,0,4,26,18,REG
+2026020058,2026-10-08,MTL,NSH,Montréal Canadiens,Nashville Predators,2,5,33,20,REG
+2026020059,2026-10-08,OTT,PHI,Ottawa Senators,Philadelphia Flyers,2,1,26,29,REG
+2026020060,2026-10-08,TBL,MIN,Tampa Bay Lightning,Minnesota Wild,3,2,35,36,REG
+2026020061,2026-10-08,CAR,VAN,Carolina Hurricanes,Vancouver Canucks,7,2,33,20,REG
+2026020062,2026-10-08,NYI,CHI,New York Islanders,Chicago Blackhawks,4,1,19,23,REG
+2026020063,2026-10-08,STL,SJS,St. Louis Blues,San Jose Sharks,2,3,26,27,OT
+2026020064,2026-10-08,CGY,COL,Calgary Flames,Colorado Avalanche,3,7,29,30,REG
+2026020065,2026-10-08,VGK,TOR,Vegas Golden Knights,Toronto Maple Leafs,4,3,43,24,SO
+2026020066,2026-10-09,DET,SEA,Detroit Red Wings,Seattle Kraken,3,6,40,24,REG
+2026020067,2026-10-09,WSH,NYR,Washington Capitals,New York Rangers,3,1,27,22,REG
+2026020068,2026-10-09,CBJ,PIT,Columbus Blue Jackets,Pittsburgh Penguins,3,2,47,22,SO
+2026020069,2026-10-09,WPG,ANA,Winnipeg Jets,Anaheim Ducks,1,5,17,17,REG
+2026020070,2026-10-10,BOS,PHI,Boston Bruins,Philadelphia Flyers,5,1,32,15,REG
+2026020071,2026-10-10,NJD,VAN,New Jersey Devils,Vancouver Canucks,4,1,37,21,REG
+2026020072,2026-10-10,SJS,EDM,San Jose Sharks,Edmonton Oilers,1,3,20,20,REG
+2026020073,2026-10-10,FLA,MIN,Florida Panthers,Minnesota Wild,1,4,30,29,REG
+2026020074,2026-10-10,BUF,UTA,Buffalo Sabres,Utah Mammoth,1,4,24,30,REG
+2026020075,2026-10-10,MTL,DET,Montréal Canadiens,Detroit Red Wings,1,0,30,30,SO
+2026020076,2026-10-10,OTT,NSH,Ottawa Senators,Nashville Predators,3,2,20,18,SO
+2026020077,2026-10-10,PIT,DAL,Pittsburgh Penguins,Dallas Stars,2,1,21,25,SO
+2026020078,2026-10-10,CHI,CAR,Chicago Blackhawks,Carolina Hurricanes,2,5,26,39,REG
+2026020079,2026-10-10,STL,CBJ,St. Louis Blues,Columbus Blue Jackets,5,3,27,23,REG
+2026020080,2026-10-10,COL,TOR,Colorado Avalanche,Toronto Maple Leafs,3,6,33,23,REG
+2026020081,2026-10-10,NYI,TBL,New York Islanders,Tampa Bay Lightning,3,5,23,26,REG
+2026020082,2026-10-10,CGY,ANA,Calgary Flames,Anaheim Ducks,2,4,29,28,REG
+2026020083,2026-10-10,VGK,LAK,Vegas Golden Knights,Los Angeles Kings,2,1,32,27,OT
+2026020084,2026-10-11,WSH,SEA,Washington Capitals,Seattle Kraken,3,5,36,27,REG
+2026020085,2026-10-11,NYR,VAN,New York Rangers,Vancouver Canucks,6,2,25,21,REG
+2026020086,2026-10-11,PHI,CAR,Philadelphia Flyers,Carolina Hurricanes,1,4,19,30,REG
+2026020087,2026-10-12,BUF,FLA,Buffalo Sabres,Florida Panthers,5,3,32,23,REG
+2026020088,2026-10-12,NJD,OTT,New Jersey Devils,Ottawa Senators,1,4,30,20,REG
+2026020089,2026-10-12,MIN,VGK,Minnesota Wild,Vegas Golden Knights,4,2,28,23,REG
+2026020090,2026-10-13,DET,NJD,Detroit Red Wings,New Jersey Devils,4,5,27,37,OT
+2026020091,2026-10-13,CBJ,FLA,Columbus Blue Jackets,Florida Panthers,3,7,27,28,REG
+2026020092,2026-10-13,MTL,BUF,Montréal Canadiens,Buffalo Sabres,4,3,38,16,SO
+2026020093,2026-10-13,CAR,WSH,Carolina Hurricanes,Washington Capitals,4,2,35,22,REG
+2026020094,2026-10-13,PHI,SEA,Philadelphia Flyers,Seattle Kraken,2,3,26,31,SO
+2026020095,2026-10-13,NYR,TBL,New York Rangers,Tampa Bay Lightning,4,1,23,26,REG
+2026020096,2026-10-13,OTT,STL,Ottawa Senators,St. Louis Blues,2,7,18,26,REG
+2026020097,2026-10-13,NYI,VAN,New York Islanders,Vancouver Canucks,3,2,38,26,REG
+2026020098,2026-10-13,CHI,PIT,Chicago Blackhawks,Pittsburgh Penguins,5,3,20,27,REG
+2026020099,2026-10-13,WPG,MIN,Winnipeg Jets,Minnesota Wild,5,2,25,21,REG
+2026020100,2026-10-13,DAL,COL,Dallas Stars,Colorado Avalanche,2,3,26,25,REG
+2026020101,2026-10-13,NSH,VGK,Nashville Predators,Vegas Golden Knights,2,5,28,25,REG
+2026020102,2026-10-13,UTA,TOR,Utah Mammoth,Toronto Maple Leafs,5,4,28,26,REG
+2026020103,2026-10-13,ANA,CGY,Anaheim Ducks,Calgary Flames,2,4,25,36,REG
+2026020104,2026-10-13,LAK,EDM,Los Angeles Kings,Edmonton Oilers,1,4,40,17,REG
+2026020105,2026-10-13,SJS,BOS,San Jose Sharks,Boston Bruins,3,6,38,26,REG
+2026020106,2026-10-14,WSH,MTL,Washington Capitals,Montréal Canadiens,5,4,24,29,REG
+2026020107,2026-10-14,COL,DAL,Colorado Avalanche,Dallas Stars,2,3,27,22,SO
+2026020108,2026-10-15,TOR,BUF,Toronto Maple Leafs,Buffalo Sabres,4,5,30,35,OT
+2026020109,2026-10-15,OTT,NYI,Ottawa Senators,New York Islanders,2,1,20,21,SO
+2026020110,2026-10-15,DET,PHI,Detroit Red Wings,Philadelphia Flyers,2,1,26,18,REG
+2026020111,2026-10-15,TBL,SEA,Tampa Bay Lightning,Seattle Kraken,4,3,35,27,OT
+2026020112,2026-10-15,FLA,VAN,Florida Panthers,Vancouver Canucks,3,2,39,18,OT
+2026020113,2026-10-15,NJD,NYR,New Jersey Devils,New York Rangers,7,1,31,19,REG
+2026020114,2026-10-15,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,4,3,28,34,OT
+2026020115,2026-10-15,NSH,SJS,Nashville Predators,San Jose Sharks,2,3,34,32,SO
+2026020116,2026-10-15,MIN,STL,Minnesota Wild,St. Louis Blues,5,4,39,26,REG
+2026020117,2026-10-15,EDM,UTA,Edmonton Oilers,Utah Mammoth,2,4,24,25,REG
+2026020118,2026-10-15,VGK,CGY,Vegas Golden Knights,Calgary Flames,6,2,33,30,REG
+2026020119,2026-10-16,COL,PIT,Colorado Avalanche,Pittsburgh Penguins,5,2,32,32,REG
+2026020120,2026-10-16,ANA,BOS,Anaheim Ducks,Boston Bruins,2,4,28,22,REG
+2026020121,2026-10-17,WSH,NJD,Washington Capitals,New Jersey Devils,4,2,25,31,REG
+2026020122,2026-10-17,WPG,CAR,Winnipeg Jets,Carolina Hurricanes,2,3,23,37,REG
+2026020123,2026-10-17,TBL,VAN,Tampa Bay Lightning,Vancouver Canucks,4,2,35,14,REG
+2026020124,2026-10-17,FLA,SEA,Florida Panthers,Seattle Kraken,8,3,37,23,REG
+2026020125,2026-10-17,TOR,NYI,Toronto Maple Leafs,New York Islanders,1,4,29,20,REG
+2026020126,2026-10-17,MTL,BUF,Montréal Canadiens,Buffalo Sabres,4,3,34,26,OT
+2026020127,2026-10-17,DET,SJS,Detroit Red Wings,San Jose Sharks,4,3,27,34,SO
+2026020128,2026-10-17,PHI,OTT,Philadelphia Flyers,Ottawa Senators,3,1,28,26,REG
+2026020129,2026-10-17,CBJ,NYR,Columbus Blue Jackets,New York Rangers,1,0,29,31,OT
+2026020130,2026-10-17,CHI,DAL,Chicago Blackhawks,Dallas Stars,0,4,19,32,REG
+2026020131,2026-10-17,NSH,STL,Nashville Predators,St. Louis Blues,5,2,24,26,REG
+2026020132,2026-10-17,LAK,BOS,Los Angeles Kings,Boston Bruins,1,4,26,28,REG
+2026020133,2026-10-17,UTA,EDM,Utah Mammoth,Edmonton Oilers,2,6,28,21,REG
+2026020134,2026-10-17,VGK,PIT,Vegas Golden Knights,Pittsburgh Penguins,6,2,19,24,REG
+2026020135,2026-10-18,MIN,CBJ,Minnesota Wild,Columbus Blue Jackets,2,1,35,15,REG
+2026020136,2026-10-18,CGY,CAR,Calgary Flames,Carolina Hurricanes,3,2,34,36,REG
+2026020137,2026-10-19,NYR,ANA,New York Rangers,Anaheim Ducks,5,2,30,31,REG
+2026020138,2026-10-19,PHI,COL,Philadelphia Flyers,Colorado Avalanche,3,2,24,26,REG
+2026020139,2026-10-19,TOR,SJS,Toronto Maple Leafs,San Jose Sharks,3,1,32,31,REG
+2026020140,2026-10-19,UTA,PIT,Utah Mammoth,Pittsburgh Penguins,5,4,29,19,REG
+2026020141,2026-10-20,MTL,SJS,Montréal Canadiens,San Jose Sharks,3,4,34,30,OT
+2026020142,2026-10-20,NJD,COL,New Jersey Devils,Colorado Avalanche,4,3,41,34,REG
+2026020143,2026-10-20,NYI,ANA,New York Islanders,Anaheim Ducks,3,2,25,17,REG
+2026020144,2026-10-20,WSH,LAK,Washington Capitals,Los Angeles Kings,2,5,32,26,REG
+2026020145,2026-10-20,CBJ,TOR,Columbus Blue Jackets,Toronto Maple Leafs,2,6,38,22,REG
+2026020146,2026-10-20,STL,WPG,St. Louis Blues,Winnipeg Jets,2,1,28,33,REG
+2026020147,2026-10-20,DAL,BOS,Dallas Stars,Boston Bruins,3,2,25,20,OT
+2026020148,2026-10-20,EDM,MIN,Edmonton Oilers,Minnesota Wild,4,3,32,30,OT
+2026020149,2026-10-20,SEA,DET,Seattle Kraken,Detroit Red Wings,4,3,27,24,SO
+2026020150,2026-10-20,VAN,CAR,Vancouver Canucks,Carolina Hurricanes,3,6,17,44,REG
+2026020151,2026-10-20,VGK,TBL,Vegas Golden Knights,Tampa Bay Lightning,2,6,34,21,REG
+2026020152,2026-10-21,BUF,PHI,Buffalo Sabres,Philadelphia Flyers,1,3,28,27,REG
+2026020153,2026-10-21,OTT,FLA,Ottawa Senators,Florida Panthers,5,1,30,19,REG
+2026020154,2026-10-22,BOS,NSH,Boston Bruins,Nashville Predators,6,0,31,28,REG
+2026020155,2026-10-22,TOR,NYR,Toronto Maple Leafs,New York Rangers,5,4,35,25,REG
+2026020156,2026-10-22,OTT,SJS,Ottawa Senators,San Jose Sharks,2,6,43,28,REG
+2026020157,2026-10-22,NJD,ANA,New Jersey Devils,Anaheim Ducks,4,1,28,16,REG
+2026020158,2026-10-22,PIT,FLA,Pittsburgh Penguins,Florida Panthers,4,0,22,26,REG
+2026020159,2026-10-22,NYI,LAK,New York Islanders,Los Angeles Kings,2,3,43,27,OT
+2026020160,2026-10-22,STL,VGK,St. Louis Blues,Vegas Golden Knights,6,2,31,28,REG
+2026020161,2026-10-22,DAL,WPG,Dallas Stars,Winnipeg Jets,3,2,38,19,OT
+2026020162,2026-10-22,CGY,MIN,Calgary Flames,Minnesota Wild,2,1,22,39,REG
+2026020163,2026-10-22,EDM,CAR,Edmonton Oilers,Carolina Hurricanes,6,5,21,27,SO
+2026020164,2026-10-22,SEA,UTA,Seattle Kraken,Utah Mammoth,5,3,25,36,REG
+2026020165,2026-10-22,VAN,DET,Vancouver Canucks,Detroit Red Wings,2,5,13,31,REG
+2026020166,2026-10-23,CHI,MTL,Chicago Blackhawks,Montréal Canadiens,1,4,21,28,REG
+2026020167,2026-10-23,COL,TBL,Colorado Avalanche,Tampa Bay Lightning,6,3,24,34,REG
+2026020168,2026-10-24,PHI,ANA,Philadelphia Flyers,Anaheim Ducks,4,5,32,26,REG
+2026020169,2026-10-24,NJD,LAK,New Jersey Devils,Los Angeles Kings,3,1,26,13,REG
+2026020170,2026-10-24,BOS,SJS,Boston Bruins,San Jose Sharks,6,4,35,27,REG
+2026020171,2026-10-24,OTT,NYR,Ottawa Senators,New York Rangers,7,4,24,29,REG
+2026020172,2026-10-24,PIT,NSH,Pittsburgh Penguins,Nashville Predators,3,2,37,26,OT
+2026020173,2026-10-24,WSH,BUF,Washington Capitals,Buffalo Sabres,4,3,34,21,OT
+2026020174,2026-10-24,CBJ,VGK,Columbus Blue Jackets,Vegas Golden Knights,2,1,20,27,OT
+2026020175,2026-10-24,STL,CAR,St. Louis Blues,Carolina Hurricanes,0,4,24,39,REG
+2026020176,2026-10-24,EDM,TOR,Edmonton Oilers,Toronto Maple Leafs,2,7,32,31,REG
+2026020177,2026-10-24,UTA,TBL,Utah Mammoth,Tampa Bay Lightning,5,4,28,32,OT
+2026020178,2026-10-24,CGY,DET,Calgary Flames,Detroit Red Wings,4,1,25,30,REG
+2026020179,2026-10-24,SEA,MIN,Seattle Kraken,Minnesota Wild,1,5,24,36,REG
+2026020180,2026-10-25,CHI,FLA,Chicago Blackhawks,Florida Panthers,2,3,21,34,REG
+2026020181,2026-10-25,DAL,NYI,Dallas Stars,New York Islanders,6,3,38,19,REG
+2026020182,2026-10-25,WPG,MTL,Winnipeg Jets,Montréal Canadiens,1,2,34,21,REG
+2026020183,2026-10-25,NSH,COL,Nashville Predators,Colorado Avalanche,6,2,35,21,REG
+2026020184,2026-10-25,VAN,MIN,Vancouver Canucks,Minnesota Wild,2,4,17,34,REG
+2026020185,2026-10-26,NYR,LAK,New York Rangers,Los Angeles Kings,3,6,26,26,REG
+2026020186,2026-10-26,CGY,TOR,Calgary Flames,Toronto Maple Leafs,5,2,34,28,REG
+2026020187,2026-10-26,EDM,DET,Edmonton Oilers,Detroit Red Wings,3,4,27,28,SO
+2026020188,2026-10-27,PHI,CBJ,Philadelphia Flyers,Columbus Blue Jackets,3,4,32,15,OT
+2026020189,2026-10-27,CAR,BOS,Carolina Hurricanes,Boston Bruins,2,1,30,16,REG
+2026020190,2026-10-27,CHI,LAK,Chicago Blackhawks,Los Angeles Kings,2,1,27,26,REG
+2026020191,2026-10-27,STL,MTL,St. Louis Blues,Montréal Canadiens,0,2,46,21,REG
+2026020192,2026-10-27,NSH,NYI,Nashville Predators,New York Islanders,3,4,23,27,SO
+2026020193,2026-10-27,DAL,NJD,Dallas Stars,New Jersey Devils,1,5,18,27,REG
+2026020194,2026-10-27,WPG,FLA,Winnipeg Jets,Florida Panthers,1,5,25,24,REG
+2026020195,2026-10-27,UTA,MIN,Utah Mammoth,Minnesota Wild,1,3,27,31,REG
+2026020196,2026-10-27,VGK,OTT,Vegas Golden Knights,Ottawa Senators,4,1,29,26,REG
+2026020197,2026-10-27,ANA,VAN,Anaheim Ducks,Vancouver Canucks,5,6,23,33,OT
+2026020198,2026-10-27,SJS,BUF,San Jose Sharks,Buffalo Sabres,0,2,23,41,REG
+2026020199,2026-10-28,WSH,PHI,Washington Capitals,Philadelphia Flyers,5,2,30,25,REG
+2026020200,2026-10-28,EDM,CGY,Edmonton Oilers,Calgary Flames,4,0,32,24,REG
+2026020201,2026-10-28,COL,NJD,Colorado Avalanche,New Jersey Devils,5,2,45,22,REG
+2026020202,2026-10-28,SEA,TOR,Seattle Kraken,Toronto Maple Leafs,5,4,17,22,REG
+2026020203,2026-10-29,DET,CHI,Detroit Red Wings,Chicago Blackhawks,4,1,31,19,REG
+2026020204,2026-10-29,TBL,WPG,Tampa Bay Lightning,Winnipeg Jets,6,4,31,21,REG
+2026020205,2026-10-29,PIT,UTA,Pittsburgh Penguins,Utah Mammoth,3,4,33,35,OT
+2026020206,2026-10-29,CAR,CBJ,Carolina Hurricanes,Columbus Blue Jackets,3,2,27,26,REG
+2026020207,2026-10-29,STL,BOS,St. Louis Blues,Boston Bruins,4,1,18,31,REG
+2026020208,2026-10-29,NSH,WSH,Nashville Predators,Washington Capitals,3,4,28,29,REG
+2026020209,2026-10-29,DAL,MTL,Dallas Stars,Montréal Canadiens,2,5,19,21,REG
+2026020210,2026-10-29,MIN,NYI,Minnesota Wild,New York Islanders,3,4,26,26,OT
+2026020211,2026-10-29,ANA,BUF,Anaheim Ducks,Buffalo Sabres,6,7,35,31,REG
+2026020212,2026-10-29,LAK,OTT,Los Angeles Kings,Ottawa Senators,6,5,38,22,OT
+2026020213,2026-10-29,SJS,VAN,San Jose Sharks,Vancouver Canucks,3,2,24,25,REG
+2026020214,2026-10-30,VGK,NJD,Vegas Golden Knights,New Jersey Devils,2,5,21,32,REG
+2026020215,2026-10-30,FLA,WPG,Florida Panthers,Winnipeg Jets,5,2,38,24,REG
+2026020216,2026-10-30,CGY,SEA,Calgary Flames,Seattle Kraken,6,2,27,22,REG
+2026020217,2026-10-31,BOS,CHI,Boston Bruins,Chicago Blackhawks,5,4,32,42,OT
+2026020218,2026-10-31,DET,STL,Detroit Red Wings,St. Louis Blues,4,5,27,15,REG
+2026020219,2026-10-31,NSH,TBL,Nashville Predators,Tampa Bay Lightning,5,4,33,26,SO
+2026020220,2026-10-31,NYI,EDM,New York Islanders,Edmonton Oilers,0,4,18,25,REG
+2026020221,2026-10-31,LAK,BUF,Los Angeles Kings,Buffalo Sabres,2,3,29,31,REG
+2026020222,2026-10-31,SJS,OTT,San Jose Sharks,Ottawa Senators,1,5,23,35,REG
+2026020223,2026-10-31,MTL,PIT,Montréal Canadiens,Pittsburgh Penguins,5,4,27,29,REG
+2026020224,2026-10-31,VAN,TOR,Vancouver Canucks,Toronto Maple Leafs,2,4,28,28,REG
+2026020225,2026-10-31,DAL,CBJ,Dallas Stars,Columbus Blue Jackets,3,1,17,25,REG
+2026020226,2026-10-31,COL,CGY,Colorado Avalanche,Calgary Flames,5,2,34,27,REG
+2026020227,2026-11-01,CAR,WPG,Carolina Hurricanes,Winnipeg Jets,7,0,32,26,REG
+2026020228,2026-11-01,WSH,MIN,Washington Capitals,Minnesota Wild,1,5,27,28,REG
+2026020229,2026-11-01,PHI,UTA,Philadelphia Flyers,Utah Mammoth,6,3,21,22,REG
+2026020230,2026-11-01,NYR,EDM,New York Rangers,Edmonton Oilers,1,4,28,24,REG
+2026020231,2026-11-01,ANA,OTT,Anaheim Ducks,Ottawa Senators,6,3,33,23,REG
+2026020232,2026-11-02,BOS,VGK,Boston Bruins,Vegas Golden Knights,3,2,27,23,SO
+2026020233,2026-11-02,FLA,DET,Florida Panthers,Detroit Red Wings,3,5,26,29,REG
+2026020234,2026-11-02,CHI,COL,Chicago Blackhawks,Colorado Avalanche,2,5,23,29,REG
+2026020235,2026-11-02,SJS,CGY,San Jose Sharks,Calgary Flames,1,2,27,22,REG
+2026020236,2026-11-03,TOR,UTA,Toronto Maple Leafs,Utah Mammoth,2,3,29,36,REG
+2026020237,2026-11-03,MTL,WPG,Montréal Canadiens,Winnipeg Jets,4,5,22,47,OT
+2026020238,2026-11-03,TBL,DET,Tampa Bay Lightning,Detroit Red Wings,4,2,27,21,REG
+2026020239,2026-11-03,NJD,EDM,New Jersey Devils,Edmonton Oilers,4,3,34,21,SO
+2026020240,2026-11-03,NYR,STL,New York Rangers,St. Louis Blues,3,1,31,33,REG
+2026020241,2026-11-03,PHI,MIN,Philadelphia Flyers,Minnesota Wild,2,4,25,22,REG
+2026020242,2026-11-03,PIT,VGK,Pittsburgh Penguins,Vegas Golden Knights,2,3,25,23,REG
+2026020243,2026-11-03,WSH,DAL,Washington Capitals,Dallas Stars,5,6,25,22,REG
+2026020244,2026-11-03,CBJ,COL,Columbus Blue Jackets,Colorado Avalanche,7,2,24,29,REG
+2026020245,2026-11-03,NSH,CAR,Nashville Predators,Carolina Hurricanes,4,1,20,30,REG
+2026020246,2026-11-03,VAN,ANA,Vancouver Canucks,Anaheim Ducks,4,5,23,22,REG
+2026020247,2026-11-04,BUF,OTT,Buffalo Sabres,Ottawa Senators,1,2,25,30,REG
+2026020248,2026-11-04,FLA,CHI,Florida Panthers,Chicago Blackhawks,5,3,29,20,REG
+2026020249,2026-11-04,LAK,SJS,Los Angeles Kings,San Jose Sharks,7,2,26,32,REG
+2026020250,2026-11-04,SEA,CGY,Seattle Kraken,Calgary Flames,2,1,29,26,OT
+2026020251,2026-11-05,MTL,UTA,Montréal Canadiens,Utah Mammoth,5,4,35,20,OT
+2026020252,2026-11-05,DET,VGK,Detroit Red Wings,Vegas Golden Knights,1,2,26,33,REG
+2026020253,2026-11-05,TBL,CHI,Tampa Bay Lightning,Chicago Blackhawks,4,1,35,27,REG
+2026020254,2026-11-05,NJD,STL,New Jersey Devils,St. Louis Blues,5,4,37,32,OT
+2026020255,2026-11-05,NYI,CAR,New York Islanders,Carolina Hurricanes,3,5,27,39,REG
+2026020256,2026-11-05,NYR,PHI,New York Rangers,Philadelphia Flyers,3,2,29,25,REG
+2026020257,2026-11-05,PIT,BOS,Pittsburgh Penguins,Boston Bruins,2,6,19,24,REG
+2026020258,2026-11-05,CBJ,DAL,Columbus Blue Jackets,Dallas Stars,2,1,30,32,SO
+2026020259,2026-11-05,WPG,VAN,Winnipeg Jets,Vancouver Canucks,6,2,29,26,REG
+2026020260,2026-11-05,EDM,ANA,Edmonton Oilers,Anaheim Ducks,4,5,27,22,REG
+2026020261,2026-11-05,COL,NSH,Colorado Avalanche,Nashville Predators,2,3,33,25,OT
+2026020262,2026-11-06,BUF,CBJ,Buffalo Sabres,Columbus Blue Jackets,5,2,36,26,REG
+2026020263,2026-11-06,MIN,SJS,Minnesota Wild,San Jose Sharks,4,1,28,24,REG
+2026020264,2026-11-06,CGY,ANA,Calgary Flames,Anaheim Ducks,3,5,21,29,REG
+2026020265,2026-11-07,WSH,FLA,Washington Capitals,Florida Panthers,4,3,31,29,REG
+2026020266,2026-11-07,NSH,STL,Nashville Predators,St. Louis Blues,3,1,29,25,REG
+2026020267,2026-11-07,SEA,NYR,Seattle Kraken,New York Rangers,3,4,28,26,REG
+2026020268,2026-11-07,TOR,MTL,Toronto Maple Leafs,Montréal Canadiens,2,4,28,28,REG
+2026020269,2026-11-07,OTT,UTA,Ottawa Senators,Utah Mammoth,4,2,21,33,REG
+2026020270,2026-11-07,NYI,NJD,New York Islanders,New Jersey Devils,4,5,23,50,OT
+2026020271,2026-11-07,CAR,CHI,Carolina Hurricanes,Chicago Blackhawks,9,2,33,20,REG
+2026020272,2026-11-07,DAL,SJS,Dallas Stars,San Jose Sharks,4,3,31,23,REG
+2026020273,2026-11-07,MIN,TBL,Minnesota Wild,Tampa Bay Lightning,3,4,22,34,OT
+2026020274,2026-11-07,COL,DET,Colorado Avalanche,Detroit Red Wings,4,0,29,27,REG
+2026020275,2026-11-07,LAK,PIT,Los Angeles Kings,Pittsburgh Penguins,2,5,28,19,REG
+2026020276,2026-11-07,EDM,VAN,Edmonton Oilers,Vancouver Canucks,4,2,30,23,REG
+2026020277,2026-11-08,BOS,FLA,Boston Bruins,Florida Panthers,4,1,37,42,REG
+2026020278,2026-11-08,BUF,VGK,Buffalo Sabres,Vegas Golden Knights,1,4,29,26,REG
+2026020279,2026-11-08,TOR,NJD,Toronto Maple Leafs,New Jersey Devils,0,4,23,29,REG
+2026020280,2026-11-08,WPG,TBL,Winnipeg Jets,Tampa Bay Lightning,4,3,26,21,REG
+2026020281,2026-11-08,CGY,PHI,Calgary Flames,Philadelphia Flyers,4,3,26,35,OT
+2026020282,2026-11-08,ANA,PIT,Anaheim Ducks,Pittsburgh Penguins,5,2,25,33,REG
+2026020283,2026-11-09,EDM,NYR,Edmonton Oilers,New York Rangers,3,1,20,31,REG
+2026020284,2026-11-09,VAN,PHI,Vancouver Canucks,Philadelphia Flyers,1,3,19,17,REG
+2026020285,2026-11-09,SJS,NYI,San Jose Sharks,New York Islanders,3,2,41,32,SO
+2026020286,2026-11-10,TOR,COL,Toronto Maple Leafs,Colorado Avalanche,3,6,31,28,REG
+2026020287,2026-11-10,MTL,MIN,Montréal Canadiens,Minnesota Wild,1,2,28,24,OT
+2026020288,2026-11-10,OTT,WSH,Ottawa Senators,Washington Capitals,2,3,27,17,OT
+2026020289,2026-11-10,CBJ,FLA,Columbus Blue Jackets,Florida Panthers,1,4,39,29,REG
+2026020290,2026-11-10,STL,DET,St. Louis Blues,Detroit Red Wings,3,2,33,31,REG
+2026020291,2026-11-10,WPG,NJD,Winnipeg Jets,New Jersey Devils,4,2,25,21,REG
+2026020292,2026-11-10,LAK,NSH,Los Angeles Kings,Nashville Predators,0,3,30,30,REG
+2026020293,2026-11-11,BUF,TBL,Buffalo Sabres,Tampa Bay Lightning,3,8,31,22,REG
+2026020294,2026-11-11,CGY,NYR,Calgary Flames,New York Rangers,1,3,30,24,REG
+2026020295,2026-11-11,EDM,PHI,Edmonton Oilers,Philadelphia Flyers,3,2,24,33,OT
+2026020296,2026-11-11,VGK,UTA,Vegas Golden Knights,Utah Mammoth,5,3,28,17,REG
+2026020297,2026-11-11,ANA,NSH,Anaheim Ducks,Nashville Predators,2,4,29,22,REG
+2026020298,2026-11-11,SJS,PIT,San Jose Sharks,Pittsburgh Penguins,2,3,36,36,SO
+2026020299,2026-11-12,BOS,MTL,Boston Bruins,Montréal Canadiens,2,5,32,31,REG
+2026020300,2026-11-12,TOR,MIN,Toronto Maple Leafs,Minnesota Wild,2,5,28,26,REG
+2026020301,2026-11-12,OTT,COL,Ottawa Senators,Colorado Avalanche,4,3,26,29,OT
+2026020302,2026-11-12,FLA,DET,Florida Panthers,Detroit Red Wings,5,4,29,28,REG
+2026020303,2026-11-12,NJD,WSH,New Jersey Devils,Washington Capitals,5,2,29,28,REG
+2026020304,2026-11-12,CBJ,TBL,Columbus Blue Jackets,Tampa Bay Lightning,1,3,29,28,REG
+2026020305,2026-11-12,CHI,BUF,Chicago Blackhawks,Buffalo Sabres,3,2,25,23,OT
+2026020306,2026-11-12,DAL,WPG,Dallas Stars,Winnipeg Jets,3,8,33,30,REG
+2026020307,2026-11-12,UTA,STL,Utah Mammoth,St. Louis Blues,0,1,29,22,SO
+2026020308,2026-11-12,LAK,NYI,Los Angeles Kings,New York Islanders,2,5,28,21,REG
+2026020309,2026-11-12,SEA,CAR,Seattle Kraken,Carolina Hurricanes,1,4,13,30,REG
+2026020310,2026-11-13,VAN,NYR,Vancouver Canucks,New York Rangers,1,5,28,30,REG
+2026020311,2026-11-13,VGK,NSH,Vegas Golden Knights,Nashville Predators,2,3,42,33,SO
+2026020312,2026-11-14,CHI,WPG,Chicago Blackhawks,Winnipeg Jets,4,5,21,31,SO
+2026020313,2026-11-14,BOS,MIN,Boston Bruins,Minnesota Wild,2,6,33,25,REG
+2026020314,2026-11-14,TOR,EDM,Toronto Maple Leafs,Edmonton Oilers,0,1,19,23,REG
+2026020315,2026-11-14,MTL,COL,Montréal Canadiens,Colorado Avalanche,1,4,26,27,REG
+2026020316,2026-11-14,TBL,DET,Tampa Bay Lightning,Detroit Red Wings,0,2,32,21,REG
+2026020317,2026-11-14,PIT,OTT,Pittsburgh Penguins,Ottawa Senators,1,4,17,35,REG
+2026020318,2026-11-14,WSH,NJD,Washington Capitals,New Jersey Devils,4,7,46,33,REG
+2026020319,2026-11-14,CBJ,PHI,Columbus Blue Jackets,Philadelphia Flyers,3,4,32,21,REG
+2026020320,2026-11-14,STL,FLA,St. Louis Blues,Florida Panthers,1,4,25,28,REG
+2026020321,2026-11-14,CAR,SEA,Carolina Hurricanes,Seattle Kraken,5,1,37,13,REG
+2026020322,2026-11-14,DAL,BUF,Dallas Stars,Buffalo Sabres,2,0,30,22,REG
+2026020323,2026-11-14,UTA,SJS,Utah Mammoth,San Jose Sharks,5,6,32,21,SO
+2026020324,2026-11-14,ANA,NYI,Anaheim Ducks,New York Islanders,2,6,28,25,REG
+2026020325,2026-11-14,LAK,CGY,Los Angeles Kings,Calgary Flames,2,3,31,24,REG
+2026020326,2026-11-15,PHI,EDM,Philadelphia Flyers,Edmonton Oilers,2,5,36,20,REG
+2026020327,2026-11-15,DAL,FLA,Dallas Stars,Florida Panthers,2,1,22,26,OT
+2026020328,2026-11-15,ANA,CGY,Anaheim Ducks,Calgary Flames,6,1,34,21,REG
+2026020329,2026-11-15,VGK,VAN,Vegas Golden Knights,Vancouver Canucks,3,6,37,27,REG
+2026020330,2026-11-15,SJS,NSH,San Jose Sharks,Nashville Predators,4,2,26,35,REG
+2026020331,2026-11-16,NYR,MTL,New York Rangers,Montréal Canadiens,3,1,26,25,REG
+2026020332,2026-11-16,UTA,VAN,Utah Mammoth,Vancouver Canucks,2,3,37,24,REG
+2026020333,2026-11-17,BOS,LAK,Boston Bruins,Los Angeles Kings,0,3,29,22,REG
+2026020334,2026-11-17,TBL,WSH,Tampa Bay Lightning,Washington Capitals,5,2,25,27,REG
+2026020335,2026-11-17,FLA,EDM,Florida Panthers,Edmonton Oilers,2,5,22,18,REG
+2026020336,2026-11-17,NYI,CBJ,New York Islanders,Columbus Blue Jackets,5,1,41,29,REG
+2026020337,2026-11-17,PHI,BUF,Philadelphia Flyers,Buffalo Sabres,4,3,33,19,REG
+2026020338,2026-11-17,CHI,TOR,Chicago Blackhawks,Toronto Maple Leafs,6,3,25,34,REG
+2026020339,2026-11-17,STL,ANA,St. Louis Blues,Anaheim Ducks,8,6,28,31,REG
+2026020340,2026-11-17,MIN,NSH,Minnesota Wild,Nashville Predators,7,3,38,28,REG
+2026020341,2026-11-17,WPG,OTT,Winnipeg Jets,Ottawa Senators,1,2,21,27,REG
+2026020342,2026-11-17,VGK,DAL,Vegas Golden Knights,Dallas Stars,3,4,27,22,OT
+2026020343,2026-11-17,SJS,CGY,San Jose Sharks,Calgary Flames,2,5,23,29,REG
+2026020344,2026-11-18,DET,BOS,Detroit Red Wings,Boston Bruins,1,4,22,31,REG
+2026020345,2026-11-18,NJD,MTL,New Jersey Devils,Montréal Canadiens,2,3,28,28,REG
+2026020346,2026-11-18,UTA,COL,Utah Mammoth,Colorado Avalanche,4,1,29,31,REG
+2026020347,2026-11-19,TOR,LAK,Toronto Maple Leafs,Los Angeles Kings,3,4,27,27,SO
+2026020348,2026-11-19,OTT,PHI,Ottawa Senators,Philadelphia Flyers,5,6,26,19,OT
+2026020349,2026-11-19,TBL,EDM,Tampa Bay Lightning,Edmonton Oilers,3,1,20,23,REG
+2026020350,2026-11-19,PIT,STL,Pittsburgh Penguins,St. Louis Blues,2,5,33,33,REG
+2026020351,2026-11-19,WSH,BUF,Washington Capitals,Buffalo Sabres,3,6,37,19,REG
+2026020352,2026-11-19,CAR,MTL,Carolina Hurricanes,Montréal Canadiens,1,2,27,24,OT
+2026020353,2026-11-19,CHI,CBJ,Chicago Blackhawks,Columbus Blue Jackets,2,4,25,33,REG
+2026020354,2026-11-19,WPG,NYI,Winnipeg Jets,New York Islanders,4,3,22,26,OT
+2026020355,2026-11-19,CGY,MIN,Calgary Flames,Minnesota Wild,1,4,23,21,REG
+2026020356,2026-11-19,COL,ANA,Colorado Avalanche,Anaheim Ducks,4,0,27,27,REG
+2026020357,2026-11-19,SEA,VAN,Seattle Kraken,Vancouver Canucks,5,1,44,23,REG
+2026020358,2026-11-19,VGK,DAL,Vegas Golden Knights,Dallas Stars,3,4,30,22,SO
+2026020359,2026-11-21,CAR,EDM,Carolina Hurricanes,Edmonton Oilers,7,4,36,15,REG
+2026020360,2026-11-21,CGY,CHI,Calgary Flames,Chicago Blackhawks,3,4,36,33,OT
+2026020361,2026-11-21,FLA,BUF,Florida Panthers,Buffalo Sabres,4,3,30,19,REG
+2026020362,2026-11-21,NSH,PIT,Nashville Predators,Pittsburgh Penguins,4,3,29,27,REG
+2026020363,2026-11-21,BOS,WSH,Boston Bruins,Washington Capitals,7,5,23,36,REG
+2026020364,2026-11-21,TOR,CBJ,Toronto Maple Leafs,Columbus Blue Jackets,3,4,26,35,REG
+2026020365,2026-11-21,MTL,PHI,Montréal Canadiens,Philadelphia Flyers,3,4,23,20,REG
+2026020366,2026-11-21,OTT,LAK,Ottawa Senators,Los Angeles Kings,4,2,28,21,REG
+2026020367,2026-11-21,DET,NYI,Detroit Red Wings,New York Islanders,2,3,21,22,REG
+2026020368,2026-11-21,STL,NJD,St. Louis Blues,New Jersey Devils,9,6,23,43,REG
+2026020369,2026-11-21,WPG,VGK,Winnipeg Jets,Vegas Golden Knights,4,5,30,33,SO
+2026020370,2026-11-21,UTA,ANA,Utah Mammoth,Anaheim Ducks,3,2,12,31,REG
+2026020371,2026-11-21,VAN,MIN,Vancouver Canucks,Minnesota Wild,4,3,27,25,SO
+2026020372,2026-11-21,SJS,SEA,San Jose Sharks,Seattle Kraken,4,3,28,30,REG
+2026020373,2026-11-22,NYR,CAR,New York Rangers,Carolina Hurricanes,2,5,27,41,REG
+2026020374,2026-11-22,TBL,BUF,Tampa Bay Lightning,Buffalo Sabres,2,6,31,28,REG
+2026020375,2026-11-22,STL,EDM,St. Louis Blues,Edmonton Oilers,5,4,27,31,SO
+2026020376,2026-11-22,DAL,PIT,Dallas Stars,Pittsburgh Penguins,1,0,23,33,REG
+2026020377,2026-11-22,VAN,CHI,Vancouver Canucks,Chicago Blackhawks,3,6,25,30,REG
+2026020378,2026-11-23,NJD,CBJ,New Jersey Devils,Columbus Blue Jackets,3,2,30,21,REG
+2026020379,2026-11-23,MTL,LAK,Montréal Canadiens,Los Angeles Kings,1,2,30,22,REG
+2026020380,2026-11-23,OTT,CGY,Ottawa Senators,Calgary Flames,2,1,31,35,REG
+2026020381,2026-11-23,NYI,TOR,New York Islanders,Toronto Maple Leafs,2,4,22,32,REG
+2026020382,2026-11-23,WPG,UTA,Winnipeg Jets,Utah Mammoth,4,2,15,35,REG
+2026020383,2026-11-23,SEA,ANA,Seattle Kraken,Anaheim Ducks,3,2,21,26,REG
+2026020384,2026-11-23,SJS,MIN,San Jose Sharks,Minnesota Wild,2,5,24,31,REG
+2026020385,2026-11-24,EDM,VGK,Edmonton Oilers,Vegas Golden Knights,3,5,24,27,REG
+2026020386,2026-11-25,BOS,WPG,Boston Bruins,Winnipeg Jets,2,4,23,18,REG
+2026020387,2026-11-25,BUF,NYR,Buffalo Sabres,New York Rangers,5,1,30,30,REG
+2026020388,2026-11-25,TBL,CAR,Tampa Bay Lightning,Carolina Hurricanes,1,3,33,30,REG
+2026020389,2026-11-25,FLA,OTT,Florida Panthers,Ottawa Senators,5,3,32,28,REG
+2026020390,2026-11-25,NYI,STL,New York Islanders,St. Louis Blues,3,2,29,23,SO
+2026020391,2026-11-25,PIT,CGY,Pittsburgh Penguins,Calgary Flames,3,6,28,27,REG
+2026020392,2026-11-25,WSH,PHI,Washington Capitals,Philadelphia Flyers,7,3,35,21,REG
+2026020393,2026-11-25,CBJ,NJD,Columbus Blue Jackets,New Jersey Devils,2,3,24,26,SO
+2026020394,2026-11-25,DET,VAN,Detroit Red Wings,Vancouver Canucks,5,1,26,26,REG
+2026020395,2026-11-25,DAL,NSH,Dallas Stars,Nashville Predators,1,3,21,27,REG
+2026020396,2026-11-25,MIN,UTA,Minnesota Wild,Utah Mammoth,3,4,25,21,REG
+2026020397,2026-11-25,COL,MTL,Colorado Avalanche,Montréal Canadiens,6,0,38,28,REG
+2026020398,2026-11-25,ANA,SJS,Anaheim Ducks,San Jose Sharks,7,0,30,23,REG
+2026020399,2026-11-25,SEA,CHI,Seattle Kraken,Chicago Blackhawks,1,3,30,19,REG
+2026020400,2026-11-27,BOS,TOR,Boston Bruins,Toronto Maple Leafs,1,3,29,18,REG
+2026020401,2026-11-27,NJD,CGY,New Jersey Devils,Calgary Flames,5,3,34,29,REG
+2026020402,2026-11-27,NSH,UTA,Nashville Predators,Utah Mammoth,5,6,21,35,SO
+2026020403,2026-11-27,STL,DAL,St. Louis Blues,Dallas Stars,5,3,20,28,REG
+2026020404,2026-11-27,TBL,OTT,Tampa Bay Lightning,Ottawa Senators,2,6,21,21,REG
+2026020405,2026-11-27,PHI,VAN,Philadelphia Flyers,Vancouver Canucks,5,2,29,20,REG
+2026020406,2026-11-27,WSH,FLA,Washington Capitals,Florida Panthers,2,3,26,31,REG
+2026020407,2026-11-27,CBJ,DET,Columbus Blue Jackets,Detroit Red Wings,0,2,18,21,REG
+2026020408,2026-11-27,MIN,COL,Minnesota Wild,Colorado Avalanche,3,4,22,31,SO
+2026020409,2026-11-27,ANA,LAK,Anaheim Ducks,Los Angeles Kings,3,5,28,21,REG
+2026020410,2026-11-27,SJS,VGK,San Jose Sharks,Vegas Golden Knights,4,1,33,28,REG
+2026020411,2026-11-27,CHI,NYR,Chicago Blackhawks,New York Rangers,2,1,10,31,REG
+2026020412,2026-11-27,NYI,WPG,New York Islanders,Winnipeg Jets,1,3,28,37,REG
+2026020413,2026-11-27,BUF,PIT,Buffalo Sabres,Pittsburgh Penguins,3,6,23,29,REG
+2026020414,2026-11-27,EDM,SEA,Edmonton Oilers,Seattle Kraken,2,4,27,32,REG
+2026020415,2026-11-28,VGK,MTL,Vegas Golden Knights,Montréal Canadiens,6,2,20,24,REG
+2026020416,2026-11-28,FLA,TBL,Florida Panthers,Tampa Bay Lightning,1,2,17,21,REG
+2026020417,2026-11-28,DET,NSH,Detroit Red Wings,Nashville Predators,2,3,34,21,REG
+2026020418,2026-11-28,NJD,WPG,New Jersey Devils,Winnipeg Jets,2,1,30,32,REG
+2026020419,2026-11-28,NYR,CGY,New York Rangers,Calgary Flames,1,0,29,30,REG
+2026020420,2026-11-28,PIT,TOR,Pittsburgh Penguins,Toronto Maple Leafs,3,2,41,16,OT
+2026020421,2026-11-28,CAR,OTT,Carolina Hurricanes,Ottawa Senators,3,2,38,25,REG
+2026020422,2026-11-28,STL,WSH,St. Louis Blues,Washington Capitals,1,4,16,33,REG
+2026020423,2026-11-28,PHI,NYI,Philadelphia Flyers,New York Islanders,1,2,22,26,REG
+2026020424,2026-11-28,DAL,UTA,Dallas Stars,Utah Mammoth,7,4,29,39,REG
+2026020425,2026-11-28,COL,SJS,Colorado Avalanche,San Jose Sharks,6,3,28,30,REG
+2026020426,2026-11-28,LAK,ANA,Los Angeles Kings,Anaheim Ducks,5,4,32,35,REG
+2026020427,2026-11-28,SEA,EDM,Seattle Kraken,Edmonton Oilers,2,3,22,28,OT
+2026020428,2026-11-29,CHI,MIN,Chicago Blackhawks,Minnesota Wild,3,2,22,23,REG
+2026020429,2026-11-29,BOS,VAN,Boston Bruins,Vancouver Canucks,4,3,39,24,OT
+2026020430,2026-11-30,NSH,OTT,Nashville Predators,Ottawa Senators,2,3,28,31,REG
+2026020431,2026-11-30,NYR,CAR,New York Rangers,Carolina Hurricanes,0,5,29,35,REG
+2026020432,2026-11-30,PIT,CBJ,Pittsburgh Penguins,Columbus Blue Jackets,3,5,25,31,REG
+2026020433,2026-11-30,TOR,PHI,Toronto Maple Leafs,Philadelphia Flyers,3,2,31,21,REG
+2026020434,2026-11-30,WPG,CHI,Winnipeg Jets,Chicago Blackhawks,2,3,26,16,REG
+2026020435,2026-11-30,UTA,MTL,Utah Mammoth,Montréal Canadiens,1,0,21,32,OT
+2026020436,2026-12-01,DET,CGY,Detroit Red Wings,Calgary Flames,1,3,30,17,REG
+2026020437,2026-12-01,NJD,SJS,New Jersey Devils,San Jose Sharks,5,2,33,23,REG
+2026020438,2026-12-01,NYI,FLA,New York Islanders,Florida Panthers,3,6,25,31,REG
+2026020439,2026-12-01,WSH,VAN,Washington Capitals,Vancouver Canucks,3,0,21,22,REG
+2026020440,2026-12-01,BOS,COL,Boston Bruins,Colorado Avalanche,3,6,24,40,REG
+2026020441,2026-12-01,EDM,BUF,Edmonton Oilers,Buffalo Sabres,3,2,22,31,SO
+2026020442,2026-12-01,SEA,DAL,Seattle Kraken,Dallas Stars,2,4,16,34,REG
+2026020443,2026-12-01,ANA,MIN,Anaheim Ducks,Minnesota Wild,4,5,26,29,OT
+2026020444,2026-12-01,LAK,VGK,Los Angeles Kings,Vegas Golden Knights,4,3,28,25,SO
+2026020445,2026-12-02,MTL,TBL,Montréal Canadiens,Tampa Bay Lightning,1,2,22,19,REG
+2026020446,2026-12-02,STL,PIT,St. Louis Blues,Pittsburgh Penguins,2,3,22,28,REG
+2026020447,2026-12-02,UTA,WPG,Utah Mammoth,Winnipeg Jets,6,5,39,32,SO
+2026020448,2026-12-03,TOR,FLA,Toronto Maple Leafs,Florida Panthers,1,2,29,24,REG
+2026020449,2026-12-03,OTT,NJD,Ottawa Senators,New Jersey Devils,1,5,26,22,REG
+2026020450,2026-12-03,DET,COL,Detroit Red Wings,Colorado Avalanche,0,4,32,26,REG
+2026020451,2026-12-03,NYR,SJS,New York Rangers,San Jose Sharks,10,3,30,25,REG
+2026020452,2026-12-03,PHI,NYI,Philadelphia Flyers,New York Islanders,2,3,36,22,REG
+2026020453,2026-12-03,CAR,CBJ,Carolina Hurricanes,Columbus Blue Jackets,2,3,42,28,REG
+2026020454,2026-12-03,NSH,CHI,Nashville Predators,Chicago Blackhawks,6,0,34,11,REG
+2026020455,2026-12-03,CGY,BUF,Calgary Flames,Buffalo Sabres,0,4,35,23,REG
+2026020456,2026-12-03,EDM,WSH,Edmonton Oilers,Washington Capitals,4,2,31,33,REG
+2026020457,2026-12-03,SEA,DAL,Seattle Kraken,Dallas Stars,4,3,15,28,REG
+2026020458,2026-12-03,VGK,UTA,Vegas Golden Knights,Utah Mammoth,6,1,33,23,REG
+2026020459,2026-12-03,LAK,MIN,Los Angeles Kings,Minnesota Wild,3,5,23,29,REG
+2026020460,2026-12-04,NYI,SJS,New York Islanders,San Jose Sharks,2,3,29,31,REG
+2026020461,2026-12-04,STL,CHI,St. Louis Blues,Chicago Blackhawks,3,0,34,19,REG
+2026020462,2026-12-04,VAN,BUF,Vancouver Canucks,Buffalo Sabres,4,6,26,19,REG
+2026020463,2026-12-04,ANA,SEA,Anaheim Ducks,Seattle Kraken,7,4,28,16,REG
+2026020464,2026-12-05,BOS,DET,Boston Bruins,Detroit Red Wings,6,3,21,31,REG
+2026020465,2026-12-05,MTL,FLA,Montréal Canadiens,Florida Panthers,4,2,30,25,REG
+2026020466,2026-12-05,NSH,CBJ,Nashville Predators,Columbus Blue Jackets,1,2,22,25,REG
+2026020467,2026-12-05,PIT,NJD,Pittsburgh Penguins,New Jersey Devils,4,7,33,35,REG
+2026020468,2026-12-05,CGY,WSH,Calgary Flames,Washington Capitals,3,10,25,28,REG
+2026020469,2026-12-05,OTT,TBL,Ottawa Senators,Tampa Bay Lightning,4,0,17,27,REG
+2026020470,2026-12-05,NYR,COL,New York Rangers,Colorado Avalanche,3,4,18,38,OT
+2026020471,2026-12-05,CAR,TOR,Carolina Hurricanes,Toronto Maple Leafs,4,3,39,25,OT
+2026020472,2026-12-05,VGK,WPG,Vegas Golden Knights,Winnipeg Jets,3,2,33,21,REG
+2026020473,2026-12-05,MIN,PHI,Minnesota Wild,Philadelphia Flyers,2,1,22,17,REG
+2026020474,2026-12-05,LAK,UTA,Los Angeles Kings,Utah Mammoth,4,1,36,24,REG
+2026020475,2026-12-05,VAN,DAL,Vancouver Canucks,Dallas Stars,2,5,12,31,REG
+2026020476,2026-12-06,PIT,SJS,Pittsburgh Penguins,San Jose Sharks,3,2,33,31,OT
+2026020477,2026-12-06,STL,NSH,St. Louis Blues,Nashville Predators,5,4,28,35,OT
+2026020478,2026-12-06,MTL,OTT,Montréal Canadiens,Ottawa Senators,1,2,33,18,REG
+2026020479,2026-12-06,CHI,EDM,Chicago Blackhawks,Edmonton Oilers,2,4,27,35,REG
+2026020480,2026-12-06,ANA,WPG,Anaheim Ducks,Winnipeg Jets,4,3,27,25,REG
+2026020481,2026-12-06,SEA,BUF,Seattle Kraken,Buffalo Sabres,5,3,22,38,REG
+2026020482,2026-12-07,NYI,COL,New York Islanders,Colorado Avalanche,1,2,28,36,SO
+2026020483,2026-12-07,TBL,CBJ,Tampa Bay Lightning,Columbus Blue Jackets,2,3,36,21,SO
+2026020484,2026-12-07,NYR,NJD,New York Rangers,New Jersey Devils,2,9,23,40,REG
+2026020485,2026-12-07,VAN,WSH,Vancouver Canucks,Washington Capitals,2,4,19,22,REG
+2026020486,2026-12-08,MTL,VGK,Montréal Canadiens,Vegas Golden Knights,3,5,40,28,REG
+2026020487,2026-12-08,OTT,ANA,Ottawa Senators,Anaheim Ducks,6,1,28,24,REG
+2026020488,2026-12-08,FLA,BOS,Florida Panthers,Boston Bruins,7,3,38,25,REG
+2026020489,2026-12-08,PIT,CHI,Pittsburgh Penguins,Chicago Blackhawks,5,3,19,21,REG
+2026020490,2026-12-08,CAR,NYR,Carolina Hurricanes,New York Rangers,6,0,42,14,REG
+2026020491,2026-12-08,STL,COL,St. Louis Blues,Colorado Avalanche,5,2,16,45,REG
+2026020492,2026-12-08,WPG,PHI,Winnipeg Jets,Philadelphia Flyers,4,3,19,40,REG
+2026020493,2026-12-08,CGY,NSH,Calgary Flames,Nashville Predators,6,5,33,34,REG
+2026020494,2026-12-08,MIN,EDM,Minnesota Wild,Edmonton Oilers,1,5,18,32,REG
+2026020495,2026-12-08,SJS,SEA,San Jose Sharks,Seattle Kraken,5,4,39,20,OT
+2026020496,2026-12-09,NJD,DET,New Jersey Devils,Detroit Red Wings,7,1,27,25,REG
+2026020497,2026-12-09,DAL,TOR,Dallas Stars,Toronto Maple Leafs,3,0,21,30,REG
+2026020498,2026-12-09,LAK,SJS,Los Angeles Kings,San Jose Sharks,6,3,29,30,REG
+2026020499,2026-12-10,BUF,EDM,Buffalo Sabres,Edmonton Oilers,1,3,26,29,REG
+2026020500,2026-12-10,MTL,ANA,Montréal Canadiens,Anaheim Ducks,3,4,23,24,OT
+2026020501,2026-12-10,OTT,VGK,Ottawa Senators,Vegas Golden Knights,5,2,17,17,REG
+2026020502,2026-12-10,TBL,BOS,Tampa Bay Lightning,Boston Bruins,1,5,35,30,REG
+2026020503,2026-12-10,FLA,PIT,Florida Panthers,Pittsburgh Penguins,2,0,28,25,REG
+2026020504,2026-12-10,NYI,CGY,New York Islanders,Calgary Flames,2,3,41,25,REG
+2026020505,2026-12-10,CBJ,MIN,Columbus Blue Jackets,Minnesota Wild,7,4,23,37,REG
+2026020506,2026-12-10,WPG,CHI,Winnipeg Jets,Chicago Blackhawks,5,2,33,28,REG
+2026020507,2026-12-10,UTA,STL,Utah Mammoth,St. Louis Blues,3,1,24,26,REG
+2026020508,2026-12-10,VAN,NSH,Vancouver Canucks,Nashville Predators,1,5,28,26,REG
+2026020509,2026-12-10,SEA,WSH,Seattle Kraken,Washington Capitals,3,6,12,37,REG
+2026020510,2026-12-11,DET,NYR,Detroit Red Wings,New York Rangers,4,5,31,20,OT
+2026020511,2026-12-11,PHI,CGY,Philadelphia Flyers,Calgary Flames,4,0,33,33,REG
+2026020512,2026-12-11,CAR,NYI,Carolina Hurricanes,New York Islanders,3,2,31,34,OT
+2026020513,2026-12-11,SJS,LAK,San Jose Sharks,Los Angeles Kings,5,2,38,31,REG
+2026020514,2026-12-12,BOS,NJD,Boston Bruins,New Jersey Devils,3,5,20,24,REG
+2026020515,2026-12-12,CBJ,MTL,Columbus Blue Jackets,Montréal Canadiens,2,5,27,23,REG
+2026020516,2026-12-12,TBL,PIT,Tampa Bay Lightning,Pittsburgh Penguins,1,2,23,22,SO
+2026020517,2026-12-12,MIN,WPG,Minnesota Wild,Winnipeg Jets,3,1,36,21,REG
+2026020518,2026-12-12,BUF,ANA,Buffalo Sabres,Anaheim Ducks,3,2,31,22,OT
+2026020519,2026-12-12,TOR,VGK,Toronto Maple Leafs,Vegas Golden Knights,4,3,23,35,OT
+2026020520,2026-12-12,OTT,EDM,Ottawa Senators,Edmonton Oilers,0,1,24,23,OT
+2026020521,2026-12-12,DET,FLA,Detroit Red Wings,Florida Panthers,4,5,39,20,SO
+2026020522,2026-12-12,CHI,UTA,Chicago Blackhawks,Utah Mammoth,1,7,19,31,REG
+2026020523,2026-12-12,DAL,STL,Dallas Stars,St. Louis Blues,8,4,34,23,REG
+2026020524,2026-12-12,COL,WSH,Colorado Avalanche,Washington Capitals,0,2,24,30,REG
+2026020525,2026-12-12,LAK,VAN,Los Angeles Kings,Vancouver Canucks,2,3,26,32,REG
+2026020526,2026-12-12,SEA,NSH,Seattle Kraken,Nashville Predators,2,3,26,33,OT
+2026020527,2026-12-13,CAR,BOS,Carolina Hurricanes,Boston Bruins,4,1,36,16,REG
+2026020528,2026-12-13,NYR,CBJ,New York Rangers,Columbus Blue Jackets,2,1,32,23,REG
+2026020529,2026-12-13,TOR,ANA,Toronto Maple Leafs,Anaheim Ducks,3,4,25,33,REG
+2026020530,2026-12-13,STL,TBL,St. Louis Blues,Tampa Bay Lightning,2,7,18,31,REG
+2026020531,2026-12-14,OTT,BUF,Ottawa Senators,Buffalo Sabres,3,4,23,20,OT
+2026020532,2026-12-14,PHI,FLA,Philadelphia Flyers,Florida Panthers,4,3,19,32,SO
+2026020533,2026-12-14,MTL,EDM,Montréal Canadiens,Edmonton Oilers,4,1,20,21,REG
+2026020534,2026-12-14,COL,UTA,Colorado Avalanche,Utah Mammoth,2,3,22,18,OT
+2026020535,2026-12-14,SJS,VAN,San Jose Sharks,Vancouver Canucks,5,2,24,31,REG
+2026020536,2026-12-15,BOS,FLA,Boston Bruins,Florida Panthers,4,3,36,31,OT
+2026020537,2026-12-15,BUF,CGY,Buffalo Sabres,Calgary Flames,4,3,30,31,OT
+2026020538,2026-12-15,DET,LAK,Detroit Red Wings,Los Angeles Kings,3,0,29,30,REG
+2026020539,2026-12-15,NJD,NYR,New Jersey Devils,New York Rangers,2,3,21,31,REG
+2026020540,2026-12-15,PIT,TBL,Pittsburgh Penguins,Tampa Bay Lightning,6,2,24,23,REG
+2026020541,2026-12-15,CBJ,CAR,Columbus Blue Jackets,Carolina Hurricanes,2,8,17,29,REG
+2026020542,2026-12-15,STL,WPG,St. Louis Blues,Winnipeg Jets,1,2,35,33,SO
+2026020543,2026-12-15,NSH,SEA,Nashville Predators,Seattle Kraken,2,8,34,31,REG
+2026020544,2026-12-15,MIN,TOR,Minnesota Wild,Toronto Maple Leafs,3,2,44,14,OT
+2026020545,2026-12-15,UTA,NYI,Utah Mammoth,New York Islanders,2,3,29,27,OT
+2026020546,2026-12-15,DAL,WSH,Dallas Stars,Washington Capitals,1,3,24,22,REG
+2026020547,2026-12-16,PHI,NYR,Philadelphia Flyers,New York Rangers,4,2,30,27,REG
+2026020548,2026-12-16,COL,NYI,Colorado Avalanche,New York Islanders,5,3,43,32,REG
+2026020549,2026-12-16,ANA,VAN,Anaheim Ducks,Vancouver Canucks,4,2,30,19,REG
+2026020550,2026-12-16,VGK,SJS,Vegas Golden Knights,San Jose Sharks,3,4,33,18,SO
+2026020551,2026-12-17,BOS,STL,Boston Bruins,St. Louis Blues,3,5,31,25,REG
+2026020552,2026-12-17,TBL,CGY,Tampa Bay Lightning,Calgary Flames,4,3,41,28,OT
+2026020553,2026-12-17,NJD,TOR,New Jersey Devils,Toronto Maple Leafs,2,1,21,21,REG
+2026020554,2026-12-17,PIT,LAK,Pittsburgh Penguins,Los Angeles Kings,2,3,14,45,OT
+2026020555,2026-12-17,WSH,DET,Washington Capitals,Detroit Red Wings,1,4,24,23,REG
+2026020556,2026-12-17,CBJ,SEA,Columbus Blue Jackets,Seattle Kraken,4,3,37,26,OT
+2026020557,2026-12-17,EDM,DAL,Edmonton Oilers,Dallas Stars,5,1,27,22,REG
+2026020558,2026-12-17,UTA,CAR,Utah Mammoth,Carolina Hurricanes,1,0,28,29,REG
+2026020559,2026-12-18,BUF,MTL,Buffalo Sabres,Montréal Canadiens,4,3,34,26,OT
+2026020560,2026-12-18,OTT,CHI,Ottawa Senators,Chicago Blackhawks,1,5,23,30,REG
+2026020561,2026-12-18,NYR,NSH,New York Rangers,Nashville Predators,1,5,19,23,REG
+2026020562,2026-12-18,PHI,DET,Philadelphia Flyers,Detroit Red Wings,5,2,21,30,REG
+2026020563,2026-12-18,PIT,SEA,Pittsburgh Penguins,Seattle Kraken,5,4,40,34,OT
+2026020564,2026-12-18,MIN,ANA,Minnesota Wild,Anaheim Ducks,3,2,25,22,REG
+2026020565,2026-12-18,COL,CAR,Colorado Avalanche,Carolina Hurricanes,3,4,35,34,OT
+2026020566,2026-12-18,VGK,NYI,Vegas Golden Knights,New York Islanders,2,3,38,30,OT
+2026020567,2026-12-19,NJD,BOS,New Jersey Devils,Boston Bruins,5,2,39,29,REG
+2026020568,2026-12-19,FLA,CGY,Florida Panthers,Calgary Flames,4,1,29,31,REG
+2026020569,2026-12-19,EDM,UTA,Edmonton Oilers,Utah Mammoth,3,2,27,20,OT
+2026020570,2026-12-19,TOR,TBL,Toronto Maple Leafs,Tampa Bay Lightning,1,5,34,32,REG
+2026020571,2026-12-19,WSH,STL,Washington Capitals,St. Louis Blues,2,5,30,25,REG
+2026020572,2026-12-19,CBJ,LAK,Columbus Blue Jackets,Los Angeles Kings,6,5,31,37,SO
+2026020573,2026-12-19,MIN,MTL,Minnesota Wild,Montréal Canadiens,3,4,47,20,OT
+2026020574,2026-12-19,WPG,DAL,Winnipeg Jets,Dallas Stars,4,2,28,32,REG
+2026020575,2026-12-19,VAN,SJS,Vancouver Canucks,San Jose Sharks,1,2,28,21,REG
+2026020576,2026-12-20,BOS,PHI,Boston Bruins,Philadelphia Flyers,1,4,24,30,REG
+2026020577,2026-12-20,CHI,OTT,Chicago Blackhawks,Ottawa Senators,2,5,30,28,REG
+2026020578,2026-12-20,DET,TBL,Detroit Red Wings,Tampa Bay Lightning,4,1,28,23,REG
+2026020579,2026-12-20,BUF,LAK,Buffalo Sabres,Los Angeles Kings,5,2,31,28,REG
+2026020580,2026-12-20,WPG,DAL,Winnipeg Jets,Dallas Stars,3,5,26,38,REG
+2026020581,2026-12-20,NJD,NSH,New Jersey Devils,Nashville Predators,2,3,21,29,REG
+2026020582,2026-12-20,NYI,NYR,New York Islanders,New York Rangers,4,3,30,27,OT
+2026020583,2026-12-20,EDM,ANA,Edmonton Oilers,Anaheim Ducks,3,2,23,37,REG
+2026020584,2026-12-20,COL,SEA,Colorado Avalanche,Seattle Kraken,5,4,33,31,OT
+2026020585,2026-12-21,TOR,WSH,Toronto Maple Leafs,Washington Capitals,0,3,24,34,REG
+2026020586,2026-12-21,FLA,STL,Florida Panthers,St. Louis Blues,5,7,39,29,REG
+2026020587,2026-12-21,PHI,CBJ,Philadelphia Flyers,Columbus Blue Jackets,3,4,20,29,OT
+2026020588,2026-12-21,VAN,UTA,Vancouver Canucks,Utah Mammoth,5,1,21,32,REG
+2026020589,2026-12-21,VGK,CAR,Vegas Golden Knights,Carolina Hurricanes,4,1,25,35,REG
+2026020590,2026-12-22,TBL,STL,Tampa Bay Lightning,St. Louis Blues,1,2,30,32,SO
+2026020591,2026-12-22,NYI,BOS,New York Islanders,Boston Bruins,5,2,24,19,REG
+2026020592,2026-12-22,NYR,NJD,New York Rangers,New Jersey Devils,3,2,20,26,REG
+2026020593,2026-12-22,PIT,BUF,Pittsburgh Penguins,Buffalo Sabres,3,4,33,21,REG
+2026020594,2026-12-22,CBJ,MTL,Columbus Blue Jackets,Montréal Canadiens,4,3,28,20,OT
+2026020595,2026-12-22,DET,TOR,Detroit Red Wings,Toronto Maple Leafs,6,3,32,24,REG
+2026020596,2026-12-22,NSH,WPG,Nashville Predators,Winnipeg Jets,2,3,31,39,SO
+2026020597,2026-12-22,DAL,CGY,Dallas Stars,Calgary Flames,5,2,36,25,REG
+2026020598,2026-12-22,MIN,LAK,Minnesota Wild,Los Angeles Kings,3,9,31,25,REG
+2026020599,2026-12-22,SEA,SJS,Seattle Kraken,San Jose Sharks,2,5,27,22,REG
+2026020600,2026-12-22,ANA,VGK,Anaheim Ducks,Vegas Golden Knights,3,1,30,24,REG
+2026020601,2026-12-26,FLA,TBL,Florida Panthers,Tampa Bay Lightning,4,1,42,16,REG
+2026020602,2026-12-26,BOS,NYI,Boston Bruins,New York Islanders,5,2,25,27,REG
+2026020603,2026-12-26,BUF,NJD,Buffalo Sabres,New Jersey Devils,5,1,27,26,REG
+2026020604,2026-12-26,MTL,TOR,Montréal Canadiens,Toronto Maple Leafs,3,2,28,32,OT
+2026020605,2026-12-26,WSH,CBJ,Washington Capitals,Columbus Blue Jackets,6,4,33,28,REG
+2026020606,2026-12-26,CAR,PIT,Carolina Hurricanes,Pittsburgh Penguins,8,2,30,17,REG
+2026020607,2026-12-26,NSH,DET,Nashville Predators,Detroit Red Wings,3,1,39,18,REG
+2026020608,2026-12-26,MIN,WPG,Minnesota Wild,Winnipeg Jets,2,3,32,29,REG
+2026020609,2026-12-26,CGY,VAN,Calgary Flames,Vancouver Canucks,2,1,26,24,REG
+2026020610,2026-12-26,LAK,UTA,Los Angeles Kings,Utah Mammoth,4,0,29,31,REG
+2026020611,2026-12-26,SJS,VGK,San Jose Sharks,Vegas Golden Knights,4,3,23,28,SO
+2026020612,2026-12-27,CHI,PHI,Chicago Blackhawks,Philadelphia Flyers,3,1,28,21,REG
+2026020613,2026-12-27,CBJ,EDM,Columbus Blue Jackets,Edmonton Oilers,3,4,29,29,OT
+2026020614,2026-12-27,STL,NYR,St. Louis Blues,New York Rangers,2,4,29,19,REG
+2026020615,2026-12-27,MTL,DAL,Montréal Canadiens,Dallas Stars,3,2,31,18,OT
+2026020616,2026-12-27,NJD,BOS,New Jersey Devils,Boston Bruins,1,4,34,16,REG
+2026020617,2026-12-27,NYI,OTT,New York Islanders,Ottawa Senators,2,1,28,31,REG
+2026020618,2026-12-27,ANA,COL,Anaheim Ducks,Colorado Avalanche,4,3,25,38,REG
+2026020619,2026-12-28,MIN,VGK,Minnesota Wild,Vegas Golden Knights,4,3,28,20,OT
+2026020620,2026-12-28,BUF,DET,Buffalo Sabres,Detroit Red Wings,2,6,29,25,REG
+2026020621,2026-12-28,FLA,NSH,Florida Panthers,Nashville Predators,3,2,44,32,OT
+2026020622,2026-12-28,WSH,EDM,Washington Capitals,Edmonton Oilers,4,2,31,24,REG
+2026020623,2026-12-28,CAR,TBL,Carolina Hurricanes,Tampa Bay Lightning,6,2,32,17,REG
+2026020624,2026-12-28,WPG,SJS,Winnipeg Jets,San Jose Sharks,0,5,29,19,REG
+2026020625,2026-12-28,VAN,LAK,Vancouver Canucks,Los Angeles Kings,2,3,18,27,REG
+2026020626,2026-12-29,MTL,CBJ,Montréal Canadiens,Columbus Blue Jackets,3,4,38,26,REG
+2026020627,2026-12-29,OTT,DAL,Ottawa Senators,Dallas Stars,5,2,26,28,REG
+2026020628,2026-12-29,TBL,NSH,Tampa Bay Lightning,Nashville Predators,4,5,29,36,SO
+2026020629,2026-12-29,NYR,DET,New York Rangers,Detroit Red Wings,5,4,26,26,REG
+2026020630,2026-12-29,PIT,CAR,Pittsburgh Penguins,Carolina Hurricanes,4,7,21,32,REG
+2026020631,2026-12-29,CHI,VGK,Chicago Blackhawks,Vegas Golden Knights,2,5,30,20,REG
+2026020632,2026-12-29,CGY,SJS,Calgary Flames,San Jose Sharks,5,1,25,21,REG
+2026020633,2026-12-29,COL,STL,Colorado Avalanche,St. Louis Blues,5,3,31,27,REG
+2026020634,2026-12-29,UTA,NJD,Utah Mammoth,New Jersey Devils,5,2,33,17,REG
+2026020635,2026-12-29,SEA,PHI,Seattle Kraken,Philadelphia Flyers,3,1,35,25,REG
+2026020636,2026-12-29,ANA,TOR,Anaheim Ducks,Toronto Maple Leafs,2,5,33,29,REG
+2026020637,2026-12-30,NYI,WSH,New York Islanders,Washington Capitals,2,4,20,39,REG
+2026020638,2026-12-30,FLA,BUF,Florida Panthers,Buffalo Sabres,4,3,37,34,SO
+2026020639,2026-12-30,BOS,EDM,Boston Bruins,Edmonton Oilers,1,4,28,28,REG
+2026020640,2026-12-30,VAN,SEA,Vancouver Canucks,Seattle Kraken,3,1,21,29,REG
+2026020641,2026-12-30,LAK,TOR,Los Angeles Kings,Toronto Maple Leafs,3,2,22,31,REG
