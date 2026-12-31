@@ -3,7 +3,7 @@ description: Every idea for better chances, how it does on days it never saw, an
 ---
 # Lab report
 
-`python engine/lab.py`, 2026-12-31T17:22. Gain is log loss x1000 against what the app uses now. An idea needs its whole 99.5% range above zero, then 10 more winning days, before it goes live. It is switched off by itself if it does worse once live.
+`python engine/lab.py`, 2026-12-31T22:34. Gain is log loss x1000 against what the app uses now. An idea needs its whole 99.5% range above zero, then 10 more winning days, before it goes live. It is switched off by itself if it does worse once live.
 
 ## NBA props: 22,789 checks, 2026-10-24 to 2026-12-30
 

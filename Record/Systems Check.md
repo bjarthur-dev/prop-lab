@@ -3,7 +3,7 @@ description: Daily automatic test of the whole system: bets, stats, prices, feed
 ---
 # Systems check
 
-`python engine/system_check.py`, 2026-12-31 17:26 ET. **18 of 18 passed.**
+`python engine/system_check.py`, 2026-12-31 17:34 ET. **18 of 18 passed.**
 
 | area | test | result | detail |
 |---|---|---|---|
@@ -16,7 +16,7 @@ description: Daily automatic test of the whole system: bets, stats, prices, feed
 | Prices | Prop board makes sense | pass | 1,213 props on the board, 1,103 with a fair chance, 0 impossible values |
 | Feeds | Prices and stats are fresh | pass | 8 of 8 up to date |
 | Feeds | Cloud jobs are passing | pass | 100 jobs reporting, 0 failing |
-| Database | Nothing left out | pass | 4,412 files, 0 not stored |
+| Database | Nothing left out | pass | 4,419 files, 0 not stored |
 | Database | Row counts match the originals | pass | All counts match and the file is healthy |
 | Models | Promo rules calculator passes its own tests | pass | promo_check selftest: all rules OK |
 | Models | Fair chances come true | pass | 8,804 NBA props checks, 14,815 Bitcoin checks, 0 ranges clearly off |
