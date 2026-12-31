@@ -110,3 +110,11 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - `engine/app_card.py` writes today's card to `data/app/card.json` for the Home page.
 - If a task is deleted and made again, its id changes: update `RT` in run.js.
 - Screenshots are shrunk, read 4 at a time, matched to promos already saved, and shown as a short summary with Change. Bug fixed: from 12/30 23:50 to 12/31, promos from screenshots were not being saved, because the tick box was missing.
+
+## Bitcoin areas and the Crypto.com feed (12/31)
+
+- Areas: Trade, My trades, Chart, Promos, Proof and rules. Bitcoin has its own button in the phone bar.
+- Phone with the laptop off: the page calls the user's Crypto.com connector (`get_index_price` BTCUSD-INDEX every 5 seconds, `get_ticker` once a minute, `get_candlestick` 1m, 5m, 1h, 4h). The index sits closest to DraftKings' number. When the laptop app is sending `feed/btc`, that wins. Candle answers have a sentence before the JSON, and hold 50 candles, so the week window of our model uses 4-hour candles.
+- Not on the phone alone: Kalshi and Polymarket prices, one-second candles from before the page was opened, second-by-second live scores.
+- A Bitcoin bet carries `bt` = {side, k: target, c: price paid in cents, t: closing time}. Screenshots fill it in (`btc` in the reader's answer). Past the close, a trade settles by itself only if the laptop saw the official average. From a one-minute candle it only suggests the result.
+- A screenshot of a Bitcoin market that isn't a placed trade comes back in `quotes` and fills in the Trade page.
