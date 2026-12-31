@@ -709,5 +709,18 @@
   "tier": "paid",
   "nflx": 2254,
   "credits_remaining": "6785"
+ },
+ "odds_all": {
+  "last_ok": "2026-12-30T23:44:52-05:00",
+  "tag": "all",
+  "tier": "paid",
+  "all": {
+   "nba": 8,
+   "nfl": 1,
+   "nhl": 8,
+   "ncaab": 1,
+   "ncaaf": 4
+  },
+  "credits_remaining": "6681"
  }
 }
