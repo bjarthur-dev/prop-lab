@@ -102,9 +102,42 @@ def college(sp, lg, out, season, cap=1400):
     with ThreadPoolExecutor(4) as ex:
         for o, g in ex.map(one, todo): rows += o; gs += [g] if g else []
     save(f, rows, ["gid", "pid"]); save(fg, gs, ["gid"])
-for j in (sys.argv[1:] or ["nhl", "college"]):
+def nba(a="2026-10-20"):   # full shooting lines and starters; the free box score feed leaves them out
+    f, fg = "engine/data/nba_box/logs_2026-27.csv", "engine/data/nba_box/games_2026-27.csv"; seen = have(fg); b = pd.Timestamp.now(tz="America/New_York").tz_localize(None).normalize(); lg = "basketball/nba"
+    if seen: a = str(pd.Timestamp(pd.read_csv(fg, usecols=["date"]).date.max()) - pd.Timedelta("3D"))[:10]
+    ids = {}
+    for d in pd.date_range(a, b):
+        for e in get(f"{E}{lg}/scoreboard?dates={d:%Y%m%d}").get("events", []):
+            if e["status"]["type"].get("completed") and str(e["id"]) not in seen and e.get("season", {}).get("type") in (2, None): ids[str(e["id"])] = f"{d:%Y-%m-%d}"
+    print("nba", len(ids), "games to get"); rows, gs = [], []
+    def one(i):
+        x = get(f"{E}{lg}/summary?event={i}"); C = x.get("header", {}).get("competitions", [{}])[0].get("competitors", []); o = []
+        if len(C) != 2 or not x.get("boxscore", {}).get("players"): return [], None
+        H = next(c for c in C if c["homeAway"] == "home"); A = next(c for c in C if c["homeAway"] == "away"); side = {str(H["team"]["id"]): (H, A, 1), str(A["team"]["id"]): (A, H, 0)}
+        for t in x["boxscore"]["players"]:
+            c, op, hm = side[str(t["team"]["id"])]
+            for z in t["statistics"]:
+                for p in z["athletes"]:
+                    if not p.get("stats"): continue
+                    v = dict(zip(z["keys"], p["stats"])); s2 = lambda k: str(v.get(k, "0-0")).split("-")
+                    if fl(v.get("minutes")) <= 0: continue
+                    q, t3, ft = s2("fieldGoalsMade-fieldGoalsAttempted"), s2("threePointFieldGoalsMade-threePointFieldGoalsAttempted"), s2("freeThrowsMade-freeThrowsAttempted")
+                    o.append(dict(gid=i, date=ids[i], pid=p["athlete"]["id"], name=p["athlete"]["displayName"], pos=p["athlete"].get("position", {}).get("abbreviation", ""), team=c["team"]["abbreviation"], opp=op["team"]["abbreviation"], home=hm, start=int(bool(p.get("starter"))), min=fl(v["minutes"]), pts=fl(v["points"]), reb=fl(v["rebounds"]), ast=fl(v["assists"]), stl=fl(v["steals"]), blk=fl(v["blocks"]), tov=fl(v["turnovers"]), pf=fl(v["fouls"]), oreb=fl(v["offensiveRebounds"]), fgm=fl(q[0]), fga=fl(q[-1]), fg3m=fl(t3[0]), fg3a=fl(t3[-1]), ftm=fl(ft[0]), fta=fl(ft[-1]), pm=float(str(v.get("plusMinus") or 0).replace("+", "") or 0)))
+        ln = lambda c: [fl(z.get("displayValue")) for z in c.get("linescores", [])]
+        return o, dict(gid=i, date=ids[i], home=H["team"]["abbreviation"], away=A["team"]["abbreviation"], hs=fl(H["score"]), as_=fl(A["score"]), hq=" ".join(f"{z:.0f}" for z in ln(H)), aq=" ".join(f"{z:.0f}" for z in ln(A)))
+    with ThreadPoolExecutor(4) as ex:
+        for o, g in ex.map(one, ids): rows += o; gs += [g] if g else []
+    save(f, rows, ["gid", "pid"]); save(fg, gs, ["gid"])
+def inj():   # ESPN's league injury lists
+    os.makedirs("data/injuries/espn", exist_ok=True)
+    for sp, lg in (("nba", "basketball/nba"), ("nfl", "football/nfl"), ("nhl", "hockey/nhl"), ("ncaaf", "football/college-football"), ("ncaab", "basketball/mens-college-basketball")):
+        o = [dict(team=t.get("displayName", ""), player=i["athlete"]["displayName"], pos=i["athlete"].get("position", {}).get("abbreviation", ""), status=i.get("status", ""), detail=" ".join(str((i.get("details") or {}).get(k) or "") for k in ("type", "detail")).strip(), back=(i.get("details") or {}).get("returnDate", ""), note=(i.get("shortComment") or "")[:160], at=i.get("date", "")[:10]) for t in get(f"{E}{lg}/injuries").get("injuries", []) for i in t.get("injuries", []) if i.get("athlete")]
+        print("injuries", sp, len(o)); json.dump(dict(at=int(time.time()), rows=o), open(f"data/injuries/espn/{sp}.json", "w"), separators=(",", ":"))
+for j in (sys.argv[1:] or ["nba", "nhl", "college", "inj"]):
     try:
         if j == "nhl": nhl()
+        elif j == "nba": nba()
+        elif j == "inj": inj()
         elif j == "nhl_last": nhl("2025-26", "2025-10-07", "2026-04-19")
         elif j == "college": college("ncaaf", "football/college-football", "cfb", "2026"); college("ncaab", "basketball/mens-college-basketball", "cbb", "2026-27")
     except Exception as e: print("::warning::", j, repr(e)[:300]); import traceback; traceback.print_exc()
