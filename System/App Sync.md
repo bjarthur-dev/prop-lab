@@ -75,3 +75,9 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Bitcoin: `best()` = market price (Kalshi at that close, else Polymarket's 4-hour market slid to the target, else DraftKings' typed price) moved 20 to 40% toward our model (`data/predictions/btc_trust.json`, `mix` by time left). It only buys sides costing 45 to 85%, needs 5%+, half Kelly (a quarter under 4.5 hours left), max 10% of bankroll or $25.
 - Evidence: `Record/Bitcoin Long Timeline Study.md` (38,741 real prices, 270 days). Refresh: predictions.yml job `deep` with args `poly kalshi` (about 35 minutes), then `engine/study_btc_long.py` and `engine/btc_past.py`.
 - `dkq/<id>`: DraftKings prices the user typed, with our numbers, graded after the close (`y` 1 = closed above). Read these before saying anything about beating DraftKings: at 50+ graded, retest the mix on them.
+
+## Database page (12/31)
+
+- Sources: `DraftKings/desk/data.html` + `data.js`. Data: `data/app/lib.json` (checks, counts, training) and `lib_bets.json` every morning; `lib_props.json` and `lib_notes.json` on Mondays. Built by `engine/app_library.py`. The laptop app pulls newer copies from GitHub; the phone shows the copy from the last app update.
+- Views: Search everything, Bets, Past props, Notes, System check.
+- `data/app/app_export.json` is a copy of the app's own tracked picks, promos, grades and bets (no wallets). It is only as new as the last time a Claude session exported it.
