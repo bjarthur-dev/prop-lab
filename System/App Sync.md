@@ -172,3 +172,4 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Slips use only prices within 45 minutes of the newest pull; older ones show as "Wait for game day". Legs need 4+ books on the exact line and at worst 3.5% under fair, unless fewer than 12 qualify.
 - Headings: Best overall = highest growth. Hits more, Pays more, Different players = the best slip of that kind. Bonus bets also get Safest or Lock it in (bet the other side of the second leg after the first wins, at most 60% of Sportsbook cash).
 - Grade = average price against fair per leg: A +0.5% or better, B+ to -1%, B to -2%, C to -3.5%, D worse (skipped). A also needs a checked injury report.
+- Place now or wait: `timing()` in index.html (Record/Timing Study.md). A waiting promo shows its final look (an hour before the last game it could still use). While the app is open it pulls prices once at that time, unless the box is unticked. Grades: A+ is +1.5% a leg or better.
