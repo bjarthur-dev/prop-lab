@@ -136,3 +136,12 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Run button: a run counts as finished when newer numbers reach the app, not when the task list says so. (The list marks a run done as soon as its first step pauses, and the page often couldn't read it at all, so it said "Running" for 45 minutes.) Nothing new after 9 minutes is shown as a problem.
 - Phone Bitcoin price: every 2 seconds, slowing by itself if Crypto.com asks.
 - `phone.yml` takes `minutes`: scores repeat every 2 to 6 minutes depending on requests left, Kalshi every minute.
+
+## Pick log (12/31)
+
+- `engine/pick_log.py` runs after every price pull. `data/picks/<sport>_<game date>.csv.gz` has one row per player and stat: first look (o_), highest rating (h_), closing look (c_), result, and `path` with every look. Rebuilt back to 10/24 from the raw odds. Same math as `app_board.py` (909 of 909 matched on 12/31).
+- App files: `data/app/picks.json` (whole history), `picks_doc.json` (last 3 days with paths, goes to `feed/picks`), `track_doc.json` (tracked and placed legs with every book at first look, when added, and at the close, goes to `feed/track`). `feed_wait.py` sends both along with new prices.
+- The side shown is the one rated higher at the FIRST look, so results by first rating aren't flattered. If the other side later reached 50 it gets its own row.
+- Tracked picks save `sn` (price, chance, value, rating, every book at that moment). Closing numbers come from the cloud log, even if the app was closed.
+- `engine/study_picks.py` every morning: `Record/Pick Log Report.md` and `data/app/pick_study.json`. The database has a `picks` table.
+- `keeper.yml` also starts results, stats and database in the morning if GitHub's own timers haven't.
