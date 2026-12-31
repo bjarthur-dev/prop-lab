@@ -11,7 +11,17 @@ def get(u):
         except Exception as e: err = e; time.sleep(1.5 * (i + 1))
     print("gave up", u, err); return None
 def clock(s): m = s.split(":"); return float(m[0]) * 60 + float(m[1]) if len(m) == 2 else float(m[0] or 0)
+def fixture():
+    # small real samples so the app's parser can be tested offline
+    o = {}
+    for sp, day in (("basketball/nba", ""), ("football/nfl", "?dates=20261227"), ("football/nfl", ""), ("football/college-football", "")):
+        R = f"https://site.api.espn.com/apis/site/v2/sports/{sp}"; b = get(f"{R}/scoreboard{day}"); ids = [e["id"] for e in b["events"] if e["status"]["type"]["state"] != "pre"]
+        ev = [dict(id=e["id"], date=e["date"], status=e["status"], competitions=[dict(competitors=[dict(homeAway=c["homeAway"], score=c.get("score"), team={k: c["team"].get(k) for k in ("displayName", "abbreviation")}) for c in e["competitions"][0]["competitors"]], situation=e["competitions"][0].get("situation"))]) for e in b["events"]]
+        o[sp + day] = dict(events=ev, size=len(json.dumps(b)))
+        if ids and "college" not in sp: x = get(f"{R}/summary?event={ids[0]}"); o[sp + day]["summary"] = dict(boxscore=dict(players=x["boxscore"].get("players")), wp=(x.get("winprobability") or [])[-2:]); o[sp + day]["sumsize"] = len(json.dumps(x))
+    json.dump(o, open("data/live_bt/fixture.json", "w")); print({k: (v["size"], v.get("sumsize")) for k, v in o.items()})
 def main():
+    if sys.argv[1] == "fixture": return fixture()
     a, b = (dt.date.fromisoformat(x) for x in sys.argv[1:3]); ev = []; P = []; G = []; probe = []
     while a <= b:
         d = get(f"{B}/scoreboard?dates={a:%Y%m%d}") or {}
