@@ -11,6 +11,7 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - Cashing out cancels a boost and forfeits promo rewards (bet-and-get tokens, Climb the Threes, King of the Court).
 
 ## DK profit boosts
+- Token goes on before placing. Cash or DK Dollars only (**DK Dollars do work with boosts and No Sweat**). Cash out = token gone; whole bet voided = token returned.
 - **SGP** = all legs one game. **SGPx** = 2+ games AND at least one same-game pair. Three singles from three games is a *regular parlay* and does NOT take an SGP(x) boost (12/19, again on the 12/22 auto-card).
 - Respect min legs, min total odds (+100 / +200 / +400) and max stake.
 - **NFL rush attempts can't go in an SGP/SGPx** (12/19).
@@ -48,12 +49,21 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - The qualifier is a separate bet: usually $10 minimum, **no boost allowed on it**, its own leg/odds rules, sometimes must settle by a deadline. The reward token arrives when the qualifier is placed (12/20).
 - Price the package (forced -EV qualifier + token) jointly; skip it when the package's log-growth is negative.
 
-## King of the Court
-- NBA single player prop or same-player parlay, every leg -200 or longer, $5 minimum. The bet does not need to win; the share pays if that player leads the night in P+R+A. 12/29 = ID GNXPR4, pre-game props only, one token, ties split the pool. Shares are split by how many bettors picked the winner (popular winners pay ~$30-90, unpopular ones hundreds).
+## King contests (prize pools; checked 12/31 against DraftKings Network, DK Support posts and trackers)
+**King of the Court (NBA)**
+- Usually every Tuesday of the regular season (none on 12/8). Opt in, one token per contest day. $5 minimum; betting more doesn't raise the share. Cash or DK Dollars, no bonus bets, no boost with it.
+- Pregame single player prop or same-player parlay, every leg -200 or longer. Headers on our 12/29 terms: Points, Threes, Rebounds, Assists, Combos, Defense, Game Leaders.
+- The player must lead everyone that day in points + rebounds + assists. **The bet can lose and still pay.** Pool $1M (opener $5M; $2M late last season), split evenly among his backers.
+- **Tie rule since 12/1/2026:** the pool is split between the tied players first, then among each one's backers.
+- Paid as one bonus bet, next day in practice, terms say up to 72 business hours. Lasts 7 days. Cashed out or voided bets don't count.
+- **How to pick** (Record/King of the Court Study.md): chance to lead x (pool / backers). The favorite pays least: about $12 a night in bonus bets over 209 nights, against $19 to $21 for the next best names. It's worth a $5 bet every time it runs.
 
-- 12/29 terms (ID GNXPR4): opt in, one token, pre-game only, headers Points / Threes / Rebounds / Assists / Combos / Defense / Game Leaders, $5 min, share of $1M in bonus bets; ties split the pool.
+**King of the End Zone (NFL):** single on First TD, Anytime TD or 2+ TDs, $5 minimum, pregame. Player must score the day's or game's longest touchdown; passers don't count, defenses can. $2M to $5M. None in weeks 9-15; it ran on Wild Card and Divisional Saturdays last January, so look for it.
+**King of the Crease (NHL):** goalie with the most saves. $250K to $500K. One week's terms said $10 minimum singles. Ties share the pool.
+**Ice Breaker (NHL):** First Goalscorer single, $5 minimum. Either the first goal of one game or the quickest goal of the 7 PM slate. $250K to $500K.
 
 ## Pick6
+- **Voids (official rules, 12/31):** a result exactly on the line is void, and so is a player who never plays (NFL: at least one snap). The slip drops to the smaller size and pays that base payout. All but one pick void = entry refunded (that is why #731 came back). **Pardon:** a MORE pick is void if the player leaves in the first half and never returns (NFL not kickers or defenders, NBA, WNBA). LESS gets no pardon.
 - Entries need 2+ teams, one prop per player, at most one promo pick. **Promo picks = everything on the Promos tab**: tag icon = discounted line (e.g. Stroud 215.5 -> 197.5, MORE only), lightning icon = 1.3x multiplier pick (both sides). One per entry.
 - Contest Fill Rate screen = how much room is left per pick level (Standard vs Promo contests). Does not change payouts or odds; ignore unless a contest nears 100% before kickoff.
 - 3-pick promo entries capped at $10 total (12/18).

@@ -97,3 +97,8 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 
 - Boosts, quick slip (12/31): Min odds (total, before the boost) and Min odds, each leg sit on the main screen, not under More rules. Screenshots fill both in. The skip price is never below the promo's minimum.
 - iPhone: there is no App Store app. The user opens the app's link in Safari and uses Add to Home Screen.
+
+## King contests and Rules to know (12/31)
+
+- Source: `DraftKings/desk/kings.js`. Numbers: `data/koc.json` from `python engine/study_koc.py` (rerun when new payouts are added to `data/promos/koc_payouts.csv`; DK Support posts them the morning after each Tuesday). `td` = touchdown lengths by position 2023-2026; `tb` = End Zone crowd fit on 8 contests.
+- `KNOW` holds the rules shown under every promo. When a Details screen says something new, change it there and in [[Promo Rules]].
