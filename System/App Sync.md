@@ -150,3 +150,7 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 
 - Props, Pick history, View: Best range. `rgRun()` in `DraftKings/desk/picks.js` tries every start for the width picked (or "and up"), for rating, fair chance, value, odds, other books or hours before the game. Two checks: the best band on half the weeks scored on the other half, and shuffled results around our own fair chances. Passing needs luck at 5% or less and both halves above average. `engine/study_ranges.py` does the same in the vault on Mondays (`Record/Best Range Study.md`).
 - 12/31 result: no rating, chance, value or odds band passed for return. Don't build a rule on one.
+
+## Bitcoin promo screenshots (12/31)
+- Bitcoin > Promos has "Add promo screenshots" (same reader and review sheet as everywhere else), "Add by hand", and the saved Bitcoin promos with Use, Edit, Delete. The Trade area has the same button.
+- `pget` has `tot` (['1'] = the amount adds up across trades; [] = one single trade), `got` (progress on the screenshot) and `gotAt`. Progress = `got` + cash Bitcoin trades saved after `gotAt` and before `exp`. Saving a trade does not close a `tot` promo.

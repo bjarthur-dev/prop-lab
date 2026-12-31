@@ -81,3 +81,8 @@ Run `python engine/promo_check.py slips.json` on every promo slate before sendin
 - **40% Crypto Profit Boost (8W2Q5O, 12/30):** one crypto single, max $25, no combos, ends 11:59 PM ET. Whether Predictions Dollars work with it is not known.
 - **Predictions Dollars** (draftkings.com/predictions-terms, earlier promo): single-use, can't be withdrawn, expire in a year, but the full payout of a trade made with them goes to cash. Worth about 95c per $1.
 - 12 Days of Crypto Sweepstakes (5X6JWE, 12/21/2026 9 AM to 1/1/2027 11:59 PM ET): $5+ crypto trade per day = one entry, max 12; no purchase necessary, see Official Rules.
+
+## Crypto Spend and Get (Predictions, seen 12/31, ID W5J7JJ)
+- Opt in, spend at least $50 in crypto trades by 11:59 PM ET, get $5 in Predictions Dollars. The bar reads "$0 / $50 TRADED", so it adds up across trades.
+- Best use: about $10 at a time on sides priced 88 to 95% where the two prices add to 104 or less, on different closing times. Costs about $1.25 on average for about $4.75 of value.
+- Not stated on the screenshot: whether Predictions Dollars, boosted trades or selling early count. Check the bar after the first trade.
