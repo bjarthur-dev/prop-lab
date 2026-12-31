@@ -1,0 +1,26 @@
+# Fresh scores or Bitcoin market prices for the phone. Started by the app's Run button (through the refresh task) or by hand. Official or licensed feeds only.
+name: phone
+on:
+  workflow_dispatch:
+    inputs:
+      what: { description: "scores | btc | both", required: false, default: "scores" }
+      loops: { description: "how many times, 5 minutes apart (1 to 18)", required: false, default: "1" }
+      args: { description: "extra arguments", required: false, default: "" }
+permissions: { contents: write }
+concurrency: { group: phone, cancel-in-progress: true }
+jobs:
+  phone:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env: { SPORTS_API_KEY_1: "${{ secrets.SPORTS_API_KEY_1 }}", SPORTS_API_KEY_2: "${{ secrets.SPORTS_API_KEY_2 }}", COMMIT_MSG: "bot: phone feed", WHAT: "${{ inputs.what }}", LOOPS: "${{ inputs.loops }}", ARGS: "${{ inputs.args }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull
+        run: |
+          n=$LOOPS; [[ "$n" =~ ^[0-9]+$ ]] || n=1; [ "$n" -gt 18 ] && n=18
+          for ((i=1;i<=n;i++)); do
+            [ "$WHAT" = btc ] || python3 engine/cloud/app_live.py scores $ARGS
+            [ "$WHAT" = scores ] || python3 engine/cloud/app_live.py btc
+            .github/scripts/commit.sh data/app || true
+            [ "$i" -lt "$n" ] && sleep 270 && git pull -q --rebase origin main || true
+          done
