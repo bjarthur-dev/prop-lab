@@ -1,0 +1,13 @@
+events [('2026-12-31T02:30:00Z', 'KXBTC15M-26DEC302130'), ('2026-12-31T03:00:00Z', 'KXBTCD-26DEC3022')]
+KXBTC15M-26DEC302130 159276 {"live_data":{"default_range":"15min","details":{"candlesticks":{"1M":[{"open_ts_ms":1798680420000,"open":51477.15416666666,"high":51477.15416666666,"low":51471.02016666666,"close":51471.02016666666},{"open_ts_ms":1798680480000,"open":51470.000166666665,"high":51470.000166666665,"low":51424.97333333332,"close":51424.97333333332},{"open_ts_ms":1798680540000,"open":51423.912999999986,"high":51423.912999999986,"low":51401.1848333333,"close":51406.13599999999},{"open_ts_ms":1798680600000,"open":5140
+KXBTCD-26DEC3022 478246 {"live_data":{"default_range":"1h","details":{"candlesticks":{"15M":[{"open_ts_ms":1798673273000,"open":49765.23383333333,"high":49967.923833333334,"low":49723.84683333337,"close":49737.47633333338},{"open_ts_ms":1798674173000,"open":49735.48250000005,"high":49988.96233333335,"low":49708.75300000004,"close":49961.49283333335},{"open_ts_ms":1798675073000,"open":49960.61733333336,"high":50024.871333333365,"low":49925.842166666676,"close":49967.7911666667},{"open_ts_ms":1798675973000,"open":49966.9
+150 polls, one poll takes 0.28s; official newest point is 24.6s old
+coinbase               vs official 60s average: bias +1.00, typical gap 0.90, worst 2.40; after re-zeroing on a 30s old official value: typical 0.97, worst 1.96
+kraken                 vs official 60s average: bias +4.14, typical gap 4.24, worst 5.89; after re-zeroing on a 30s old official value: typical 1.14, worst 3.99
+bitstamp               vs official 60s average: bias +6.23, typical gap 6.39, worst 7.63; after re-zeroing on a 30s old official value: typical 0.98, worst 3.18
+gemini                 vs official 60s average: bias -9.65, typical gap 9.32, worst 12.74; after re-zeroing on a 30s old official value: typical 2.88, worst 4.40
+cryptocom              vs official 60s average: bias +13.35, typical gap 13.40, worst 14.43; after re-zeroing on a 30s old official value: typical 0.88, worst 1.36
+median of all          vs official 60s average: bias +3.99, typical gap 4.03, worst 5.13; after re-zeroing on a 30s old official value: typical 0.66, worst 2.22
+mean of all            vs official 60s average: bias +3.01, typical gap 3.06, worst 4.03; after re-zeroing on a 30s old official value: typical 0.79, worst 1.62
+median no crypto.com   vs official 60s average: bias +2.09, typical gap 2.07, worst 3.13; after re-zeroing on a 30s old official value: typical 0.31, worst 2.03
+range of official average during test 50932.87883333334 50944.814000000006
