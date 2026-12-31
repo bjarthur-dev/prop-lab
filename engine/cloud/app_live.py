@@ -134,6 +134,10 @@ def scores(day, every):
     J = dict(at=int(time.time() * 1000), src="cloud", g=G, p=P, o={}, bad=bad); json.dump(J, open("data/app/live.json", "w"), separators=(",", ":"))
     json.dump(dict(at=J["at"], json=json.dumps(J, separators=(",", ":"))), open("data/app/live_doc.json", "w"))
     print(len(G), "games", len(P), "players; requests left", STATE["rem"])
+    # when to look again: nothing on = stop (0). Otherwise as often as today's requests allow, 2 to 6 minutes
+    now = time.time() * 1000; mine = [g for g in G if gk(f"{g['an']}@{g['hn']}") in need or (g.get("use") and team_hit(g, words)) or team_hit(g, words)]; on = [g for g in mine if g["st"] == "in" or (g["st"] == "pre" and g["t"] - now < 30 * 6e4)]
+    lim = [v for v in STATE["rem"].values() if v is not None]; room = max(0, min(lim) - RESERVE) if lim else 999; per = max(2, 1 + len([g for g in on if g["s"] != "nhl"])) ; nap = min(360, max(120, 150 * 60 / max(1, room / per)))
+    open("/tmp/nap", "w").write(str(int(nap) if on and room > per else 0)); print("open-bet games:", [f"{g['a']}@{g['h']} {g['st']}" for g in mine], "next look in", int(nap) if on else 0)
 
 def btc():
     K = "https://api.elections.kalshi.com/trade-api/v2/markets?status=open&limit=1000&series_ticker="; n = int(time.time()); out = []; PX = []
@@ -164,7 +168,7 @@ def btc():
         x = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=7); x = x.replace(hour=8, minute=0) + dt.timedelta(days=x.hour >= 8)
         J["iv"] = F(get(f"https://www.deribit.com/api/v2/public/ticker?instrument_name=BTC-{x.day}{x:%b}{x:%y}-{round(J['px'] / 1000) * 1000}-C".upper().replace("HTTPS://WWW.DERIBIT.COM/API/V2/PUBLIC/TICKER?INSTRUMENT_NAME=", "https://www.deribit.com/api/v2/public/ticker?instrument_name="))["result"]["mark_iv"]) / 100 or None
     except Exception as e: print("deribit", repr(e)[:120])
-    json.dump(dict(at=J["at"], json=json.dumps(J, separators=(",", ":"))), open("data/app/btck_doc.json", "w")); print(J["px"], len(out), "Kalshi prices", J["p4"], J["iv"])
+    json.dump(dict(at=J["at"], json=json.dumps(J, separators=(",", ":"))), open("data/app/btck_doc.json", "w")); open("/tmp/nap", "w").write("60"); print(J["px"], len(out), "Kalshi prices", J["p4"], J["iv"])
 
 if __name__ == "__main__":
     A = sys.argv[1:]

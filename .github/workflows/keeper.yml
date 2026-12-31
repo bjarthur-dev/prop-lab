@@ -1,0 +1,19 @@
+# Keeps prices fresh all day. GitHub drops or delays most timers, so there are many starts and each one runs for hours; extra starts just wait in line or stop.
+name: keeper
+on:
+  schedule: [ { cron: "7,37 12-23 * * *" }, { cron: "7,37 0-4 * * *" } ]
+  workflow_dispatch:
+    inputs: { minutes: { description: "how long to run", required: false, default: "330" } }
+permissions: { contents: write }
+concurrency: { group: keeper, cancel-in-progress: false }
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env: { ODDS_API_KEY: "${{ secrets.ODDS_API_KEY || secrets.ODDS_API_KEY_1 }}", ODDS_API_KEY_1: "${{ secrets.ODDS_API_KEY_1 }}", ODDS_API_KEY_2: "${{ secrets.ODDS_API_KEY_2 }}", ODDS_TIER: "${{ vars.ODDS_TIER || 'free' }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pandas==2.2.3
+      - run: python -u engine/cloud/keeper.py "${{ inputs.minutes || '330' }}"

@@ -3,8 +3,7 @@
 name: odds
 on:
   schedule:
-    - cron: "37 14 * * *"          # 10:37 EDT open
-    - cron: "37 17 * * *"          # 13:37 EDT board
+    # open and board pulls moved to keeper.yml on 12/31: these timers ran up to 6 hours late
     - cron: "2-59/15 16-23,0-3 * * *"  # close dispatcher, 12:00-23:59 EDT (GitHub often runs it ~hourly; the script looks 75 min ahead)
   workflow_dispatch:
     inputs:
@@ -41,7 +40,7 @@ jobs:
           TAG="${{ inputs.tag }}"
           if [ -z "$TAG" ]; then case "${{ github.event.schedule }}" in "37 14 * * *") TAG=open;; "37 17 * * *") TAG=board;; *) TAG=close;; esac; fi
           python engine/cloud/odds_snapshot.py "$TAG"
-          python engine/app_record.py; python engine/app_board.py || echo "app board failed (odds are still saved)"
+          python engine/app_record.py; python engine/app_board.py && python engine/app_feed.py || echo "app board failed (odds are still saved)"
       - name: Commit
         if: ${{ env.ODDS_API_KEY != '' && inputs.tag != 'check' }}
         env: { COMMIT_MSG: "bot: odds snapshot" }
