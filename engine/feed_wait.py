@@ -4,11 +4,12 @@
 A file is reported once."""
 import json, os, subprocess, sys, time
 F = dict(scores=("feed/live", "data/app/live_doc.json", "at"), btc=("feed/btck", "data/app/btck_doc.json", "at"), board=("feed/board", "data/app/board_doc.json", "built")); S = ".git/feed_state.json"
+WITH = dict(board=("track", "picks")); F |= dict(track=("feed/track", "data/app/track_doc.json", "at"), picks=("feed/picks", "data/app/picks_doc.json", "at"))   # these travel with new prices
 def stamp(p, k):
     try: return json.load(open(p))[k]
     except Exception: return 0
 if sys.argv[1] == "start":
-    json.dump(dict(t=time.time(), seen={k: stamp(F[k][1], F[k][2]) for k in sys.argv[2].split(",")}), open(S, "w")); print("ready"); raise SystemExit
+    json.dump(dict(t=time.time(), seen={**{k: stamp(F[k][1], F[k][2]) for k in sys.argv[2].split(",")}, **{x: 0 for k in sys.argv[2].split(",") for x in WITH.get(k, ())}}), open(S, "w")); print("ready"); raise SystemExit
 st = json.load(open(S)); end = time.time() + float(sys.argv[2]); last = 0
 while True:
     subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], capture_output=True); new = [k for k in st["seen"] if stamp(F[k][1], F[k][2]) > st["seen"][k]]

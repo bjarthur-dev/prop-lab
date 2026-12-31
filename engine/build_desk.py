@@ -15,6 +15,7 @@ SJ = open("DraftKings/desk/stats.js").read(); FC = json.load(open("data/factors.
 D = D.replace("/*STATS_JS*/", SJ.replace("/*FACTORS*/{}", json.dumps(FC, separators=(",", ":")))).replace("<!--STATS-->", open("DraftKings/desk/stats.html").read())
 assert D.count("<!--DATA-->") == 1 and D.count("/*DATA_JS*/") == 1; D = D.replace("<!--DATA-->", open("DraftKings/desk/data.html").read()).replace("/*DATA_JS*/", open("DraftKings/desk/data.js").read())   # Database page
 KJ = open("DraftKings/desk/kings.js").read(); assert KJ.count("/*KOC*/{}") == 1 and D.count("/*KINGS_JS*/") == 1; D = D.replace("/*KINGS_JS*/", KJ.replace("/*KOC*/{}", json.dumps(json.load(open("data/koc.json")), separators=(",", ":"))))   # prize-pool contests and promo rules
+assert D.count("/*PICKS_JS*/") == 1; D = D.replace("/*PICKS_JS*/", open("DraftKings/desk/picks.js").read())   # every pick ever logged, and the price story
 assert D.count("/*LIMITS_JS*/") == 1; D = D.replace("/*LIMITS_JS*/", open("DraftKings/desk/limits.js").read())   # what a promo is limited to
 assert D.count("/*RUN_JS*/") == 1; D = D.replace("/*RUN_JS*/", open("DraftKings/desk/run.js").read())   # Run button, + button, status bar
 assert D.count("<!--TOOLS-->") == 1 and D.count("/*TOOLS_JS*/") == 1; D = D.replace("<!--TOOLS-->", open("DraftKings/desk/tools.html").read()).replace("/*TOOLS_JS*/", open("DraftKings/desk/tools.js").read())   # navigation, Find, display settings, Tools page

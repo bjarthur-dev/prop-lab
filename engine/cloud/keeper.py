@@ -24,17 +24,27 @@ def gap(now, st):   # minutes to leave between pregame pulls
     cost = max(20, st.get("cost", 60)); hours = max(.5, 23 - now.hour - now.minute / 60)
     if left < 400 or allow < cost: return 1e9
     return max(base, hours * 60 / (allow / cost))
+JOBS = [(490, "results.yml"), (555, "stats.yml"), (585, "database.yml")]   # minute of the day (ET) and the morning jobs GitHub's timers run late or skip
+def morning(m, now):
+    if not os.environ.get("GH_TOKEN"): return
+    for at, wf in JOBS:
+        if not at <= m < at + 240: continue
+        r = subprocess.run(["gh", "api", f"repos/{os.environ.get('GITHUB_REPOSITORY', 'bjarthur-dev/prop-lab')}/actions/workflows/{wf}/runs?per_page=5", "--jq", ".workflow_runs[]|[.created_at,.status,.conclusion]|@tsv"], capture_output=True, text=True).stdout
+        t0 = now.replace(hour=(at - 60) // 60, minute=(at - 60) % 60, second=0).timestamp(); A = [x.split("\t") for x in r.splitlines() if x]
+        if r and not any(dt.datetime.fromisoformat(a[0].replace("Z", "+00:00")).timestamp() > t0 for a in A): print("::notice::starting", wf, subprocess.run(["gh", "api", "-X", "POST", f"repos/{os.environ.get('GITHUB_REPOSITORY', 'bjarthur-dev/prop-lab')}/actions/workflows/{wf}/dispatches", "-f", "ref=main"], capture_output=True, text=True).stderr[:200], flush=True); return
 while time.time() < end:
     now = dt.datetime.now(ET); subprocess.run("git pull -q --rebase origin main", shell=True); st = load(P, {})
     if st.get("day") != now.date().isoformat(): st = dict(day=now.date().isoformat(), spent=0, pulls=0, cost=st.get("cost", 60))
     m = now.hour * 60 + now.minute; tag = None
+    try: morning(m, now)
+    except Exception as e: print('morning jobs', repr(e)[:200])
     if m >= 630 and not ok_today("open", now): tag = "open"
     elif m >= 810 and not ok_today("board", now) and not (m > 1080): tag = "board"
     elif 540 <= m < 1425 and games(now) and time.time() - last_pull() > 60 * gap(now, st): tag = "pregame"
     if tag:
         a = credits(); r = sh(f"python engine/cloud/odds_snapshot.py {tag}", WINDOW_MIN="720"); b = credits(); c = a - b if 0 <= a - b < 3000 else 0
         st.update(spent=st["spent"] + c, pulls=st["pulls"] + 1, last=f"{now:%H:%M}", tag=tag); st["cost"] = round(.5 * st["cost"] + .5 * c) if tag == "pregame" and c else st["cost"]
-        sh("python engine/app_record.py; python engine/app_board.py && python engine/app_feed.py"); st["next_gap_min"] = round(min(gap(now, st), 9999)); json.dump(st, open(P, "w"))
+        sh("python engine/app_record.py; python engine/app_board.py && python engine/app_feed.py; python engine/pick_log.py"); st["next_gap_min"] = round(min(gap(now, st), 9999)); json.dump(st, open(P, "w"))
         sh(".github/scripts/commit.sh data status", COMMIT_MSG=f"bot: prices ({tag})"); print(f"::notice::{now:%H:%M} {tag}: {c:.0f} credits, {b:.0f} left, exit {r}", flush=True)
         if r: time.sleep(600)
     if m >= 1430 or m < 480: break   # midnight to 8 AM: nothing to do

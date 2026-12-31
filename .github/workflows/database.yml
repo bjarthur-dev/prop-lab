@@ -24,7 +24,7 @@ jobs:
         if: env.FULL == '1'
         run: python -W ignore engine/train.py || echo "training comparison failed"
       - name: Build the database
-        run: python engine/db_build.py ${FULL:+--odds}
+        run: python engine/pick_log.py && python engine/study_picks.py || echo 'pick log failed'; python engine/db_build.py ${FULL:+--odds}
       - name: Test everything
         run: python engine/system_check.py
       - name: Files for the app
@@ -38,4 +38,4 @@ jobs:
       - name: Commit
         if: always()
         env: { COMMIT_MSG: "bot: database and system check" }
-        run: .github/scripts/commit.sh data/app data/pick6_mults engine/data/pick6_bands.json Record
+        run: .github/scripts/commit.sh data/picks data/app data/pick6_mults engine/data/pick6_bands.json Record

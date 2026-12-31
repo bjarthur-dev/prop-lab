@@ -69,6 +69,8 @@ def main():
             for g, l, o, u, y, l0 in v: R[(S["games"][g][0], norm(nm[int(i)]), "player_" + m)] = y
         d["sport"] = sp; d["actual"] = [R.get((r.date, norm(r.player), r.market)) for r in d.itertuples()]; P.append(d)
     p = pd.concat(P, ignore_index=True); p["over_hit"] = np.where(p.actual.isna() | (p.actual == p.line), np.nan, (p.actual > p.line).astype(float)); N["props"] = put(c, "props", p)
+    d, sr = many("data/picks/*.csv.gz")   # first and last look at every prop, with our fair chance, rating and all looks in between
+    if len(d): N["picks"] = put(c, "picks", d, sr)
     G = []
     for sp in ("nba", "nfl", "nhl", "ncaab", "ncaaf"):   # every game and box score line, past seasons too
         for old in ("", "_old"):
