@@ -22,11 +22,13 @@ jobs:
       TOKEN: ${{ github.token }}
       REPO: ${{ github.repository }}
     steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
       - uses: actions/cache@v4
-        with: { path: /tmp/py, key: py312-pandas223-v1 }
+        with: { path: /tmp/py, key: py312-pandas223-v2 }
       - name: Tools and files
         run: |
-          [ -d /tmp/py/pandas ] || python3 -m pip install -q --target /tmp/py pandas==2.2.3 &
+          [ -d /tmp/py/pandas ] || python3 -m pip install -q --only-binary=:all: --target /tmp/py pandas==2.2.3 &
           curl -sf -H "Authorization: Bearer $TOKEN" "https://api.github.com/repos/$REPO/contents/.github/scripts/lean.sh" -H "Accept: application/vnd.github.raw" -o /tmp/lean.sh
           bash /tmp/lean.sh prices; wait
       - name: Prices
