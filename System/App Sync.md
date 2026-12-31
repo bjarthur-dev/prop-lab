@@ -84,7 +84,7 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 
 ## Daily copy and phone refresh (12/31, user asked to automate)
 
-- PLANNED, waiting for the user to approve it: a scheduled task "Prop-Lab app copy and phone refresh" (8:41 AM, 3:41 PM, 6:41 PM ET). Until then a Claude session runs this by hand. It copies `bets`, `track`, `promos`, `grade`, `dkq` and `p6m` with `python engine/app_export.py name=FILE ...`. Wallets are never copied, because this repo is public.
+- The scheduled task "Prop-Lab app copy and phone refresh" (8:41 AM, 3:41 PM, 6:41 PM ET, approved 12/31) copies `bets`, `track`, `promos`, `grade`, `dkq` and `p6m` with `python engine/app_export.py name=FILE ...`. Wallets are never copied, because this repo is public.
 - `p6m/<day>_<HHMM>_x`: multipliers read from Pick6 board screenshots, or typed on the Pick6 tab (both sides). `database.yml` runs `pick6_mults.py fit` on them daily (NBA and NFL; promo cards skipped). The new cut points reach the app inside `lib.json`, no app update needed.
 - Phone refresh: the same task puts the newest DATA files on the app with publish_files, so the phone isn't stuck on old prices. Data files only. Never `index.html`, never `lw.js`, never `mode: replace`, never a change to who can see it.
 
@@ -102,3 +102,11 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 
 - Source: `DraftKings/desk/kings.js`. Numbers: `data/koc.json` from `python engine/study_koc.py` (rerun when new payouts are added to `data/promos/koc_payouts.csv`; DK Support posts them the morning after each Tuesday). `td` = touchdown lengths by position 2023-2026; `tb` = End Zone crowd fit on 8 contests.
 - `KNOW` holds the rules shown under every promo. When a Details screen says something new, change it there and in [[Promo Rules]].
+
+## Run button (12/31)
+
+- `DraftKings/desk/run.js`. The page declares the `mcp` capability for the connector "Claude Code Remote" (`fire_trigger`, `list_triggers`) and starts the user's own scheduled tasks, so it works from a phone with the computer off. Only the user's tap starts one. After a full run or last check it also starts one phone refresh.
+- The refresh task takes one message: RUN PRICES, RUN SCORES or RUN REFRESH. Scores for open bets land in `feed/check`; they are for looking, never for settling.
+- `engine/app_card.py` writes today's card to `data/app/card.json` for the Home page.
+- If a task is deleted and made again, its id changes: update `RT` in run.js.
+- Screenshots are shrunk, read 4 at a time, matched to promos already saved, and shown as a short summary with Change. Bug fixed: from 12/30 23:50 to 12/31, promos from screenshots were not being saved, because the tick box was missing.
