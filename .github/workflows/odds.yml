@@ -41,7 +41,7 @@ jobs:
           TAG="${{ inputs.tag }}"
           if [ -z "$TAG" ]; then case "${{ github.event.schedule }}" in "37 14 * * *") TAG=open;; "37 17 * * *") TAG=board;; *) TAG=close;; esac; fi
           python engine/cloud/odds_snapshot.py "$TAG"
-          python engine/app_board.py || echo "app board failed (odds are still saved)"
+          python engine/app_record.py; python engine/app_board.py || echo "app board failed (odds are still saved)"
       - name: Commit
         if: ${{ env.ODDS_API_KEY != '' && inputs.tag != 'check' }}
         env: { COMMIT_MSG: "bot: odds snapshot" }

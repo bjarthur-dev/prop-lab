@@ -9,12 +9,13 @@ App: https://claude.ai/artifact/FHCenPgC4MV2SYoB2JTLzw, slug `73a305a2-20c2-456b
 |---|---|
 | `bets/<id>` | title, section (sportsbook, pick6, predictions), legs[], stake, pays (total back), status (open, won, lost, void, cashed), ret (total back once settled), bonus, pAt / sAt (placed / settled, ms), odds, boost, p, ref, note, `repo` (row id in Record/bets.csv, or p3 for predictions.csv), `sync` |
 | `wallets/sportsbook`, `wallets/predictions` | bal, at (ms): the last balance the user confirmed. Pick6 shares sportsbook. |
-| `credits/<id>` | title, amount, note (bonus bets, Predictions Dollars) |
+| `promos/<id>` | type (see TYPES in `DraftKings/desk/index.html`), name, rules (boost, kinds, sports, legs, min, legMin, max, q, rAmt, amount, picks), exp (ms), status open or used. Bonus bets and Predictions Dollars live here too |
 
 Balance shown = bal, minus cash stakes placed after `at`, plus returns settled after `at`. Same rule as `engine/balance.py`.
 
 ## Each sync
-1. `db_list` bets, wallets and credits.
+1. `db_list` bets, wallets and promos. New promo terms also go in `System/Promo Rules.md`.
+   The app settles bets itself from live box scores (`auto: true`). Check those against the official box score and fix any that differ.
 2. **App to vault:** every bet with no `repo` is a real placed bet. If no matching row exists (same section, stake and legs), append it to `Record/bets.csv` with decision `bet` (Predictions go to `Record/predictions.csv`), then write `repo` and `sync: true` back. Never log the same slip twice.
 3. A bet the user settled or edited in the app (`sync: false`) updates its vault row. If it disagrees with the official box score, keep the box score, tell the user, and don't change the app until they agree.
 4. **Vault to app:** a bet that is open in the app and settled in the vault from official box scores gets `status`, `ret`, `sAt` (now) and `sync: true`. If a wallet balance was confirmed after that game finished, set `sAt` to that wallet's `at` minus 1 so the win isn't counted twice.
@@ -27,4 +28,4 @@ Balance shown = bal, minus cash stakes placed after `at`, plus returns settled a
 - **"Pull live DraftKings prices"** request: dispatch odds.yml with tag `nbalive:player_points,player_rebounds,player_assists,player_threes` or `nfllive:player_pass_yds,player_rush_yds,player_reception_yds,player_receptions`. Costs about 1 credit per market per game, so on request only. `engine/app_board.py` adds them to the board and the laptop app picks them up within about 5 minutes. Compare with the other live books before calling anything value.
 
 ## Editing the app
-Sources: `DraftKings/desk/index.html` and `DraftKings/Predictions/chart/index.html` (Bitcoin page). Run `python engine/build_desk.py`, then update the artifact with `DraftKings/desk/build/index.html` as `index.html` and `data/app/board.json` as `board.json`. On a full run, also refresh `board.json` so the phone has the new prices.
+Sources: `DraftKings/desk/index.html` and `DraftKings/Predictions/chart/index.html` (Bitcoin page). Run `python engine/build_desk.py`, then update the artifact with `DraftKings/desk/build/index.html` as `index.html` `data/app/board.json` as `board.json` and `data/app/record.json` as `record.json` (`python engine/app_record.py`). On a full run, also refresh `board.json` so the phone has the new prices.

@@ -389,3 +389,9 @@ Rules from this (they override earlier notes where they conflict):
 - **A player's pace so far tells you almost nothing extra.** The best NBA fit ignores it and uses his pregame number for the time left. Stretching his current pace was much worse in the first half (error 0.277 vs 0.212 after one quarter). Don't chase hot starts.
 - Blowouts cut the rest of a night: about 2% fewer stats per point of margin late in games.
 - NFL: overs run about 3 points low, and receivers get more when their team trails. The first run was off by 6 points because players with zero stats had been left out; always include the zeros.
+
+## 12/30 (late): odd one out, patterns, wait or place (engine/study_oddball.py, engine/study_wait.py, Record/Oddball and Timing Study.md)
+- **DraftKings moves to the others, not the reverse.** Off by 4-7% at first look: DK moved 3.2% toward them by tip, they moved 0.3% toward DK. Off by 7%+: 4.4% and 2.0%, so big gaps are partly news. Results alone can't prove it (DK's share of the truth 0.25 to 1.60).
+- **"Nobody else has DK's line" is usable at 0 to 3%.** 334 props at 0%+: +2.5% (range -5 to +10). At 3%+: 80 props, -13.6%. Lines only 2-3 other books match did worst (-16%, n=131). App rule: 4+ books at the line, or no match with 4+ books moved to it and a gap of 3% or less.
+- **No player or team patterns:** 182 players, first half vs second half correlation +0.01.
+- **A good price rarely waits.** Legs within 1% of fair left 1.5+ hours: DK's price worse 88%, better 7% (n=129), costing 5.6% of value. Best-slip rule: place at the first pull that shows a single at -1% or better, or 3 legs at -4.5% or better; otherwise wait. The value measure favors early; actual results were too noisy to confirm. NBA only.

@@ -7,13 +7,29 @@ from statistics import NormalDist, median
 import numpy as np, pandas as pd
 W = {"pinnacle": 2.0, "fanduel": 1.5}; SKIP = {"pick6", "betr", "prizepicks", "underdog"}; HAIR = .015; OWN = .3   # DK's own no-vig price gets 30%: fitted on 22,420 graded NBA props 12/30 (0.76 others, 0.36 DK)
 PHI = {"player_reception_yds": 26, "player_rush_yds": 23, "player_pass_yds": 20}; ND = NormalDist()   # variance / mean, engine/study_live_nfl.py
+PHN = {k: v for k, v in json.load(open("data/dispersion.json"))["nba"].items()}   # NBA count stats: negative binomial
+def sf(l, m, v):
+    p = 1 / v; k = m * p / (1 - p); q = p ** k; c = q
+    for i in range(int(l // 1)): q *= (i + k) / (i + 1) * (1 - p); c += q
+    return max(0.0, 1 - c)
+def nb_mean(l, p, v):
+    a, b = .05, 90
+    for _ in range(26):
+        c = (a + b) / 2; a, b = (c, b) if sf(l, c, v) < p else (a, c)
+    return (a + b) / 2
+def moved(l, m, h):   # other books' lines moved to line l: (chance of the over, books) or None
+    q = [(c, imp(a) / (imp(a) + imp(u))) for c, a, u in zip(h.line, h.over, h.under) if 1 <= imp(a) + imp(u) <= 1.15]
+    if len(q) < 2: return None
+    if m in PHI: mu = median(mean_at(c, p, PHI[m]) for c, p in q); return ND.cdf((mu - l) / (PHI[m] * mu) ** .5), len(q)
+    if m in PHN: return sf(l, median(nb_mean(c, p, PHN[m]) for c, p in q), PHN[m]), len(q)
+    return None
 def mean_at(l, p, phi):   # full-game mean that makes P(over l) = p
     m = max(l, 1.0)
     for _ in range(30): m = max(.5, l + ND.inv_cdf(min(.97, max(.03, p))) * (phi * m) ** .5)
     return m
 imp = lambda o: -o / (-o + 100) if o < 0 else 100 / (o + 100)
 def main():
-    now = pd.Timestamp(sys.argv[sys.argv.index("--at") + 1]) if "--at" in sys.argv else pd.Timestamp.now(tz="UTC"); now = now.tz_convert("UTC"); rows = []; seen = {}; lv = []
+    now = pd.Timestamp(sys.argv[sys.argv.index("--at") + 1]) if "--at" in sys.argv else pd.Timestamp.now(tz="UTC"); now = now.tz_convert("UTC"); rows = []; seen = {}; lv = []; p6 = []
     for sp in sorted(os.listdir("data/odds")):
         fr = []
         for day in [x for x in sorted(os.listdir(f"data/odds/{sp}")) if x <= (now + pd.Timedelta("48h")).strftime("%Y-%m-%d")][-4:]:
@@ -30,7 +46,16 @@ def main():
         for c in ("line", "over", "under"): o[c] = pd.to_numeric(o[c], errors="coerce")
         o = o.dropna(subset=["player", "line", "over", "under"]); o = o[(o.over != 0) & (o.under != 0)]
         o["t"] = pd.to_datetime(o.start_et, utc=True); o["s"] = pd.to_datetime(o.snap_et, utc=True)
-        o = o[(o.t > now - pd.Timedelta("10h")) & (o.s <= now) & (now - o.s < pd.Timedelta("36h")) & ~o.book.isin(SKIP)]
+        o = o[(o.t > now - pd.Timedelta("10h")) & (o.s <= now) & (now - o.s < pd.Timedelta("36h"))]; k6 = o[(o.book == "pick6") & (o.t > now)]; o = o[~o.book.isin(SKIP)]
+        for (p, m), x in k6.groupby(["player", "market"]):   # Pick6 regular lines with both sides offered
+            x = x[x.s == x.s.max()].iloc[-1]; h = o[(o.player == p) & (o.market == m) & (o.s <= o.t)]; h = h[h.s == h.s.max()].drop_duplicates(["book", "line"]) if len(h) else h; q = h[h.line == x.line]
+            ex = [(imp(a) / (imp(a) + imp(u)), W.get(b, 1)) for b, a, u in zip(q.book, q.over, q.under) if b != "draftkings" and 1 <= imp(a) + imp(u) <= 1.15]
+            if len(ex) >= 2: f6, n6 = float(np.average([a for a, _ in ex], weights=[b for _, b in ex])), len(ex)
+            else:
+                z2 = moved(x.line, m, h[h.book != "draftkings"].drop_duplicates("book"))
+                if not z2: continue
+                f6, n6 = z2[0], 0
+            p6.append(dict(s=sp, g=x.game, t=int(x.t.timestamp()), at=int(x.s.timestamp()), p=p, m=m, l=float(x.line), f=round(f6 - .008, 4), n=n6))
         L = o[(o.s > o.t) & (now - o.s < pd.Timedelta("4h"))]; o = o[o.s <= o.t]   # L = live prices of games in progress
         for (g, m), x in L.groupby(["game", "market"]):
             x = x[x.s == x.s.max()].drop_duplicates(["player", "book", "line"])
@@ -47,11 +72,33 @@ def main():
                 z = y[y.book != "draftkings"]; q = [(b, a, u, imp(a) / (imp(a) + imp(u))) for b, a, u in zip(z.book, z.over, z.under) if 1 <= imp(a) + imp(u) <= 1.15]
                 w = [W.get(b, 1) for b, *_ in q]; a, u = float(dk.over.iloc[0]), float(dk.under.iloc[0]); own = imp(a) / (imp(a) + imp(u))
                 f = (1 - OWN) * float(np.average([r[3] for r in q], weights=w)) + OWN * own - HAIR if len(q) >= 2 else None
-                e = None
-                if f is None:   # books hang different yardage lines: move each one to DK's line. A rough chance for the Live page only, never for value
-                    e = own - HAIR / 2; h = z[z.player == p] if m not in PHI else x[(x.player == p) & (x.book != "draftkings")]
-                    if m in PHI and len(h) >= 2: mu = median(mean_at(c, imp(a1) / (imp(a1) + imp(u1)), PHI[m]) for c, a1, u1 in zip(h.line, h.over, h.under)); e = .7 * ND.cdf((mu - l) / (PHI[m] * mu) ** .5) + .3 * own
-                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), **({} if e is None else dict(e=round(float(e), 4))), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else []))
+                e = None; na = 0
+                if f is None and y.t.iloc[0] > now - pd.Timedelta("10h"):   # nobody else has DK's exact line: move theirs to it (tested 12/30, Record/Oddball and Timing Study.md)
+                    h = x[(x.player == p) & (x.book != "draftkings")].drop_duplicates("book"); z2 = moved(l, m, h); e = own - HAIR / 2
+                    if z2: na = z2[1]; e = (1 - OWN) * z2[0] + OWN * own - HAIR
+                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), **({} if e is None else dict(e=round(float(e), 4), na=na)), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else []))
                 if y.t.iloc[0] > now: seen[sp] = max(seen.get(sp, 0), rows[-1]["at"])
-    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), pulled=seen, rows=rows, live=lv), open("data/app/board.json", "w"), separators=(",", ":")); print(len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
+    G = {"nba": "nba", "nfl": "nfl", "ncaaf": "ncaaf", "ncaab": "ncaab", "nhl": "nhl"}; gl = []
+    for sp in G:   # sides, totals, moneylines
+        base = f"data/odds/{sp}"; fr = []
+        if not os.path.isdir(base): continue
+        for day in [x for x in sorted(os.listdir(base)) if x <= (now + pd.Timedelta("48h")).strftime("%Y-%m-%d")][-3:]:
+            for f in sorted(glob.glob(f"{base}/{day}/games_*.csv"))[-6:]:
+                try: d = pd.read_csv(f, low_memory=False)
+                except Exception: continue
+                if {"home", "away", "start", "book", "market", "name", "price", "snap_et"} <= set(d.columns): fr.append(d[["snap_et", "home", "away", "start", "book", "market", "name", "point", "price"]])
+        if not fr: continue
+        o = pd.concat(fr, ignore_index=True); o["t"] = pd.to_datetime(o.start, utc=True); o["s"] = pd.to_datetime(o.snap_et, utc=True); o["price"] = pd.to_numeric(o.price, errors="coerce"); o["point"] = pd.to_numeric(o.point, errors="coerce")
+        o = o[(o.t > now) & (o.t < now + pd.Timedelta("80h")) & (o.s <= now) & (now - o.s < pd.Timedelta("30h")) & o.market.isin(["h2h", "spreads", "totals"]) & o.price.notna() & (o.price != 0) & ~o.book.isin(SKIP)]
+        for (hm, aw, mk), x in o.groupby(["home", "away", "market"]):
+            x = x[x.s == x.s.max()]; A = "Over" if mk == "totals" else aw; B = "Under" if mk == "totals" else hm; pr = []
+            for b, y in x.groupby("book"):
+                a, u = y[y.name == A], y[y.name == B]
+                if len(a) and len(u): pr.append((b, None if mk == "h2h" else float(a.point.iloc[0]), float(a.price.iloc[0]), float(u.price.iloc[0])))
+            dk = next((q for q in pr if q[0] == "draftkings"), None)
+            if not dk: continue
+            q = [z for z in pr if z[0] != "draftkings" and z[1] == dk[1] and 1 <= imp(z[2]) + imp(z[3]) <= 1.12]; own = imp(dk[2]) / (imp(dk[2]) + imp(dk[3]))
+            f = (1 - OWN) * float(np.average([imp(z[2]) / (imp(z[2]) + imp(z[3])) for z in q], weights=[W.get(z[0], 1) for z in q])) + OWN * own if len(q) >= 2 else None
+            gl.append(dict(s=sp, g=f"{aw}@{hm}", t=int(x.t.iloc[0].timestamp()), at=int(x.s.iloc[0].timestamp()), m=mk, l=dk[1], a=A, z=B, o=int(dk[2]), u=int(dk[3]), f=None if f is None else round(f, 4), n=len(q)))
+    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
 if __name__ == "__main__": main()
