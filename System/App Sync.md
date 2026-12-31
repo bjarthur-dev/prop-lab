@@ -84,7 +84,7 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 
 ## Daily copy and phone refresh (12/31, user asked to automate)
 
-- The scheduled task "Prop-Lab app copy and phone refresh" (8:41 AM, 3:41 PM, 6:41 PM ET) copies `bets`, `track`, `promos`, `grade`, `dkq` and `p6m` with `python engine/app_export.py name=FILE ...`. Wallets are never copied, because this repo is public.
+- PLANNED, waiting for the user to approve it: a scheduled task "Prop-Lab app copy and phone refresh" (8:41 AM, 3:41 PM, 6:41 PM ET). Until then a Claude session runs this by hand. It copies `bets`, `track`, `promos`, `grade`, `dkq` and `p6m` with `python engine/app_export.py name=FILE ...`. Wallets are never copied, because this repo is public.
 - `p6m/<day>_<HHMM>_x`: multipliers read from Pick6 board screenshots, or typed on the Pick6 tab (both sides). `database.yml` runs `pick6_mults.py fit` on them daily (NBA and NFL; promo cards skipped). The new cut points reach the app inside `lib.json`, no app update needed.
 - Phone refresh: the same task puts the newest DATA files on the app with publish_files, so the phone isn't stuck on old prices. Data files only. Never `index.html`, never `lw.js`, never `mode: replace`, never a change to who can see it.
 
