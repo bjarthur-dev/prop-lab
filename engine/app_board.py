@@ -119,5 +119,11 @@ def main():
             q = [z for z in pr if z[0] != "draftkings" and z[1] == dk[1] and 1 <= imp(z[2]) + imp(z[3]) <= 1.12]; own = nv(dk[2], dk[3]); tr = trust(len(q), len(q) / max(len(pr) - 1, 1), mk) if len(q) >= 2 else .3
             f = own + tr * (float(np.average([nv(z[2], z[3]) for z in q], weights=[W.get(z[0], 1) for z in q])) - own) if len(q) >= 2 else None
             gl.append(dict(s=sp, g=f"{aw}@{hm}", t=int(x.t.iloc[0].timestamp()), at=int(x.s.iloc[0].timestamp()), m=mk, l=dk[1], a=A, z=B, o=int(dk[2]), u=int(dk[3]), f=None if f is None else round(f, 4), n=len(q), tr=round(tr, 2), b=[[z[0], int(z[2]), int(z[3])] for z in q], x=[[z[0], z[1], int(z[2]), int(z[3])] for z in pr if z[0] != 'draftkings' and z not in q]))
-    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
+    inj = None
+    try:   # official NBA injury report: who is in doubt, and whose props a doubtful teammate would change
+        import injury_flags; inj, flag = injury_flags.flags()
+        for r in [*rows, *p6]:
+            if r["s"] == "nba" and r["t"] > now.timestamp() and (z := flag(r["p"], r["m"], r["g"])): r["iq"] = z
+    except Exception as e: print("injury flags skipped:", repr(e)[:150])
+    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), inj=inj, pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
 if __name__ == "__main__": main()

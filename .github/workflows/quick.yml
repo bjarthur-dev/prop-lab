@@ -26,15 +26,16 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - uses: actions/cache@v4
-        with: { path: /tmp/py, key: py312-pandas223-v2 }
+        with: { path: /tmp/py, key: py312-pandas223-plumb-v1 }
       - name: Tools and files
         run: |
-          [ -d /tmp/py/pandas ] || python3 -m pip install -q --only-binary=:all: --target /tmp/py pandas==2.2.3 &
+          [ -d /tmp/py/pdfplumber ] || python3 -m pip install -q --only-binary=:all: --target /tmp/py pandas==2.2.3 pdfplumber==0.11.4 &
           curl -sf -H "Authorization: Bearer $TOKEN" "https://api.github.com/repos/$REPO/contents/.github/scripts/lean.sh" -H "Accept: application/vnd.github.raw" -o /tmp/lean.sh
           bash /tmp/lean.sh prices; wait
       - name: Prices
         run: |
-          python3 engine/cloud/odds_snapshot.py pregame
+          timeout 40 python3 engine/cloud/nba_injuries.py > /tmp/inj.txt 2>&1 &
+          python3 engine/cloud/odds_snapshot.py pregame; wait; tail -3 /tmp/inj.txt
           python3 engine/app_board.py && python3 engine/app_feed.py
       - name: Save
         run: .github/scripts/commit.sh data status
