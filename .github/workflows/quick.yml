@@ -1,0 +1,37 @@
+# Fresh prices for the phone, as fast as possible. Started by the app's Run button (through the "Prop desk live feed" task). Own line, so it never waits behind the long jobs.
+name: quick
+on:
+  workflow_dispatch:
+    inputs:
+      window: { description: "minutes ahead to include", required: false, default: "720" }
+permissions: { contents: write }
+concurrency: { group: quick, cancel-in-progress: false }
+jobs:
+  quick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      ODDS_API_KEY: ${{ secrets.ODDS_API_KEY || secrets.ODDS_API_KEY_1 }}
+      ODDS_API_KEY_1: ${{ secrets.ODDS_API_KEY_1 }}
+      ODDS_API_KEY_2: ${{ secrets.ODDS_API_KEY_2 }}
+      ODDS_TIER: ${{ vars.ODDS_TIER || 'free' }}
+      WINDOW_MIN: ${{ inputs.window || '720' }}
+      FORCE: "0"
+      COMMIT_MSG: "bot: quick prices"
+      PYTHONPATH: /tmp/py
+      TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/cache@v4
+        with: { path: /tmp/py, key: py312-pandas223-v1 }
+      - name: Tools and files
+        run: |
+          [ -d /tmp/py/pandas ] || python3 -m pip install -q --target /tmp/py pandas==2.2.3 &
+          curl -sf -H "Authorization: Bearer $TOKEN" "https://api.github.com/repos/$REPO/contents/.github/scripts/lean.sh" -H "Accept: application/vnd.github.raw" -o /tmp/lean.sh
+          bash /tmp/lean.sh prices; wait
+      - name: Prices
+        run: |
+          python3 engine/cloud/odds_snapshot.py pregame
+          python3 engine/app_board.py && python3 engine/app_feed.py
+      - name: Save
+        run: .github/scripts/commit.sh data status

@@ -16,6 +16,7 @@ jobs:
     env: { SPORTS_API_KEY_1: "${{ secrets.SPORTS_API_KEY_1 }}", SPORTS_API_KEY_2: "${{ secrets.SPORTS_API_KEY_2 }}", COMMIT_MSG: "bot: phone feed", WHAT: "${{ inputs.what }}", MINUTES: "${{ inputs.minutes }}", ARGS: "${{ inputs.args }}", LOOPS: "${{ inputs.loops }}" }
     steps:
       - uses: actions/checkout@v4
+        with: { sparse-checkout: ".github\nengine/cloud\nstatus\ndata/app" }
       - name: Pull
         run: |
           m=$MINUTES; [[ "$m" =~ ^[0-9]+$ ]] || m=0; [[ "$LOOPS" =~ ^[0-9]+$ ]] && [ "$m" = 0 ] && m=$(( (LOOPS - 1) * 5 )); [ "$m" -gt 95 ] && m=95; end=$(( $(date +%s) + m * 60 ))

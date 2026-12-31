@@ -16,8 +16,8 @@ while True:
     if new:
         for k in new: st["seen"][k] = stamp(F[k][1], F[k][2]); print("WRITE", F[k][0], os.path.abspath(F[k][1]))
         json.dump(st, open(S, "w")); break
-    if time.time() - last > 25:
-        last = time.time(); r = subprocess.run(["gh", "api", "repos/bjarthur-dev/prop-lab/actions/runs?per_page=12&event=workflow_dispatch", "--jq", '.workflow_runs[]|select(.name=="phone" or .name=="odds")|[.status,.created_at]|@tsv'], capture_output=True, text=True).stdout.split("\n")
+    if time.time() - last > 15:
+        last = time.time(); r = subprocess.run(["gh", "api", "repos/bjarthur-dev/prop-lab/actions/runs?per_page=12&event=workflow_dispatch", "--jq", '.workflow_runs[]|select(.name=="phone" or .name=="odds" or .name=="quick")|[.status,.created_at]|@tsv'], capture_output=True, text=True).stdout.split("\n")
         import datetime as dt
         A = [x.split("\t") for x in r if x]; A = [a for a in A if dt.datetime.fromisoformat(a[1].replace("Z", "+00:00")).timestamp() > st["t"] - 30]
         if A and all(a[0] == "completed" for a in A):
@@ -25,4 +25,4 @@ while True:
             if not [k for k in st["seen"] if stamp(F[k][1], F[k][2]) > st["seen"][k]]: print("FINISHED"); break
             continue
     if time.time() > end: print("NOTHING YET"); break
-    time.sleep(7)
+    time.sleep(3)
