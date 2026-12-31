@@ -59,10 +59,10 @@ def poly(days=300):
             if not E: return []
             m = E[0]["markets"][0]; o, p, tk = j(m["outcomes"]), j(m["outcomePrices"]), j(m["clobTokenIds"]); u = o.index("Up"); r = float(p[u])
             if r not in (0., 1.): return []
-            h = get("https://data-api.polymarket.com/v2/prices-history", market=tk[u], startTs=a - 1800, endTs=a + 14400, fidelity=5)
+            h = get("https://data-api.polymarket.com/v2/prices-history", token_id=tk[u], start=a - 1800, end=a + 14400, bucketSeconds=300)
             if not bad: bad.append(1); print("sample", json.dumps(h)[:500], flush=True)
             h = h.get("history", h.get("data", [])) if isinstance(h, dict) else h
-            return [(a, int(x.get("t", x.get("timestamp"))), float(x.get("p", x.get("price"))), int(r), float(m.get("volumeNum") or m.get("volume") or 0)) for x in h]
+            return [(a, int(float(x.get("t", x.get("timestamp", x.get("ts"))))), float(x.get("p", x.get("price", x.get("close")))), int(r), float(m.get("volumeNum") or m.get("volume") or 0)) for x in h]
         except Exception as x: bad.append(repr(x)[:300]); return []
     R = []
     with ThreadPoolExecutor(5) as ex:
