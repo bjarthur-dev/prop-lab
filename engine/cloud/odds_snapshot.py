@@ -176,7 +176,7 @@ def main():
                   "mlb": ("baseball_mlb", "batter_hits_runs_rbis,batter_hits,batter_rbis,batter_runs_scored,batter_total_bases,pitcher_strikeouts"),
                   "nfl": ("americanfootball_nfl", "player_reception_yds,player_rush_yds,player_receptions,player_pass_yds,player_anytime_td")}
     if tag == "pregame" and os.environ.get("WIDE") == "1":   # the app's Get prices button: every market the app lists, so nothing on screen stays old
-        sports = {"nba": ("basketball_nba", ALL_PROPS["nba"]), "nhl": ("icehockey_nhl", ALL_PROPS["nhl"].replace("player_blocked_shots,", "")),
+        sports = {"nba": ("basketball_nba", ALL_PROPS["nba"]), "nhl": ("icehockey_nhl", ALL_PROPS["nhl"].replace("player_blocked_shots,", "")), "ncaaf": ("americanfootball_ncaaf", ALL_PROPS["ncaaf"]),
                   "nfl": ("americanfootball_nfl", ALL_PROPS["nfl"] + ",player_rush_attempts,player_pass_interceptions,player_rush_reception_yds,player_anytime_td,team_totals")}
     if tag == "pick6":   # on-demand: Pick6 lines + the sportsbooks' main lines for every game in the next WINDOW_MIN minutes (default 12 h)
         sports = {"nba": ("basketball_nba", "player_points,player_rebounds,player_assists,player_threes"),

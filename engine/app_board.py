@@ -125,5 +125,17 @@ def main():
         for r in [*rows, *p6]:
             if r["s"] == "nba" and r["t"] > now.timestamp() and (z := flag(r["p"], r["m"], r["g"])): r["iq"] = z
     except Exception as e: print("injury flags skipped:", repr(e)[:150])
-    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), inj=inj, pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
+    try:
+        inf = None; import injury_flags; inf, flag = injury_flags.nfl_flags()
+        for r in [*rows, *p6]:
+            if r["s"] == "nfl" and r["t"] > now.timestamp() and (z := flag(r["p"], r["m"], r["g"], r.get("tm"))): r["iq"] = z
+    except Exception as e: print("nfl injury flags skipped:", repr(e)[:150])
+    try:   # overs were marked down a little too far (engine/fit_over.py)
+        fx = json.load(open("data/over_fix.json"))["fix"]
+        for r in rows:
+            a = fx.get(f"{r['s']}|{r['m']}", fx.get(f"{r['s']}|*", 0))
+            for c in ("f", "e"):
+                if r.get(c) is not None: r[c] = round(min(.98, max(.02, r[c] + a)), 4)
+    except Exception as e: print("over fix skipped:", repr(e)[:100])
+    os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), inj=inj, inf=inf, pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
 if __name__ == "__main__": main()

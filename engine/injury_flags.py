@@ -33,6 +33,27 @@ def flags(path="data/injuries/nba/latest.csv", logs="engine/data/players_2026-27
                 if abs(.4 * (wo[c].mean() - w[c].mean()) * len(wo) / (len(wo) + 5) / sd) >= thresh: out = ["q", name]; break
         seen[key] = out; return out
     return dict(at=int(at.timestamp()), q=[[n, st] for n, _, _, _, st in Q]), flag
+NFLU = "https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_2026.csv"
+def nfl_flags(url=NFLU, stats="data/app/stats_nfl.json"):
+    """The league's weekly report through nflverse. A team with any game status has its final report in, so its other players are fine. Before that, a missed practice counts as a doubt."""
+    import io, json, time, urllib.request
+    d = pd.read_csv(io.BytesIO(urllib.request.urlopen(url, timeout=15).read()), low_memory=False); d = d[d.week == d.week.max()]; S = json.load(open(stats)); full = dict(zip(S["teams"], S["full"])); L = S["logs"]; snap = {}
+    for p, v in zip(L["p"], L["snap"]): snap.setdefault(nk(S["names"][p][0]), []).append(v or 0)
+    final = set(d[d.report_status.notna()].team); own, Q = {}, []
+    for r in d.itertuples():
+        st = r.report_status if isinstance(r.report_status, str) else ("missed practice" if r.team not in final and "Did Not" in str(r.practice_status) and "rest" not in str(r.practice_primary_injury).lower() else None)
+        if not st: continue
+        k = nk(r.full_name); own[(k, tk(full.get(r.team, r.team)))] = st
+        if st != "Out" and r.position in ("QB", "RB", "WR", "TE") and sum(snap.get(k, [0])[-5:]) / max(len(snap.get(k, [0])[-5:]), 1) >= 40: Q.append((r.full_name, k, tk(full.get(r.team, r.team)), r.position))
+    HIT = dict(QB=("pass", "rec", "rush"), WR=("pass", "rec"), TE=("pass", "rec"), RB=("rush",))
+    def flag(player, market, game, tm=None):
+        k = nk(player); T = [tk(t) for t in str(game).split("@")]; mine = tk(full.get(tm, tm)) if tm else None
+        for t in T:
+            if (k, t) in own: return ["p", own[(k, t)]]
+        for name, qk, qt, pos in Q:
+            if qt in T and (mine is None or mine == qt) and any(w in market for w in HIT[pos]): return ["q", name]
+        return None
+    return dict(at=int(time.time()), week=int(d.week.max()), q=[[n, p] for n, _, _, p in Q]), flag
 if __name__ == "__main__":
     import collections, json
     info, f = flags(); print(info); D = json.load(open("data/app/board.json")); C = collections.Counter()
