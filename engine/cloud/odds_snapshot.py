@@ -60,6 +60,34 @@ def bulk_lines(sp, now, today, tag):
     print(f"::notice::{sp} game lines ({tag}): {len(g)} games, credits left {left['remaining']}")
     return len(g)
 
+ALL_PROPS = {"nba": "player_points,player_rebounds,player_assists,player_threes,player_points_rebounds_assists",
+             "nfl": "player_receptions,player_reception_yds,player_rush_yds,player_pass_yds,player_pass_tds,player_pass_completions,player_pass_attempts",
+             "nhl": "player_shots_on_goal,player_points,player_assists,player_blocked_shots,player_total_saves",
+             "ncaab": "player_points,player_rebounds,player_assists", "ncaaf": "player_pass_yds,player_rush_yds,player_reception_yds,player_receptions"}
+
+def all_props(now, sports, hours=36):
+    """every sport the Prop desk app lists: player props for games in the next `hours`, saved in each game's own date folder as all_HHMM.csv.
+    Markets a book doesn't offer cost nothing, so small college games are free to ask about."""
+    out = {}
+    for sp in sports:
+        rows = {}; n = 0
+        for e in get(f"sports/{GAME_SPORTS[sp]}/events") or []:
+            t = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00")).astimezone(ET)
+            if not (now < t < now + dt.timedelta(hours=hours)): continue
+            if left["remaining"] and float(left["remaining"]) < 1500: print("::warning::all props: credits low, stopping"); break
+            o = get(f"sports/{GAME_SPORTS[sp]}/events/{e['id']}/odds", bookmakers=BOOKS, markets=ALL_PROPS[sp], oddsFormat="american"); got = 0
+            for b in (o or {}).get("bookmakers", []):
+                for m in b.get("markets", []):
+                    side = {}
+                    for oc in m.get("outcomes", []): side.setdefault((oc.get("description"), oc.get("point")), {})[oc["name"].lower()] = oc.get("price")
+                    for (pl, ln), pr in side.items():
+                        got += 1; rows.setdefault(t.date().isoformat(), []).append(dict(snap_et=now.isoformat(timespec="seconds"), tag="all", sport=sp.upper(), event_id=e["id"], game=f"{e['away_team']}@{e['home_team']}", start_et=t.isoformat(timespec="minutes"),
+                            book=b["key"], market=m["key"], player=pl, line=ln, over=pr.get("over", pr.get("yes")), under=pr.get("under", pr.get("no")), last_update=m.get("last_update")))
+            n += got > 0
+        for d, x in rows.items(): os.makedirs(f"data/odds/{sp}/{d}", exist_ok=True); pd.DataFrame(x).to_csv(f"data/odds/{sp}/{d}/all_{now:%m%d%H%M}.csv", index=False)
+        out[sp] = n; print(f"::notice::all props {sp}: {n} games with props, {sum(map(len, rows.values()))} rows, credits left {left['remaining']}")
+    return out
+
 def scores(now):
     """final scores for the last 3 days (2 credits per sport) -> data/scores/<sp>/<date>.csv; used to grade game lines"""
     n = {}
@@ -129,6 +157,18 @@ def main():
     if tag == "open" and TIER == "paid":   # paid: the open slot also pulls final scores (6 credits) before the open prop snapshot
         try: scores(now)
         except Exception as e: print(f"::warning::scores: {e}")
+    if tag == "open" and TIER == "paid" and float(left["remaining"] or 0) > 2500:   # once a day: the sports the NBA/NFL jobs below don't cover, so every sport in the app has prices
+        try: info["all"] = all_props(now, ["nhl", "ncaab", "ncaaf"], 24)
+        except Exception as e: print(f"::warning::all props: {e}")
+        for gsp in ("ncaab", "nba", "nfl", "ncaaf", "nhl"):
+            try: bulk_lines(gsp, now, today, "open")
+            except Exception as e: print(f"::warning::{gsp} lines: {e}")
+    if tag == "all" or tag.startswith("all:"):   # on-demand: everything the app lists (all), or some sports (all:nhl,ncaab)
+        want = [x for x in (tag.split(":", 1)[1].split(",") if ":" in tag else ALL_PROPS) if x in ALL_PROPS]
+        for gsp in want:
+            try: bulk_lines(gsp, now, today, "all")
+            except Exception as e: print(f"::warning::{gsp} lines: {e}")
+        info["all"] = all_props(now, want); sports = {}
     if tag == "nbaalt":   # on-demand: NBA alternate ladders (one-sided X+ rungs) for parlay building
         sports = {"nba": ("basketball_nba", "player_points_alternate,player_rebounds_alternate,player_assists_alternate,player_threes_alternate")}
     if tag == "pregame":   # on-demand: main + alternate props for games starting in the next WINDOW_MIN minutes (all games, not just bet games)
@@ -248,7 +288,7 @@ def main():
         except Exception: pass
         if not bet_games: return
     if tag in ("board", "pregame") and EXTRAS_OK[0]:
-        for gsp in (("ncaab", "nfl", "ncaaf", "nba") if TIER == "paid" else ("ncaab", "nfl", "ncaaf") if tag == "board" else ("ncaab",)):
+        for gsp in (("ncaab", "nfl", "ncaaf", "nba", "nhl") if TIER == "paid" else ("ncaab", "nfl", "ncaaf") if tag == "board" else ("ncaab",)):
             try: bulk_lines(gsp, now, today, tag)
             except Exception as e: print(f"::warning::{gsp} lines: {e}")
     for sp, (key, markets) in sports.items():
