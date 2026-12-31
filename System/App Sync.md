@@ -21,5 +21,10 @@ Balance shown = bal, minus cash stakes placed after `at`, plus returns settled a
 5. A wallet `at` newer than the last anchor: record it with `engine/balance.py --anchor` or in `Record/predictions_anchors.csv`. Only the user's own screenshots change a wallet; never write a wallet from an estimate.
 6. Run `engine/balance.py` and `engine/sections.py`. If the app and vault balances differ by more than $0.05, say so.
 
+## Live page
+- The laptop app reads ESPN's public scoreboards and box scores (every 20 to 40 seconds during games) and copies them to `feed/live` for the phone. `grade/<date>` holds each night's said vs hit numbers.
+- Live chance = pregame fair price + stat so far + time left + margin. Tests: `Record/Live Chance Test.md` (NBA, accurate within about 1 to 2 points) and `Record/Live Chance Test NFL.md` (overs about 3 points low; passing yards not fitted). Never settle from it; official box scores only.
+- **"Pull live DraftKings prices"** request: dispatch odds.yml with tag `nbalive:player_points,player_rebounds,player_assists,player_threes` or `nfllive:player_pass_yds,player_rush_yds,player_reception_yds,player_receptions`. Costs about 1 credit per market per game, so on request only. `engine/app_board.py` adds them to the board and the laptop app picks them up within about 5 minutes. Compare with the other live books before calling anything value.
+
 ## Editing the app
 Sources: `DraftKings/desk/index.html` and `DraftKings/Predictions/chart/index.html` (Bitcoin page). Run `python engine/build_desk.py`, then update the artifact with `DraftKings/desk/build/index.html` as `index.html` and `data/app/board.json` as `board.json`. On a full run, also refresh `board.json` so the phone has the new prices.

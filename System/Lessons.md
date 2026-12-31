@@ -383,3 +383,9 @@ Rules from this (they override earlier notes where they conflict):
 - **Strict rules checked:** needing 4+ other books is worth keeping (kept -3%, thrown away -18%). Needing Pinnacle made no difference (-6% both ways), so it is no longer required, only double weight. Fair chance 50%+ made little difference.
 - **Picks at the top of the list are overstated.** Best 3 a day at a 30% boost looked like +15 to +17% and returned about +7%. DK's own no-vig price now gets 30% of the fair price in the app (fitted 0.76 others / 0.36 DK), and app stakes use a third of Kelly.
 - NBA only. NFL, NHL and college are not tested this way yet.
+
+## 12/30 (late): live prop chances (engine/study_live_chance.py, engine/study_live_nfl.py)
+- 383 NBA games, 18,794 props, fitted on October and November, tested on December: said 59.9 / 69.8 / 79.6 / 89.5%, happened 60.7 / 70.5 / 79.9 / 88.1%.
+- **A player's pace so far tells you almost nothing extra.** The best NBA fit ignores it and uses his pregame number for the time left. Stretching his current pace was much worse in the first half (error 0.277 vs 0.212 after one quarter). Don't chase hot starts.
+- Blowouts cut the rest of a night: about 2% fewer stats per point of margin late in games.
+- NFL: overs run about 3 points low, and receivers get more when their team trails. The first run was off by 6 points because players with zero stats had been left out; always include the zeros.
