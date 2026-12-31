@@ -19,6 +19,8 @@ for s in ("KXBTC15M", "KXBTCD"):
 say("events", evs)
 for t, e in evs:
     r = curl([f"{K}/live_data/events/{e}"]); say(e, len(r.stdout), r.stdout[:500])
+if sys.argv[1:] == ["dump"]:
+    d = json.loads(curl([f"{K}/live_data/events/{evs[0][1]}"]).stdout)["live_data"]["details"]; open("data/predictions/index_series.json", "w").write(json.dumps({"keys": sorted(d), "s": [[q["t"], q["v"]] for q in d["timeseries"]]})); sys.exit()
 ev = evs[0][1]; S = []; O = {}; lag = []; took = []
 end = time.time() + int(sys.argv[1] if len(sys.argv) > 1 else 240); last = 0
 while time.time() < end:
