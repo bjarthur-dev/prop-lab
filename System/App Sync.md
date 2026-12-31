@@ -166,3 +166,9 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - `engine/injury_flags.py` puts `iq` on NBA rows from the official report: ["p", status] for the player, ["q", name] when a doubtful 20+ minute teammate moves that stat (same rule as `parlay_builder.py --sgpx`). `board.inj` = {at, q}. `quick.yml` pulls a new report with every Get prices tap; other pulls use the newest saved one. NBA only: the app says so on football and hockey slips.
 - The app leaves flagged picks and games starting within 10 minutes out of slips, Pick6 and the top 3. A slip the user swaps or tracks can still hold one, and shows the reason.
 - NBA SGPx pairs come from opposing teams, and two teammates never go the same way on the same stat.
+
+## Slip engine (12/31, evening)
+- `data/over_fix.json` (Mondays, `engine/fit_over.py`) is added to each prop's chance in `app_board.py`. `inf` on the board = NFL injury report (nflverse, live) used by `injury_flags.nfl_flags()`. No feed for NHL or college.
+- Slips use only prices within 45 minutes of the newest pull; older ones show as "Wait for game day". Legs need 4+ books on the exact line and at worst 3.5% under fair, unless fewer than 12 qualify.
+- Headings: Best overall = highest growth. Hits more, Pays more, Different players = the best slip of that kind. Bonus bets also get Safest or Lock it in (bet the other side of the second leg after the first wins, at most 60% of Sportsbook cash).
+- Grade = average price against fair per leg: A +0.5% or better, B+ to -1%, B to -2%, C to -3.5%, D worse (skipped). A also needs a checked injury report.
