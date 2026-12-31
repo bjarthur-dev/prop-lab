@@ -17,6 +17,7 @@ jobs:
       ODDS_TIER: ${{ vars.ODDS_TIER || 'free' }}
       WINDOW_MIN: ${{ inputs.window || '720' }}
       FORCE: "0"
+      WIDE: "1"
       COMMIT_MSG: "bot: quick prices"
       PYTHONPATH: /tmp/py
       TOKEN: ${{ github.token }}
