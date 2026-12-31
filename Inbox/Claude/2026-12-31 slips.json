@@ -1,0 +1,6 @@
+{"promo": {"kind": "sgp_boost", "min_legs": 3, "min_odds": 100, "max_stake": 10, "sport": "NBA"}, "cash": 101.98,
+ "slips": [{"type": "SGPx", "stake": 2.00, "odds": 330,
+  "legs": [
+   {"player": "Austin Reaves", "team": "LAL", "game": "LAL@NOP", "stat": "rebounds", "line": 4.5, "side": "under", "odds": -151, "mult": 1.0, "p": 0.605, "promo": false, "sport": "NBA"},
+   {"player": "Bam Adebayo", "team": "MIA", "game": "MIA@OKC", "stat": "threes", "line": 1.5, "side": "under", "odds": -162, "mult": 1.0, "p": 0.611, "promo": false, "sport": "NBA"},
+   {"player": "Pelle Larsson", "team": "MIA", "game": "MIA@OKC", "stat": "rebounds", "line": 3.5, "side": "under", "odds": -152, "mult": 1.0, "p": 0.594, "promo": false, "sport": "NBA"}]}]}
