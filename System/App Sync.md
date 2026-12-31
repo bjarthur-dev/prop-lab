@@ -40,3 +40,11 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Phone: it writes `feed/btcwant` while open; the laptop then sends `feed/btc` every 3 seconds and `feed/btcx` (candles) every 20.
 - Promos there: Profit boost, Trade and get, Trade match, Predictions Dollars. Saved ones are the same `promos` documents (types crypto, pget, match, pdol). Compare is kept on the device.
 - `bets/r1108` and `r1109` were settled lost 12/31 from official results.
+
+## Props page and strength (12/31)
+- Fair chance = DK's own no-vig price moved toward the other books by a **trust** share (`tr` on every board row, `data/strength.json`), minus 1.5 points on overs. **Strength** 0 to 100 = value and trust together. Study: `Record/Pick Strength Study.md`. NBA-tested; other sports use the same numbers untested; chances under 30% or over 75% are marked down. Game lines use the power method so long shots aren't overrated.
+- Board rows also carry `x`: books sitting on a different line.
+- Tabs: All props (filters, sorts, every sportsbook grid, pick and compare), Best slips (top 3 from the filtered props), Compare slips (up to 4, kept on the device). SGPx starts from the strongest pair in one game.
+- When the user asks for picks, rank by strength and say the score.
+## Bitcoin engines (12/31)
+- Shown chance = 80% Kalshi + 20% our model; ours alone without a Kalshi target. `engine/study_btc_model.py` fits it (`data/predictions/btc_model.json`, put into the page by build_desk.py); refit about monthly after a fresh `longspot` pull. Polymarket and Deribit are shown, not counted. The app grades all of them once an hour while the laptop app is open (kept on that device). Revisit the weights at 100+ graded hours.

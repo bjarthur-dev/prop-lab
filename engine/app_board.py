@@ -1,10 +1,13 @@
 """Everything the Prop desk app shows, in one small file. Runs after every odds pull (odds.yml).
     python engine/app_board.py [--at ISO]  -> data/app/board.json
 One row per DraftKings main-line prop in a game that hasn't started: DK's prices, every other book at that exact line, and the fair chance of the over.
-fair = no-vig average of the OTHER books (Pinnacle x2, FanDuel x1.5), blended 70/30 with DK's own no-vig price, minus the over haircut from engine/fair.py. Needs 2+ other books, else null."""
+fair = DK's own no-vig price moved toward the no-vig average of the OTHER books (Pinnacle x2, FanDuel x1.5) by the trust share (`tr`: more books and fewer moved lines = more trust), minus the over haircut from engine/fair.py. Needs 2+ other books, else null."""
 import glob, json, os, sys
 from statistics import NormalDist, median
 import numpy as np, pandas as pd
+ST = json.load(open("data/strength.json")); PTS = {"player_points", "player_points_rebounds_assists"}
+def trust(n, ag, m):   # how far to believe the other books over DK. Fitted on 23,326 NBA props, engine/study_strength.py: who moved toward whom
+    x = (1, n - 5, ag - .9, (m in PTS) - .4); a, b = max(sum(c * v for c, v in zip(ST["dk"], x)), .02), max(sum(c * v for c, v in zip(ST["oth"], x)), .015); return min(.97, max(.3, a / (a + b)))
 W = {"pinnacle": 2.0, "fanduel": 1.5}; SKIP = {"pick6", "betr", "prizepicks", "underdog"}; HAIR = .015; OWN = .3   # DK's own no-vig price gets 30%: fitted on 22,420 graded NBA props 12/30 (0.76 others, 0.36 DK)
 PHI = {"player_reception_yds": 26, "player_rush_yds": 23, "player_pass_yds": 20}; ND = NormalDist()   # variance / mean, engine/study_live_nfl.py
 PHN = {k: v for k, v in json.load(open("data/dispersion.json"))["nba"].items()}   # NBA count stats: negative binomial
@@ -17,6 +20,11 @@ def nb_mean(l, p, v):
     for _ in range(26):
         c = (a + b) / 2; a, b = (c, b) if sf(l, c, v) < p else (a, c)
     return (a + b) / 2
+def nv(a, u):   # no-vig chance by the power method: it takes more of the cut off long shots, which plain division overrates
+    p, q = imp(a), imp(u); lo, hi = .5, 3.
+    for _ in range(40):
+        k = (lo + hi) / 2; lo, hi = (k, hi) if p ** k + q ** k > 1 else (lo, k)
+    return p ** ((lo + hi) / 2)
 def moved(l, m, h):   # other books' lines moved to line l: (chance of the over, books) or None
     q = [(c, imp(a) / (imp(a) + imp(u))) for c, a, u in zip(h.line, h.over, h.under) if 1 <= imp(a) + imp(u) <= 1.15]
     if len(q) < 2: return None
@@ -71,12 +79,13 @@ def main():
                 if dk.empty: continue
                 z = y[y.book != "draftkings"]; q = [(b, a, u, imp(a) / (imp(a) + imp(u))) for b, a, u in zip(z.book, z.over, z.under) if 1 <= imp(a) + imp(u) <= 1.15]
                 w = [W.get(b, 1) for b, *_ in q]; a, u = float(dk.over.iloc[0]), float(dk.under.iloc[0]); own = imp(a) / (imp(a) + imp(u))
-                f = (1 - OWN) * float(np.average([r[3] for r in q], weights=w)) + OWN * own - HAIR if len(q) >= 2 else None
+                oth = x[(x.player == p) & (x.book != "draftkings")]; tr = trust(len(q), len(q) / max(oth.book.nunique(), 1), m) if len(q) >= 2 else .3
+                f = own + tr * (float(np.average([r[3] for r in q], weights=w)) - own) - HAIR if len(q) >= 2 else None
                 e = None; na = 0
                 if f is None and y.t.iloc[0] > now - pd.Timedelta("10h"):   # nobody else has DK's exact line: move theirs to it (tested 12/30, Record/Oddball and Timing Study.md)
                     h = x[(x.player == p) & (x.book != "draftkings")].drop_duplicates("book"); z2 = moved(l, m, h); e = own - HAIR / 2
                     if z2: na = z2[1]; e = (1 - OWN) * z2[0] + OWN * own - HAIR
-                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), **({} if e is None else dict(e=round(float(e), 4), na=na)), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else []))
+                rows.append(dict(s=sp, g=g, t=int(y.t.iloc[0].timestamp()), at=int(y.s.iloc[0].timestamp()), p=p, m=m, l=float(l), o=int(dk.over.iloc[0]), u=int(dk.under.iloc[0]), f=None if f is None else round(f, 4), n=len(q), tr=round(tr, 2), **({} if e is None else dict(e=round(float(e), 4), na=na)), b=[[b, int(a), int(u)] for b, a, u, _ in q] if y.t.iloc[0] > now else [], **(dict(x=ox) if y.t.iloc[0] > now and (ox := [[z.book, float(z.line), int(z.over), int(z.under)] for z in oth.drop_duplicates('book').itertuples() if z.line != l and z.book not in {b for b, *_ in q}]) else {})))
                 if y.t.iloc[0] > now: seen[sp] = max(seen.get(sp, 0), rows[-1]["at"])
     G = {"nba": "nba", "nfl": "nfl", "ncaaf": "ncaaf", "ncaab": "ncaab", "nhl": "nhl"}; gl = []
     for sp in G:   # sides, totals, moneylines
@@ -97,8 +106,8 @@ def main():
                 if len(a) and len(u): pr.append((b, None if mk == "h2h" else float(a.point.iloc[0]), float(a.price.iloc[0]), float(u.price.iloc[0])))
             dk = next((q for q in pr if q[0] == "draftkings"), None)
             if not dk: continue
-            q = [z for z in pr if z[0] != "draftkings" and z[1] == dk[1] and 1 <= imp(z[2]) + imp(z[3]) <= 1.12]; own = imp(dk[2]) / (imp(dk[2]) + imp(dk[3]))
-            f = (1 - OWN) * float(np.average([imp(z[2]) / (imp(z[2]) + imp(z[3])) for z in q], weights=[W.get(z[0], 1) for z in q])) + OWN * own if len(q) >= 2 else None
-            gl.append(dict(s=sp, g=f"{aw}@{hm}", t=int(x.t.iloc[0].timestamp()), at=int(x.s.iloc[0].timestamp()), m=mk, l=dk[1], a=A, z=B, o=int(dk[2]), u=int(dk[3]), f=None if f is None else round(f, 4), n=len(q)))
+            q = [z for z in pr if z[0] != "draftkings" and z[1] == dk[1] and 1 <= imp(z[2]) + imp(z[3]) <= 1.12]; own = nv(dk[2], dk[3]); tr = trust(len(q), len(q) / max(len(pr) - 1, 1), mk) if len(q) >= 2 else .3
+            f = own + tr * (float(np.average([nv(z[2], z[3]) for z in q], weights=[W.get(z[0], 1) for z in q])) - own) if len(q) >= 2 else None
+            gl.append(dict(s=sp, g=f"{aw}@{hm}", t=int(x.t.iloc[0].timestamp()), at=int(x.s.iloc[0].timestamp()), m=mk, l=dk[1], a=A, z=B, o=int(dk[2]), u=int(dk[3]), f=None if f is None else round(f, 4), n=len(q), tr=round(tr, 2), b=[[z[0], int(z[2]), int(z[3])] for z in q], x=[[z[0], z[1], int(z[2]), int(z[3])] for z in pr if z[0] != 'draftkings' and z not in q]))
     os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
 if __name__ == "__main__": main()
