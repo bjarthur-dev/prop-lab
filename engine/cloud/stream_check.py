@@ -21,10 +21,13 @@ def run(n):
         buf = ""
     E[n].append(("end", p.stderr.read()[:200]))
 get = lambda u: json.load(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "prop-lab"}), timeout=15))
-now = int(time.time()); ms = get(f"{K}/markets?status=open&limit=1000&series_ticker=KXBTC15M&min_close_ts={now+N}&max_close_ts={now+N+3600}")["markets"]; ev = sorted({(m["close_time"], m["event_ticker"]) for m in ms})[0][1]
+def event():
+    now = int(time.time()); ms = get(f"{K}/markets?status=open&limit=1000&series_ticker=KXBTC15M&min_close_ts={now+5}&max_close_ts={now+7200}")["markets"]; return sorted({(m["close_time"], m["event_ticker"]) for m in ms})[0][1]
+ev = event(); evt = time.time()
 T = [threading.Thread(target=run, args=(n,), daemon=True) for n in V]; [t.start() for t in T]; end = time.time() + N
 while time.time() < end:
     try:
+        if time.time() - evt > 60: ev = event(); evt = time.time()
         t0 = time.time(); ts = get(f"{K}/live_data/events/{ev}")["live_data"]["details"]["timeseries"]; seen = time.time()
         for q in ts[-120:]: O.setdefault(int(q["t"]), [float(q["v"]), seen])
         LAG.append([seen, ts[-1]["t"] / 1000, seen - t0])
