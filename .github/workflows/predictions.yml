@@ -5,7 +5,7 @@ on:
     - cron: "40 10 * * 1"   # Monday mornings: add the past week (Kalshi only keeps recent history public)
   workflow_dispatch:
     inputs:
-      job: { description: "explore | history | compare | events | board | horizons | longspot | index | stream | sources | plays", required: false, default: "compare" }
+      job: { description: "explore | history | compare | events | board | horizons | longspot | index | stream | sources | plays | deep", required: false, default: "compare" }
       args: { description: "extra arguments", required: false, default: "" }
 permissions: { contents: write }
 concurrency: { group: predictions, cancel-in-progress: false }
@@ -21,7 +21,7 @@ jobs:
       - name: Run
         env: { JOB: "${{ inputs.job || 'history' }}", ARGS: "${{ inputs.args }}" }
         run: |
-          case "$JOB" in explore) python engine/cloud/pred_explore.py;; index) python engine/cloud/index_check.py $ARGS;; stream) python engine/cloud/stream_check.py $ARGS;; sources) python engine/cloud/btc_sources.py;; plays) python engine/cloud/live_plays.py $ARGS;; history|compare|events|board|horizons|longspot) python engine/cloud/pred_data.py "$JOB" $ARGS;; *) echo "unknown job"; exit 1;; esac
+          case "$JOB" in explore) python engine/cloud/pred_explore.py;; index) python engine/cloud/index_check.py $ARGS;; stream) python engine/cloud/stream_check.py $ARGS;; sources) python engine/cloud/btc_sources.py;; plays) python engine/cloud/live_plays.py $ARGS;; deep) python engine/cloud/btc_deep.py $ARGS;; history|compare|events|board|horizons|longspot) python engine/cloud/pred_data.py "$JOB" $ARGS;; *) echo "unknown job"; exit 1;; esac
       - name: Commit
         if: always()
         env: { COMMIT_MSG: "bot: prediction-market data" }
