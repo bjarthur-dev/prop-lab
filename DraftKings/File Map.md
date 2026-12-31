@@ -73,10 +73,13 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/CLV.csv` |  |
 | `Record/CLV.md` | Closing-line value |
 | `Record/Calibration.md` | Calibration (settled real-money bets) |
+| `Record/DK Sleeping Study.md` | Where DraftKings is asleep |
 | `Record/Hypotheses.md` | Hypotheses: every idea, graded daily |
 | `Record/Ideas Today.md` | Lines matching the lead ideas, 2026-11-09 |
 | `Record/Line Calibration.md` | Line Calibration |
 | `Record/Line Movement.md` | Line Movement |
+| `Record/Live Chance Test NFL.md` | Live chance test (NFL props) |
+| `Record/Live Chance Test.md` | Live chance test (NBA props) |
 | `Record/Live Report.md` | Live results by method (real money) |
 | `Record/Live.md` | Live slips, 2026-11-15 |
 | `Record/Market Backtest.md` | Market backtest (NBA props) |
@@ -84,6 +87,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/NFL Calibration v2.md` | NFL Calibration v2 (void-exact via snap counts) |
 | `Record/NFL Context Residuals.md` | NFL context residuals (market miss = over hit − books' over price, in pts) |
 | `Record/NFL Prop Calibration.md` | NFL Prop Calibration |
+| `Record/Oddball and Timing Study.md` | Oddball and timing study |
 | `Record/Promos.md` | Promos |
 | `Record/Research 2026-12-17.md` | Research 2026-12-17 — which edges are real (time-split tests) |
 | `Record/Research Log.md` | Research Log — what we tested, how, and what survived |
@@ -99,6 +103,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/mechanism_tracker.csv` |  |
 | `Record/promo_legs.csv` |  |
 | `System/Afternoon Card Task.md` | Afternoon Card Task: the daily bet card |
+| `System/App Sync.md` | How the Prop desk app and this vault stay in step. Read at the start of every promo chat and by the morning settlement. |
 | `System/Bankroll Growth Plan.md` | Bankroll Growth Plan ($30, DraftKings + Pick6) |
 | `System/Cloud Pipeline.md` | Cloud Pipeline: what runs with the laptop off |
 | `System/Daily Workflow.md` | How a betting day runs end to end (what is automatic, what the user sends, what Claude does). Read at the start of any new chat. |
@@ -139,10 +144,15 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Tests/panel-1226/round2.md` | 12/26 panel ROUND 2: were the round-1 fixes too strict? |
 | `Tests/panel-1226/rules.md` | 12/26 panel: RULES review of card_v1.md |
 | `Tests/panel-1226/skeptic.md` | Skeptic / correlation review of card_v1 (12/26 NBA) |
+| `engine/app_board.py` | Everything the Prop desk app shows, in one small file. Runs after every odds pull (odds.yml). |
+| `engine/app_record.py` | Results the Prop desk home page shows, from the real bet log.  python engine/app_record.py -> data/app/record.json |
 | `engine/audit.py` | Honest scoreboard of the real money. Writes Record/Audit.md (runs every morning in results.yml). |
 | `engine/balance.py` | Running DK + Pick6 balance from the bet log, anchored to the last balance the user confirmed. |
+| `engine/build_desk.py` | Joins the two sources into the one app the user opens: DraftKings/desk/index.html (main) + DraftKings/Predictions/chart/index.html (Bitcoin page). |
 | `engine/calibration.py` | Predicted vs actual hit rate for settled real-money bets -> Record/Calibration.md. |
 | `engine/cloud/autosettle.py` | Fill actual/hit in Record/mechanism_tracker.csv from data/results (official box scores pulled by results.py). |
+| `engine/cloud/index_check.py` | How closely can public exchange prices match the index DraftKings settles on (CF Benchmarks BRTI)? Read-only, no keys. |
+| `engine/cloud/live_plays.py` | Play-by-play of finished NBA games from ESPN's public JSON (no key), reduced to stat events, to test live prop chances. |
 | `engine/cloud/live_track.py` | Live slip tracker (GitHub Actions, every ~15 min on game nights). Reads Record/slips/<date>.json, pulls live box |
 | `engine/cloud/nba_box.py` | Cloud NBA box scores from API-NBA (api-sports.io, free plan: 100 requests/day). Replaces the laptop nba_api refresh. |
 | `engine/cloud/nba_injuries.py` | Official NBA injury report -> data/injuries/nba/<date>/<HHMM>.csv + alerts for open bet legs. |
@@ -151,6 +161,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/cloud/pred_data.py` | Public prediction-market data (read-only, no keys, never trades). Runs in GitHub Actions (predictions.yml). |
 | `engine/cloud/pred_explore.py` | One-off look at what public prediction-market data is available (read-only, no keys). Writes data/predictions/explore.txt. |
 | `engine/cloud/results.py` | Cloud results puller (runs in GitHub Actions; laptop not needed). |
+| `engine/cloud/stream_check.py` | One-second test of the laptop app's Bitcoin feed. One curl per exchange stays open and asks once a second (--rate, URL ending in #[1-900]); Kalshi's o |
 | `engine/clv_study.py` |  |
 | `engine/clv_tickets.py` | Leg-level closing-line value for every logged bet (singles, parlays, SGP/SGPx, Pick6). |
 | `engine/consensus_scan.py` | The only pick-based edge the backtest supports: one book priced 6%+ away from every other book at the SAME line. |
@@ -210,10 +221,15 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/steam_scan.py` | Steam scan: which side did the sharp books (Pinnacle/FanDuel devig) move toward between the day's first and latest snapshot, |
 | `engine/study_ai_predict.py` | Can a trained model call Bitcoin better than a coin flip, or better than the market price? -> "Record/Predictions AI Test.md" |
 | `engine/study_ai_side.py` |  |
+| `engine/study_dk_sleep.py` | Where is DraftKings asleep, and do our strict rules throw good props away? NBA main-line props, every DK side we ever snapshotted. |
 | `engine/study_horizons.py` | Do boosted crypto contracts hold up on longer time frames (2h, 4h, 20h) and on SOL/XRP/DOGE? -> "Record/Predictions Horizons.md" |
+| `engine/study_live_chance.py` | Live chance of an NBA prop: pregame fair price + what the player has so far + time left + score margin. Fit on the first half of the season, checked o |
+| `engine/study_live_nfl.py` | Same live-chance test for NFL props (yards, catches, carries). Weeks split in half: fit early, test late. |
 | `engine/study_match.py` | Which contract is best for a trade match (reward paid win or lose)? Cost without the match by price, on settled Kalshi contracts at DraftKings-like co |
+| `engine/study_oddball.py` | When DraftKings is the odd one out, who is right? And when is it worth waiting? NBA main props. |
 | `engine/study_opening.py` | Does the OPENING price help once you know the CURRENT price? (12/30) -> "Record/Predictions Opening Test.md" |
 | `engine/study_price_zone.py` | Which price zone is best with a 40% boost, at totals of 102 vs 104, by coin? -> "Record/Predictions Price Zones.md" (12/30) |
+| `engine/study_wait.py` | Wait or place now? Plays out simple rules on every past NBA day, one boost token a day. |
 | `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
 
 ## Dated notes and data (kept in full)
@@ -224,9 +240,9 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | Record/ daily reviews | 69 |
 | Inbox/Claude/ (daily boards, scout notes) | 78 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,425 |
+| data/odds/ (every odds snapshot) | 2,440 |
 | data/box/ (official box scores) | 136 |
 | data/shadow/ (graded study data) | 150 |
-| data/injuries/ (official reports) | 481 |
+| data/injuries/ (official reports) | 489 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
-| data/predictions/ (quotes) | 4 |
+| data/predictions/ (quotes) | 8 |
