@@ -19,6 +19,13 @@ except FileNotFoundError:
     if now.hour >= 10 and now.date() > dt.date(2026, 10, 24): probs.append("no Claude heartbeat (status/claude.json)")
 except Exception as e:
     probs.append(f"bad Claude heartbeat ({e})")
+try:   # daily self-test: engine/system_check.py
+    c = json.load(open("data/app/check.json")); age = now.timestamp() - c["at"]
+    if age > 30 * 3600: probs.append(f"system check last ran {age / 3600:.0f} h ago (database.yml)")
+    bad = [x["name"] for x in c["checks"] if not x["ok"]]
+    if bad: probs.append("system check problems: " + "; ".join(bad).replace('"', ""))
+except Exception as e:
+    probs.append(f"no system check file ({type(e).__name__})")
 slate = os.path.exists(f"Inbox/Requests/{today} requests.md") or any(f.startswith(today) for f in os.listdir("Slates"))
 # Scout checks are OFF while Perplexity jobs are paused to save credits (until weekly usage resets Thu 2026-10-29).
 # Turn back on by setting SCOUT_CHECKS = True.

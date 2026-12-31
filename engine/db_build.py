@@ -32,7 +32,7 @@ def bets():
     z = b.result.astype(str).str.strip().str.replace(r"\(.*\)$", "", regex=True); b["outcome"] = np.where(b.result.isna(), np.where(b.real == 1, "open", "no result"), z.str.upper().map(ledger.RES).fillna(z.str.lower())); b["american"] = b.odds.map(american)
     for c in ("stake", "profit", "model_prob", "ev_pct", "payout_mult", "line"): b[c + "_n"] = pd.to_numeric(b[c], errors="coerce")
     b["dup_id"] = b.id.duplicated(keep=False).astype(int); b["date"] = b.date.astype(str).str[:10]; return b
-LEG = re.compile(r"(?P<pl>[A-Z][\w.'’\- ]+?)\s+(?P<sd>MORE|LESS|OVER|UNDER|O|U)\s?(?P<ln>\d+(?:\.\d+)?)(?:\s*(?:-|or)\s*\d+(?:\.\d+)?)?\s*(?P<st>[A-Za-z+0-9]+(?: (?:yds|yards|TDs?|attempts))?)", re.I)
+LEG = re.compile(r"(?P<pl>[A-Z][\w.'’\- ]+?)\s+(?P<sd>MORE|LESS|OVER|UNDER|O|U)\s?(?P<ln>\d+(?:\.\d+)?)(?:\s*(?:-|or)\s*\d+(?:\.\d+)?)?\s*(?P<st>[A-Za-z+0-9_]+(?: (?:yds|yards|TDs?|attempts))?)", re.I)
 def legs(b):
     o = []
     for r in b.itertuples():

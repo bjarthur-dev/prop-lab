@@ -50,9 +50,10 @@ Perplexity Computer runs cost credits ($1 per 100; ~100-900 per run). Weekly inc
 ## Phone
 Obsidian Git on mobile is unstable (its author says so; a 2026 bug can revert pulled changes). On the phone, read the vault on GitHub or use GitSync (Android/iOS) / Working Copy (iOS) pull-only. Don't edit the same note from the phone and the PC at once.
 
-## database.yml (daily, 8:27 AM ET)
+## database.yml (daily, 9:27 AM ET, after the morning settlement)
 
 1. `engine/db_build.py`: rebuilds `prop_lab.db` (SQLite, about 3 million rows) from the vault. The vault files stay the source of truth. Ask it anything: `python engine/db_build.py && python engine/db_build.py --ask "select ..."`. Notes are full text: `select path from notes where notes match 'gimme'`.
 2. `engine/system_check.py`: 14 tests, written to `Record/Systems Check.md`. Read it each morning before the card.
 3. Mondays: `engine/train.py` retrains on older days, scores on newer ones, writes `Record/Training Report.md`. It never changes live numbers. "better" is a flag to look at.
 4. Saves `prop_lab.db.gz` (and raw odds, weekly) to the GitHub release named `database`, not to git.
+5. `watchdog.yml` opens a pipeline-alert if any check fails or the job hasn't run in 30 hours.

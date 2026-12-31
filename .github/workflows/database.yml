@@ -1,7 +1,7 @@
-# Rebuilds the one database of everything, tests the whole system, and saves the result. Fires after the morning results (6:07) and stats (7:52) jobs.
+# Rebuilds the one database of everything, tests the whole system, and saves the result. Fires after results, stats, and Claude's morning settlement (8:17, usually saved by 8:40).
 name: database
 on:
-  schedule: [ { cron: "27 13 * * *" } ]   # 8:27 AM ET
+  schedule: [ { cron: "27 14 * * *" } ]   # 9:27 AM ET
   workflow_dispatch:
     inputs: { full: { description: "also retrain, and refresh past props, notes and raw odds (yes/no)", required: false, default: "no" } }
 permissions: { contents: write }
