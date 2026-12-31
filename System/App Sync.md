@@ -128,3 +128,11 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - `phone.yml` + `engine/cloud/app_live.py`: scores and player stats (api-sports, NHL official) to `data/app/live_doc.json`, Kalshi, Polymarket and options to `btck_doc.json`. A task named "Prop desk live feed" copies them to `feed/live` and `feed/btck`; the app finds it by name. Checked 12/30: 107 of 107 NBA players matched official box scores.
 - Kalshi prices up to 15 minutes old are moved with Bitcoin's price using our curve, then dropped. They are never used for grading.
 - One of the two api-sports keys was suspended as of 12/31.
+
+## Fresh prices and run status (12/31, afternoon)
+
+- `keeper.yml` + `engine/cloud/keeper.py`: one long cloud job that watches the clock itself, because GitHub's timers ran up to 6 hours late. Open pull 10:30 AM ET, board 1:30 PM, then a pull every 20 to 60 minutes until 11:45 PM, spaced so the month's credits last. Credits go back to 20,000 on the 1st. `status/keeper.json` shows today's spend. The laptop app picks new prices up within 5 minutes.
+- `engine/app_feed.py` makes `data/app/board_doc.json` (compressed) for the `feed/board` document, so a phone can get new prices without the page reloading.
+- Run button: a run counts as finished when newer numbers reach the app, not when the task list says so. (The list marks a run done as soon as its first step pauses, and the page often couldn't read it at all, so it said "Running" for 45 minutes.) Nothing new after 9 minutes is shown as a problem.
+- Phone Bitcoin price: every 2 seconds, slowing by itself if Crypto.com asks.
+- `phone.yml` takes `minutes`: scores repeat every 2 to 6 minutes depending on requests left, Kalshi every minute.
