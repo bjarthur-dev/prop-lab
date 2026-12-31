@@ -94,3 +94,6 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Display settings are saved per device: theme, text size, blue and orange colors, contrast.
 - Money colors come from `tone5()`; the sign or word is always shown too.
 - Tools: 10 calculators in the `TOOLS` list. Add one by adding an entry.
+
+- Boosts, quick slip (12/31): Min odds (total, before the boost) and Min odds, each leg sit on the main screen, not under More rules. Screenshots fill both in. The skip price is never below the promo's minimum.
+- iPhone: there is no App Store app. The user opens the app's link in Safari and uses Add to Home Screen.
