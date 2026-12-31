@@ -1,11 +1,13 @@
 {
   "morning_settlement": {
-    "last_ok": "2026-12-30T09:05:00-05:00",
-    "date": "2026-12-29",
-    "settled": 10,
+    "last_ok": "2026-12-31T08:55:00-05:00",
+    "date": "2026-12-30",
+    "settled": 12,
     "flags": 6,
-    "shadow_graded_total": 20629,
-    "nba_logs_through": "2026-12-29"
+    "app_synced": true,
+    "app_bets_added": 0,
+    "shadow_graded_total": 20737,
+    "nba_logs_through": "2026-12-30"
   },
   "afternoon_card": {
     "last_ok": "2026-12-30T15:05:00-05:00",

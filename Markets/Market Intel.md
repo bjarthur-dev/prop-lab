@@ -135,3 +135,8 @@ Pick'em entries (PrizePicks Power Play): 2-pick 3x → 57.7%/leg, 3-pick 6x → 
 ## CLV reading rules
 - Raw same-line price movement (not devigged) + fair-close EV (needs both closing sides) — two separate diagnostics, never approximated.
 - Positive CLV on 55%+ of a large sample = you're taking better numbers than the market's final opinion. That's the skill, even when results lag.
+
+## 2026-12-30 lessons
+- A 50% SGPx placed at 13:39 lost 17 pts of CLV when the 17:15 report ruled out Embiid and LeBron (Brown U3.5 ast sharp 54% → 45%): on nights with questionable stars, place token slips after the final report.
+- Steam veto 2/2 again: Tre Jones U4.5 ast (5) and J. Brown U1.5 3PM (3) were dropped and would have lost.
+- Paper favorite singles 4–3 vs 58.6% market, −0.6% CLV on 7: no edge either way.

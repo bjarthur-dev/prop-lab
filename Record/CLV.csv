@@ -420,11 +420,11 @@ row,id,date,sport,decision,type,legs,legs_graded,book,stake,result,p_bet,p_close
 1101,1091,2026-12-29,NBA,bet,pick6 promo,3,0,DraftKings Pick6,1.0,L,,,,
 1102,1092,2026-12-29,NBA,bet,pick6 promo,3,1,DraftKings Pick6,1.0,L,,,,
 1103,1093,2026-12-29,NBA,bet,pick6 promo,3,0,DraftKings Pick6,1.0,L,,,,
-1110,1100,2026-12-30,NBA,paper,parlay leg,1,1,DraftKings,0.0,,0.5834,0.5866,0.55,111.0
-1112,1102,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,,0.6056,0.6012,-0.73,171.0
-1113,1103,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,,0.6094,0.6151,0.94,81.0
-1114,1104,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5625,0.5482,-2.53,171.0
-1115,1105,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,,0.5541,0.5538,-0.06,171.0
-1116,1106,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,,0.4906,0.4883,-0.47,111.0
-1117,1107,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,,0.6299,0.6189,-1.75,6.0
+1110,1100,2026-12-30,NBA,paper,parlay leg,1,1,DraftKings,0.0,loss,0.5834,0.5866,0.55,111.0
+1112,1102,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,loss,0.6056,0.6012,-0.73,171.0
+1113,1103,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.6094,0.6151,0.94,81.0
+1114,1104,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5625,0.5482,-2.53,171.0
+1115,1105,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.5541,0.5538,-0.06,171.0
+1116,1106,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,win,0.4906,0.4883,-0.47,111.0
+1117,1107,2026-12-30,NBA,paper,near miss,1,1,DraftKings,0.0,loss,0.6299,0.6189,-1.75,6.0
 1118,1108,2026-12-30,NBA,bet,sgpx boost 50%,3,3,DraftKings,3.97,L,0.1656,0.1369,-17.35,111.0
