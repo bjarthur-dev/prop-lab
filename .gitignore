@@ -7,6 +7,9 @@ engine/data/*
 !engine/data/players_*.csv
 !engine/data/teams_*.csv
 !engine/data/positions.csv
+!engine/data/nhl/
+!engine/data/cbb/
+!engine/data/cfb/
 engine/out/*/
 __pycache__/
 engine/out/nfl_backtest_rows.csv
