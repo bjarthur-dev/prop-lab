@@ -32,3 +32,5 @@ Sources: `DraftKings/desk/index.html` and `DraftKings/Predictions/chart/index.ht
 
 Boosts page (v5): promo list on the left, one promo's slip on the right with versions (Best overall, Hits more, Pays more, Your version) and a swap for every leg. Same-game slips are ranked at 70% of their estimated value because DK's real price is unknown.
 Boosts has two views: **Quick slip** (settings only, nothing saved, remembered on that device) and **Saved promos** (`promos` in the app's data). SGPx slips stay within one sport.
+Boosts has a third view, **Compare**: up to 4 boosts (by hand, screenshot or a saved promo), each sized on its own and ranked by dollars. It is kept on that device only (`desk-cmp`), not in the app's data.
+Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 100 credits: game lines plus props for games in the next 36 hours), or `all:nhl,ncaab` for some. The 10:37 AM pull now also gets hockey and college props and hockey lines. Hockey and college player props are settled by hand; their game bets settle in the app (hockey untested on a real bet).
