@@ -159,3 +159,5 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - A tap writes `runs/<key>-<ms>` with `want: 1` before it starts the task. The task claims it (`want: 0`). The text sent with the tap was not reaching the task, so taps ran as the hourly job and "Fresh prices" pulled nothing.
 - Prices use `quick.yml` (lean copy, cached tools, own line): about 32 seconds from start to new prices, was about 75, and it no longer waits behind other jobs. About 40 credits each.
 - Task prompt: `System/Live Feed Task.md`.
+- Header (12/31): "Get prices" is one tap; "More updates" opens the other runs. The age shown is the newest pull; a sport that is 30+ minutes behind is named. Prices, status and results are shared, so a tap on any device updates every open device.
+- `quick.yml` sets WIDE=1: NBA, NHL and every NFL market the app lists, about 64 credits a pull. The keeper's own pulls stay narrower.
