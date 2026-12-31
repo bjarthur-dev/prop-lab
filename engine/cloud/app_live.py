@@ -22,21 +22,37 @@ def rem(per, clock, q, n):      # share of regulation left
 
 def wanted():
     """games and players in open bets and tracked picks, from the app's own copy"""
-    G, P, words = set(), set(), ""
+    G, P, words, full = set(), {}, "", {}
     try: docs = json.load(open("data/app/app_export.json"))["docs"]
     except Exception: docs = {}
     for c in ("bets", "track"):
         for b in docs.get(c, {}).values():
             if b.get("status") != "open": continue
-            G |= {gk(z["g"]) for z in b.get("lg") or [] if z.get("g")}
+            G |= {gk(z["g"]) for z in b.get("lg") or [] if z.get("g")}; full.update({gk(z["g"]): z["g"] for z in b.get("lg") or [] if z.get("g")})
             for l in b.get("legs") or []:
                 m = re.match(r"(.*?)\s+(over|under|more|less)\s", str(l), re.I); words += " " + plain(l)
-                if m: P.add(nk(m[1]))
+                if m: P[nk(m[1])] = m[1]
     try:
-        for r in json.load(open("data/app/board.json"))["rows"]:
+        D = json.load(open("data/app/board.json"))
+        for r in D["rows"] + D.get("gl", []): full.setdefault(gk(r["g"]), r["g"])
+        for r in D["rows"]:
             if nk(r["p"]) in P: G.add(gk(r["g"]))
     except Exception: pass
-    return G, P, words
+    FULL.update(full); return G, P, words
+FULL = {}
+def fix_teams(a, h):
+    """college feeds say Auburn where DraftKings and the board say Auburn Tigers"""
+    for k, v in FULL.items():
+        x, y = k.split("@")
+        if x.startswith(gk(a)) and y.startswith(gk(h)): return v.split("@")
+    return a, h
+def alias(P, who):
+    """some feeds shorten a first name (A Bailey, Ron Holland). Take it only when one player fits and one first name starts the other, so Jalen never becomes Jaylin"""
+    for k, raw in who.items():
+        if k in P: continue
+        w = raw.split(); f, last = nk(w[0]), nk(" ".join(w[1:]))
+        c = [q for q in P if last and q.endswith(last) and q[:-len(last)] and (f.startswith(q[:-len(last)]) or q[:-len(last)].startswith(f))]
+        if len(c) == 1: P[k] = dict(P[c[0]]); print("matched", c[0], "to", raw)
 
 def team_hit(g, words): return any(len(w) > 3 and w in words for n in (g["an"], g["hn"]) for w in plain(n).split()[-1:] + plain(n).split()[:1])
 def G0(i, s, t, st, txt, a, h, an, hn, as_, hs, r): return dict(id=str(i), s=s, t=int(t * 1000), d=dt.datetime.fromtimestamp(t, ET).date().isoformat(), st=st, txt=txt, a=a, h=h, an=an, hn=hn, **{"as": int(as_ or 0)}, hs=int(hs or 0), r=0 if st == "post" else 1 if st == "pre" else round(r, 4), wp=None)
@@ -67,8 +83,8 @@ def ncaaf_nfl(day, sp, need, words, every):
         m = g["game"]; t = float(m["date"]["timestamp"]); sh = str((m.get("status") or {}).get("short") or "").upper(); tm = (m.get("status") or {}).get("timer")
         if dt.datetime.fromtimestamp(t, ET).date() != d0 or m["id"] in seen: continue
         seen.add(m["id"]); st = "post" if sh in ("FT", "AOT") else "in" if sh in ("Q1", "Q2", "Q3", "Q4", "OT", "HT") else "pre"
-        a, h = g["teams"]["away"], g["teams"]["home"]; per = {"Q1": 1, "Q2": 2, "HT": 2, "Q3": 3, "Q4": 4, "OT": 5}.get(sh, 1)
-        x = G0(m["id"], sp, t, st, "Final" if st == "post" else "Halftime" if sh == "HT" else f"{tm or '0:00'} - {sh}" if st == "in" else "", a.get("code") or a["name"].split()[-1][:3].upper(), h.get("code") or h["name"].split()[-1][:3].upper(), a["name"], h["name"], g["scores"]["away"].get("total"), g["scores"]["home"].get("total"), .5 if sh == "HT" else rem(per, secs(tm), 900, 4))
+        a, h = g["teams"]["away"], g["teams"]["home"]; an, hn = fix_teams(a["name"], h["name"]) if sp == "ncaaf" else (a["name"], h["name"]); per = {"Q1": 1, "Q2": 2, "HT": 2, "Q3": 3, "Q4": 4, "OT": 5}.get(sh, 1)
+        x = G0(m["id"], sp, t, st, "Final" if st == "post" else "Halftime" if sh == "HT" else f"{tm or '0:00'} - {sh}" if st == "in" else "", a.get("code") or a["name"].split()[-1][:3].upper(), h.get("code") or h["name"].split()[-1][:3].upper(), an, hn, g["scores"]["away"].get("total"), g["scores"]["home"].get("total"), .5 if sh == "HT" else rem(per, secs(tm), 900, 4))
         hit = gk(f"{x['an']}@{x['hn']}") in need
         if sp == "ncaaf" and not hit and not team_hit(x, words) and not every: continue
         if sp == "ncaaf": x["use"] = 1
@@ -113,6 +129,7 @@ def scores(day, every):
     for nm, f in (("nba", lambda: nba(day, need, every)), ("nfl", lambda: ncaaf_nfl(day, "nfl", need, words, every)), ("ncaaf", lambda: ncaaf_nfl(day, "ncaaf", need, words, every)), ("nhl", lambda: nhl(day, need, words, every))):
         try: g, p = f(); G += g; P.update(p); print(nm, len(g), "games", len(p), "players", {x["st"] for x in g})
         except Exception as e: bad.append(nm); print(f"::warning::{nm}: {e!r}")
+    alias(P, who)
     if not every: P = {k: v for k, v in P.items() if k in who}
     J = dict(at=int(time.time() * 1000), src="cloud", g=G, p=P, o={}, bad=bad); json.dump(J, open("data/app/live.json", "w"), separators=(",", ":"))
     json.dump(dict(at=J["at"], json=json.dumps(J, separators=(",", ":"))), open("data/app/live_doc.json", "w"))
