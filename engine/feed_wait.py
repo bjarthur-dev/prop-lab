@@ -1,5 +1,5 @@
 """Helper for the "Prop desk live feed" task: waits for new feed files from GitHub and says what to write to the app.
-    python engine/feed_wait.py start KINDS   (scores,btc,board: remember what is already there)
+    python engine/feed_wait.py start KINDS [MS]   (scores,btc,board: remember what is already there; MS: anything made after that moment counts as new)
     python engine/feed_wait.py next SECONDS  -> lines "WRITE <document> <absolute file>", or "FINISHED" (the pull ended, nothing new), or "NOTHING YET"
 A file is reported once."""
 import json, os, subprocess, sys, time
@@ -9,7 +9,7 @@ def stamp(p, k):
     try: return json.load(open(p))[k]
     except Exception: return 0
 if sys.argv[1] == "start":
-    json.dump(dict(t=time.time(), seen={**{k: stamp(F[k][1], F[k][2]) for k in sys.argv[2].split(",")}, **{x: 0 for k in sys.argv[2].split(",") for x in WITH.get(k, ())}}), open(S, "w")); print("ready"); raise SystemExit
+    json.dump(dict(t=time.time(), seen={**{k: min([stamp(F[k][1], F[k][2])] + ([float(sys.argv[3]) / (1000 if F[k][2] == "built" else 1)] if len(sys.argv) > 3 else [])) for k in sys.argv[2].split(",")}, **{x: 0 for k in sys.argv[2].split(",") for x in WITH.get(k, ())}}), open(S, "w")); print("ready"); raise SystemExit
 st = json.load(open(S)); end = time.time() + float(sys.argv[2]); last = 0
 while True:
     subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], capture_output=True); new = [k for k in st["seen"] if stamp(F[k][1], F[k][2]) > st["seen"][k]]

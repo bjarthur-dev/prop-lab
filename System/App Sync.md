@@ -154,3 +154,8 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 ## Bitcoin promo screenshots (12/31)
 - Bitcoin > Promos has "Add promo screenshots" (same reader and review sheet as everywhere else), "Add by hand", and the saved Bitcoin promos with Use, Edit, Delete. The Trade area has the same button.
 - `pget` has `tot` (['1'] = the amount adds up across trades; [] = one single trade), `got` (progress on the screenshot) and `gotAt`. Progress = `got` + cash Bitcoin trades saved after `gotAt` and before `exp`. Saving a trade does not close a `tot` promo.
+
+## Run button (12/31, evening)
+- A tap writes `runs/<key>-<ms>` with `want: 1` before it starts the task. The task claims it (`want: 0`). The text sent with the tap was not reaching the task, so taps ran as the hourly job and "Fresh prices" pulled nothing.
+- Prices use `quick.yml` (lean copy, cached tools, own line): about 32 seconds from start to new prices, was about 75, and it no longer waits behind other jobs. About 40 credits each.
+- Task prompt: `System/Live Feed Task.md`.
