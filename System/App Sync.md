@@ -173,3 +173,7 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Headings: Best overall = highest growth. Hits more, Pays more, Different players = the best slip of that kind. Bonus bets also get Safest or Lock it in (bet the other side of the second leg after the first wins, at most 60% of Sportsbook cash).
 - Grade = average price against fair per leg: A +0.5% or better, B+ to -1%, B to -2%, C to -3.5%, D worse (skipped). A also needs a checked injury report.
 - Place now or wait: `timing()` in index.html (Record/Timing Study.md). A waiting promo shows its final look (an hour before the last game it could still use). While the app is open it pulls prices once at that time, unless the box is unticked. Grades: A+ is +1.5% a leg or better.
+
+## Tight lines (Props page, added 12/31/2026)
+`DraftKings/desk/tight.js`. Lists every DraftKings prop and game line by its cut (both sides' implied chances added, minus 100%) and rates it against the usual cut for that kind of bet from `data/cut_ref.json` (`engine/study_cut.py`, refreshed Mondays by database.yml). Within 0.3 points is Normal, 0.3 to 1 is Low or High, 1 or more is Very low or Very high.
+Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side, the rest 6.3% to 6.6%. The better priced side showed no steady link to the cut (-2.5% lowest, -5.0% middle, -1.6% highest). So a low cut saves a little and is not a reason to bet by itself.
