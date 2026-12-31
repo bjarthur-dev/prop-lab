@@ -1,0 +1,39 @@
+# Rebuilds the one database of everything, tests the whole system, and saves the result. Fires after the morning results (6:07) and stats (7:52) jobs.
+name: database
+on:
+  schedule: [ { cron: "27 13 * * *" } ]   # 8:27 AM ET
+  workflow_dispatch:
+    inputs: { full: { description: "also retrain, and refresh past props, notes and raw odds (yes/no)", required: false, default: "no" } }
+permissions: { contents: write }
+concurrency: { group: database, cancel-in-progress: false }
+jobs:
+  database:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0, filter: "blob:none" }   # full history: the freshness checks read commit times
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pandas==2.2.3 numpy==2.1.3 scipy==1.14.1 pyarrow==18.1.0 tabulate==0.9.0
+      - name: Weekly or full run?
+        run: if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.full }}" = "yes" ]; then echo "FULL=1" >> "$GITHUB_ENV"; fi
+      - name: Retrain and compare (Mondays)
+        if: env.FULL == '1'
+        run: python -W ignore engine/train.py || echo "training comparison failed"
+      - name: Build the database
+        run: python engine/db_build.py ${FULL:+--odds}
+      - name: Test everything
+        run: python engine/system_check.py
+      - name: Files for the app
+        run: python engine/app_library.py ${FULL:+--all}
+      - name: Save the database (release "database")
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gzip -kf engine/out/prop_lab.db
+          gh release view database >/dev/null 2>&1 || gh release create database --title "Prop-Lab database" --notes "Everything the system has stored, rebuilt every morning. prop_lab.db.gz is a SQLite file; odds_*.parquet hold every raw odds snapshot (weekly)."
+          gh release upload database engine/out/prop_lab.db.gz $(ls engine/out/odds_*.parquet 2>/dev/null) --clobber
+      - name: Commit
+        if: always()
+        env: { COMMIT_MSG: "bot: database and system check" }
+        run: .github/scripts/commit.sh data/app Record
