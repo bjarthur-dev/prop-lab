@@ -145,3 +145,8 @@ Prices for every sport the app lists: dispatch odds.yml with tag `all` (about 10
 - Tracked picks save `sn` (price, chance, value, rating, every book at that moment). Closing numbers come from the cloud log, even if the app was closed.
 - `engine/study_picks.py` every morning: `Record/Pick Log Report.md` and `data/app/pick_study.json`. The database has a `picks` table.
 - `keeper.yml` also starts results, stats and database in the morning if GitHub's own timers haven't.
+
+## Best range (12/31)
+
+- Props, Pick history, View: Best range. `rgRun()` in `DraftKings/desk/picks.js` tries every start for the width picked (or "and up"), for rating, fair chance, value, odds, other books or hours before the game. Two checks: the best band on half the weeks scored on the other half, and shuffled results around our own fair chances. Passing needs luck at 5% or less and both halves above average. `engine/study_ranges.py` does the same in the vault on Mondays (`Record/Best Range Study.md`).
+- 12/31 result: no rating, chance, value or odds band passed for return. Don't build a rule on one.

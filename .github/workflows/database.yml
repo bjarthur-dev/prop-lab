@@ -22,7 +22,7 @@ jobs:
         run: python engine/pick6_mults.py fit || echo "Pick6 numbers kept as they were"
       - name: Retrain and compare (Mondays)
         if: env.FULL == '1'
-        run: python -W ignore engine/train.py || echo "training comparison failed"
+        run: python -W ignore engine/train.py || echo "training comparison failed"; python -W ignore engine/study_ranges.py || echo "range study failed"
       - name: Build the database
         run: python engine/pick_log.py && python engine/study_picks.py || echo 'pick log failed'; python engine/db_build.py ${FULL:+--odds}
       - name: Test everything
