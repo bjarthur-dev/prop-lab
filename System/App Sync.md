@@ -222,3 +222,4 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 
 ### The crew (1/1)
 - `DraftKings/desk/fun.js`, one closed function, so nothing in it can clash with the desk. Original characters (Stubs, the Whistler, Chip, Wick), an original 5 second loop, and the Cloud chaser game. One tap a puff, two a 10 second haze, three a dance party, hold for the hangout. Settings and best score live in `desk-crew` on the device. A clip the user picks for the party stays in that browser (IndexedDB `crew`).
+- **Runs (1/1, later):** one tap starts a run (`start`, `level`, `again`, `stop` in `fun.js`). `dur(l)` is the bar's length, `LV` the level names, `PU` the popups (never about money or bets), `RK`/`FT`/`FX` the ranks and outfits. The page under it can't be tapped during a run, and Sober up ends it.
