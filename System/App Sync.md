@@ -253,3 +253,6 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - **Bitcoin page follows you (1/1):** the market picked, target, typed prices, promo and boost go to `scan/btc` after a real touch (`shareQ`), and the other device takes them (`takeQ`). A device never answers a change it just received.
 - 24 hour targets step by $500 (DraftKings listed $47,500 while the app guessed $47,000).
 - The DraftKings-price chart used to drop its only live minute right after opening and end on an old candle (phone showed $47,655 while the price was $47,333). Fixed in `bars()`.
+- **Small boosts (1/1):** the flat "under 25% = Skip" is gone. Under 25%, a trade needs +5% three ways: our blend, the other market's own number (never just our model), and past contracts at that price. Size uses the lowest. At 20% that only happens on sides around 65 to 75%.
+- **Nearby Kalshi market:** with 10+ hours left and nothing closing at DraftKings' exact time, the page uses the Kalshi market closing within 90 minutes (`nr` in `fair0`). On 1/1 our model said 54% where Kalshi had 50.5%, which made a fake +6%.
+- "Which side" always agrees with the trade box now. When our model has no candles, Kalshi's number is still used.
