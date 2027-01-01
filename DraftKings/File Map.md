@@ -100,6 +100,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Pick Log Report.md` | Pick log report |
 | `Record/Pick Strength Study.md` | What makes a DraftKings pick strong? |
 | `Record/Promos.md` | Promos |
+| `Record/Report Card 2027-01-01.md` | Report card, 1/1/2027 |
 | `Record/Research 2026-12-17.md` | Research 2026-12-17 — which edges are real (time-split tests) |
 | `Record/Research Log.md` | Research Log — what we tested, how, and what survived |
 | `Record/Review Template.md` | Review — {{slate}} |

@@ -239,3 +239,9 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - **Sound on iPhone (1/1):** Web Audio is muted on silent and a touch-down doesn't unlock sound. `unlock()` runs on every finished tap, keeps a silent track going on the normal player, and replaces a stuck engine. The party song is written out at its full length (`songUp`) and plays on one reused player (`TAG`). Made-up sounds go through `bus()`. `stest()` is the sound test; the answer is kept on the device in `P.au`.
 - **Shortened names (1/1):** promo cards say "T. Maxey". `full()` in `index.html` turns that into the priced player's full name for Pick6 promos and live bets. If two players fit and the line can't tell them apart, it leaves the name alone.
 - **Pick6 set builder (1/1):** `mix6()` in `index.html` (`cand6`, `pickSet`, `odds6`, `mixCard`, `mixHTML`). Used for saved p6mult and p6disc promos, and for quick ones set to Best mix. The saved "picks per slip" is ignored for those. The swing and slip size choices live in localStorage `desk-p6mix`.
+
+### Report card (1/1, evening)
+- `DraftKings/desk/rate.js`. `rate5(b)` grades every placed bet from its saved `p`, `stake` and `pays` (A to F; bonus bets by share turned into cash; No Sweat counts the bonus back). `pairH` spots both sides of one market. `src5` links a bonus bet to the lost No Sweat bet it came from (title has "No Sweat", same stake, within 8 days). `tips5` writes "Do this next time".
+- **Always save `p` on a bet** or it can't be graded. `fillP` fills it from live prices when a screenshot is added within 3 hours and before every game starts.
+- `prefs/plan` {at, items[]}: what Claude wants done now. Shown in the report card for 36 hours. Rewrite it after each full run.
+- Pick6 planner floor is +5% (was +2%). Planner cards match promos by id: matching by object lost the slips after any promo update.
