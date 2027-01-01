@@ -234,3 +234,5 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - **Dancing:** `DN` bends each flat character on a WebGL grid, moves in `MV`, on the beat of the party song (`tempo()` finds it). Not 3D, and it falls back to the flat picture.
 - **Truck:** driver, back seat and bed riders. On the user's own picture `glass()` finds the windows and the facing, `seats()` puts heads behind the glass. The drive in `truck()` is brake, burnout, wheelie.
 - **Party song:** saves up to 60 seconds in pieces; it plays and loops for the length picked.
+- **The crew, version 3 (1/1):** a blinker is 10 seconds (`P.st.full`, the user's number). After a hit the smoke is held (`hold5`/`blow`) and blown as cloud, rings, dragon or ghost. Flavors color the smoke, the battery drains and charges (per device), `pass()` hands it to another character. While high, `TV` draws one of four live views that react to touch. Party dancers can be tapped; the truck's burnout can be held.
+- **Party song on iPhone:** a stored clip played through an audio tag didn't loop, so `music()` loops it in Web Audio and restarts it if the phone stops it.
