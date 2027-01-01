@@ -204,3 +204,9 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - **How slips get made:** `sysH()` draws the seven steps with live counts on How it works.
 - **Projections:** `engine/project.py --live` now projects every player who played in the last 21 days, for games in the next 36 hours (NFL: the week), keyed by the cleaned name. A prop posted later already has a projection. Slip legs show it, and the critique warns when it's 8+ points below the real chance. It still doesn't change picks.
 - **Bitcoin close times:** DraftKings' 24 hour market closes at 6 PM ET and the 4 hour at 12, 4 and 8. A typed close time used to be kept forever (it left the 24 hour stuck on 4 AM and its chance far too high). It now lasts for that one market only.
+
+### Later on 1/1: graphite look, side menu, now or wait
+- **Colors have one job each** (`skin.css`): blue = tap it or you are here, green = take it or money up, amber = wait, red = skip or money down. Panels are `.pn5`.
+- **Laptop:** the top bar becomes a side menu at 1000 px and wider (CSS only). The phone keeps the bottom bar.
+- **Now or wait:** `clock5` draws now, the final look and when the promo ends. Sportsbook timing never waits past the promo's end. Bitcoin uses `when5(exp)` and `plan5`: trade the 24 hour market with 5+ hours left, wait for the next one after 6 PM only if the boost lasts that long, otherwise say last chance or skip.
+- **Bitcoin is one page:** chart and reasoning on the left, trade ticket and targets on the right. There's no separate Chart tab.
