@@ -8,6 +8,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 |---|---|
 | `Record/Combo Correlations.md` | Combo Correlations (NBA, 2025-26 + 2026-27) |
 | `Record/Favorites Study.md` | Favorites study (NBA props, DK prices vs our fair) |
+| `Record/No Boost Study.md` | Tested whether Bitcoin contracts or DraftKings props can make money with no boost. Read before placing anything unboosted. |
 | `Record/Promo Ledger.md` | Promo Ledger |
 | `Record/Shadow/Price Edge Report.md` | Price-edge method: every qualifying leg, graded |
 | `System/Boost Playbook.md` | Boost Playbook (from 159 real bets, Oct 26 – Nov 27, 2026) |
@@ -31,6 +32,8 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/parlay_builder.py` | Deterministic boosted-parlay builder: the same inputs always give the same card (consistency rules 3, 4, 7). |
 | `engine/promo_ledger.py` | Promo ledger: boosted/promo bets vs plain bets, expected profit (stake x EV) vs actual, predicted vs actual hit rate. |
 | `engine/study_favorites.py` | Where are we most accurate? Calibration of OUR fair price vs DK price buckets, NBA, from the raw odds archive. |
+| `engine/study_favorites_btc.py` | Stress test of the one no-boost Bitcoin rule that survived: buy the side priced 80 to 90% with 1 to 4.5 hours left. Real asking prices, every month, n |
+| `engine/study_noboost.py` | Can anything make money with no boost? Bitcoin contracts at DraftKings' and Kalshi's real costs, and DraftKings props taken the moment they look mispr |
 | `engine/teammate_corr.py` | How NBA stats move together across players in the same game (teammates and opponents). |
 
 ## Pick6
@@ -106,7 +109,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Slip Accuracy Study.md` | What makes a slip accurate, tested on 30,750 graded picks (12/31/2026). Read before adding any new "signal" to the app. |
 | `Record/Stat Factors Study.md` | Tested whether form, streaks, matchup, rest and head to head beat the price (they mostly don't). Read before leaning on a stat trend. |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2027-01-01 00:31 ET) |
+| `Record/System Health.md` | System health (2027-01-01 08:26 ET) |
 | `Record/Systems Check.md` | Daily automatic test of the whole system: bets, stats, prices, feeds, database, models. |
 | `Record/Timing Study.md` | When to place a promo slip and when to wait, from replaying 65 NBA and 30 NFL days price by price (12/31/2026). Read before changing the app's Place n |
 | `Record/Training Report.md` | Do retrained models beat the ones in use, on days they never saw? Rebuilt weekly. |
@@ -165,6 +168,8 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/app_library.py` | What the app's Database page shows, cut from engine/out/prop_lab.db. Run after db_build.py and system_check.py. |
 | `engine/app_record.py` | Results the Prop desk home page shows, from the real bet log.  python engine/app_record.py -> data/app/record.json |
 | `engine/app_stats.py` | Stat files for the Prop desk app's Stats page and pick breakdowns. Runs in stats.yml every morning. |
+| `engine/art/crew.py` |  |
+| `engine/art/sdf.py` | A small clay renderer: shapes as distance fields, ray marched straight on, lit with a key, fill, rim and contact shade. Units are the app's 100 x 140  |
 | `engine/audit.py` | Honest scoreboard of the real money. Writes Record/Audit.md (runs every morning in results.yml). |
 | `engine/balance.py` | Running DK + Pick6 balance from the bet log, anchored to the last balance the user confirmed. |
 | `engine/btc_past.py` | How often Bitcoin really closed above a target, three years of candles, grouped by what our model would have said. For the app's "past" check. |
@@ -284,12 +289,12 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | where | files |
 |---|---:|
 | Slates/ (every card, promo night and price sheet) | 104 |
-| Record/ daily reviews | 70 |
+| Record/ daily reviews | 71 |
 | Inbox/Claude/ (daily boards, scout notes) | 81 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,775 |
-| data/box/ (official box scores) | 139 |
+| data/odds/ (every odds snapshot) | 2,795 |
+| data/box/ (official box scores) | 140 |
 | data/shadow/ (graded study data) | 152 |
-| data/injuries/ (official reports) | 573 |
+| data/injuries/ (official reports) | 627 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
 | data/predictions/ (quotes) | 12 |

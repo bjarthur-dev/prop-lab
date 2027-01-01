@@ -2,17 +2,17 @@
 tags: [system, health]
 ---
 
-# System health (2027-01-01 08:26 ET)
+# System health (2027-01-01 13:49 ET)
 
 Written by `engine/health.py` each morning. Fix STALE rows before trusting a card.
 
 | feed | age | limit | status |
 |---|---:|---:|---|
 | results (box scores) | 0.0 d | 1.5 d | ok |
-| odds board | 0.8 d | 1.5 d | ok |
-| odds pregame | 0.2 d | 1.5 d | ok |
+| odds board | 1.0 d | 1.5 d | ok |
+| odds pregame | 0.5 d | 1.5 d | ok |
 | NBA game logs (cloud: API-NBA + morning gap fill) | 1.0 d | 2.5 d | ok |
-| NBA matchup context (laptop, optional) | 0.5 d | 14 d | ok |
+| NBA matchup context (laptop, optional) | 0.0 d | 14 d | ok |
 | NFL data (nflverse) | 0.0 d | 8 d | ok |
 
 ## Odds API credits

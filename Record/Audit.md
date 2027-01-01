@@ -1,10 +1,10 @@
 # Audit (real money)
 
-Updated 2027-01-01 00:31 ET. Built by engine/audit.py.
+Updated 2027-01-01 13:49 ET. Built by engine/audit.py.
 
-- Settled bets: **276**, staked **$1158.70**, profit **$+290.78** (+25%).
-- Without the single biggest win ($105.67): **$+185.11**. That is the number to judge the method by.
-- Open bets: 6.
+- Settled bets: **285**, staked **$1178.20**, profit **$+277.28** (+24%).
+- Without the single biggest win ($105.67): **$+171.61**. That is the number to judge the method by.
+- Open bets: 0.
 
 ## By bet type
 
@@ -15,30 +15,31 @@ Updated 2027-01-01 00:31 ET. Built by engine/audit.py.
 | moonshot                                    |      9 |   181    |   -47.4  |      3 |       -26 |
 | pick6                                       |     65 |   152    |     8.95 |     12 |         6 |
 | live_hedge                                  |      1 |    16.38 |   -16.38 |      0 |      -100 |
-| betr                                        |      2 |    15    |     9.5  |      1 |        63 |
 | pick6 3-pick                                |     13 |    15    |    59.4  |      9 |       396 |
+| betr                                        |      2 |    15    |     9.5  |      1 |        63 |
+| pick6 promo                                 |     12 |    12    |     1.8  |      2 |        15 |
 | pick6 gimme                                 |     10 |    10    |    -4.6  |      1 |       -46 |
 | single (CFB 50% boost, -149 base)           |      1 |    10    |    10.1  |      1 |       101 |
 | super boost single                          |      1 |    10    |   -10    |      0 |      -100 |
-| single boosted 50% (Bells & Boosts JGX572)  |      1 |    10    |    14.2  |      1 |       142 |
 | pick6 gimme 3-pick                          |     10 |    10    |    20    |      5 |       200 |
 | parlay (50% boost, +312 base)               |      1 |    10    |   -10    |      0 |      -100 |
-| pick6 promo                                 |      6 |     6    |     1.8  |      1 |        30 |
+| single no sweat                             |      1 |    10    |   -10    |      0 |      -100 |
+| single boosted 50% (Bells & Boosts JGX572)  |      1 |    10    |    14.2  |      1 |       142 |
+| sgpx boost 50%                              |      2 |     6.47 |    -6.47 |      0 |      -100 |
+| single (King of the Court)                  |      1 |     5    |    -5    |      0 |      -100 |
 | single (King of the Court token)            |      1 |     5    |    -5    |      0 |      -100 |
 | pick6 2-pick                                |      5 |     5    |     5.8  |      3 |       116 |
-| single (King of the Court)                  |      1 |     5    |    -5    |      0 |      -100 |
 | single + King of the Court token            |      1 |     5    |    -5    |      0 |      -100 |
 | single boost 20%                            |      1 |     4.43 |    -4.43 |      0 |      -100 |
-| sgpx boost 50%                              |      1 |     3.97 |    -3.97 |      0 |      -100 |
+| sgpx                                        |      2 |     4    |    21.17 |      1 |       529 |
 | sgpx boost 25%                              |      3 |     3.86 |     1.05 |      1 |        27 |
 | single boosted 30% (Climb the Threes token) |      1 |     3.86 |    -3.86 |      0 |      -100 |
 | single boosted 30% (Clash on the Court)     |      1 |     3.48 |    -3.48 |      0 |      -100 |
 | pick6 promo 3-pick                          |      3 |     3    |    -3    |      0 |      -100 |
-| sgpx                                        |      1 |     3    |    22.17 |      1 |       739 |
 | parlay boosted 30%                          |      1 |     2.56 |    20.24 |      1 |       791 |
 | SGPx boosted 50%                            |      4 |     2.19 |    -2.19 |      0 |      -100 |
-| single boosted 25%                          |      1 |     2.05 |     4.2  |      1 |       205 |
 | sgpx boost 30%                              |      1 |     2.05 |    -2.05 |      0 |      -100 |
+| single boosted 25%                          |      1 |     2.05 |     4.2  |      1 |       205 |
 | parlay boost 50% (Swishmas)                 |      1 |     1.8  |    -1.8  |      0 |      -100 |
 | single (NBA Cup Final 50% boost)            |      1 |     1.7  |     1.93 |      1 |       114 |
 | SGPx boosted 25%                            |      3 |     1.48 |    -1.48 |      0 |      -100 |
@@ -112,9 +113,10 @@ Updated 2027-01-01 00:31 ET. Built by engine/audit.py.
 | 2026-12-28 |      1 |     2.37 |    -2.37 |
 | 2026-12-29 |      8 |    13.05 |    -5.25 |
 | 2026-12-30 |      2 |     8.4  |    -8.4  |
+| 2026-12-31 |      9 |    19.5  |   -13.5  |
 
 ## Did our stated hit chances come true?
 
-- 228 bets carried a stated chance. They added up to **63.4 expected wins**; **69 won**.
+- 232 bets carried a stated chance. They added up to **64.4 expected wins**; **70 won**.
 - Chance of doing this badly by luck alone if the numbers were right: **83%**.
 - Under ~10% means the stated chances were too high, not that we were unlucky.
