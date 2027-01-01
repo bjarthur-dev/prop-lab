@@ -41,4 +41,5 @@ Built by `engine/sections.py` from Record/bets.csv. 156 settled bets through 202
 
 ## Open now
 
-- none
+- #1165 2027-01-02 single boost 25%: $10.00 at -120 (boosted +105) | Wake Forest +3.5 (Rose Bowl vs Texas)
+- #1167 2027-01-01 single boost 30%: $6.50 at +119 (boosted +155) | under

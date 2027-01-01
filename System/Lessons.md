@@ -402,3 +402,9 @@ Rules from this (they override earlier notes where they conflict):
 - **Bet ids must be unique (12/31).** Ids 360-368 and 900-902 were used twice, so settling the later real bets overwrote 7 unplayed picks with wrong results. No real money row was wrong. New id = highest id + 1; settle by row, not id alone. `system_check.py` tests this daily.
 - **Compare a new model with the number the app really shows (12/31).** A recalibration looked better only because the baseline left out the 1.5 point cut on overs. With it included, nothing beat what is in use.
 - **Test the save, not only the screen (12/31).** Promos read from screenshots looked fine but were skipped on save for hours, because `map(promoForm)` passed the list as the "compare" flag and hid the tick box. Every form test now checks what landed in the app's database.
+
+## Guaranteeing a bonus bet (1/1/2027)
+- A $47 bonus bet can't lock in $47. The bonus pays profit only and the other side has to be paid for out of it. At the 1/1 evening prices the best lock was about $28 with a second sportsbook (bonus at +185 here, $59 cash at -215 there), and about $24 pairing it with the 30% boost at DraftKings.
+- Let it ride (Thompson + Strus unders, +296): about 26% to win $139.15, about $36 on average.
+- Locks work best with the bonus on a +185 to +225 underdog moneyline, not on an even-money side.
+- The user paired the $10 bonus (Texas -3.5) with the CFP 25% boost (Wake +3.5), both at DraftKings: +10.50 or 0. Our rule is still never both sides at DraftKings (`System/Promo Rules.md`): told them to use a second sportsbook.

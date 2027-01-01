@@ -35,4 +35,13 @@ Built by `engine/sections.py` from Record/bets.csv. 123 settled bets through 202
 
 ## Open now
 
-- none
+- #1154 2027-01-01 pick6 promo: $1.00 at nan | Dylan Harper MORE 19.5 pts (1.3x) + Lauri Markkanen LESS 19.5 pts + Paul Reed LESS 5.5 reb
+- #1155 2027-01-01 pick6 promo: $1.00 at nan | Tyrese Maxey LESS 23.5 pts (1.3x) + Lauri Markkanen LESS 6.5 reb + Alex Sarr MORE 12.5 pts
+- #1156 2027-01-01 pick6 promo: $1.00 at nan | Dylan Harper MORE 19.5 pts (1.3x) + Keyonte George MORE 3.5 reb + Paul Reed LESS 5.5 reb
+- #1157 2027-01-01 pick6 promo: $1.00 at nan | Dylan Harper MORE 19.5 pts (1.3x) + Keyonte George MORE 3.5 reb + Brook Lopez LESS 10.5 pts
+- #1158 2027-01-01 pick6 promo: $1.00 at nan | Dylan Harper MORE 19.5 pts (1.3x) + Jalen Duren LESS 20.5 PRA + Brook Lopez LESS 10.5 pts
+- #1159 2027-01-01 pick6 promo: $1.00 at nan | Tyrese Maxey LESS 23.5 pts (1.3x) + Daniss Jenkins LESS 13.5 pts + Keaton Wagler LESS 15.5 pts
+- #1160 2027-01-01 pick6 promo: $1.00 at nan | Dylan Harper MORE 19.5 pts (1.3x) + Anthony Black LESS 12.5 pts + Lauri Markkanen LESS 19.5 pts
+- #1161 2027-01-01 pick6 promo: $1.00 at nan | Tyrese Maxey LESS 23.5 pts (1.3x) + Jalen Duren MORE 20.5 PRA + Alex Sarr MORE 12.5 pts
+- #1162 2027-01-01 pick6 promo: $1.00 at nan | Tyrese Maxey LESS 23.5 pts (1.3x) + Brandon Ingram MORE 17.5 pts + Tre Johnson MORE 11.5 pts
+- #1163 2027-01-01 pick6 promo: $1.00 at nan | Tyrese Maxey LESS 23.5 pts (1.3x) + Brandon Ingram MORE 17.5 pts + Baylor Scheierman MORE 5.5 reb

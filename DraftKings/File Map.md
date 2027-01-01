@@ -109,7 +109,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Slip Accuracy Study.md` | What makes a slip accurate, tested on 30,750 graded picks (12/31/2026). Read before adding any new "signal" to the app. |
 | `Record/Stat Factors Study.md` | Tested whether form, streaks, matchup, rest and head to head beat the price (they mostly don't). Read before leaning on a stat trend. |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2027-01-01 08:26 ET) |
+| `Record/System Health.md` | System health (2027-01-01 13:49 ET) |
 | `Record/Systems Check.md` | Daily automatic test of the whole system: bets, stats, prices, feeds, database, models. |
 | `Record/Timing Study.md` | When to place a promo slip and when to wait, from replaying 65 NBA and 30 NFL days price by price (12/31/2026). Read before changing the app's Place n |
 | `Record/Training Report.md` | Do retrained models beat the ones in use, on days they never saw? Rebuilt weekly. |
@@ -288,13 +288,13 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 
 | where | files |
 |---|---:|
-| Slates/ (every card, promo night and price sheet) | 104 |
+| Slates/ (every card, promo night and price sheet) | 105 |
 | Record/ daily reviews | 71 |
-| Inbox/Claude/ (daily boards, scout notes) | 81 |
+| Inbox/Claude/ (daily boards, scout notes) | 85 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,795 |
+| data/odds/ (every odds snapshot) | 2,902 |
 | data/box/ (official box scores) | 140 |
-| data/shadow/ (graded study data) | 152 |
-| data/injuries/ (official reports) | 627 |
-| data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
+| data/shadow/ (graded study data) | 154 |
+| data/injuries/ (official reports) | 641 |
+| data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 7 |
 | data/predictions/ (quotes) | 12 |
