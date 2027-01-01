@@ -39,3 +39,9 @@ Before the NBA tool: copy the Promos tab into `data/pick6_promos/DATE.csv` (play
 | C. Even spread | 27 | +$0.44 | +$18.00 |
 
 One night, so it proves nothing yet. Add all three every promo night with `--tiers ... --shadow data/shadow/pick6_variants.csv` (A `0.12:5,0.04:3,0.02:1`, B `0.12:10,0.04:2,0.02:1`, C `0:3 --min-slip-ev -0.05`).
+
+## The set builder (in the app since 1/1/2027)
+The app plans every open tag and lightning promo as one set. It scores all 2 and 3 pick slips, allows for how much they share a player, and builds three sets: Win more often, Balanced, Bigger wins. Same rules as above: 2%+ slips only, 5 slips at most per promo player, a partner in 2 at most, partners from different games, about 10% of the balance.
+- **2 or 3 picks:** nearly the same average profit, because partners are about 50% and a third one doubles the payout. 3-picks only add swing.
+- **Payouts confirmed with a 1.3x promo pick:** 2-pick 3.9x (12/26), 3-pick 7.8x (12/29).
+- **Hedging the main player:** slips on a second promo player lower the chance of losing it all, but they're usually worth only 2 to 3%, so they add little profit.
