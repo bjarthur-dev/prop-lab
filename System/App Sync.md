@@ -197,3 +197,10 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - Every boosted slip now says what the DraftKings betslip must show (odds crossed out, bigger number). On 12/31 the user placed a $1 SGPx (1140) with no boost on it.
 - Lab: two new ideas (longshots and lines of 1.5 or less, with and without our projection). On 20,845 near-fair legs, legs under 45% returned -8.0% against a promised -0.9%, lines of 1.5 or less -5.9%, and legs our projection disliked by 8+ points -7.0%. But refitted week by week it did not make the daily top 6 pay more (+5.5% now, between -2% and +6% with the fixes), so it is being tested, not used.
 - What works shows how the 25 favorites a day did (hit, said, return) for the last day and last 14 days.
+
+## 1/1/2027: the redesign
+- **Look:** `DraftKings/desk/skin.css` is loaded last and holds every color, the ticket, tabs and lists. Change looks there, not in the page files.
+- **Pages:** `DraftKings/desk/shell.js` writes Home (`home5`: one next slip, promos in time order, open bets), My bets (tabs Open, Live, Results, Money), page titles and the folded Rules line. Phone bar: Home, Slips, Add, Props, My bets. Everything else, Updates and Display are in the menu button.
+- **How slips get made:** `sysH()` draws the seven steps with live counts on How it works.
+- **Projections:** `engine/project.py --live` now projects every player who played in the last 21 days, for games in the next 36 hours (NFL: the week), keyed by the cleaned name. A prop posted later already has a projection. Slip legs show it, and the critique warns when it's 8+ points below the real chance. It still doesn't change picks.
+- **Bitcoin close times:** DraftKings' 24 hour market closes at 6 PM ET and the 4 hour at 12, 4 and 8. A typed close time used to be kept forever (it left the 24 hour stuck on 4 AM and its chance far too high). It now lasts for that one market only.

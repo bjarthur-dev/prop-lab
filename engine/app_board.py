@@ -2,7 +2,7 @@
     python engine/app_board.py [--at ISO]  -> data/app/board.json
 One row per DraftKings main-line prop in a game that hasn't started: DK's prices, every other book at that exact line, and the fair chance of the over.
 fair = DK's own no-vig price moved toward the no-vig average of the OTHER books (Pinnacle x2, FanDuel x1.5) by the trust share (`tr`: more books and fewer moved lines = more trust), minus the over haircut from engine/fair.py. Needs 2+ other books, else null."""
-import glob, json, os, sys
+import glob, json, os, re, sys, unicodedata
 from statistics import NormalDist, median
 import numpy as np, pandas as pd
 ST = json.load(open("data/strength.json")); PTS = {"player_points", "player_points_rebounds_assists"}
@@ -44,11 +44,12 @@ def mean_at(l, p, phi):   # full-game mean that makes P(over l) = p
 def over(mu, l, ph, m):   # chance a projection clears a line: the same curves as engine/project.py, without scipy (this also runs on the quick pull)
     if m in ("player_pass_yds", "player_rush_yds", "player_reception_yds", "player_rush_reception_yds"): k = mu / ph; return 1 - ND.cdf(((l / mu) ** (1 / 3) - 1 + 1 / (9 * k)) * 3 * k ** .5)   # gamma, Wilson and Hilferty
     v = max(ph, 1.01); up = sf(l, mu, v); return up / max(.05, 1 - (sf(l - 1, mu, v) - up if l % 1 == 0 else 0))
+pkey = lambda n: re.sub(r"[^a-z]", "", re.sub(r"\b(jr|sr|ii|iii|iv)\b\.?", "", unicodedata.normalize("NFD", str(n)).encode("ascii", "ignore").decode().lower()))   # same as K in engine/project.py
 def lab_use(rows, now):
     P = json.load(open("data/app/proj.json")); L = json.load(open("data/live_model.json")) if os.path.exists("data/live_model.json") else {}; lg = lambda p: float(np.log(min(.99, max(.01, p)) / (1 - min(.99, max(.01, p)))))
     if now - P["at"] > 72000: P = dict(rows={})
     for r in rows:
-        z = P["rows"].get("|".join([r["s"], r["p"], r["m"]])); d = 0.
+        z = P["rows"].get("|".join([r["s"], pkey(r["p"]), r["m"]])); d = 0.
         if z: q = min(.98, max(.02, over(z[0], r["l"], z[8], r["m"]))); r["pj"] = [z[0], round(q, 3)]
         w = (L.get(r["s"]) or {}).get("w"); f = r.get("f")
         if not w or f is None: continue

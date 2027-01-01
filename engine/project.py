@@ -111,19 +111,24 @@ def live():
         except Exception: continue
         tm = {}; L = S["logs"]
         for p, t in zip(L["p"], L["t"]): tm[K(S["names"][p][0])] = S["full"][t]
+        # every player who has appeared in the last three weeks, in every game of the next 36 hours (the whole week for the NFL), so a prop that gets posted later already has its projection
+        up = {(r["g"], r["t"]) for r in B["gl"] + B["rows"] if r["s"] == sp and now < r["t"] < now + (36 if sp != "nfl" else 150) * 3600}; lastd = {}; nm = {K(x[0]): x[0] for x in S["names"]}
+        for p, g in zip(L["p"], L["g"]): k = K(S["names"][p][0]); lastd[k] = max(lastd.get(k, ""), S["games"][g][0])
+        cut = time.strftime("%Y-%m-%d", time.gmtime(now - 21 * 86400)); who = {}
+        for k, t in tm.items():
+            if lastd.get(k, "") >= cut and k not in OUT.get((sp, t), ()): who.setdefault(t, []).append(k)
         for m in M[sp]:
-            R = [r for r in B["rows"] if r["s"] == sp and r["m"] == "player_" + m and r["t"] > now and K(r["p"]) in tm]; td = []; ix = []
-            for r in R:
-                a, h = r["g"].split("@"); t = tm[K(r["p"])]
-                if t not in (a, h): continue
-                hm = int(t == h); g = T.get((sp, r["g"]), {}); sd = g.get("spreads"); to = g.get("totals"); q = np.nan if sd is None or to is None else to / 2 - (-sd if hm else sd) / 2
-                td.append((time.strftime("%Y-%m-%d", time.gmtime(r["t"] - 5 * 3600)), K(r["p"]), t, a if hm else h, hm, q)); ix.append(r)
+            td = []; ln = {(r["g"], K(r["p"])): r["l"] for r in B["rows"] if r["s"] == sp and r["m"] == "player_" + m}
+            for gm, gt in sorted(up):
+                a, h = gm.split("@"); x = T.get((sp, gm), {}); sd = x.get("spreads"); to = x.get("totals")
+                for t in (a, h):
+                    hm = int(t == h); q = np.nan if sd is None or to is None else to / 2 - (-sd if hm else sd) / 2
+                    td += [(time.strftime("%Y-%m-%d", time.gmtime(gt - 5 * 3600)), k, t, a if hm else h, hm, q) for k in who.get(t, [])]
             if not td: continue
-            d, _ = project(sp, m, min(x[0] for x in td), sorted(set(td), key=str)); d = d[d.live == 1].set_index("key")
-            for r in ix:
-                if K(r["p"]) in d.index:
-                    z = d.loc[K(r["p"])]; z = z.iloc[0] if isinstance(z, pd.DataFrame) else z
-                    if z.mu == z.mu and z.w > 2: rows["|".join([sp, r["p"], r["m"]])] = [round(float(z.mu), 2), round(float(over(np.array([z.mu]), np.array([r["l"]]), z.ph, m in YDS)[0]), 3), r["l"], round(float(z.out), 2), round(float(z.o), 3), round(float(z.sc), 3), round(float(z.L), 2), round(float(z.S), 2), round(float(z.ph), 2)]
+            d, _ = project(sp, m, min(x[0] for x in td), sorted(set(td), key=str)); d = d[(d.live == 1) & d.mu.notna() & (d.w > 2)].sort_values("date").drop_duplicates("key")
+            for z in d.itertuples():
+                if z.mu < .05: continue
+                l = ln.get((f"{z.opp}@{z.team}" if z.h else f"{z.team}@{z.opp}", z.key)); rows["|".join([sp, z.key, "player_" + m])] = [round(float(z.mu), 2), None if l is None else round(float(over(np.array([z.mu]), np.array([l]), z.ph, m in YDS)[0]), 3), l, round(float(z.out), 2), round(float(z.o), 3), round(float(z.sc), 3), round(float(z.L), 2), round(float(z.S), 2), round(float(z.ph), 2)]
     json.dump(dict(at=int(now), cols=["mean", "over", "line", "out", "opp", "score", "season", "recent", "ph"], rows=rows), open("data/app/proj.json", "w"), separators=(",", ":")); print("projected", len(rows), "props today")
 if __name__ == "__main__":
     if "--live" not in sys.argv: history()

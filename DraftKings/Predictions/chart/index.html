@@ -123,7 +123,7 @@ const dk=()=>{const n=Date.now(),l=L.ov.length;if(L.far)return L.far.v?{v:L.far.
 const spot=()=>{const n=Date.now(),m=[];for(const k in L.V){const S=L.V[k],x=S[S.length-1];if(x&&n-x[0]<6e3)m.push(x[1]+(L.bas[k]||0))}if(m.length<2)return 0;const c=med(m);return med(m.filter(v=>Math.abs(v/c-1)<.004))};
 const fresh=()=>L.px&&Date.now()-L.at<3e4;
 const etShift=()=>{const d=new Date(),e=new Date(d.toLocaleString('en-US',{timeZone:'America/New_York'}));return Math.round((d-e)/36e5)};
-const closeOf=f=>{const n=Date.now();if(f.m<=60)return Math.ceil((n+1)/f.ms)*f.ms;const a=s.at[f.k]||(f.m===1440?[(18+etShift()+24)%24,0]:[(etShift()+24)%24,0]);const d=new Date();d.setHours(a[0],a[1],0,0);let t=+d;while(t<=n)t+=f.ms;while(t-f.ms>n)t-=f.ms;return t};
+const closeOf=f=>{const n=Date.now();if(f.m<=60)return Math.ceil((n+1)/f.ms)*f.ms;const o=s.at[f.k];if(o&&o.t>n)return o.t;const a=(f.m===1440?[(18+etShift()+24)%24,0]:[(etShift()+24)%24,0]);const d=new Date();d.setHours(a[0],a[1],0,0);let t=+d;while(t<=n)t+=f.ms;while(t-f.ms>n)t-=f.ms;return t};
 // our own model, engine/study_btc_model.py: how far Bitcoin can move, from five windows of recent swings, the hour of the week and a heavy-tailed curve. It has no opinion on up or down
 const BM=/*BTC_MODEL*/{};
 const FW=(h,m)=>{const n=Math.max(1,Math.ceil(m/60));let q=0;for(let i=0;i<n;i++)q+=BM.s[((h+i)%168+168)%168];return q/n};
@@ -312,7 +312,7 @@ function draw(full){
  const ago=h=>{const w=Date.now()/1000-h*3600,at=(A,g)=>{for(let i=A.length-1;i>=0;i--)if(A[i][0]<=w)return w-A[i][0]<g?A[i]:null;return null},c=h<=4?at(L.m1,300)||at((L.c[300]||[]).map(c=>[c[0],c[4]]),900):L.h1[L.h1.length-h];return c?(L.px/c[1]-1)*100:null},pc=v=>v==null?'–':`${v>=0?'up':'down'} ${Math.abs(v).toFixed(2)}%`;
  $('st').textContent=!L.px?HOST&&!desk?(CXM||'Looking for a live price'):'Sizing works here. Live prices run in the laptop app.':!live?`Last price is ${left(Date.now()-L.at)} old. ${HOST&&!desk&&CXM||'Reconnecting'}`:L.far?`From your laptop, ${left(Date.now()-L.at)} ago.`:L.cx?`Live from Crypto.com, ${Math.max(0,Math.round((Date.now()-L.at)/1000))} seconds ago. DraftKings\' own number is a 60-second average, so it can differ a little.`:D.raw?'Matching the DraftKings price. This takes a few seconds.':D.late?`Official price, ${D.late} seconds ago. It closes that gap within a minute.`:`Bitcoin right now is ${usd(L.px,2)}, ${Math.abs(gap)<3?'about the same.':`so DraftKings' number should drift ${gap>0?'up':'down'} if it holds.`}`;
  const tl=$('tl');if(!tl.children.length)tl.innerHTML=F.map(q=>`<button type="button" data-k="${q.k}">${q.n}<small></small></button>`).join('');
- [...tl.children].forEach((b,i)=>{const q=F[i],l=closeOf(q)-Date.now();b.setAttribute('aria-pressed',q.k===s.tf);b.lastChild.textContent=`${left(l)} · ${q.m<=15?'watch':l<18e5?'wait':'open'}`});
+ [...tl.children].forEach((b,i)=>{const q=F[i],l=closeOf(q)-Date.now();b.setAttribute('aria-pressed',q.k===s.tf);b.lastChild.textContent=q.m<=15?`${left(l)}, watch`:`${left(l)}, ends ${new Date(closeOf(q)).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'}).replace(':00','')}`});
  promoUI();seg('boost2',B,s.b,x=>x+'%',x=>s.b=x);
  setv('target',e.k);$('target').placeholder=k?String(k):'48250';setv('above',e.a);setv('below',e.w);setv('bank',s.k);
  ksUI();$('cw').hidden=f.m<=60;const d=new Date(e.t);setv('close',String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0'));
@@ -345,7 +345,7 @@ $('lad').onclick=e=>{const b=e.target.closest('button');if(b){entry(cur()).k=b.d
 [['target','k'],['above','a'],['below','w']].forEach(([i,p])=>$(i).addEventListener('input',()=>{entry(cur())[p]=$(i).value;draw(1)}));
 $('ffs').addEventListener('input',e=>{const k=e.target.dataset.f;if(k==='b')s.b=num(e.target.value);else s.p[k]=e.target.value;s.p.id='';draw(1)});$('cad').onclick=()=>{if(s.cmp.length<4){const{id,...p}=now1();s.cmp.push({...p,name:(SV.find(q=>q.id===id)||{}).name||''});draw(1)}};$('cmp').onclick=e=>{const b=e.target.closest('[data-r]');if(b){s.cmp.splice(+b.dataset.r,1);draw(1)}};
 $('bank').addEventListener('input',()=>{s.k=$('bank').value;draw(1)});
-$('close').addEventListener('change',()=>{const m=$('close').value.split(':').map(Number);if(m.length<2||m.some(isNaN))return;const f=cur(),o=s.x[f.k];s.at[f.k]=m;s.x[f.k]={...o,t:closeOf(f)};draw(1)});
+$('close').addEventListener('change',()=>{const m=$('close').value.split(':').map(Number);if(m.length<2||m.some(isNaN))return;const f=cur(),o=s.x[f.k];const w=new Date();w.setHours(m[0],m[1],0,0);if(+w<=Date.now())w.setDate(w.getDate()+1);s.at[f.k]={t:+w};s.x[f.k]={...o,t:+w};draw(1)});
 // live feeds, laptop app only
 const pull=(u,x)=>new Promise((yes,no)=>{let o='',er='',done=0;const p=desk.childProcess.spawn('curl',['-sS','-f','-m','12','-A','prop-lab-sizing',...(x||['-f']),...[].concat(u)]),t=setTimeout(()=>{fin(no,new Error('timed out'));p.kill().catch(()=>{})},15e3),fin=(f,v)=>{if(!done){done=1;clearTimeout(t);f(v)}};
  p.stdout.on('data',c=>o+=c);p.stderr.on('data',c=>er+=c);p.on('error',e=>fin(no,e));p.on('close',c=>{if(x&&o)return fin(yes,o);if(c)return fin(no,new Error(er.trim()||'curl '+c));try{fin(yes,JSON.parse(o))}catch(e){fin(no,e)}})});
