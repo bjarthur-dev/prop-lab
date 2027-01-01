@@ -1,0 +1,6 @@
+{"promo": {"kind": "sgp_boost", "min_legs": 3, "min_odds": 100, "max_stake": 10, "sport": "NBA"}, "cash": 93.48,
+ "slips": [{"type": "SGPx", "stake": 1.00, "odds": 315,
+  "legs": [
+   {"player": "Paul George", "team": "BOS", "game": "BOS@UTA", "stat": "rebounds", "line": 5.5, "side": "under", "odds": -125, "mult": 1.0, "p": 0.565, "promo": false, "sport": "NBA"},
+   {"player": "Svi Mykhailiuk", "team": "UTA", "game": "BOS@UTA", "stat": "threes", "line": 2.5, "side": "under", "odds": -181, "mult": 1.0, "p": 0.625, "promo": false, "sport": "NBA"},
+   {"player": "Brandon Ingram", "team": "LAC", "game": "LAC@TOR", "stat": "threes", "line": 1.5, "side": "under", "odds": -180, "mult": 1.0, "p": 0.607, "promo": false, "sport": "NBA"}]}]}

@@ -1,27 +1,27 @@
 {
-  "morning_settlement": {
-    "last_ok": "2027-01-01T08:50:00-05:00",
-    "date": "2026-12-31",
-    "settled": 16,
-    "flags": 6,
-    "app_synced": true,
-    "app_bets_added": 0,
-    "shadow_graded_total": 20997,
-    "nba_logs_through": "2026-12-31"
-  },
-  "afternoon_card": {
-    "last_ok": "2026-12-31T15:05:00-05:00",
-    "date": "2026-12-31",
-    "slips": 2,
-    "legs": 4,
-    "shadow_rows": 568,
-    "matchup_rows": 385
-  },
-  "late_update": {
-    "last_ok": "2026-12-21T18:35:00-05:00",
-    "date": "2026-12-21",
-    "snapshot": "pregame_1819",
-    "place": "SAFE none; LONG SHOT Zion U3.5 ast / Braun U1.5 3PM / Okoro U1.5 3PM ~+288 (22.7%), 25%+ boost only, $0.40/$0.70/$1.00",
-    "note": "Castle dropped (DK -149 past -140; Wemby + Vassell OUT). Claxton dropped (DK line 6.5->5.5). Watson OUT voids Merrill. Gordon (LAC) playing. DeVito starts MNF. #904 -> #906."
-  }
+ "morning_settlement": {
+  "last_ok": "2027-01-01T08:50:00-05:00",
+  "date": "2026-12-31",
+  "settled": 16,
+  "flags": 6,
+  "app_synced": true,
+  "app_bets_added": 0,
+  "shadow_graded_total": 20997,
+  "nba_logs_through": "2026-12-31"
+ },
+ "afternoon_card": {
+  "last_ok": "2027-01-01T15:25:00-05:00",
+  "date": "2027-01-01",
+  "slips": 2,
+  "legs": 5,
+  "shadow_rows": 524,
+  "matchup_rows": 0
+ },
+ "late_update": {
+  "last_ok": "2026-12-21T18:35:00-05:00",
+  "date": "2026-12-21",
+  "snapshot": "pregame_1819",
+  "place": "SAFE none; LONG SHOT Zion U3.5 ast / Braun U1.5 3PM / Okoro U1.5 3PM ~+288 (22.7%), 25%+ boost only, $0.40/$0.70/$1.00",
+  "note": "Castle dropped (DK -149 past -140; Wemby + Vassell OUT). Claxton dropped (DK line 6.5->5.5). Watson OUT voids Merrill. Gordon (LAC) playing. DeVito starts MNF. #904 -> #906."
+ }
 }
