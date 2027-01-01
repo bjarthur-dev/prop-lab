@@ -216,3 +216,6 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - A Bitcoin card is placed by its title, closing time and countdown. The countdown gives the screenshot's age, and the Live Price on it shows how far Bitcoin moved since. If the fair chance moved 2 points or more, the card is marked old and can't be picked, because an old price looks like an edge.
 - Ranking is by dollars: the right size times what it's worth, per saved promo. `hunt5` lists other targets worth swiping to, with the most to pay.
 - Props show our projection in its own column. It's information only and doesn't change a rating.
+
+### No boost (1/1)
+- Promo kind `none` on the Bitcoin page: `nb5` is the rule, `nbRec` its record at DraftKings' real prices (from `DQ`, one a day), `none5` the answer. It switches itself off if 50 graded days lose money. Every screenshot price now joins `DQ`.
