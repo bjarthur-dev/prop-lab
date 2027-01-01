@@ -22,6 +22,7 @@ assert D.count("<!--TOOLS-->") == 1 and D.count("/*TOOLS_JS*/") == 1; D = D.repl
 TJ = open("DraftKings/desk/tight.js").read(); assert TJ.count("/*CUT_REF*/{}") == 1 and D.count("/*TIGHT_JS*/") == 1; D = D.replace("/*TIGHT_JS*/", TJ.replace("/*CUT_REF*/{}", json.dumps(json.load(open("data/cut_ref.json")), separators=(",", ":"))))   # DraftKings' cut
 assert D.count("/*WAYS_JS*/") == 1; D = D.replace("/*WAYS_JS*/", open("DraftKings/desk/ways.js").read())   # every way to use a promo
 assert D.count("/*SHELL_JS*/") == 1 and D.count("/*SKIN_CSS*/") == 1; D = D.replace("/*SHELL_JS*/", open("DraftKings/desk/shell.js").read()).replace("/*SKIN_CSS*/", open("DraftKings/desk/skin.css").read())   # Home, My bets, and the look
+assert D.count("/*FUN_JS*/") == 1; D = D.replace("/*FUN_JS*/", open("DraftKings/desk/fun.js").read())   # the corner crew and its game
 assert D.count("/*SCAN_JS*/") == 1; D = D.replace("/*SCAN_JS*/", open("DraftKings/desk/scan.js").read())   # many screenshots at once
 PJ = open("DraftKings/desk/pick6.js").read(); BD = json.load(open("engine/data/pick6_bands.json")); assert PJ.count("/*P6_BANDS*/[]") == 1 and D.count("/*PICK6_JS*/") == 1; D = D.replace("/*PICK6_JS*/", PJ.replace("/*P6_BANDS*/[]", json.dumps(BD["cuts"], separators=(",", ":"))))
 BM = json.load(open("data/predictions/btc_model.json")); BM = dict(s=BM["season"], h={k: dict(w=v["w"], k=v["k"], nu=v["nu"]) for k, v in BM["h"].items()}); assert js.count("/*BTC_MODEL*/{}") == 1; js = js.replace("/*BTC_MODEL*/{}", json.dumps(BM, separators=(",", ":")))

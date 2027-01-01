@@ -219,3 +219,6 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 
 ### No boost (1/1)
 - Promo kind `none` on the Bitcoin page: `nb5` is the rule, `nbRec` its record at DraftKings' real prices (from `DQ`, one a day), `none5` the answer. It switches itself off if 50 graded days lose money. Every screenshot price now joins `DQ`.
+
+### The crew (1/1)
+- `DraftKings/desk/fun.js`, one closed function, so nothing in it can clash with the desk. Original characters (Stubs, the Whistler, Chip, Wick), an original 5 second loop, and the Cloud chaser game. One tap a puff, two a 10 second haze, three a dance party, hold for the hangout. Settings and best score live in `desk-crew` on the device. A clip the user picks for the party stays in that browser (IndexedDB `crew`).

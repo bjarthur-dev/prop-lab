@@ -512,6 +512,7 @@ function tkClick(d,b){if(d.tx){const z=TRK.find(q=>q.id===d.tx);if(z&&!b.dataset
 /*TOOLS_JS*/
 /*SHELL_JS*/
 /*SCAN_JS*/
+/*FUN_JS*/
 /*RUN_JS*/
 // best 3 from what the filters leave
 let FT=0,FK='';function finder(ok){xseg('zk',Object.entries(KN),v=>ZZ.k===v,v=>{ZZ.k=v;if(v==='single')ZZ.l='1';else if(v==='sgpx'&&+ZZ.l<3)ZZ.l='3';else if(+ZZ.l<2)ZZ.l='2'});xseg('zl',(ZZ.k==='single'?['1']:ZZ.k==='sgpx'?['3','4','5']:['2','3','4','5']).map(v=>[v,v]),v=>ZZ.l===v,v=>{ZZ.l=v});for(const e of $('props').querySelectorAll('#z_b,#z_min,#z_max,#tk_b,#tk_min,#tk_max'))if(document.activeElement!==e)e.value=ZZ[e.dataset.z];
