@@ -229,3 +229,4 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - **Sounds:** the user's file is cut to 3 to 5 seconds and kept as a small WAV. Nothing copyrighted ships with the app.
 - **No 3D pictures:** tried on 1/1 and the user didn't like it, so it's gone. Character pictures stay flat. Don't bring it back unless asked.
 - **Your own truck pictures:** up to 4, `pic-truck1` to `pic-truck4`. `tr.own` is the one in use and `tr.sl` holds its size, wheel spots and rider spots.
+- **Picture editor (1/1):** every picture goes through `edit()` before it's saved. `cut5()` does the automatic cut (plain background, soft ground shadow, gaps with hard edges, edge colors); `wand()` is Tap to erase; brushes erase and bring back. Characters, trucks and the two things you hit (`pic-cart`, `pic-bar`, with names in `crew/set`) all use it. Trucks have an X to delete.
