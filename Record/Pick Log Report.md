@@ -1,6 +1,6 @@
 # Pick log report
 
-34,477 props with results, 66 days, 2026-10-24 to 2026-12-30. Built by `engine/study_picks.py` from `data/picks/`. Updated 2026-12-31.
+34,477 props with results, 66 days, 2026-10-24 to 2026-12-30. Built by `engine/study_picks.py` from `data/picks/`. Updated 2027-01-01.
 
 ## By rating at the first look
 | rating | sides | hit | we said | return | 90% range | with a 30% boost |
