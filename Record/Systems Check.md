@@ -3,26 +3,26 @@ description: Daily automatic test of the whole system: bets, stats, prices, feed
 ---
 # Systems check
 
-`python engine/system_check.py`, 2027-01-01 00:43 ET. **18 of 18 passed.**
+`python engine/system_check.py`, 2027-01-01 16:26 ET. **18 of 18 passed.**
 
 | area | test | result | detail |
 |---|---|---|---|
-| Bets | Every bet has its own number | pass | 1,139 bets, 0 numbers used twice |
-| Bets | Past results match the box scores | pass | 614 checked and right, 0 wrong, 1 differ because DraftKings refunded them, 58 can't be fully checked from stored stats |
+| Bets | Every bet has its own number | pass | 1,152 bets, 0 numbers used twice |
+| Bets | Past results match the box scores | pass | 625 checked and right, 0 wrong, 1 differ because DraftKings refunded them, 50 can't be fully checked from stored stats |
 | Bets | Money adds up on each settled bet | pass | 287 real settled bets, 0 where the profit doesn't fit the result |
 | Bets | Nothing left unsettled | pass | 0 open real bets, 0 from before yesterday |
-| Stats | Player points add up to the final score | pass | 2,882 games checked, 16 don't add up |
+| Stats | Player points add up to the final score | pass | 2,932 games checked, 16 don't add up |
 | Stats | No box score line counted twice | pass | 0 repeats |
-| Prices | Prop board makes sense | pass | 977 props on the board, 870 with a fair chance, 0 impossible values |
+| Prices | Prop board makes sense | pass | 697 props on the board, 671 with a fair chance, 0 impossible values |
 | Feeds | Prices and stats are fresh | pass | 8 of 8 up to date |
 | Feeds | Cloud jobs are passing | pass | 100 jobs reporting, 0 failing |
-| Database | Nothing left out | pass | 4,552 files, 0 not stored |
+| Database | Nothing left out | pass | 4,713 files, 0 not stored |
 | Database | Row counts match the originals | pass | All counts match and the file is healthy |
 | Models | Promo rules calculator passes its own tests | pass | promo_check selftest: all rules OK |
 | Models | Fair chances come true | pass | 8,804 NBA props checks, 14,815 Bitcoin checks, 0 ranges clearly off |
-| Models | Current models beat retrained ones | pass | Tested 1 days ago; 0 retrained versions did better |
-| Saving | What you save in the app is backed up | pass | Last copied 4 hours ago: 10 bets, 38 tracked picks, 10 promos |
-| Saving | No history has gone missing | pass | 4 record files and 116 days of picks checked against last week, 0 shrank |
+| Models | Current models beat retrained ones | pass | Tested 2 days ago; 0 retrained versions did better |
+| Saving | What you save in the app is backed up | pass | Last copied 1 hours ago: 12 bets, 38 tracked picks, 16 promos |
+| Saving | No history has gone missing | pass | 4 record files and 118 days of picks checked against last week, 0 shrank |
 | Models | New ideas can only get in by winning | pass | a real edge gets in: True / nothing gets in without one: True / a broken one is switched off: True |
 | Models | The lab ran, and what's switched on is safe | pass | Ran 0 days ago, 32 ideas tested, 0 switched on |
 
