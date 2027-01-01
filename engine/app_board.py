@@ -54,7 +54,7 @@ def lab_use(rows, now):
         if not w or f is None: continue
         if z: d = max(-1.5, min(1.5, lg(q) - lg(f)))
         elif any(k.split("@")[0] in ("proj", "out", "opp", "score") for k in w): continue   # no projection, no change
-        x = dict(one=1., slope=lg(f), proj=d, books=(r["n"] - 5) / 5, out=z[3] if z else 0., opp=z[4] if z else 0., score=z[5] if z else 0.); y = lg(f) + sum(b * x[k.split("@")[0]] for k, b in w.items() if "@" not in k or r["m"] == "player_" + k.split("@")[1]); r["f"] = round(min(.98, max(.02, 1 / (1 + float(np.exp(-y))))), 4)
+        x = dict(one=1., slope=lg(f), proj=d, books=(r["n"] - 5) / 5, out=z[3] if z else 0., opp=z[4] if z else 0., score=z[5] if z else 0., far=lg(f) * abs(lg(f)), low=float(r["l"] <= 1.5)); y = lg(f) + sum(b * x[k.split("@")[0]] for k, b in w.items() if "@" not in k or r["m"] == "player_" + k.split("@")[1]); r["f"] = round(min(.98, max(.02, 1 / (1 + float(np.exp(-y))))), 4)
 imp = lambda o: -o / (-o + 100) if o < 0 else 100 / (o + 100)
 def main():
     now = pd.Timestamp(sys.argv[sys.argv.index("--at") + 1]) if "--at" in sys.argv else pd.Timestamp.now(tz="UTC"); now = now.tz_convert("UTC"); rows = []; seen = {}; lv = []; p6 = []; TM = teams()
@@ -154,7 +154,7 @@ def main():
     lab = None
     try:   # our own projection next to each prop (engine/project.py), and any change that passed the lab (engine/lab.py)
         lab_use(rows, now.timestamp())
-        J = json.load(open("data/app/lab.json")); lab = dict(at=J["at"], trial=J["trial"], live=J["live"], mk=[dict(title=m["title"], n=m["n"], live=m["live"], rows=[{k: r[k] for k in ("name", "gain", "lo", "hi", "stage")} for r in m["rows"]]) for m in J["markets"]], pat=dict(tried=J["patterns"]["tried"], rows=J["patterns"]["rows"][:12]), acc=J["acc"])
+        J = json.load(open("data/app/lab.json")); lab = dict(at=J["at"], trial=J["trial"], live=J["live"], mk=[dict(title=m["title"], n=m["n"], live=m["live"], rows=[{k: r[k] for k in ("name", "gain", "lo", "hi", "stage")} for r in m["rows"]]) for m in J["markets"]], pat=dict(tried=J["patterns"]["tried"], rows=J["patterns"]["rows"][:12]), acc=J["acc"], recent=J.get("recent", []))
     except Exception as e: print("lab skipped:", repr(e)[:150])
     os.makedirs("data/app", exist_ok=True); json.dump(dict(built=int(now.timestamp()), lab=lab, inj=inj, inf=inf, pulled=seen, rows=rows, live=lv, p6=p6, gl=gl), open("data/app/board.json", "w"), separators=(",", ":")); print(len(gl), "game lines", len(p6), "Pick6 lines", len(rows), "props", seen, sum(r["f"] is not None for r in rows), "with a fair price")
 if __name__ == "__main__": main()

@@ -106,7 +106,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Slip Accuracy Study.md` | What makes a slip accurate, tested on 30,750 graded picks (12/31/2026). Read before adding any new "signal" to the app. |
 | `Record/Stat Factors Study.md` | Tested whether form, streaks, matchup, rest and head to head beat the price (they mostly don't). Read before leaning on a stat trend. |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2026-12-31 13:37 ET) |
+| `Record/System Health.md` | System health (2027-01-01 00:31 ET) |
 | `Record/Systems Check.md` | Daily automatic test of the whole system: bets, stats, prices, feeds, database, models. |
 | `Record/Timing Study.md` | When to place a promo slip and when to wait, from replaying 65 NBA and 30 NFL days price by price (12/31/2026). Read before changing the app's Place n |
 | `Record/Training Report.md` | Do retrained models beat the ones in use, on days they never saw? Rebuilt weekly. |

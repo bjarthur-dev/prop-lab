@@ -28,14 +28,14 @@ def walk(d, X, pen, step=7, warm=.35):   # refit weekly on the past, score the n
     return out
 # ---- the features every idea is built from. app_board.py makes the same ones, so what is tested is what goes live
 def feats(d, names):
-    f = {"one": np.ones(len(d)), "slope": d.off.values, "proj": d.dpj.values if "dpj" in d else 0, "books": (d.n.values - 5) / 5 if "n" in d else 0, "out": d.out.values * np.sign(1) if "out" in d else 0, "opp": d.o.values if "o" in d else 0, "score": d.sc.values if "sc" in d else 0, "ours": d.dour.values if "dour" in d else 0, "far": d.off.values * np.abs(d.off.values)}
+    f = {"one": np.ones(len(d)), "slope": d.off.values, "proj": d.dpj.values if "dpj" in d else 0, "books": (d.n.values - 5) / 5 if "n" in d else 0, "out": d.out.values * np.sign(1) if "out" in d else 0, "opp": d.o.values if "o" in d else 0, "score": d.sc.values if "sc" in d else 0, "ours": d.dour.values if "dour" in d else 0, "far": d.off.values * np.abs(d.off.values), "low": (d.c_line.values <= 1.5) * 1. if "c_line" in d else 0}
     return np.column_stack([f[n] if n in f else f[n.split("@")[0]] * (d.mk.values == n.split("@")[1]) for n in names])
 def props():
     H = pd.read_pickle("engine/out/proj_hist.pkl"); H = H[H.c_f.notna() & (H.actual != H.c_line)].copy(); fx = rd("data/over_fix.json", dict(fix={}))["fix"]; H["f"] = np.clip(H.c_f + [fx.get(f"{s}|{m}", fx.get(f"{s}|*", 0)) for s, m in zip(H.sport, H.market)], .02, .98)
     H["y"] = (H.actual > H.c_line).astype(float); H["off"] = lg(H.f); H["dpj"] = np.clip(lg(H.pj) - H.off, -1.5, 1.5); H["n"] = H.c_n; H["day"] = H.date; return H
 def ideas(sp, d):
     m = [x for x in d.mk.unique() if (d.mk == x).sum() > 800]; k = 400.
-    return {"Straighten the scale": (["one", "slope"], k), "Add our projection": (["proj"], k), "Our projection, trusted by stat": ([f"proj@{x}" for x in m], k), "Our projection plus the scale": (["one", "slope", "proj"], k), "Missing teammates": (["out"], k), "Opponent and expected score": (["opp", "score"], k), "Everything together": (["one", "slope", "proj", "out", "opp", "score", "books"] + [f"one@{x}" for x in m], k)}
+    return {"Straighten the scale": (["one", "slope"], k), "Add our projection": (["proj"], k), "Our projection, trusted by stat": ([f"proj@{x}" for x in m], k), "Our projection plus the scale": (["one", "slope", "proj"], k), "Missing teammates": (["out"], k), "Opponent and expected score": (["opp", "score"], k), "Longshots and lines of 1.5 or less": (["far", "low"], k), "Longshots, low lines and our projection": (["far", "low", "proj"], k), "Everything together": (["one", "slope", "proj", "out", "opp", "score", "books"] + [f"one@{x}" for x in m], k)}
 def grade(key, title, d, I, base, S, L, now, q=.0025):
     """Score every idea for one market and move it through the gates."""
     T = []; st = S.setdefault(key, {}); cur = L.get(key); days = d.day.nunique()
@@ -81,6 +81,13 @@ def acc(H):   # how close the projections land, next to the sportsbooks' own lin
     for (sp, m), x in H.groupby(["sport", "mk"]):
         if len(x) > 300: o.append(dict(sp=sp, m=m, n=len(x), ours=round(float((x.mu - x.actual).abs().mean()), 3), line=round(float((x.c_line - x.actual).abs().mean()), 3), bias=round(float((x.mu - x.actual).mean()), 3), w=round(float(((x.pj > .5) == (x.y == 1)).mean()), 3)))
     return o
+def recent():   # how the app's own favorites did lately, at the last price before the game
+    P = pd.concat([pd.read_csv(f) for f in glob.glob("data/picks/*.csv.gz")], ignore_index=True); P = P[(P.played == 1) & P.actual.notna() & P.c_f.notna() & (P.actual != P.c_line)]; fx = rd("data/over_fix.json", dict(fix={}))["fix"]; o = []
+    f = np.clip(P.c_f + [fx.get(f"{s}|{m}", fx.get(f"{s}|*", 0)) for s, m in zip(P.sport, P.market)], .02, .98); R = pd.concat([pd.DataFrame(dict(sp=P.sport, d=P.date, p=f if s == "over" else 1 - f, D=dec(P["c_" + s]), y=((P.actual > P.c_line) == (s == "over")) * 1.)) for s in ("over", "under")]); R["v"] = R.p * R.D - 1; R["rk"] = R.groupby(["sp", "d"]).v.rank(ascending=False, method="first"); R = R[R.rk <= 25]
+    for sp, x in R.groupby("sp"):
+        D = sorted(x.d.unique())
+        for nm, days in (("Last day", D[-1:]), (f"Last {min(14, len(D))} days", D[-14:])): z = x[x.d.isin(days)]; o.append(dict(sp=sp, when=nm, d=D[-1], days=len(days), n=len(z), hit=round(float(z.y.mean()), 3), said=round(float(z.p.mean()), 3), roi=round(float((z.y * z.D - 1).mean()), 3)))
+    return o
 def main():
     S = rd(STATE, {}); L = rd(LIVE, {}); now = time.strftime("%Y-%m-%dT%H:%M"); R = []; H = props()
     for sp, t in (("nba", "NBA props"), ("nfl", "NFL props"), ("nhl", "NHL props")):
@@ -88,7 +95,7 @@ def main():
         if d.day.nunique() >= 10 and len(d) > 1500: R.append(grade(sp, t, d, ideas(sp, d), d.f.values, S, L, now))
     try: d = btc(); R.append(grade("btc", "Bitcoin", d, {"Straighten the scale": (["slope"], 3000.), "Long shots are worse than they look": (["far"], 3000.), "Trust our model more or less": (["ours"], 3000.), "Trust it by time left": ([f"ours@{x}" for x in ("1h", "2h", "4h", "day")], 3000.), "Everything together": (["slope", "far"] + [f"ours@{x}" for x in ("1h", "2h", "4h", "day")], 3000.)}, d.f.values, S, L, now))
     except Exception as e: print("bitcoin skipped", repr(e)[:200])
-    P = patterns(H, S); A = acc(H); J = dict(at=int(time.time()), live=L, markets=R, patterns=P, acc=A, trial=TRIAL); json.dump(J, open("data/app/lab.json", "w"), separators=(",", ":"), default=float); json.dump(S, open(STATE, "w"), indent=0, default=float); json.dump(L, open(LIVE, "w"), indent=0)
+    P = patterns(H, S); A = acc(H); J = dict(at=int(time.time()), recent=recent(), live=L, markets=R, patterns=P, acc=A, trial=TRIAL); json.dump(J, open("data/app/lab.json", "w"), separators=(",", ":"), default=float); json.dump(S, open(STATE, "w"), indent=0, default=float); json.dump(L, open(LIVE, "w"), indent=0)
     O = ["---\ndescription: Every idea for better chances, how it does on days it never saw, and which ones are switched on. Rebuilt daily.\n---\n# Lab report\n", f"`python engine/lab.py`, {now}. Gain is log loss x1000 against what the app uses now. An idea needs its whole 99.5% range above zero, then {TRIAL} more winning days, before it goes live. It is switched off by itself if it does worse once live.\n"]
     for m in R: O += [f"## {m['title']}: {m['n']:,} checks, {m['a']} to {m['z']}\n", "| idea | gain | range | second half | stage |\n|---|---:|---|---:|---|", *[f"| {t['name']} | {t['gain']:+.2f} | {t['lo']:+.2f} to {t['hi']:+.2f} | {t['late']:+.2f} | {t['stage']} |" for t in m["rows"]], ""]
     O += [f"## Patterns: {P['tried']:,} tried, {P['found']} passed the first 60% of days, checked after {P['cut']}\n", "| pattern | early edge | later edge | later return at DraftKings | state |\n|---|---:|---:|---:|---|", *[f"| {t['sp'].upper()} {t['m'].replace('_', ' ')} {t['sd']}, {t['c']} | {t['e1']:+.1%} ({t['n1']:,}) | {t['e2']:+.1%} ({t['n2']:,}) | {t['r2']:+.1%} | {t['state']} |" for t in P["rows"]], "\n## How close our projections land\n", "| stat | props | our average miss | the line's average miss |\n|---|---:|---:|---:|", *[f"| {a['sp'].upper()} {a['m'].replace('_', ' ')} | {a['n']:,} | {a['ours']} | {a['line']} |" for a in A]]; open("Record/Lab Report.md", "w").write("\n".join(O) + "\n")

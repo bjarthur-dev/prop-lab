@@ -3,16 +3,18 @@ description: Every idea for better chances, how it does on days it never saw, an
 ---
 # Lab report
 
-`python engine/lab.py`, 2026-12-31T22:34. Gain is log loss x1000 against what the app uses now. An idea needs its whole 99.5% range above zero, then 10 more winning days, before it goes live. It is switched off by itself if it does worse once live.
+`python engine/lab.py`, 2027-01-01T00:37. Gain is log loss x1000 against what the app uses now. An idea needs its whole 99.5% range above zero, then 10 more winning days, before it goes live. It is switched off by itself if it does worse once live.
 
 ## NBA props: 22,789 checks, 2026-10-24 to 2026-12-30
 
 | idea | gain | range | second half | stage |
 |---|---:|---|---:|---|
-| Everything together | +0.22 | -0.14 to +0.61 | +0.33 | testing |
+| Everything together | +0.22 | -0.16 to +0.63 | +0.33 | testing |
+| Longshots, low lines and our projection | +0.18 | -0.07 to +0.44 | +0.14 | testing |
 | Our projection plus the scale | +0.16 | -0.07 to +0.40 | +0.17 | testing |
 | Missing teammates | +0.09 | -0.12 to +0.26 | +0.02 | testing |
 | Add our projection | +0.09 | -0.10 to +0.29 | +0.14 | testing |
+| Longshots and lines of 1.5 or less | +0.08 | -0.08 to +0.24 | -0.01 | testing |
 | Straighten the scale | +0.07 | -0.10 to +0.23 | +0.06 | testing |
 | Our projection, trusted by stat | +0.02 | -0.07 to +0.12 | +0.04 | testing |
 | Opponent and expected score | +0.00 | -0.00 to +0.00 | +0.00 | testing |
@@ -21,13 +23,15 @@ description: Every idea for better chances, how it does on days it never saw, an
 
 | idea | gain | range | second half | stage |
 |---|---:|---|---:|---|
+| Longshots and lines of 1.5 or less | +0.01 | -0.06 to +0.12 | +0.04 | testing |
 | Opponent and expected score | -0.01 | -0.06 to +0.02 | -0.01 | testing |
-| Missing teammates | -0.03 | -0.09 to +0.04 | -0.03 | testing |
-| Our projection, trusted by stat | -0.07 | -0.76 to +0.41 | -0.53 | testing |
-| Add our projection | -0.10 | -1.10 to +0.55 | -0.73 | testing |
-| Straighten the scale | -0.70 | -1.91 to +0.64 | -0.72 | testing |
-| Our projection plus the scale | -0.77 | -2.30 to +0.50 | -1.35 | testing |
-| Everything together | -0.93 | -2.63 to +0.51 | -1.46 | testing |
+| Missing teammates | -0.03 | -0.10 to +0.04 | -0.03 | testing |
+| Our projection, trusted by stat | -0.07 | -0.79 to +0.39 | -0.53 | testing |
+| Longshots, low lines and our projection | -0.09 | -1.03 to +0.57 | -0.69 | testing |
+| Add our projection | -0.10 | -1.07 to +0.56 | -0.73 | testing |
+| Straighten the scale | -0.70 | -1.90 to +0.70 | -0.72 | testing |
+| Our projection plus the scale | -0.77 | -2.33 to +0.62 | -1.35 | testing |
+| Everything together | -0.93 | -2.56 to +0.53 | -1.46 | testing |
 
 ## NHL props: 4,044 checks, 2026-11-07 to 2026-12-20
 
@@ -37,17 +41,19 @@ description: Every idea for better chances, how it does on days it never saw, an
 | Opponent and expected score | -0.00 | -0.01 to +0.01 | -0.01 | testing |
 | Our projection, trusted by stat | -0.01 | -0.03 to -0.00 | -0.01 | testing |
 | Missing teammates | -0.01 | -0.07 to +0.04 | -0.01 | testing |
-| Our projection plus the scale | -0.28 | -1.70 to +0.92 | -0.86 | testing |
-| Straighten the scale | -0.28 | -1.66 to +0.93 | -0.86 | testing |
-| Everything together | -0.39 | -2.09 to +1.13 | -1.13 | testing |
+| Longshots and lines of 1.5 or less | -0.09 | -1.43 to +1.19 | -0.69 | testing |
+| Longshots, low lines and our projection | -0.09 | -1.38 to +1.18 | -0.69 | testing |
+| Our projection plus the scale | -0.28 | -1.72 to +0.95 | -0.86 | testing |
+| Straighten the scale | -0.28 | -1.68 to +0.96 | -0.86 | testing |
+| Everything together | -0.39 | -2.12 to +1.07 | -1.13 | testing |
 
 ## Bitcoin: 38,741 checks, 2026-04-06 to 2026-12-31
 
 | idea | gain | range | second half | stage |
 |---|---:|---|---:|---|
-| Straighten the scale | +1.16 | -3.01 to +5.14 | +1.26 | testing |
-| Everything together | +0.74 | -5.04 to +5.70 | +0.89 | testing |
-| Long shots are worse than they look | +0.62 | -4.57 to +5.32 | +0.68 | testing |
+| Straighten the scale | +1.16 | -3.45 to +4.96 | +1.26 | testing |
+| Everything together | +0.74 | -5.37 to +5.78 | +0.89 | testing |
+| Long shots are worse than they look | +0.62 | -5.00 to +5.46 | +0.68 | testing |
 | Trust our model more or less | -0.04 | -0.19 to +0.12 | -0.01 | testing |
 | Trust it by time left | -0.04 | -0.15 to +0.07 | -0.02 | testing |
 

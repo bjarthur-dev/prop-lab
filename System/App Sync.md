@@ -191,3 +191,9 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - `fit_over.py` took its own past fix out of chances that never had it, so each Monday would have added the fix again. Caught before the first Monday run.
 - `database.yml` never saved `over_fix.json` or `cut_ref.json`, so weekly refits were thrown away. Now saved.
 - App deletes of bets or promos are kept under `gone` in `data/app/app_export.json`.
+
+## Added 1/1/2027
+- Promo type `days` (Rivals: play on 5 days): `need`, `cost`, `amount`, `plays` [{d (ET date), at, c, ret}]. Plays after the Sportsbook wallet's `at` come off the balance, and what was won back is added. Not bets: never copy them to `Record/bets.csv`.
+- Every boosted slip now says what the DraftKings betslip must show (odds crossed out, bigger number). On 12/31 the user placed a $1 SGPx (1140) with no boost on it.
+- Lab: two new ideas (longshots and lines of 1.5 or less, with and without our projection). On 20,845 near-fair legs, legs under 45% returned -8.0% against a promised -0.9%, lines of 1.5 or less -5.9%, and legs our projection disliked by 8+ points -7.0%. But refitted week by week it did not make the daily top 6 pay more (+5.5% now, between -2% and +6% with the fixes), so it is being tested, not used.
+- What works shows how the 25 favorites a day did (hit, said, return) for the last day and last 14 days.

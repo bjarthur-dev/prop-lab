@@ -1,18 +1,10 @@
 # Balance
 
-Anchor: $101.98 at 2026-12-30T15:27 (user screenshot; matches 112.38 less 3.97, 4.43 and two 1.00 Pick6)
+Anchor: $93.48 at 2027-01-01T00:27 (user screenshot; matches 101.98 less 2.50, 10.00, 1.00 and a 1.00 Rivals daily game, plus 6.00 Pick6 win)
 
-**Estimated balance: $101.98**
+**Estimated balance: $93.48**
 
-Pending: 6 bets, $6.00 staked, up to $43.20 back if all win
+Pending: 0 bets, $0.00 staked, up to $0.00 back if all win
 
 | id | date | type | stake | result | return |
 |---|---|---|---|---|---|
-| 1094 | 2026-12-31 | pick6 promo | 1.00 | open | 0.00 |
-| 1095 | 2026-12-31 | pick6 promo | 1.00 | open | 0.00 |
-| 1096 | 2026-12-31 | pick6 promo | 1.00 | open | 0.00 |
-| 1097 | 2026-12-31 | pick6 promo | 1.00 | open | 0.00 |
-| 1108 | 2026-12-30 | sgpx boost 50% | 3.97 | L | 0.00 |
-| 1109 | 2026-12-30 | single boost 20% | 4.43 | L | 0.00 |
-| 1110 | 2026-12-31 | pick6 promo | 1.00 | open | 0.00 |
-| 1111 | 2026-12-31 | pick6 promo | 1.00 | open | 0.00 |
