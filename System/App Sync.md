@@ -250,3 +250,6 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - `DraftKings/desk/share.js`. `shots/<id>` {at, json} is a screenshot read that still has to be checked. It opens on every open device; saving or canceling it anywhere deletes it and closes it everywhere. It never replaces a review someone is in the middle of (`shCheck` waits). Older than 12 hours = removed.
 - `scan/props`, `scan/quick`, `scan/cmp`, `scan/btc`: the latest prop ranking, Quick promo, Compare promos and Bitcoin price list. Newest `at` wins, and older than 12 hours is ignored (Bitcoin drops its own closed markets).
 - Nothing saves without the user checking it. `app_export.py` doesn't copy `shots` or `scan`, because they can hold balances: keep it that way.
+- **Bitcoin page follows you (1/1):** the market picked, target, typed prices, promo and boost go to `scan/btc` after a real touch (`shareQ`), and the other device takes them (`takeQ`). A device never answers a change it just received.
+- 24 hour targets step by $500 (DraftKings listed $47,500 while the app guessed $47,000).
+- The DraftKings-price chart used to drop its only live minute right after opening and end on an old candle (phone showed $47,655 while the price was $47,333). Fixed in `bars()`.
