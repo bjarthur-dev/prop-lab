@@ -210,3 +210,9 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - **Laptop:** the top bar becomes a side menu at 1000 px and wider (CSS only). The phone keeps the bottom bar.
 - **Now or wait:** `clock5` draws now, the final look and when the promo ends. Sportsbook timing never waits past the promo's end. Bitcoin uses `when5(exp)` and `plan5`: trade the 24 hour market with 5+ hours left, wait for the next one after 6 PM only if the boost lasts that long, otherwise say last chance or skip.
 - **Bitcoin is one page:** chart and reasoning on the left, trade ticket and targets on the right. There's no separate Chart tab.
+
+### Many screenshots at once (1/1)
+- `DraftKings/desk/scan.js` reads up to 20 screenshots, three to a request and two requests at a time. Bitcoin cards go to "Find the best market" on the Bitcoin page (`addQ`, `rank5`, `hunt5`, `finder5` in the chart file). Props go to "Which of these is best?" on Props.
+- A Bitcoin card is placed by its title, closing time and countdown. The countdown gives the screenshot's age, and the Live Price on it shows how far Bitcoin moved since. If the fair chance moved 2 points or more, the card is marked old and can't be picked, because an old price looks like an edge.
+- Ranking is by dollars: the right size times what it's worth, per saved promo. `hunt5` lists other targets worth swiping to, with the most to pay.
+- Props show our projection in its own column. It's information only and doesn't change a rating.
