@@ -97,19 +97,24 @@ fit=dict(f0=[S(ell((50,27,0),(27,3,21)),'#b6f03c',0,.1),S(ell((50,19,0),(17,11,1
  f5=[S(chain([(42,27,0),(38,15,2),(33,8,4)],1.300,1),'#3d444f',0,.5),S(chain([(58,27,0),(62,15,2),(67,8,4)],1.300,1),'#3d444f',0,.5),S(sph((32.500,6.500,4),4.500),'#7dffa6',0,.4,.75),S(sph((67.500,6.500,4),4.500),'#7dffa6',0,.4,.75)],
  f6=[S(lambda p:tor((50,9,0),17,2.300,1,(1,.6))(p+np.stack([0*p[:,0],p[:,2]*.38,0*p[:,0]],-1))*.55,'#ffe27a',0,.6,.7)])
 f6t=None
-# ---- the truck, 220 x 150
-PU,LM='#8a2be2','#b6ff2e'
-def truck():
-    gl=lambda p:hx('#16202e')*(1+1.6*(np.abs(((p[:,0]+p[:,1]*.8)%26)-13)<2.200))[:,None];pc=lambda p:np.where(((np.abs(p[:,1]-62-3*np.sin(p[:,0]*.09))<2.200))[:,None],hx('#ff8a1f'),hx(PU))
-    b=[S(box((110,62,0),(92,13,26),5),pc,0,.9),S(box((96,42,0),(34,18,23),8),PU,3,.9),S(box((168,55,0),(34,9,25),7),PU,3,.9),S(box((42,49,0),(27,5,20),3),'#1a1322',0,.1),
-     S(box((84,40,22.500),(13,9.500,2.400),3),gl,0,1.),S(box((112,40,22.500),(12,9.500,2.400),3),gl,0,1.),S(box((98,61,26),(.5,12,.8),.4),'#4a148c'),S(box((104,56,27),(4,1.200,1),.8),'#e9e9f2',0,1.),
-     S(box((203,68,0),(4,6,27),2),'#d9dbe6',0,1.),S(box((16,68,0),(4,5,26),2),'#d9dbe6',0,1.),S(ell((200,56,19),(3.500,4,6)),'#fff6c8',0,.5,.9),S(box((18,57,24),(2,4.500,3),1),'#ff2e46',0,.5,.6),
-     S(cyl((60,26,14),3,24,1,1),'#dfe2ee',0,1.),S(box((96,22.500,0),(20,2,16),1.5),'#20242e'),*[S(ell((a,20,8),(3.800,3.400,3)),'#fff3b0',0,.4,.95) for a in(82,91.500,101,110.500)],
-     S(box((110,79,0),(84,3,14),2),'#15181f'),*[S(cap((x+a,80,10),(x-a*.5,122,10),2),LM,0,.5) for x in(46,172) for a in(-26,26)],*[S(uni(*[tor((x+d,83+i*3.600,18),4.600,1.300,1) for i in range(5)]),'#35e0ff',0,.6) for x in(46,172) for d in(-9,9)],*[S(cap((a,82,8),(b,122,8),1.700),LM,0,.5) for a,b in((74,50),(146,168),(98,122),(122,98))],S(box((109,121,6),(66,2,5),1.500),'#2a2e38',0,.5)]
-    return b
-def wheel():
-    def tr(p):a=np.arctan2(p[:,1]-25,p[:,0]-25);r=ln(p[:,:2]-V(25,25));return cyl((25,25,0),23.500,11,2,5)(p)+np.where((r>18)&(np.sin(a*22)>.2),.55,0)
-    return[S(sub(tr,cyl((25,25,10),13,6,2,1)),'#1a1b20',0,.15),S(cyl((25,25,4),12.500,3,2,1),'#c9cddb',0,1.),*[S(cap((25,25,8),(25+11*np.cos(a),25+11*np.sin(a),7),2,2.600),'#f1f3fb',1,1.) for a in np.arange(6)*np.pi/3],S(sph((25,25,9),3.500),LM,.5,.8)]
+# ---- the truck, 220 x 130. Paint, lift arms, shocks and rims are gray here: the app tints them from a class map (see cls below)
+GY='#a8a8a8'
+gl=lambda p:hx('#16202e')*(1+1.6*(np.abs(((p[:,0]+p[:,1]*.8)%26)-13)<2.2))[:,None]
+body=[(1,S(box((110,62,0),(92,13,26),5),GY,0,.9)),(1,S(box((96,42,0),(34,18,23),8),GY,3,.9)),(1,S(box((168,55,0),(34,9,25),7),GY,3,.9)),(0,S(box((42,49,0),(27,5,20),3),'#1a1322',0,.1)),
+ (0,S(box((84,40,22.5),(13,9.5,2.4),3),gl,0,1.)),(0,S(box((112,40,22.5),(12,9.5,2.4),3),gl,0,1.)),(0,S(box((98,61,26),(.5,12,.8),.4),'#1d1d22')),(0,S(box((104,56,27),(4,1.2,1),.8),'#e9e9f2',0,1.)),
+ (0,S(box((203,68,0),(4,6,27),2),'#d9dbe6',0,1.)),(0,S(box((16,68,0),(4,5,26),2),'#d9dbe6',0,1.)),(0,S(ell((200,56,19),(3.5,4,6)),'#fff6c8',0,.5,.9)),(0,S(box((18,57,24),(2,4.5,3),1),'#ff2e46',0,.5,.6)),
+ (0,S(cyl((60,26,14),3,24,1,1),'#dfe2ee',0,1.)),(0,S(box((96,22.5,0),(20,2,16),1.5),'#20242e')),*[(0,S(ell((a,20,8),(3.8,3.4,3)),'#fff3b0',0,.4,.95)) for a in(82,91.5,101,110.5)],(0,S(box((110,79,0),(84,3,14),2),'#15181f'))]
+susp=[*[(2,S(cap((x+a,80,10),(x-a*.5,122,10),2),GY,0,.5)) for x in(46,172) for a in(-26,26)],*[(3,S(uni(*[tor((x+d,83+i*3.6,18),4.6,1.3,1) for i in range(5)]),GY,0,.6)) for x in(46,172) for d in(-9,9)],
+ *[(2,S(cap((a,82,8),(b,122,8),1.7),GY,0,.5)) for a,b in((74,50),(146,168),(98,122),(122,98))],(0,S(box((109,121,6),(66,2,5),1.5),'#2a2e38',0,.5))]
+def tread(p):a=np.arctan2(p[:,1]-25,p[:,0]-25);r=ln(p[:,:2]-V(25,25));return cyl((25,25,0),23.5,11,2,5)(p)+np.where((r>18)&(np.sin(a*22)>.2),.55,0)
+wheel=[(0,S(sub(tread,cyl((25,25,10),13,6,2,1)),'#1a1b20',0,.15)),(4,S(cyl((25,25,4),12.5,3,2,1),GY,0,1.)),*[(4,S(cap((25,25,8),(25+11*np.cos(a),25+11*np.sin(a),7),2,2.6),GY,1,1.)) for a in np.arange(6)*np.pi/3],(2,S(sph((25,25,9),3.5),GY,.5,.8))]
+def pats(p):   # which designs cover this spot of paint, one bit each: wave, racing, flames, camo, two-tone
+    x,y=p[:,0],p[:,1];w=np.abs(y-62-3*np.sin(x*.09))<2.2;r=((y>54)&(y<57.5))|((y>59)&(y<61));f=x>197-62*(.28+.72*np.abs(np.sin((y-47)*.36))**1.4);f&=y>44
+    c=np.sin(x*.19+1.7*np.sin(y*.17))+np.sin(y*.31+x*.07)+.6*np.sin(x*.41-y*.23)>.55;t=y>61.5;return w*1+r*2+f*4+c*8+t*16
+def cls(sc,W,H,px):
+    I=np.array([i for i,_ in sc]);X,Y=np.meshgrid((np.arange(W*px)+.5)/px,(np.arange(H*px)+.5)/px);o=np.stack([X.ravel(),Y.ravel(),np.full(X.size,60)],-1).astype(F);t=np.zeros(len(o),F);S_=[q for _,q in sc]
+    for _ in range(90):q=o.copy();q[:,2]-=t;d=dist(S_,q);t+=np.where(t<125,np.maximum(d*.82,0),0)
+    q=o.copy();q[:,2]-=t;D=np.stack([f(q) for f,*_ in S_]);k=I[D.argmin(0)];k[D.min(0)>.6]=0;g=pats(q)*(k==1);a=np.zeros((H*px,W*px,3),'uint8');a[...,0]=(k*40).reshape(H*px,W*px);a[...,1]=(g*8).reshape(H*px,W*px);return a
 LAY={f'{n}_{k}':globals()[f'{n}_{k}'] for n in('dusty','hoss','gravy','whist') for k in('body','L','R','l','r')};LAY['dusty_H']=dusty_H;LAY.update(fit)
 ORD=('l','r','L','body','R')
 if __name__=='__main__':
@@ -122,11 +127,13 @@ if __name__=='__main__':
     U=Image.new('RGB',(7*100*px,300*px),'#2a2340')
     for i in range(7):
         for k in(('f3','l','r','L','body','R') if i==3 else ('l','r','L','body','R',f'f{i}')):q=k if k[0]=='f' else 'dusty_'+k;j=im(render(LAY[q],px=px,ss=ss));U.paste(j,(i*100*px,0),j)
-    j=im(render(truck(),W=220,H=130,px=px,ss=ss));U.paste(j,(20*px,142*px),j);j=im(render(wheel(),W=50,H=50,px=px,ss=ss))
-    for x in(46,172):U.paste(j,((20+x-25)*px,(142+122-25)*px),j)
     U.save('/tmp/prev2.png')
     if px>3:   # the real thing: every layer cropped, as small WebP pictures, for DraftKings/desk/fun.js
-        import base64,io,json;O={}
-        for k,q,W,H,oc in [(k,q,100,140,LAY[k.split('_')[0]+'_body'] if '_' in k and not k.endswith('body') else None) for k,q in LAY.items()]+[('truck',truck(),220,130,None),('wheel',wheel(),50,50,None)]:
-            a=im(render(q,W=W,H=H,px=px,ss=ss,occ=oc));b=a.getbbox();f=io.BytesIO();a.crop(b).save(f,'WEBP',quality=84,method=6);O[k]=[round(v/px,2) for v in(b[0],b[1],b[2]-b[0],b[3]-b[1])]+[base64.b64encode(f.getvalue()).decode()];print(k,O[k][:4],len(O[k][4]),flush=True)
-        json.dump(O,open('DraftKings/desk/crew_art.json','w'),separators=(',',':'))
+        import base64,io,json,os;J='DraftKings/desk/crew_art.json';only=sys.argv[3] if len(sys.argv)>3 else '';O=json.load(open(J)) if only and os.path.exists(J) else {}
+        def put(k,a,b,**kw):f=io.BytesIO();a.crop(b).save(f,'WEBP',method=6,**kw);O[k]=[round(v/px,2) for v in(b[0],b[1],b[2]-b[0],b[3]-b[1])]+[base64.b64encode(f.getvalue()).decode()];print(k,O[k][:4],len(O[k][4]),flush=True)
+        if not only:
+            for k,q in LAY.items():a=im(render(q,px=px,ss=ss,occ=LAY[k.split('_')[0]+'_body'] if '_' in k and not k.endswith('body') else None));put(k,a,a.getbbox(),quality=84)
+        O.pop('truck',None);O.pop('wheel',None)
+        for k,q,W,H in(('tbody',body,220,90),('tsusp',susp,220,130),('twheel',wheel,50,50)):
+            a=im(render([z for _,z in q],W=W,H=H,px=px,ss=ss));m=cls(q,W,H,px);b=a.getbbox();L=np.asarray(a.convert('L'));A=np.asarray(a)[...,3];mid={int(c):round(float(np.median(L[(m[...,0]==c*40)&(A>250)]))/255,3) for c in np.unique(m[...,0]//40) if c};put(k,a,b,quality=86);O[k].append(mid);put(k+'_m',Image.fromarray(m,'RGB'),b,lossless=True);print(mid)
+        json.dump(O,open(J,'w'),separators=(',',':'))
