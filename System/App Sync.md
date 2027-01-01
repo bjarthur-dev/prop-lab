@@ -245,3 +245,8 @@ Study of 34,477 graded props: the lowest-cut tenth lost 5.5% betting either side
 - **Always save `p` on a bet** or it can't be graded. `fillP` fills it from live prices when a screenshot is added within 3 hours and before every game starts.
 - `prefs/plan` {at, items[]}: what Claude wants done now. Shown in the report card for 36 hours. Rewrite it after each full run.
 - Pick6 planner floor is +5% (was +2%). Planner cards match promos by id: matching by object lost the slips after any promo update.
+
+### Screenshots on every device (1/1, evening)
+- `DraftKings/desk/share.js`. `shots/<id>` {at, json} is a screenshot read that still has to be checked. It opens on every open device; saving or canceling it anywhere deletes it and closes it everywhere. It never replaces a review someone is in the middle of (`shCheck` waits). Older than 12 hours = removed.
+- `scan/props`, `scan/quick`, `scan/cmp`, `scan/btc`: the latest prop ranking, Quick promo, Compare promos and Bitcoin price list. Newest `at` wins, and older than 12 hours is ignored (Bitcoin drops its own closed markets).
+- Nothing saves without the user checking it. `app_export.py` doesn't copy `shots` or `scan`, because they can hold balances: keep it that way.
