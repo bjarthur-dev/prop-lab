@@ -2,29 +2,26 @@
 
 Ticket CLV = product of closing no-vig leg probabilities / product at bet time - 1. Positive = the market moved toward us. Built by `engine/clv_tickets.py`.
 
-Graded tickets: 328 of 449 with parseable legs.
+Graded tickets: 331 of 452 with parseable legs.
 
 |                             |   n |   mean_clv |   beat_close |   median_mins_before_tip |
 |:----------------------------|----:|-----------:|-------------:|-------------------------:|
-| ('DK multi-leg', 'bet')     |  16 |      -4.28 |         0.12 |                     42   |
-| ('DK multi-leg', 'dropped') |   1 |      -0.88 |         0    |                    129   |
-| ('DK multi-leg', 'paper')   |  27 |      -0.48 |         0.33 |                     23   |
-| ('DK multi-leg', 'placed')  |   4 |      -1.32 |         0.25 |                      9   |
-| ('DK single', 'bet')        |  10 |      -0.12 |         0.4  |                     98.5 |
-| ('DK single', 'dropped')    |   3 |      -0.98 |         0    |                    196   |
-| ('DK single', 'paper')      | 222 |      -0.25 |         0.36 |                     81   |
-| ('DK single', 'placed')     |   3 |       0.39 |         0.67 |                     41   |
-| ('Pick6', 'bet')            |   9 |       1.82 |         0.67 |                     20   |
-| ('Pick6', 'paper')          |   4 |      -0.03 |         0.25 |                    110   |
-| ('Pick6', 'placed')         |  29 |       0.37 |         0.41 |                    110   |
+| ('DK multi-leg', 'bet')     |  18 |      -3.73 |         0.17 |                       28 |
+| ('DK multi-leg', 'dropped') |   1 |      -0.88 |         0    |                      129 |
+| ('DK multi-leg', 'paper')   |  27 |      -0.48 |         0.33 |                       23 |
+| ('DK multi-leg', 'placed')  |   4 |      -1.32 |         0.25 |                        9 |
+| ('DK single', 'bet')        |  11 |      -0.55 |         0.36 |                       79 |
+| ('DK single', 'dropped')    |   3 |      -0.98 |         0    |                      196 |
+| ('DK single', 'paper')      | 222 |      -0.25 |         0.36 |                       81 |
+| ('DK single', 'placed')     |   3 |       0.39 |         0.67 |                       41 |
+| ('Pick6', 'bet')            |   9 |       1.82 |         0.67 |                       20 |
+| ('Pick6', 'paper')          |   4 |      -0.03 |         0.25 |                      110 |
+| ('Pick6', 'placed')         |  29 |       0.37 |         0.41 |                      110 |
 
 ## Last 20
 
 |   id | date       | type            |   legs |   p_bet |   p_close |   clv_pct |   min_mins_before_tip |
 |-----:|:-----------|:----------------|-------:|--------:|----------:|----------:|----------------------:|
-| 1103 | 2026-12-30 | near miss       |      1 |  0.6094 |    0.6151 |      0.94 |                    81 |
-| 1104 | 2026-12-30 | near miss       |      1 |  0.5625 |    0.5482 |     -2.53 |                   171 |
-| 1105 | 2026-12-30 | near miss       |      1 |  0.5541 |    0.5538 |     -0.06 |                   171 |
 | 1106 | 2026-12-30 | near miss       |      1 |  0.4906 |    0.4883 |     -0.47 |                   111 |
 | 1107 | 2026-12-30 | near miss       |      1 |  0.6299 |    0.6189 |     -1.75 |                     6 |
 | 1108 | 2026-12-30 | sgpx boost 50%  |      3 |  0.1656 |    0.1369 |    -17.35 |                   111 |
@@ -42,3 +39,6 @@ Graded tickets: 328 of 449 with parseable legs.
 | 1135 | 2026-12-31 | near miss       |      1 |  0.523  |    0.5411 |      3.47 |                    10 |
 | 1136 | 2026-12-31 | near miss       |      1 |  0.5591 |    0.5384 |     -3.72 |                    16 |
 | 1137 | 2026-12-31 | tracker         |      1 |  0.5349 |    0.5394 |      0.84 |                    16 |
+| 1138 | 2026-12-31 | sgpx boost 50%  |      3 |  0.1213 |    0.1197 |     -1.31 |                    -0 |
+| 1139 | 2026-12-31 | single no sweat |      1 |  0.4216 |    0.4011 |     -4.86 |                    16 |
+| 1140 | 2026-12-31 | sgpx            |      3 |  0.1424 |    0.1463 |      2.77 |                    10 |

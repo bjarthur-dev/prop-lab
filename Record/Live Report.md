@@ -6,16 +6,16 @@ tags: [record, live]
 
 Written by `engine/live_report.py` each morning. Tool costs come from `Record/expenses.csv`.
 
-**268 settled bets, staked $1065.10, profit $+278.23 (ROI +26.1%). Tool costs $60.00. Net after tools $+218.23.** Bankroll now $97.28.
+**277 settled bets, staked $1084.60, profit $+264.73 (ROI +24.4%). Tool costs $60.00. Net after tools $+204.73.** Bankroll now $97.28.
 
 | method | bets | won | staked | profit | ROI |
 |---|---:|---:|---:|---:|---:|
 | hedge | 1 | 0 | $16.38 | $-16.38 | -100% |
-| long shot | 32 | 6 | $82.31 | $+163.39 | +199% |
-| mid | 141 | 39 | $336.46 | $+95.00 | +28% |
-| safe | 94 | 36 | $629.95 | $+36.22 | +6% |
-| no boost (all tiers) | 163 | 47 | $684.98 | $+21.79 | +3% |
-| boosted (all tiers) | 105 | 34 | $380.12 | $+256.44 | +67% |
+| long shot | 33 | 6 | $84.81 | $+160.89 | +190% |
+| mid | 148 | 40 | $343.46 | $+94.00 | +27% |
+| safe | 95 | 36 | $639.95 | $+26.22 | +4% |
+| no boost (all tiers) | 171 | 48 | $703.48 | $+9.29 | +1% |
+| boosted (all tiers) | 106 | 34 | $381.12 | $+255.44 | +67% |
 
 | date | bets | profit | running |
 |---|---:|---:|---:|
@@ -69,12 +69,13 @@ Written by `engine/live_report.py` each morning. Tool costs come from `Record/ex
 | 2026-12-28 | 1 | $-2.37 | $+291.88 |
 | 2026-12-29 | 8 | $-5.25 | $+286.63 |
 | 2026-12-30 | 2 | $-8.40 | $+278.23 |
+| 2026-12-31 | 9 | $-13.50 | $+264.73 |
 
-Without the single biggest win (2026-11-01, $+105.67) profit would be $+172.56: one long shot is carrying the record until the sample grows.
+Without the single biggest win (2026-11-01, $+105.67) profit would be $+159.06: one long shot is carrying the record until the sample grows.
 
 ## Next upgrade gate
 
-- Profit last 30 days $+125.94 vs tool costs this month $0.00.
+- Profit last 30 days $+112.44 vs tool costs this month $0.00.
 - Odds API paid tier (~$30/mo, confirm price): buy only when the price-edge report shows mean CLV > 0 over 50+ legs, 30-day profit excluding the biggest win >= $60, and bankroll >= $150 (cost <= 15%, bankroll stays >= $60).
 - Status: **not yet**
 
@@ -82,8 +83,8 @@ Without the single biggest win (2026-11-01, $+105.67) profit would be $+172.56: 
 
 | window | bets | profit | minus tools | target | status |
 |---|---:|---:|---:|---:|---|
-| last 7 days | 29 | $+51.60 | $+39.93 | $100 | behind |
-| last 14 days | 59 | $+66.59 | $+43.26 | $100 | behind |
+| last 7 days | 38 | $+38.10 | $+26.43 | $100 | behind |
+| last 14 days | 68 | $+53.09 | $+29.76 | $100 | behind |
 
 ## Tax tracker 2027 (not tax advice; confirm with a tax pro)
 

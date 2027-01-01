@@ -140,3 +140,9 @@ Pick'em entries (PrizePicks Power Play): 2-pick 3x → 57.7%/leg, 3-pick 6x → 
 - A 50% SGPx placed at 13:39 lost 17 pts of CLV when the 17:15 report ruled out Embiid and LeBron (Brown U3.5 ast sharp 54% → 45%): on nights with questionable stars, place token slips after the final report.
 - Steam veto 2/2 again: Tre Jones U4.5 ast (5) and J. Brown U1.5 3PM (3) were dropped and would have lost.
 - Paper favorite singles 4–3 vs 58.6% market, −0.6% CLV on 7: no edge either way.
+
+## 2026-12-31 lessons
+- QB LESS promo legs die in OT shootouts (Burrow 410 yds on 59 att): four Pick6 entries sharing one LESS leg are one bet, size them as one.
+- Returning players' rebound lines moved a full point once minutes were known (K. Murray 3.5 -> 4.5, -24.8% CLV on the paper under): skip or wait, never take the early number.
+- Paper favorite singles 8-5 vs 57.5% market, +0.9% CLV ex. the Murray move: still no measurable edge.
+- NBA second source from the cloud: sportsdataverse ESPN player-box parquet on GitHub (full finals by morning; ESPN's HTML box mislabels bench rows).
