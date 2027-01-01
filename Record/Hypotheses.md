@@ -1,6 +1,6 @@
 # Hypotheses: every idea, graded daily
 
-Updated 2027-01-01 00:31 ET by engine/hypotheses.py. 24,959 player-markets, 2026-10-24 to 2026-12-31.
+Updated 2027-01-01 08:22 ET by engine/hypotheses.py. 24,959 player-markets, 2026-10-24 to 2026-12-31.
 
 How to read it: **Gap** is hit rate minus the market's chance. A gap smaller than about twice the daily error is noise. A straight bet needs a positive **Return**; a pick'em app at a flat payout needs the **Hit** column above its break-even (2-pick 3x: 57.7%, 3-pick 6x: 55%).
 
