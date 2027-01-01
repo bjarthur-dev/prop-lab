@@ -20,6 +20,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/game_scan.py` | Game-line edge scan (spreads, totals, moneylines) for any sport with bulk games files. |
 | `engine/ledger.py` | One reader for Record/bets.csv, so no report can silently skip real bets again (12/28: 'placed' rows were invisible). |
 | `engine/live_leaders.py` | Live "Game Leader" pricer (DK Most Points / Threes / Rebounds / Assists / PRA), any time during a game. |
+| `engine/live_leaders_all.py` | Every game leader's real chance and the lowest DraftKings price worth taking with a 30% boost, from live lines. Needs /tmp/now.csv (player,pts,fg3m,re |
 | `engine/nba/price_slate.py` | Price an NBA slate with Playbook v2 rules. Usage: |
 | `engine/nfl/moonshot.py` | DraftKings Football Moonshot backtest on real play-by-play (nflverse 2026 pbp). |
 | `engine/nfl/moonshot_sim.py` | Simulate DraftKings Football Moonshot on nflverse play-by-play. |
@@ -69,6 +70,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Audit.md` | Audit (real money) |
 | `Record/Balance.md` | Balance |
 | `Record/Bankroll.md` | Bankroll (live pilot, Rules §9) |
+| `Record/Best Range Study.md` | Which range is best? |
 | `Record/Bet Log.md` | Bet Log |
 | `Record/Bitcoin Long Timeline Study.md` | Tested whether our Bitcoin model beats the market from 30 minutes to 20 hours out, and which side to take with a boost. Read before trusting a model g |
 | `Record/Bitcoin Model Study.md` | Our Bitcoin model |
@@ -79,6 +81,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Hypotheses.md` | Hypotheses: every idea, graded daily |
 | `Record/Ideas Today.md` | Lines matching the lead ideas, 2026-11-09 |
 | `Record/King of the Court Study.md` | How to pick King of the Court - who leads, how many people back him, and why the favorite pays so little. Read before any King of the Court pick. |
+| `Record/Lab Report.md` | Every idea for better chances, how it does on days it never saw, and which ones are switched on. Rebuilt daily. |
 | `Record/Line Calibration.md` | Line Calibration |
 | `Record/Line Movement.md` | Line Movement |
 | `Record/Live Chance Test NFL.md` | Live chance test (NFL props) |
@@ -91,6 +94,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/NFL Context Residuals.md` | NFL context residuals (market miss = over hit − books' over price, in pts) |
 | `Record/NFL Prop Calibration.md` | NFL Prop Calibration |
 | `Record/Oddball and Timing Study.md` | Oddball and timing study |
+| `Record/Pick Log Report.md` | Pick log report |
 | `Record/Pick Strength Study.md` | What makes a DraftKings pick strong? |
 | `Record/Promos.md` | Promos |
 | `Record/Research 2026-12-17.md` | Research 2026-12-17 — which edges are real (time-split tests) |
@@ -99,10 +103,12 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Shadow/Game Lines Report.md` | Game lines (college basketball, NFL, college football), graded |
 | `Record/Shadow/Shadow Report.md` | Shadow grading: every priced prop vs result and market |
 | `Record/Shadow/Steam Report.md` | Steam method (sharp move >= 2 pts), graded |
+| `Record/Slip Accuracy Study.md` | What makes a slip accurate, tested on 30,750 graded picks (12/31/2026). Read before adding any new "signal" to the app. |
 | `Record/Stat Factors Study.md` | Tested whether form, streaks, matchup, rest and head to head beat the price (they mostly don't). Read before leaning on a stat trend. |
 | `Record/Stat Sheet.md` | Our stat sheet (real money, since 2026-10-26) |
-| `Record/System Health.md` | System health (2026-12-31 08:26 ET) |
+| `Record/System Health.md` | System health (2026-12-31 13:37 ET) |
 | `Record/Systems Check.md` | Daily automatic test of the whole system: bets, stats, prices, feeds, database, models. |
+| `Record/Timing Study.md` | When to place a promo slip and when to wait, from replaying 65 NBA and 30 NFL days price by price (12/31/2026). Read before changing the app's Place n |
 | `Record/Training Report.md` | Do retrained models beat the ones in use, on days they never saw? Rebuilt weekly. |
 | `Record/balance_anchors.csv` |  |
 | `Record/bets.csv` |  |
@@ -116,6 +122,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `System/Daily Workflow.md` | How a betting day runs end to end (what is automatic, what the user sends, what Claude does). Read at the start of any new chat. |
 | `System/Laptop Refresh Task.md` | Laptop NBA refresh: keep NBA data current without thinking about it |
 | `System/Lessons.md` | Lessons from the data (study of 2026-11-02, covers 10-24 → 11-01) |
+| `System/Live Feed Task.md` | Live feed task (prompt for "Prop desk live feed", trig_015VboDcqgTUiin4QoBMQQXX) |
 | `System/MLB Module.md` | MLB Module |
 | `System/Master Prompt - NBA.md` | OKC vs DEN — Game-Prep Research File (Oct 22, 2026, tip 10:30 PM ET, ESPN) |
 | `System/Master Prompt - NFL.md` | MASTER PROMPT — TNF: Patriots (4-2) at Bears (4-2), Week 7 |
@@ -154,6 +161,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/app_board.py` | Everything the Prop desk app shows, in one small file. Runs after every odds pull (odds.yml). |
 | `engine/app_card.py` | Today's written card for the app's Home page.  python engine/app_card.py -> data/app/card.json (today's or yesterday's Slates/*card*.md, newest day on |
 | `engine/app_export.py` | Copy what the user saved in the Prop desk app into the vault, so it reaches the database and the training. |
+| `engine/app_feed.py` | The newest prices, compressed to fit the app's database, so the phone updates without reloading.  python engine/app_feed.py -> data/app/board_doc.json |
 | `engine/app_library.py` | What the app's Database page shows, cut from engine/out/prop_lab.db. Run after db_build.py and system_check.py. |
 | `engine/app_record.py` | Results the Prop desk home page shows, from the real bet log.  python engine/app_record.py -> data/app/record.json |
 | `engine/app_stats.py` | Stat files for the Prop desk app's Stats page and pick breakdowns. Runs in stats.yml every morning. |
@@ -168,6 +176,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/cloud/btc_sources.py` | Probe public feeds the app might use -> data/predictions/sources.txt. Now: ESPN box scores for hockey and college. |
 | `engine/cloud/cfb_logs.py` | College football player game logs from the published cfbfastR play by play (GitHub releases, about 120 MB, so only every few days). |
 | `engine/cloud/index_check.py` | How closely can public exchange prices match the index DraftKings settles on (CF Benchmarks BRTI)? Read-only, no keys. |
+| `engine/cloud/keeper.py` | Keeps DraftKings prices fresh all day (GitHub Actions, keeper.yml). GitHub's own timers run hours late, so this one long job watches the clock itself. |
 | `engine/cloud/live_plays.py` | Play-by-play of finished NBA games from ESPN's public JSON (no key), reduced to stat events, to test live prop chances. |
 | `engine/cloud/live_track.py` | Live slip tracker (GitHub Actions, every ~15 min on game nights). Reads Record/slips/<date>.json, pulls live box |
 | `engine/cloud/nba_box.py` | Cloud NBA box scores from API-NBA (api-sports.io, free plan: 100 requests/day). Replaces the laptop nba_api refresh. |
@@ -186,9 +195,14 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/daily_board.py` | Daily pre-slate board -> Inbox/Claude/<date> board.md (read this first in a new chat). |
 | `engine/db_build.py` | One database for everything Prop-Lab has ever stored: engine/out/prop_lab.db (SQLite). Rebuilt from the vault every day by database.yml and kept as a  |
 | `engine/fair.py` | One pricer for every slip (sportsbook parlay, Pick6, Betr). Replaces the ad-hoc Poisson scripts. |
+| `engine/feed_wait.py` | Helper for the "Prop desk live feed" task: waits for new feed files from GitHub and says what to write to the app. |
+| `engine/fit_over.py` | How far the app's chance for an over is off, by sport and market, from every graded pick in data/picks (pulled toward zero, so small samples barely mo |
 | `engine/health.py` | System health check: is every data feed fresh, and will the free odds credits last the month? |
 | `engine/hypotheses.py` | Every betting idea, graded the same way against every NBA prop line we have, every morning. |
+| `engine/injury_flags.py` | Injury flags for the app's NBA props, from the official report (data/injuries/nba/latest.csv). |
 | `engine/k_model_v0.py` |  |
+| `engine/lab.py` | The lab: tries new ways to set every chance the app shows, and only lets one in when it beats the current way on days it never saw. Runs every morning |
+| `engine/lab_selftest.py` | Do the lab's gates work? Plants a real edge, then breaks it. python engine/lab_selftest.py |
 | `engine/leans.py` | Playbook v2 rule 4 as code. adjust(p_over, sport, stat, line, ctx) -> lean-adjusted p_over. |
 | `engine/line_calibration.py` | Are the books' prices right? Joins every saved game-line snapshot (latest before kickoff) to final scores. |
 | `engine/line_movement.py` | Line movement: does the side a line moves toward win more than the opening price said? |
@@ -225,7 +239,9 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/nfl/run_nfl.py` | Run NFL engine v1 for a date. From the vault root: |
 | `engine/nfl/shares.py` | Player shares from nflverse pbp (shared by backtest.py and build_shares.py). Defaults fitted in the v1.1 backtest: |
 | `engine/opportunity.py` | Opportunity report: WHY a stat should happen, per leg, for every sport. Stats come from opportunity: |
+| `engine/pick_log.py` | The pick log: every DraftKings prop we have ever priced, from the first look to the last one before the game, with the other books, our fair chance, t |
 | `engine/price_v0.py` |  |
+| `engine/project.py` | Our own projections: what each player should finish with, worked out from box scores without looking at the prop price. |
 | `engine/promo_check.py` | Promo-rule checker: validate slips against a promo's rules BEFORE sending them to the user. |
 | `engine/prop_movement.py` | NBA prop line movement using implied means, so line changes count too. |
 | `engine/regrade.py` | Check every settled bet in the database against the box scores we hold, leg by leg. Changes nothing. |
@@ -242,6 +258,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/study_ai_side.py` |  |
 | `engine/study_btc_long.py` | When our Bitcoin model and the market disagree on the longer timelines (30 minutes to 20 hours), who is right? And with a boost, which side should you |
 | `engine/study_btc_model.py` | Our own Bitcoin chance model against the market. Is it good enough to fill in where Kalshi has no matching target, and does it add anything where it d |
+| `engine/study_cut.py` | DraftKings' cut (how far the two sides' chances add past 100%) by sport and market, from every logged pick and game line. |
 | `engine/study_dk_sleep.py` | Where is DraftKings asleep, and do our strict rules throw good props away? NBA main-line props, every DK side we ever snapshotted. |
 | `engine/study_factors.py` | Do the stats people look at (form, streaks, matchup, rest, head to head) tell us anything the price doesn't already know? |
 | `engine/study_horizons.py` | Do boosted crypto contracts hold up on longer time frames (2h, 4h, 20h) and on SOL/XRP/DOGE? -> "Record/Predictions Horizons.md" |
@@ -252,8 +269,11 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/study_oddball.py` | When DraftKings is the odd one out, who is right? And when is it worth waiting? NBA main props. |
 | `engine/study_opening.py` | Does the OPENING price help once you know the CURRENT price? (12/30) -> "Record/Predictions Opening Test.md" |
 | `engine/study_pairs.py` | Same-game pairs: which two props from one game hit together more (or less) than their chances multiplied? -> prints tables, data/pairs.json |
+| `engine/study_picks.py` | What the pick log teaches: does the rating hold up, what happens to a price after we rate it, and do moves tell us anything new?  python engine/study_ |
 | `engine/study_price_zone.py` | Which price zone is best with a 40% boost, at totals of 102 vs 104, by coin? -> "Record/Predictions Price Zones.md" (12/30) |
+| `engine/study_ranges.py` | Which narrow range is best? Every 3-point band of the rating, fair chance and value, and odds bands, at the first look.  python engine/study_ranges.py |
 | `engine/study_strength.py` | What makes a DraftKings pick strong? Does it matter how many books disagree with DK, and whether they agree with each other? |
+| `engine/study_timing.py` | Place now or wait: replays every logged day price by price. python engine/study_timing.py  -> prints the tables in Record/Timing Study.md. The curve a |
 | `engine/study_wait.py` | Wait or place now? Plays out simple rules on every past NBA day, one boost token a day. |
 | `engine/system_check.py` | Does everything work as it should? Runs daily after the database is built (database.yml). |
 | `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
@@ -263,13 +283,13 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 
 | where | files |
 |---|---:|
-| Slates/ (every card, promo night and price sheet) | 103 |
+| Slates/ (every card, promo night and price sheet) | 104 |
 | Record/ daily reviews | 70 |
-| Inbox/Claude/ (daily boards, scout notes) | 78 |
+| Inbox/Claude/ (daily boards, scout notes) | 81 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,453 |
-| data/box/ (official box scores) | 137 |
-| data/shadow/ (graded study data) | 150 |
-| data/injuries/ (official reports) | 537 |
+| data/odds/ (every odds snapshot) | 2,775 |
+| data/box/ (official box scores) | 139 |
+| data/shadow/ (graded study data) | 152 |
+| data/injuries/ (official reports) | 573 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 6 |
 | data/predictions/ (quotes) | 12 |

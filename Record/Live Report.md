@@ -82,12 +82,12 @@ Without the single biggest win (2026-11-01, $+105.67) profit would be $+172.56: 
 
 | window | bets | profit | minus tools | target | status |
 |---|---:|---:|---:|---:|---|
-| last 7 days | 33 | $+64.23 | $+52.56 | $100 | behind |
-| last 14 days | 74 | $+72.83 | $+49.50 | $100 | behind |
+| last 7 days | 29 | $+51.60 | $+39.93 | $100 | behind |
+| last 14 days | 59 | $+66.59 | $+43.26 | $100 | behind |
 
-## Tax tracker 2026 (not tax advice; confirm with a tax pro)
+## Tax tracker 2027 (not tax advice; confirm with a tax pro)
 
-- Gross winnings (sum of winning bets' profit): **$881.96**; losses: $603.73; net: $+278.23.
-- Indiana 2.95% + county tax applies to gross winnings (no loss deduction for casual bettors): about $39.69 at ~4.5% combined.
-- Federal: winnings are income; losses count only if you itemize (capped at 90% of winnings from 2026). Suggested set-aside: ~15-20% of gross winnings = $132.29-$176.39.
+- Gross winnings (sum of winning bets' profit): **$0.00**; losses: $-0.00; net: $+0.00.
+- Indiana 2.95% + county tax applies to gross winnings (no loss deduction for casual bettors): about $0.00 at ~4.5% combined.
+- Federal: winnings are income; losses count only if you itemize (capped at 90% of winnings from 2026). Suggested set-aside: ~15-20% of gross winnings = $0.00-$0.00.
 - DraftKings issues a W-2G only for a single win of $2,000+ at 300-to-1 or longer; smaller wins are still taxable. Download DK's annual win/loss statement in January.
