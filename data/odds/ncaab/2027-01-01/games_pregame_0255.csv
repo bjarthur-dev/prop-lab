@@ -1,0 +1,581 @@
+snap_et,sport,event_id,home,away,start,book,market,name,point,price
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betonlineag,h2h,Canisius Golden Griffins,,561
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betonlineag,h2h,Marist Red Foxes,,-800
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betonlineag,spreads,Canisius Golden Griffins,12.5,100
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betonlineag,spreads,Marist Red Foxes,-12.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betonlineag,totals,Over,131.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betonlineag,totals,Under,131.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanduel,h2h,Canisius Golden Griffins,,640
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanduel,h2h,Marist Red Foxes,,-950
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanduel,spreads,Canisius Golden Griffins,12.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanduel,spreads,Marist Red Foxes,-12.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanduel,totals,Over,130.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanduel,totals,Under,130.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanatics,h2h,Canisius Golden Griffins,,575
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanatics,h2h,Marist Red Foxes,,-850
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanatics,spreads,Canisius Golden Griffins,12.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanatics,spreads,Marist Red Foxes,-12.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanatics,totals,Over,131.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,fanatics,totals,Under,131.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,draftkings,h2h,Canisius Golden Griffins,,575
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,draftkings,h2h,Marist Red Foxes,,-790
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,draftkings,spreads,Canisius Golden Griffins,12.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,draftkings,spreads,Marist Red Foxes,-12.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,draftkings,totals,Over,131.5,-107
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,draftkings,totals,Under,131.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,williamhill_us,h2h,Canisius Golden Griffins,,600
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,williamhill_us,h2h,Marist Red Foxes,,-900
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,williamhill_us,spreads,Canisius Golden Griffins,12.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,williamhill_us,spreads,Marist Red Foxes,-12.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,williamhill_us,totals,Over,131.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,williamhill_us,totals,Under,131.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,espnbet,h2h,Canisius Golden Griffins,,600
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,espnbet,h2h,Marist Red Foxes,,-1000
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,espnbet,spreads,Canisius Golden Griffins,13.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,espnbet,spreads,Marist Red Foxes,-13.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,espnbet,totals,Over,131.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,espnbet,totals,Under,131.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betrivers,h2h,Canisius Golden Griffins,,650
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betrivers,h2h,Marist Red Foxes,,-1115
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betrivers,spreads,Canisius Golden Griffins,10.5,130
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betrivers,spreads,Marist Red Foxes,-10.5,-165
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betrivers,totals,Over,131.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betrivers,totals,Under,131.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betmgm,h2h,Canisius Golden Griffins,,600
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betmgm,h2h,Marist Red Foxes,,-900
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betmgm,spreads,Canisius Golden Griffins,12.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betmgm,spreads,Marist Red Foxes,-12.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betmgm,totals,Over,131.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,betmgm,totals,Under,131.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,pinnacle,h2h,Canisius Golden Griffins,,587
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,pinnacle,h2h,Marist Red Foxes,,-834
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,pinnacle,spreads,Canisius Golden Griffins,12.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,pinnacle,spreads,Marist Red Foxes,-12.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,pinnacle,totals,Over,131.0,-114
+2027-01-01T02:55:42-05:00,NCAAB,8c4029dc5c2b1627434fddf5d274ec73,Marist Red Foxes,Canisius Golden Griffins,2027-01-01T19:00:00Z,pinnacle,totals,Under,131.0,-106
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betonlineag,spreads,Gardner-Webb Bulldogs,6.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betonlineag,spreads,Winthrop Eagles,-6.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betonlineag,totals,Over,158.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betonlineag,totals,Under,158.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,espnbet,h2h,Gardner-Webb Bulldogs,,180
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,espnbet,h2h,Winthrop Eagles,,-215
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,espnbet,spreads,Gardner-Webb Bulldogs,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,espnbet,spreads,Winthrop Eagles,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,espnbet,totals,Over,157.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,espnbet,totals,Under,157.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betmgm,h2h,Gardner-Webb Bulldogs,,180
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betmgm,h2h,Winthrop Eagles,,-220
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betmgm,spreads,Gardner-Webb Bulldogs,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betmgm,spreads,Winthrop Eagles,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betmgm,totals,Over,157.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betmgm,totals,Under,157.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,williamhill_us,h2h,Gardner-Webb Bulldogs,,185
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,williamhill_us,h2h,Winthrop Eagles,,-225
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,williamhill_us,spreads,Gardner-Webb Bulldogs,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,williamhill_us,spreads,Winthrop Eagles,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,williamhill_us,totals,Over,157.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,williamhill_us,totals,Under,157.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,fanatics,h2h,Gardner-Webb Bulldogs,,185
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,fanatics,h2h,Winthrop Eagles,,-225
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,fanatics,spreads,Gardner-Webb Bulldogs,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,fanatics,spreads,Winthrop Eagles,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,fanatics,totals,Over,157.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,fanatics,totals,Under,157.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,draftkings,h2h,Gardner-Webb Bulldogs,,182
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,draftkings,h2h,Winthrop Eagles,,-223
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,draftkings,spreads,Gardner-Webb Bulldogs,5.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,draftkings,spreads,Winthrop Eagles,-5.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,draftkings,totals,Over,157.5,-107
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,draftkings,totals,Under,157.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betrivers,h2h,Gardner-Webb Bulldogs,,200
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betrivers,h2h,Winthrop Eagles,,-265
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betrivers,spreads,Gardner-Webb Bulldogs,5.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betrivers,spreads,Winthrop Eagles,-5.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betrivers,totals,Over,157.5,-109
+2027-01-01T02:55:42-05:00,NCAAB,7368957faaec1b4bf8524ebfb168a02f,Winthrop Eagles,Gardner-Webb Bulldogs,2027-01-01T19:00:00Z,betrivers,totals,Under,157.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betonlineag,h2h,Manhattan Jaspers,,149
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betonlineag,h2h,Merrimack Warriors,,-170
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betonlineag,spreads,Manhattan Jaspers,3.5,-103
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betonlineag,spreads,Merrimack Warriors,-3.5,-117
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betonlineag,totals,Over,134.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betonlineag,totals,Under,134.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanduel,h2h,Manhattan Jaspers,,138
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanduel,h2h,Merrimack Warriors,,-166
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanduel,spreads,Manhattan Jaspers,3.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanduel,spreads,Merrimack Warriors,-3.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanduel,totals,Over,133.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanduel,totals,Under,133.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanatics,h2h,Manhattan Jaspers,,145
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanatics,h2h,Merrimack Warriors,,-175
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanatics,spreads,Manhattan Jaspers,4.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanatics,spreads,Merrimack Warriors,-4.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanatics,totals,Over,134.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,fanatics,totals,Under,134.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,williamhill_us,h2h,Manhattan Jaspers,,148
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,williamhill_us,h2h,Merrimack Warriors,,-175
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,williamhill_us,spreads,Manhattan Jaspers,4.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,williamhill_us,spreads,Merrimack Warriors,-4.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,williamhill_us,totals,Over,134.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,williamhill_us,totals,Under,134.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,draftkings,h2h,Manhattan Jaspers,,141
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,draftkings,h2h,Merrimack Warriors,,-171
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,draftkings,spreads,Manhattan Jaspers,3.5,-104
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,draftkings,spreads,Merrimack Warriors,-3.5,-116
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,draftkings,totals,Over,133.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,draftkings,totals,Under,133.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,espnbet,h2h,Manhattan Jaspers,,150
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,espnbet,h2h,Merrimack Warriors,,-175
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,espnbet,spreads,Manhattan Jaspers,3.5,100
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,espnbet,spreads,Merrimack Warriors,-3.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,espnbet,totals,Over,133.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,espnbet,totals,Under,133.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betrivers,h2h,Manhattan Jaspers,,155
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betrivers,h2h,Merrimack Warriors,,-195
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betrivers,spreads,Manhattan Jaspers,4.5,-124
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betrivers,spreads,Merrimack Warriors,-4.5,100
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betrivers,totals,Over,136.5,104
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betrivers,totals,Under,136.5,-129
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betmgm,h2h,Manhattan Jaspers,,140
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betmgm,h2h,Merrimack Warriors,,-170
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betmgm,spreads,Manhattan Jaspers,3.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betmgm,spreads,Merrimack Warriors,-3.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betmgm,totals,Over,133.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,betmgm,totals,Under,133.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,pinnacle,h2h,Manhattan Jaspers,,151
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,pinnacle,h2h,Merrimack Warriors,,-178
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,pinnacle,spreads,Manhattan Jaspers,4.0,-109
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,pinnacle,spreads,Merrimack Warriors,-4.0,-107
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,pinnacle,totals,Over,134.5,-103
+2027-01-01T02:55:42-05:00,NCAAB,7d65fa032a7a74195bb104295a1f07c5,Manhattan Jaspers,Merrimack Warriors,2027-01-01T19:00:00Z,pinnacle,totals,Under,134.5,-117
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betonlineag,h2h,Niagara Purple Eagles,,165
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betonlineag,h2h,Sacred Heart Pioneers,,-190
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betonlineag,spreads,Niagara Purple Eagles,5.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betonlineag,spreads,Sacred Heart Pioneers,-5.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betonlineag,totals,Over,154.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betonlineag,totals,Under,154.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanduel,h2h,Niagara Purple Eagles,,164
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanduel,h2h,Sacred Heart Pioneers,,-200
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanduel,spreads,Niagara Purple Eagles,4.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanduel,spreads,Sacred Heart Pioneers,-4.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanduel,totals,Over,152.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanduel,totals,Under,152.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanatics,h2h,Niagara Purple Eagles,,165
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanatics,h2h,Sacred Heart Pioneers,,-200
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanatics,spreads,Niagara Purple Eagles,5.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanatics,spreads,Sacred Heart Pioneers,-5.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanatics,totals,Over,153.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,fanatics,totals,Under,153.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,draftkings,h2h,Niagara Purple Eagles,,162
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,draftkings,h2h,Sacred Heart Pioneers,,-197
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,draftkings,spreads,Niagara Purple Eagles,4.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,draftkings,spreads,Sacred Heart Pioneers,-4.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,draftkings,totals,Over,153.5,-107
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,draftkings,totals,Under,153.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,espnbet,h2h,Niagara Purple Eagles,,160
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,espnbet,h2h,Sacred Heart Pioneers,,-190
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,espnbet,spreads,Niagara Purple Eagles,4.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,espnbet,spreads,Sacred Heart Pioneers,-4.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,espnbet,totals,Over,153.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,espnbet,totals,Under,153.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,williamhill_us,h2h,Niagara Purple Eagles,,162
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,williamhill_us,h2h,Sacred Heart Pioneers,,-195
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,williamhill_us,spreads,Niagara Purple Eagles,5.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,williamhill_us,spreads,Sacred Heart Pioneers,-5.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,williamhill_us,totals,Over,153.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,williamhill_us,totals,Under,153.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betrivers,h2h,Niagara Purple Eagles,,170
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betrivers,h2h,Sacred Heart Pioneers,,-215
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betrivers,spreads,Niagara Purple Eagles,4.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betrivers,spreads,Sacred Heart Pioneers,-4.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betrivers,totals,Over,152.5,-129
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betrivers,totals,Under,152.5,104
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betmgm,h2h,Niagara Purple Eagles,,165
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betmgm,h2h,Sacred Heart Pioneers,,-200
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betmgm,spreads,Niagara Purple Eagles,4.5,-102
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betmgm,spreads,Sacred Heart Pioneers,-4.5,-118
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betmgm,totals,Over,153.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,betmgm,totals,Under,153.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,pinnacle,h2h,Niagara Purple Eagles,,169
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,pinnacle,h2h,Sacred Heart Pioneers,,-200
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,pinnacle,spreads,Niagara Purple Eagles,4.5,-101
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,pinnacle,spreads,Sacred Heart Pioneers,-4.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,pinnacle,totals,Over,152.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,8ac5a8398bd1a495f71ebd50357ecf93,Sacred Heart Pioneers,Niagara Purple Eagles,2027-01-01T19:00:00Z,pinnacle,totals,Under,152.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betonlineag,h2h,Quinnipiac Bobcats,,-160
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betonlineag,h2h,Saint Peter's Peacocks,,140
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betonlineag,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betonlineag,spreads,Saint Peter's Peacocks,3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betonlineag,totals,Over,130.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betonlineag,totals,Under,130.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanduel,h2h,Quinnipiac Bobcats,,-160
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanduel,h2h,Saint Peter's Peacocks,,132
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanduel,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanduel,spreads,Saint Peter's Peacocks,3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanduel,totals,Over,130.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanduel,totals,Under,130.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanatics,h2h,Quinnipiac Bobcats,,-170
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanatics,h2h,Saint Peter's Peacocks,,140
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanatics,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanatics,spreads,Saint Peter's Peacocks,3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanatics,totals,Over,131.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,fanatics,totals,Under,131.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,draftkings,h2h,Quinnipiac Bobcats,,-168
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,draftkings,h2h,Saint Peter's Peacocks,,138
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,draftkings,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,draftkings,spreads,Saint Peter's Peacocks,3.5,-109
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,draftkings,totals,Over,130.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,draftkings,totals,Under,130.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,espnbet,h2h,Quinnipiac Bobcats,,-155
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,espnbet,h2h,Saint Peter's Peacocks,,135
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,espnbet,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,espnbet,spreads,Saint Peter's Peacocks,3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,espnbet,totals,Over,130.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,espnbet,totals,Under,130.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,williamhill_us,h2h,Quinnipiac Bobcats,,-165
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,williamhill_us,h2h,Saint Peter's Peacocks,,140
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,williamhill_us,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,williamhill_us,spreads,Saint Peter's Peacocks,3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,williamhill_us,totals,Over,130.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,williamhill_us,totals,Under,130.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betrivers,h2h,Quinnipiac Bobcats,,-182
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betrivers,h2h,Saint Peter's Peacocks,,145
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betrivers,spreads,Quinnipiac Bobcats,-2.5,-134
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betrivers,spreads,Saint Peter's Peacocks,2.5,108
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betrivers,totals,Over,131.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betrivers,totals,Under,131.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betmgm,h2h,Quinnipiac Bobcats,,-165
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betmgm,h2h,Saint Peter's Peacocks,,135
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betmgm,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betmgm,spreads,Saint Peter's Peacocks,3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betmgm,totals,Over,130.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,betmgm,totals,Under,130.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,pinnacle,h2h,Quinnipiac Bobcats,,-168
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,pinnacle,h2h,Saint Peter's Peacocks,,143
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,pinnacle,spreads,Quinnipiac Bobcats,-3.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,pinnacle,spreads,Saint Peter's Peacocks,3.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,pinnacle,totals,Over,131.5,-102
+2027-01-01T02:55:42-05:00,NCAAB,f46cf046471187472bcfddb6cfd70b0b,Quinnipiac Bobcats,Saint Peter's Peacocks,2027-01-01T19:00:00Z,pinnacle,totals,Under,131.5,-119
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betonlineag,spreads,South Carolina Upstate Spartans,-1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betonlineag,spreads,UNC Asheville Bulldogs,1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betonlineag,totals,Over,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betonlineag,totals,Under,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,espnbet,spreads,South Carolina Upstate Spartans,-1.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,espnbet,spreads,UNC Asheville Bulldogs,1.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,espnbet,totals,Over,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,espnbet,totals,Under,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betmgm,h2h,South Carolina Upstate Spartans,,-118
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betmgm,h2h,UNC Asheville Bulldogs,,-102
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betmgm,spreads,South Carolina Upstate Spartans,-1.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betmgm,spreads,UNC Asheville Bulldogs,1.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betmgm,totals,Over,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betmgm,totals,Under,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,fanatics,h2h,South Carolina Upstate Spartans,,-115
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,fanatics,h2h,UNC Asheville Bulldogs,,-105
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,fanatics,spreads,South Carolina Upstate Spartans,-1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,fanatics,spreads,UNC Asheville Bulldogs,1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,fanatics,totals,Over,144.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,fanatics,totals,Under,144.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,draftkings,h2h,South Carolina Upstate Spartans,,-116
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,draftkings,h2h,UNC Asheville Bulldogs,,-104
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,draftkings,spreads,South Carolina Upstate Spartans,-1.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,draftkings,spreads,UNC Asheville Bulldogs,1.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,draftkings,totals,Over,144.5,-111
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,draftkings,totals,Under,144.5,-109
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betrivers,h2h,South Carolina Upstate Spartans,,-120
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betrivers,h2h,UNC Asheville Bulldogs,,-105
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betrivers,spreads,South Carolina Upstate Spartans,-1.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betrivers,spreads,UNC Asheville Bulldogs,1.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betrivers,totals,Over,145.5,-107
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,betrivers,totals,Under,145.5,-117
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,williamhill_us,h2h,South Carolina Upstate Spartans,,-115
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,williamhill_us,h2h,UNC Asheville Bulldogs,,-105
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,williamhill_us,spreads,South Carolina Upstate Spartans,-1.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,williamhill_us,spreads,UNC Asheville Bulldogs,1.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,williamhill_us,totals,Over,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,306adbec2cbf01e7840bccf442acfb2d,South Carolina Upstate Spartans,UNC Asheville Bulldogs,2027-01-01T19:00:00Z,williamhill_us,totals,Under,144.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betonlineag,h2h,Iona Gaels,,296
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betonlineag,h2h,Siena Saints,,-370
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betonlineag,spreads,Iona Gaels,8.0,-103
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betonlineag,spreads,Siena Saints,-8.0,-117
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betonlineag,totals,Over,162.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betonlineag,totals,Under,162.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanduel,h2h,Iona Gaels,,290
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanduel,h2h,Siena Saints,,-375
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanduel,spreads,Iona Gaels,8.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanduel,spreads,Siena Saints,-8.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanduel,totals,Over,162.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanduel,totals,Under,162.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanatics,h2h,Iona Gaels,,290
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanatics,h2h,Siena Saints,,-375
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanatics,spreads,Iona Gaels,8.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanatics,spreads,Siena Saints,-8.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanatics,totals,Over,162.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,fanatics,totals,Under,162.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,draftkings,h2h,Iona Gaels,,297
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,draftkings,h2h,Siena Saints,,-375
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,draftkings,spreads,Iona Gaels,8.5,-111
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,draftkings,spreads,Siena Saints,-8.5,-109
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,draftkings,totals,Over,162.5,-107
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,draftkings,totals,Under,162.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,espnbet,h2h,Iona Gaels,,290
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,espnbet,h2h,Siena Saints,,-380
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,espnbet,spreads,Iona Gaels,8.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,espnbet,spreads,Siena Saints,-8.5,100
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,espnbet,totals,Over,162.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,espnbet,totals,Under,162.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,williamhill_us,h2h,Iona Gaels,,310
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,williamhill_us,h2h,Siena Saints,,-400
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,williamhill_us,spreads,Iona Gaels,8.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,williamhill_us,spreads,Siena Saints,-8.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,williamhill_us,totals,Over,162.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,williamhill_us,totals,Under,162.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betrivers,h2h,Iona Gaels,,300
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betrivers,h2h,Siena Saints,,-400
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betrivers,spreads,Iona Gaels,6.5,118
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betrivers,spreads,Siena Saints,-6.5,-148
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betrivers,totals,Over,162.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betrivers,totals,Under,162.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betmgm,h2h,Iona Gaels,,290
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betmgm,h2h,Siena Saints,,-375
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betmgm,spreads,Iona Gaels,8.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betmgm,spreads,Siena Saints,-8.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betmgm,totals,Over,162.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,betmgm,totals,Under,162.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,pinnacle,h2h,Iona Gaels,,303
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,pinnacle,h2h,Siena Saints,,-377
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,pinnacle,spreads,Iona Gaels,8.0,-101
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,pinnacle,spreads,Siena Saints,-8.0,-116
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,pinnacle,totals,Over,162.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,706ddd597f8bd6c7e362ef0d510b126f,Siena Saints,Iona Gaels,2027-01-01T20:00:00Z,pinnacle,totals,Under,162.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betonlineag,h2h,Drake Bulldogs,,1069
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betonlineag,h2h,Murray St Racers,,-2100
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betonlineag,spreads,Drake Bulldogs,15.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betonlineag,spreads,Murray St Racers,-15.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betonlineag,totals,Over,153.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betonlineag,totals,Under,153.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanduel,h2h,Drake Bulldogs,,1100
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanduel,h2h,Murray St Racers,,-2300
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanduel,spreads,Drake Bulldogs,16.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanduel,spreads,Murray St Racers,-16.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanduel,totals,Over,153.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanduel,totals,Under,153.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanatics,h2h,Drake Bulldogs,,1100
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanatics,h2h,Murray St Racers,,-2000
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanatics,spreads,Drake Bulldogs,16.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanatics,spreads,Murray St Racers,-16.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanatics,totals,Over,153.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,fanatics,totals,Under,153.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,draftkings,h2h,Drake Bulldogs,,1120
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,draftkings,h2h,Murray St Racers,,-1820
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,draftkings,spreads,Drake Bulldogs,16.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,draftkings,spreads,Murray St Racers,-16.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,draftkings,totals,Over,153.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,draftkings,totals,Under,153.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,espnbet,h2h,Drake Bulldogs,,1300
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,espnbet,h2h,Murray St Racers,,-4000
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,espnbet,spreads,Drake Bulldogs,16.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,espnbet,spreads,Murray St Racers,-16.5,100
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,espnbet,totals,Over,153.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,espnbet,totals,Under,153.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,williamhill_us,spreads,Drake Bulldogs,16.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,williamhill_us,spreads,Murray St Racers,-16.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,williamhill_us,totals,Over,154.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,williamhill_us,totals,Under,154.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betrivers,h2h,Drake Bulldogs,,950
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betrivers,h2h,Murray St Racers,,-2500
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betrivers,spreads,Drake Bulldogs,16.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betrivers,spreads,Murray St Racers,-16.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betrivers,totals,Over,152.5,-121
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betrivers,totals,Under,152.5,-103
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betmgm,h2h,Drake Bulldogs,,950
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betmgm,h2h,Murray St Racers,,-2000
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betmgm,spreads,Drake Bulldogs,16.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betmgm,spreads,Murray St Racers,-16.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betmgm,totals,Over,153.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,betmgm,totals,Under,153.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,pinnacle,h2h,Drake Bulldogs,,1052
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,pinnacle,h2h,Murray St Racers,,-1969
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,pinnacle,spreads,Drake Bulldogs,16.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,pinnacle,spreads,Murray St Racers,-16.5,-104
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,pinnacle,totals,Over,154.0,-107
+2027-01-01T02:55:42-05:00,NCAAB,9eb85c17dc63339be5ac93ef340d328c,Murray St Racers,Drake Bulldogs,2027-01-01T21:00:00Z,pinnacle,totals,Under,154.0,-113
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betonlineag,spreads,Presbyterian Blue Hose,1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betonlineag,spreads,Radford Highlanders,-1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betonlineag,totals,Over,138.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betonlineag,totals,Under,138.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,espnbet,h2h,Presbyterian Blue Hose,,100
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,espnbet,h2h,Radford Highlanders,,-120
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,espnbet,spreads,Presbyterian Blue Hose,1.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,espnbet,spreads,Radford Highlanders,-1.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,espnbet,totals,Over,140.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,espnbet,totals,Under,140.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betmgm,h2h,Presbyterian Blue Hose,,110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betmgm,h2h,Radford Highlanders,,-135
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betmgm,spreads,Presbyterian Blue Hose,1.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betmgm,spreads,Radford Highlanders,-1.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betmgm,totals,Over,138.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betmgm,totals,Under,138.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,fanatics,h2h,Presbyterian Blue Hose,,110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,fanatics,h2h,Radford Highlanders,,-130
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,fanatics,spreads,Presbyterian Blue Hose,2.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,fanatics,spreads,Radford Highlanders,-2.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,fanatics,totals,Over,139.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,fanatics,totals,Under,139.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,draftkings,h2h,Presbyterian Blue Hose,,109
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,draftkings,h2h,Radford Highlanders,,-131
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,draftkings,spreads,Presbyterian Blue Hose,1.5,-104
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,draftkings,spreads,Radford Highlanders,-1.5,-116
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,draftkings,totals,Over,139.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,draftkings,totals,Under,139.5,-116
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,williamhill_us,h2h,Presbyterian Blue Hose,,110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,williamhill_us,h2h,Radford Highlanders,,-130
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,williamhill_us,spreads,Presbyterian Blue Hose,1.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,williamhill_us,spreads,Radford Highlanders,-1.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,williamhill_us,totals,Over,138.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,williamhill_us,totals,Under,138.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betrivers,h2h,Presbyterian Blue Hose,,107
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betrivers,h2h,Radford Highlanders,,-134
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betrivers,spreads,Presbyterian Blue Hose,1.5,-107
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betrivers,spreads,Radford Highlanders,-1.5,-117
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betrivers,totals,Over,139.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,68af42c668fabc145b027991b4bf6b3b,Radford Highlanders,Presbyterian Blue Hose,2027-01-01T21:00:00Z,betrivers,totals,Under,139.5,-109
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betonlineag,spreads,Belmont Bruins,0.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betonlineag,spreads,UIC Flames,0.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betonlineag,totals,Over,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betonlineag,totals,Under,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanduel,h2h,Belmont Bruins,,-108
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanduel,h2h,UIC Flames,,-111
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanduel,spreads,Belmont Bruins,1.5,-122
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanduel,spreads,UIC Flames,-1.5,100
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanduel,totals,Over,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanduel,totals,Under,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanatics,h2h,Belmont Bruins,,-105
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanatics,h2h,UIC Flames,,-115
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanatics,spreads,Belmont Bruins,1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanatics,spreads,UIC Flames,-1.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanatics,totals,Over,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,fanatics,totals,Under,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,draftkings,h2h,Belmont Bruins,,-107
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,draftkings,h2h,UIC Flames,,-113
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,draftkings,spreads,Belmont Bruins,1.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,draftkings,spreads,UIC Flames,-1.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,draftkings,totals,Over,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,draftkings,totals,Under,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,espnbet,spreads,Belmont Bruins,1.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,espnbet,spreads,UIC Flames,-1.5,100
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,espnbet,totals,Over,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,espnbet,totals,Under,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betrivers,h2h,Belmont Bruins,,-114
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betrivers,h2h,UIC Flames,,-109
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betrivers,spreads,Belmont Bruins,-1.5,100
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betrivers,spreads,UIC Flames,1.5,-122
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betrivers,totals,Over,136.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betrivers,totals,Under,136.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betmgm,h2h,Belmont Bruins,,-105
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betmgm,h2h,UIC Flames,,-115
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betmgm,spreads,Belmont Bruins,1.5,-120
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betmgm,spreads,UIC Flames,-1.5,100
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betmgm,totals,Over,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,betmgm,totals,Under,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,pinnacle,h2h,Belmont Bruins,,-104
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,pinnacle,h2h,UIC Flames,,-112
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,pinnacle,spreads,Belmont Bruins,1.0,-109
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,pinnacle,spreads,UIC Flames,-1.0,-107
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,pinnacle,totals,Over,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,be0c477711bf07b464662259c000e141,Belmont Bruins,UIC Flames,2027-01-01T22:00:00Z,pinnacle,totals,Under,136.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betonlineag,spreads,Charleston Southern Buccaneers,5.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betonlineag,spreads,Longwood Lancers,-5.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betonlineag,totals,Over,165.0,-105
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betonlineag,totals,Under,165.0,-115
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,espnbet,spreads,Charleston Southern Buccaneers,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,espnbet,spreads,Longwood Lancers,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,espnbet,totals,Over,164.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,espnbet,totals,Under,164.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betmgm,h2h,Charleston Southern Buccaneers,,180
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betmgm,h2h,Longwood Lancers,,-220
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betmgm,spreads,Charleston Southern Buccaneers,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betmgm,spreads,Longwood Lancers,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betmgm,totals,Over,163.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betmgm,totals,Under,163.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,fanatics,h2h,Charleston Southern Buccaneers,,185
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,fanatics,h2h,Longwood Lancers,,-225
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,fanatics,spreads,Charleston Southern Buccaneers,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,fanatics,spreads,Longwood Lancers,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,fanatics,totals,Over,164.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,fanatics,totals,Under,164.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,draftkings,h2h,Charleston Southern Buccaneers,,180
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,draftkings,h2h,Longwood Lancers,,-220
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,draftkings,spreads,Charleston Southern Buccaneers,5.5,-109
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,draftkings,spreads,Longwood Lancers,-5.5,-111
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,draftkings,totals,Over,163.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,draftkings,totals,Under,163.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,williamhill_us,h2h,Charleston Southern Buccaneers,,185
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,williamhill_us,h2h,Longwood Lancers,,-225
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,williamhill_us,spreads,Charleston Southern Buccaneers,5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,williamhill_us,spreads,Longwood Lancers,-5.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,williamhill_us,totals,Over,163.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,williamhill_us,totals,Under,163.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betrivers,h2h,Charleston Southern Buccaneers,,185
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betrivers,h2h,Longwood Lancers,,-235
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betrivers,spreads,Charleston Southern Buccaneers,4.5,100
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betrivers,spreads,Longwood Lancers,-4.5,-122
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betrivers,totals,Over,165.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,02b88c739a71904e3d56b4d8a114e37d,Longwood Lancers,Charleston Southern Buccaneers,2027-01-01T22:00:00Z,betrivers,totals,Under,165.5,-112
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betonlineag,h2h,Fairfield Stags,,-485
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betonlineag,h2h,Rider Broncs,,374
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betonlineag,spreads,Fairfield Stags,-9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betonlineag,spreads,Rider Broncs,9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betonlineag,totals,Over,138.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betonlineag,totals,Under,138.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanduel,h2h,Fairfield Stags,,-430
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanduel,h2h,Rider Broncs,,330
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanduel,spreads,Fairfield Stags,-9.5,-106
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanduel,spreads,Rider Broncs,9.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanduel,totals,Over,139.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanduel,totals,Under,139.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,williamhill_us,h2h,Fairfield Stags,,-455
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,williamhill_us,h2h,Rider Broncs,,345
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,williamhill_us,spreads,Fairfield Stags,-9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,williamhill_us,spreads,Rider Broncs,9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,williamhill_us,totals,Over,139.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,williamhill_us,totals,Under,139.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanatics,h2h,Fairfield Stags,,-475
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanatics,h2h,Rider Broncs,,360
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanatics,spreads,Fairfield Stags,-9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanatics,spreads,Rider Broncs,9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanatics,totals,Over,140.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,fanatics,totals,Under,140.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,draftkings,h2h,Fairfield Stags,,-471
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,draftkings,h2h,Rider Broncs,,366
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,draftkings,spreads,Fairfield Stags,-9.5,-107
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,draftkings,spreads,Rider Broncs,9.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,draftkings,totals,Over,139.5,-111
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,draftkings,totals,Under,139.5,-108
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,espnbet,spreads,Fairfield Stags,-9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,espnbet,spreads,Rider Broncs,9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,espnbet,totals,Over,139.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,espnbet,totals,Under,139.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betrivers,h2h,Fairfield Stags,,-530
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betrivers,h2h,Rider Broncs,,370
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betrivers,spreads,Fairfield Stags,-7.5,-137
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betrivers,spreads,Rider Broncs,7.5,110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betrivers,totals,Over,139.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betrivers,totals,Under,139.5,-113
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betmgm,h2h,Fairfield Stags,,-475
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betmgm,h2h,Rider Broncs,,350
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betmgm,spreads,Fairfield Stags,-9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betmgm,spreads,Rider Broncs,9.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betmgm,totals,Over,139.5,-105
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,betmgm,totals,Under,139.5,-115
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,pinnacle,h2h,Fairfield Stags,,-489
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,pinnacle,h2h,Rider Broncs,,380
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,pinnacle,spreads,Fairfield Stags,-9.5,-103
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,pinnacle,spreads,Rider Broncs,9.5,-114
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,pinnacle,totals,Over,139.5,-111
+2027-01-01T02:55:42-05:00,NCAAB,ccf526641364c7061383bd004a3f12f7,Rider Broncs,Fairfield Stags,2027-01-02T00:00:00Z,pinnacle,totals,Under,139.5,-109
+2027-01-01T02:55:42-05:00,NCAAB,d09c21f35215b283f7dbe83fbef42919,Texas Longhorns,Florida Gators,2027-01-02T23:00:00Z,williamhill_us,h2h,Florida Gators,,126
+2027-01-01T02:55:42-05:00,NCAAB,d09c21f35215b283f7dbe83fbef42919,Texas Longhorns,Florida Gators,2027-01-02T23:00:00Z,williamhill_us,h2h,Texas Longhorns,,-150
+2027-01-01T02:55:42-05:00,NCAAB,d09c21f35215b283f7dbe83fbef42919,Texas Longhorns,Florida Gators,2027-01-02T23:00:00Z,williamhill_us,spreads,Florida Gators,3.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,d09c21f35215b283f7dbe83fbef42919,Texas Longhorns,Florida Gators,2027-01-02T23:00:00Z,williamhill_us,spreads,Texas Longhorns,-3.0,-110
+2027-01-01T02:55:42-05:00,NCAAB,d09c21f35215b283f7dbe83fbef42919,Texas Longhorns,Florida Gators,2027-01-02T23:00:00Z,williamhill_us,totals,Over,154.5,-110
+2027-01-01T02:55:42-05:00,NCAAB,d09c21f35215b283f7dbe83fbef42919,Texas Longhorns,Florida Gators,2027-01-02T23:00:00Z,williamhill_us,totals,Under,154.5,-110
