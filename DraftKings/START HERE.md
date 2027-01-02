@@ -1,8 +1,9 @@
 ---
-
-**Read `System/January Plan.md` first (through 1/31/2027). Its limits come before every sizing rule here.**
 description: Front door for every DraftKings promo screenshot. Read first in any new chat; routes to Sportsbook, Pick6 or Predictions.
 ---
+
+**Read `System/January Plan.md` first (through 1/31/2027). Its limits come before every sizing rule here.**
+
 # DraftKings: start here
 
 Set up 12/28/2026. Everything older is still in the vault: see [[File Map]]. Restore point from just before this setup: commit `2f7f5cf0f07450719000db3e684af74a35a71fea`.
