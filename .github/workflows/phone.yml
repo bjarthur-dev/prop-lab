@@ -3,7 +3,7 @@ name: phone
 on:
   workflow_dispatch:
     inputs:
-      what: { description: "scores | btc | both", required: false, default: "scores" }
+      what: { description: "scores | btc | both | lines", required: false, default: "scores" }
       minutes: { description: "keep going this long (0 = once, up to 95)", required: false, default: "0" }
       loops: { description: "older way to say it: times, 5 minutes apart", required: false, default: "1" }
       args: { description: "extra arguments", required: false, default: "" }
@@ -13,15 +13,18 @@ jobs:
   phone:
     runs-on: ubuntu-latest
     timeout-minutes: 100
-    env: { SPORTS_API_KEY_1: "${{ secrets.SPORTS_API_KEY_1 }}", SPORTS_API_KEY_2: "${{ secrets.SPORTS_API_KEY_2 }}", COMMIT_MSG: "bot: phone feed", WHAT: "${{ inputs.what }}", MINUTES: "${{ inputs.minutes }}", ARGS: "${{ inputs.args }}", LOOPS: "${{ inputs.loops }}" }
+    env: { ODDS_API_KEY_1: "${{ secrets.ODDS_API_KEY_1 }}", ODDS_API_KEY_2: "${{ secrets.ODDS_API_KEY_2 }}", ODDS_API_KEY: "${{ secrets.ODDS_API_KEY }}", SPORTS_API_KEY_1: "${{ secrets.SPORTS_API_KEY_1 }}", SPORTS_API_KEY_2: "${{ secrets.SPORTS_API_KEY_2 }}", COMMIT_MSG: "bot: phone feed", WHAT: "${{ inputs.what }}", MINUTES: "${{ inputs.minutes }}", ARGS: "${{ inputs.args }}", LOOPS: "${{ inputs.loops }}" }
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: ".github\nengine/cloud\nstatus\ndata/app" }
       - name: Pull
         run: |
           m=$MINUTES; [[ "$m" =~ ^[0-9]+$ ]] || m=0; [[ "$LOOPS" =~ ^[0-9]+$ ]] && [ "$m" = 0 ] && m=$(( (LOOPS - 1) * 5 )); [ "$m" -gt 95 ] && m=95; end=$(( $(date +%s) + m * 60 ))
+          if [ "$WHAT" = lines ]; then for s in nba nfl ncaab ncaaf nhl; do for d in $(TZ=America/New_York date +%F) $(TZ=America/New_York date -d '5 hours ago' +%F); do git sparse-checkout add "data/odds/$s/$d" || true; done; done; git sparse-checkout add data/live_bt/log || true; fi
           while :; do
             echo 60 > /tmp/nap
+            if [ "$WHAT" = lines ]; then python3 engine/cloud/live_lines.py || echo 0 > /tmp/nap; .github/scripts/commit.sh data/app data/live_bt/log status || true
+              nap=$(cat /tmp/nap); [ "$nap" -gt 0 ] && [ $(( $(date +%s) + nap )) -lt "$end" ] || break; sleep "$nap"; git pull -q --rebase origin main || true; continue; fi
             [ "$WHAT" = btc ] || python3 engine/cloud/app_live.py scores $ARGS
             [ "$WHAT" = scores ] || python3 engine/cloud/app_live.py btc
             .github/scripts/commit.sh data/app || true
