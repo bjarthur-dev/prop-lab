@@ -2,7 +2,7 @@
 name: train-live
 on:
   workflow_dispatch:
-    inputs: { sports: { description: "nba mbb cfb nfl", required: false, default: "nba mbb cfb nfl" } }
+    inputs: { sports: { description: "nba mbb cfb nfl, or wall for this season only", required: false, default: "nba mbb cfb nfl" } }
 permissions: { contents: write }
 concurrency: { group: train-live, cancel-in-progress: true }
 jobs:
@@ -15,5 +15,6 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q pandas pyarrow
-      - run: python engine/cloud/live_samples.py $SPORTS --cols
+      - run: '[ "$SPORTS" = wall ] || python engine/cloud/live_samples.py $SPORTS'
+      - run: python engine/cloud/live_wall.py
       - run: .github/scripts/commit.sh data/live_bt
