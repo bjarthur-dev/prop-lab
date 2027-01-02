@@ -90,6 +90,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `Record/Live Chance Test NFL.md` | Live chance test (NFL props) |
 | `Record/Live Chance Test.md` | Live chance test (NBA props) |
 | `Record/Live Report.md` | Live results by method (real money) |
+| `Record/Live Value Test.md` | Live value test |
 | `Record/Live.md` | Live slips, 2026-11-15 |
 | `Record/Market Backtest.md` | Market backtest (NBA props) |
 | `Record/NBA Context Residuals.md` | NBA context residuals (market miss = over hit − books' over price, pts) |
@@ -124,9 +125,11 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `System/Bankroll Growth Plan.md` | Bankroll Growth Plan ($30, DraftKings + Pick6) |
 | `System/Cloud Pipeline.md` | Cloud Pipeline: what runs with the laptop off |
 | `System/Daily Workflow.md` | How a betting day runs end to end (what is automatic, what the user sends, what Claude does). Read at the start of any new chat. |
+| `System/January Plan.md` | January plan (starts Sun 1/3/2027 10 AM ET, ends 1/31) |
 | `System/Laptop Refresh Task.md` | Laptop NBA refresh: keep NBA data current without thinking about it |
 | `System/Lessons.md` | Lessons from the data (study of 2026-11-02, covers 10-24 → 11-01) |
 | `System/Live Feed Task.md` | Live feed task (prompt for "Prop desk live feed", trig_015VboDcqgTUiin4QoBMQQXX) |
+| `System/Live Value.md` | Live value (built 1/1/2027) |
 | `System/MLB Module.md` | MLB Module |
 | `System/Master Prompt - NBA.md` | OKC vs DEN — Game-Prep Research File (Oct 22, 2026, tip 10:30 PM ET, ESPN) |
 | `System/Master Prompt - NFL.md` | MASTER PROMPT — TNF: Patriots (4-2) at Bears (4-2), Week 7 |
@@ -183,8 +186,11 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/cloud/cfb_logs.py` | College football player game logs from the published cfbfastR play by play (GitHub releases, about 120 MB, so only every few days). |
 | `engine/cloud/index_check.py` | How closely can public exchange prices match the index DraftKings settles on (CF Benchmarks BRTI)? Read-only, no keys. |
 | `engine/cloud/keeper.py` | Keeps DraftKings prices fresh all day (GitHub Actions, keeper.yml). GitHub's own timers run hours late, so this one long job watches the clock itself. |
+| `engine/cloud/live_lines.py` | In-game prices for the app's Live value page (GitHub Actions, workflow phone.yml with what=lines). |
 | `engine/cloud/live_plays.py` | Play-by-play of finished NBA games from ESPN's public JSON (no key), reduced to stat events, to test live prop chances. |
+| `engine/cloud/live_samples.py` | Play-by-play of past seasons -> small training samples for the live win chance model (GitHub Actions, workflow train-live.yml). |
 | `engine/cloud/live_track.py` | Live slip tracker (GitHub Actions, every ~15 min on game nights). Reads Record/slips/<date>.json, pulls live box |
+| `engine/cloud/live_wall.py` | This season's play-by-play with the real clock time of every play, so saved live odds can be matched to the score they were posted at (GitHub Actions, |
 | `engine/cloud/nba_box.py` | Cloud NBA box scores from API-NBA (api-sports.io, free plan: 100 requests/day). Replaces the laptop nba_api refresh. |
 | `engine/cloud/nba_injuries.py` | Official NBA injury report -> data/injuries/nba/<date>/<HHMM>.csv + alerts for open bet legs. |
 | `engine/cloud/nhl_box.py` | NHL box scores from the official NHL web API (api-web.nhle.com). Prints skater/goalie lines; changes nothing. |
@@ -271,6 +277,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/study_koc.py` | King of the Court: who leads a night in points + rebounds + assists, how many people back him, and which pick is worth the most? |
 | `engine/study_live_chance.py` | Live chance of an NBA prop: pregame fair price + what the player has so far + time left + score margin. Fit on the first half of the season, checked o |
 | `engine/study_live_nfl.py` | Same live-chance test for NFL props (yards, catches, carries). Weeks split in half: fit early, test late. |
+| `engine/study_live_value.py` | Does DraftKings' live price miss by enough to bet? Runs the whole test and sets the blend the app uses. |
 | `engine/study_match.py` | Which contract is best for a trade match (reward paid win or lose)? Cost without the match by price, on settled Kalshi contracts at DraftKings-like co |
 | `engine/study_oddball.py` | When DraftKings is the odd one out, who is right? And when is it worth waiting? NBA main props. |
 | `engine/study_opening.py` | Does the OPENING price help once you know the CURRENT price? (12/30) -> "Record/Predictions Opening Test.md" |
@@ -284,6 +291,7 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | `engine/system_check.py` | Does everything work as it should? Runs daily after the database is built (database.yml). |
 | `engine/tracker.py` | Grade the zero-stake mechanism tracker.  python engine/tracker.py |
 | `engine/train.py` | Retrain the numbers the app runs on and keep the new ones only if they win on days they never saw. |
+| `engine/train_live.py` | Trains the live win chance model (home win, spread and total) from data/live_bt/samples_*.csv.gz and grades it on seasons it never saw. |
 
 ## Dated notes and data (kept in full)
 
@@ -293,9 +301,9 @@ Every note and tool in the vault, by section. Built by `engine/sections.py` ever
 | Record/ daily reviews | 71 |
 | Inbox/Claude/ (daily boards, scout notes) | 85 |
 | Tests/ (chat consistency tests, review panel) | 28 |
-| data/odds/ (every odds snapshot) | 2,902 |
+| data/odds/ (every odds snapshot) | 2,970 |
 | data/box/ (official box scores) | 140 |
 | data/shadow/ (graded study data) | 154 |
-| data/injuries/ (official reports) | 641 |
+| data/injuries/ (official reports) | 671 |
 | data/pick6_mults/ + data/pick6_promos/ (Pick6 boards) | 7 |
 | data/predictions/ (quotes) | 12 |
