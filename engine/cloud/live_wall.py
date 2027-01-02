@@ -10,7 +10,7 @@ for sp, u in S.items():
         t = pd.to_datetime(d["wallclock"] if "wallclock" in d else d["time_of_day"], utc=True, errors="coerce"); h, a = txt(d, "home_team_name", "home_team", "home"), txt(d, "away_team_name", "away_team", "away")
         if "home_team_mascot" in d: h = h + " " + d.home_team_mascot.astype(str); a = a + " " + d.away_team_mascot.astype(str)
         pos = txt(d, "pos_team", "posteam"); home = txt(d, "home", "home_team"); hb = pos == home
-        hs, as_ = (num(d, "homeScore", "home_score", "total_home_score"), num(d, "awayScore", "away_score", "total_away_score"))
+        hs, as_ = (num(d, "homeScore", "total_home_score", "home_score"), num(d, "awayScore", "total_away_score", "away_score"))
         if sp == "cfb" and "homeScore" not in d: p, q = num(d, "pos_team_score"), num(d, "def_pos_team_score"); hs, as_ = p.where(hb, q), q.where(hb, p)
         sec, per = num(d, "end_game_seconds_remaining", "game_seconds_remaining", "adj_TimeSecsRem", "start.adj_TimeSecsRem", "TimeSecsRem"), num(d, "period_number", "qtr", "period")
         if sp == "cfb" and "adj_TimeSecsRem" not in d: sec = sec + np.where(per <= 2, 1800, 0)

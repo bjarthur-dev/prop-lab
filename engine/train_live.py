@@ -9,12 +9,12 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 T = dict(nba=2880, mbb=2400, cfb=3600, nfl=3600); NAME = dict(nba="NBA", mbb="College basketball", cfb="College football", nfl="NFL"); HOLD = dict(nba=[2025, 2026], mbb=[2026], cfb=[2025], nfl=[2024, 2025])
 ll = lambda y, p: -np.mean(y * np.log(p) + (1 - y) * np.log(1 - p)); cl = lambda p: np.clip(p, .002, .998)
 def load(s):
-    d = pd.read_csv(f"data/live_bt/samples_{s}.csv.gz"); d = d[d.sp.notna() & (d.sp.abs() < 60)].copy(); d["r"] = d.sec / T[s]; d["m"] = d.hs - d["as"]; d["f"] = d.fh - d.fa; d["pt"] = d.hs + d["as"]; d["ft"] = d.fh + d.fa
+    d = pd.read_csv(f"data/live_bt/samples_{s}.csv.gz"); d = d[d.sp.notna() & (d.sp.abs() < 60)].copy(); d["sp"] *= -1 if s in ("nba", "mbb") else 1; d["r"] = d.sec / T[s]; d["m"] = d.hs - d["as"]; d["f"] = d.fh - d.fa; d["pt"] = d.hs + d["as"]; d["ft"] = d.fh + d.fa
     d["yl"] = d.yl.fillna(50).clip(0, 100); d["w"] = 1 / d.groupby("g").g.transform("size"); return d
 def parts(q, d, s):     # mean and spread of (final margin - margin now)
     a, b, s0, s1, s2, c0, c1, k = q; r = d.r.values; foot = s in ("nfl", "cfb"); sec = d.sec.values
     ball = d.ball.values * (c0 + c1 * (50 - d.yl.values) / 50) * (1 - np.exp(-sec / 90)) if foot else 0
-    mu = -d.sp.values * np.sign(a) * r ** np.exp(b) * abs(a) + ball + k * d.m.values * r
+    mu = -d.sp.values * a * r ** np.exp(b) + ball + k * d.m.values * r
     sd = np.sqrt(np.exp(s0) ** 2 * r + np.exp(s1) ** 2 * r ** 2 + np.exp(s2) ** 2 * np.minimum(r * 8, 1)); return mu, np.maximum(sd, .35)
 def pw(q, d, s, L=0.0):
     mu, sd = parts(q, d, s); z = d.m.values + mu + L; return cl(norm.cdf(z / sd))
