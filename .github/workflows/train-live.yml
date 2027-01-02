@@ -1,6 +1,8 @@
-# Past seasons of play-by-play -> small training samples for the live win chance model. By hand only; it reads public releases of finished games.
+# Past seasons of play-by-play -> small training samples for the live win chance model. It reads public releases of finished games.
 name: train-live
 on:
+  schedule:
+    - cron: "37 11 * * 2"     # Tuesdays: this season's new games, then the test again
   workflow_dispatch:
     inputs: { sports: { description: "nba mbb cfb nfl, or wall for this season only", required: false, default: "nba mbb cfb nfl" } }
 permissions: { contents: write }
@@ -9,12 +11,13 @@ jobs:
   train:
     runs-on: ubuntu-latest
     timeout-minutes: 40
-    env: { COMMIT_MSG: "bot: live training samples", SPORTS: "${{ inputs.sports }}" }
+    env: { COMMIT_MSG: "bot: live training samples", SPORTS: "${{ inputs.sports || 'wall' }}" }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q pandas pyarrow
+      - run: pip install -q pandas pyarrow scipy statsmodels
       - run: '[ "$SPORTS" = wall ] || python engine/cloud/live_samples.py $SPORTS'
       - run: python engine/cloud/live_wall.py
-      - run: .github/scripts/commit.sh data/live_bt
+      - run: python engine/study_live_value.py
+      - run: .github/scripts/commit.sh data/live_bt Record
