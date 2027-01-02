@@ -1,0 +1,19 @@
+# Past seasons of play-by-play -> small training samples for the live win chance model. By hand only; it reads public releases of finished games.
+name: train-live
+on:
+  workflow_dispatch:
+    inputs: { sports: { description: "nba mbb cfb nfl", required: false, default: "nba mbb cfb nfl" } }
+permissions: { contents: write }
+concurrency: { group: train-live, cancel-in-progress: true }
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { COMMIT_MSG: "bot: live training samples", SPORTS: "${{ inputs.sports }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pandas pyarrow
+      - run: python engine/cloud/live_samples.py $SPORTS --cols
+      - run: .github/scripts/commit.sh data/live_bt
